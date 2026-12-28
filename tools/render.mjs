@@ -63,7 +63,8 @@ function status(f,key){
    const info=JSON.parse(fs.readFileSync(rec))
    if(info.f!==f||info.key!==key)return 'inputs-changed'
    if(info.bytes!==fs.statSync(name).size||info.sha256!==sum(name))return 'checksum-mismatch'
-   if(info.sol!==atFrame(f).sol||info.width!==w||info.height!==h||!info.verified)return 'receipt-mismatch'
+   const c=atFrame(f)
+   if(info.sol!==c.sol||info.width!==w||info.height!==h||!info.verified||info.frameTime!==tc(f)||info.shot!==c.shot.id||info.target!==c.shot.target||info.modules!==src.days[c.sol-1].moduleCount||info.crew!==src.days[c.sol-1].population||Math.abs(info.phase-c.phase)>1e-10||!Number.isFinite(info.phase)||signature(info.cam)!==signature(directed(c)))return 'receipt-mismatch'
    return info
  }catch{return 'read-failed'}
 }
@@ -96,6 +97,11 @@ function verify(report,rec,f,img){
    assert.equal(img.toString('ascii',1,4),'PNG');assert.equal(img.readUInt32BE(16),w);assert.equal(img.readUInt32BE(20),h)
    assert.equal(img.toString('ascii',img.length-8,img.length-4),'IEND')
  }else{assert.equal(img.readUInt16BE(0),0xffd8);assert.equal(img.readUInt16BE(img.length-2),0xffd9)}
+ if(c.shot.rig==='crown'){
+   const view=rec.views[0]
+   if(w>=480)assert(view.reflection?.frame===f&&view.reflection.faces===6&&view.reflection.weight>0,'missing reflected return')
+   if(f>=3391&&f<=3427)assert.equal(view.exposures,w>=3000?41:w>=1440?25:13,'moving camera and lock must share their shutter')
+ }
  if(c.shot.rig==='latch'){
    const view=rec.views[0]
    if(w>=480)assert.ok(view.reflection?.frame===f&&view.reflection.faces===6,'stale mirror')

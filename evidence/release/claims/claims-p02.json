@@ -1,0 +1,407 @@
+{
+  "schema": "claims-p02-v1",
+  "before": "conform-p01 + site-sound",
+  "after": "conform-p02 + sound-p02",
+  "sourceChecks": {
+    "conform-p01": {
+      "bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+      "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+      "chapters.txt": "3cbc25c1e84328a0995e0385e460355a3d1a0daf87428c378373250b79d76218",
+      "compressor.json": "cb7b9f407fe2899e2bb37543b2eb8c7e28b3a45d21431aaa217d54eb25df190c",
+      "en.srt": "0415db87334f0bbaf51936f9273e3132d54cb5d76fa0032da47d2438dd4220ff",
+      "en.vtt": "38f8bb3374cfc813310f095d77439cf58087f564386b4da0f213c4bac1611392",
+      "events.csv": "166788269bb515125ed56fc831bcc096a54f3e525a58ff12def006082fb3ba23",
+      "finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+      "frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+      "identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+      "landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade",
+      "last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+      "layout.json": "972857fc6cc61d2e56765ef53cfc66e185685ec811c779c5d9ec1be940669855",
+      "lens-shift.json": "34ee33fcb33796a4c229162435db573164d8d862c20e282f6ee866257ba1841d",
+      "lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+      "permit.json": "0beb7e4466ab672843ab5363d7c39fd6d79e31afe838b92aa686e5511d773b65",
+      "plume.json": "320ffe9bd35d2df8f2d4e02af021b77e149094832ee09a1d3222bf871c91eabb",
+      "read-en.srt": "58bf9085538f34a52166b9fb78408a31b64fd8ef5f1394cdaafa6e52df595ceb",
+      "read-en.vtt": "fdd38071a923af445714596250ab8c0384580eee67a7b45da111bce3640ecc7e",
+      "read-zh-Hans.srt": "7a7f9b27353e8d3d41b4d4905e8f67e883c5f4eccc282b78e796f186c0a8817b",
+      "read-zh-Hans.vtt": "bb51fc716530ee3d69092908fed15ac632415711ee38b6678aa1bf627b286389",
+      "receipt.json": "4e6b8b5562389b673df34f279d71066965ff11ef855d4a0c24da77b5688ae975",
+      "room-bridge.json": "25d64a6fa37542ada46ba767fe955f28c886e6c8d1b9fe043753f84606fe8f4b",
+      "shots.csv": "7be4c63c8eeae3ab8cfd4cb95bf3a19efaa6ddedc3aeb76446821dd8816a34a0",
+      "terminal.json": "f4f9f15c6a4f2008da7bae4881a2cd6ebbec8bd43fcc756c5f20d5a9a56e7811",
+      "water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+      "zh-Hans.srt": "83a3fc86b49fca7e1dbb0c55c0b67c2d6d91f56e1c9b5c5cd28874f52cb32ef8",
+      "zh-Hans.vtt": "a6d8fdf7dbd90bb238bb52a50ed620ac0b2a4d6cf14c3bfa6743ab279894eeea"
+    },
+    "conform-p02": {
+      "bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+      "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+      "chapters.txt": "3cbc25c1e84328a0995e0385e460355a3d1a0daf87428c378373250b79d76218",
+      "compressor.json": "cb7b9f407fe2899e2bb37543b2eb8c7e28b3a45d21431aaa217d54eb25df190c",
+      "en.srt": "0415db87334f0bbaf51936f9273e3132d54cb5d76fa0032da47d2438dd4220ff",
+      "en.vtt": "38f8bb3374cfc813310f095d77439cf58087f564386b4da0f213c4bac1611392",
+      "events.csv": "166788269bb515125ed56fc831bcc096a54f3e525a58ff12def006082fb3ba23",
+      "finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+      "frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+      "identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+      "landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade",
+      "last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+      "layout.json": "972857fc6cc61d2e56765ef53cfc66e185685ec811c779c5d9ec1be940669855",
+      "lens-shift.json": "34ee33fcb33796a4c229162435db573164d8d862c20e282f6ee866257ba1841d",
+      "lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+      "permit.json": "0beb7e4466ab672843ab5363d7c39fd6d79e31afe838b92aa686e5511d773b65",
+      "plume.json": "320ffe9bd35d2df8f2d4e02af021b77e149094832ee09a1d3222bf871c91eabb",
+      "read-en.srt": "ebbb447725cc12eb9e50199ef998f7fd8fc74e022d78a37a69e749e8872d761f",
+      "read-en.vtt": "a24aef5e55baa5d090c8d4f8716295611652fd4d7a61865bed9362e443a33588",
+      "read-zh-Hans.srt": "da04a3831bebcd1e4d05c459d6f4e1d7afc627a010053b355b3e00de094181d7",
+      "read-zh-Hans.vtt": "7b6d9fa4f93fe2faf562f0ace2869e4ae2eb30a8d5fc9af8f3dc77b8abc5a214",
+      "receipt.json": "4e6b8b5562389b673df34f279d71066965ff11ef855d4a0c24da77b5688ae975",
+      "room-bridge.json": "25d64a6fa37542ada46ba767fe955f28c886e6c8d1b9fe043753f84606fe8f4b",
+      "shots.csv": "7be4c63c8eeae3ab8cfd4cb95bf3a19efaa6ddedc3aeb76446821dd8816a34a0",
+      "terminal.json": "f4f9f15c6a4f2008da7bae4881a2cd6ebbec8bd43fcc756c5f20d5a9a56e7811",
+      "water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+      "zh-Hans.srt": "83a3fc86b49fca7e1dbb0c55c0b67c2d6d91f56e1c9b5c5cd28874f52cb32ef8",
+      "zh-Hans.vtt": "a6d8fdf7dbd90bb238bb52a50ed620ac0b2a4d6cf14c3bfa6743ab279894eeea"
+    },
+    "site-sound": {
+      "ambience.wav": "7e50bcaf42732a886114e4b61a59c519d1d9292e13c5e4e80e5116fffc9ed911",
+      "dialogue.wav": "b3788cbfd1cfb0ccdf6ecfa3d2b25a2a52d128ec88b06e8754f55de02f0b0766",
+      "flight.json": "d07e51678790dfaa9779b8947d2c411b2a8eca628ed16ad649007b1ee30f1f9c",
+      "foley.wav": "f4cbd009ea4dd0e959ea308ee73854d8478846b4016db285187ba7f8e940dc5e",
+      "mix.json": "e02cd6633d05ace4b2f29e1e44be92b616eff6fc0809bd3ff27efab1e6b1bd1f",
+      "mix.wav": "a8deab98aff9c32d7845308caae477639d20b792506efe05e958b6e410cfa54c",
+      "score.wav": "99cc9dd50d14176027f006ac944bdcf094159aba3b0c34d5b824e3ed6ce3f6b7",
+      "site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+      "sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+      "streams.json": "12e98acba2ef9487be8150214b555b6f8600a40dbddef7f6903c2af243698e09"
+    },
+    "sound-p02": {
+      "ambience.wav": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+      "dialogue.wav": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+      "flight.json": "d07e51678790dfaa9779b8947d2c411b2a8eca628ed16ad649007b1ee30f1f9c",
+      "foley.wav": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+      "mix.json": "99a3e1ec546bac883d10d663e8d895a539ae9855f971794cd938eaf922160ac7",
+      "mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+      "score.wav": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+      "site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+      "sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+      "streams.json": "12e98acba2ef9487be8150214b555b6f8600a40dbddef7f6903c2af243698e09"
+    }
+  },
+  "changedConform": [
+    "read-en.srt",
+    "read-en.vtt",
+    "read-zh-Hans.srt",
+    "read-zh-Hans.vtt"
+  ],
+  "changedSound": [
+    "ambience.wav",
+    "dialogue.wav",
+    "foley.wav",
+    "mix.json",
+    "mix.wav",
+    "score.wav"
+  ],
+  "film": {
+    "actions": [
+      {
+        "revision": "p01",
+        "readCue21": [
+          2211,
+          2262,
+          12,
+          "We're drawing on the batteries.",
+          "基地正在用储备电。"
+        ],
+        "inMs": 92125,
+        "outMs": 94250,
+        "frames": 51,
+        "firstSol": 634,
+        "lastSol": 637,
+        "sourceCue12OutMs": 94330,
+        "conflicts": [
+          2256,
+          2257,
+          2258,
+          2259,
+          2260,
+          2261
+        ],
+        "seconds": 0.25
+      },
+      {
+        "revision": "p02",
+        "readCue21": [
+          2205,
+          2256,
+          12,
+          "We're drawing on the batteries.",
+          "基地正在用储备电。"
+        ],
+        "inMs": 91875,
+        "outMs": 94000,
+        "frames": 51,
+        "firstSol": 634,
+        "lastSol": 636,
+        "sourceCue12OutMs": 94330,
+        "conflicts": [],
+        "seconds": 0.0
+      }
+    ],
+    "unchangedBus": {
+      "first": 2136,
+      "open": 2137,
+      "bottom": 2146,
+      "reset": 2256,
+      "seats": 2266,
+      "full": 2288
+    },
+    "mechanicalTrigger": [
+      {
+        "emitter": "P07",
+        "name": "P04 seated",
+        "frame": 2266,
+        "originSample": 4532000,
+        "delaySeconds": 0.02255
+      },
+      {
+        "emitter": "P07",
+        "name": "P05 seated",
+        "frame": 2266,
+        "originSample": 4532000,
+        "delaySeconds": 0.02214
+      },
+      {
+        "emitter": "P07",
+        "name": "P06 seated",
+        "frame": 2266,
+        "originSample": 4532000,
+        "delaySeconds": 0.02253
+      }
+    ],
+    "frames": 3456,
+    "comparedLedgerValues": 13824,
+    "worstRoundedError": 4.999999418942025e-07,
+    "matchedIdentityFrames": 99,
+    "matchedWaterFrames": 47,
+    "dailyEnergy": [
+      {
+        "sol": 636,
+        "openKWh": 6018.962893999997,
+        "closeKWh": 5302.755472799996,
+        "capKWh": 9600
+      },
+      {
+        "sol": 637,
+        "openKWh": 5302.755472799996,
+        "closeKWh": 7474.638379599997,
+        "capKWh": 9600
+      },
+      {
+        "sol": 638,
+        "openKWh": 7474.638379599997,
+        "closeKWh": 9600,
+        "capKWh": 9600
+      }
+    ],
+    "captionsChecked": 376,
+    "warning": "read-*.srt/vtt 为逐帧显示版。17 整句语音参考轨第 12 条仍出于 94.330 秒，不能替代显示轨。"
+  },
+  "sound": {
+    "rateHz": 48000,
+    "seconds": 144,
+    "channels": 2,
+    "bits": 24,
+    "frameSamples": 2000,
+    "samplesPerChannel": 6912000,
+    "exactMasterEqualToFourStems": true,
+    "mixCheckedChannelSamples": 27648000,
+    "differences": {
+      "dialogue": {
+        "firstDifferentSample": 4395575,
+        "lastDifferentSampleInclusive": 4531174,
+        "firstChangedFrame": 2197,
+        "lastChangedFrame": 2265,
+        "stereoInstantsChanged": 129568
+      },
+      "foley": {
+        "firstDifferentSample": 4424711,
+        "lastDifferentSampleInclusive": 4486184,
+        "firstChangedFrame": 2212,
+        "lastChangedFrame": 2243,
+        "stereoInstantsChanged": 50360
+      },
+      "ambience": {
+        "firstDifferentSample": 4424714,
+        "lastDifferentSampleInclusive": 4486184,
+        "firstChangedFrame": 2212,
+        "lastChangedFrame": 2243,
+        "stereoInstantsChanged": 50381
+      },
+      "score": {
+        "firstDifferentSample": 4424734,
+        "lastDifferentSampleInclusive": 4486178,
+        "firstChangedFrame": 2212,
+        "lastChangedFrame": 2243,
+        "stereoInstantsChanged": 50255
+      },
+      "mix": {
+        "firstDifferentSample": 4395575,
+        "lastDifferentSampleInclusive": 4531174,
+        "firstChangedFrame": 2197,
+        "lastChangedFrame": 2265,
+        "stereoInstantsChanged": 129568
+      }
+    },
+    "constantShiftTests": [
+      {
+        "start": 2205,
+        "endExclusive": 2220,
+        "lagSamples": 12000,
+        "correlation": 0.999998350189593,
+        "bestAdjacentCorrelation": 0.9971704422427536,
+        "maxAbsolutePcmDifference": 26450
+      },
+      {
+        "start": 2220,
+        "endExclusive": 2240,
+        "lagSamples": 12000,
+        "correlation": 0.999995882986365,
+        "bestAdjacentCorrelation": 0.9960639579963028,
+        "maxAbsolutePcmDifference": 38557
+      },
+      {
+        "start": 2240,
+        "endExclusive": 2256,
+        "lagSamples": 12000,
+        "correlation": 1.0,
+        "bestAdjacentCorrelation": 0.9900673633589709,
+        "maxAbsolutePcmDifference": 0
+      },
+      {
+        "start": 2205,
+        "endExclusive": 2256,
+        "lagSamples": 12000,
+        "correlation": 0.9999976023098657,
+        "bestAdjacentCorrelation": 0.9956603487100777,
+        "maxAbsolutePcmDifference": 38557
+      }
+    ],
+    "offsetSampleConvention": "新版 t 与原版 t + 12000 对齐。仅限回应从句。",
+    "commonAmplitudeModel": {
+      "channels": 6,
+      "minFactor": 0.7580207276400495,
+      "maxFactor": 1.3293707110478037,
+      "worstResidualLsb": 1.3496187654745881,
+      "description": "按同一时点的拟音、环境、配乐共 6 声道拟合一个增益。幅值差异与共用增益和整数量化相容。"
+    },
+    "dialoguePeakDbFS": [
+      {
+        "frame": 2249,
+        "beforeDbFS": -7.45,
+        "afterDbFS": -17.135
+      },
+      {
+        "frame": 2250,
+        "beforeDbFS": -9.799,
+        "afterDbFS": -17.825
+      },
+      {
+        "frame": 2251,
+        "beforeDbFS": -11.242,
+        "afterDbFS": -21.168
+      },
+      {
+        "frame": 2252,
+        "beforeDbFS": -12.44,
+        "afterDbFS": -37.108
+      },
+      {
+        "frame": 2253,
+        "beforeDbFS": -13.749,
+        "afterDbFS": -61.263
+      },
+      {
+        "frame": 2254,
+        "beforeDbFS": -18.064,
+        "afterDbFS": -72.337
+      },
+      {
+        "frame": 2255,
+        "beforeDbFS": -17.135,
+        "afterDbFS": -76.364
+      },
+      {
+        "frame": 2256,
+        "beforeDbFS": -17.825,
+        "afterDbFS": -79.255
+      },
+      {
+        "frame": 2257,
+        "beforeDbFS": -21.168,
+        "afterDbFS": -79.764
+      },
+      {
+        "frame": 2258,
+        "beforeDbFS": -37.108,
+        "afterDbFS": -105.41
+      },
+      {
+        "frame": 2259,
+        "beforeDbFS": -61.263,
+        "afterDbFS": -119.389
+      },
+      {
+        "frame": 2260,
+        "beforeDbFS": -72.337,
+        "afterDbFS": null
+      },
+      {
+        "frame": 2261,
+        "beforeDbFS": -76.364,
+        "afterDbFS": null
+      },
+      {
+        "frame": 2262,
+        "beforeDbFS": -79.255,
+        "afterDbFS": null
+      },
+      {
+        "frame": 2263,
+        "beforeDbFS": -79.764,
+        "afterDbFS": -111.625
+      },
+      {
+        "frame": 2264,
+        "beforeDbFS": -84.271,
+        "afterDbFS": -84.271
+      },
+      {
+        "frame": 2265,
+        "beforeDbFS": -81.535,
+        "afterDbFS": -81.535
+      },
+      {
+        "frame": 2266,
+        "beforeDbFS": -78.64,
+        "afterDbFS": -78.64
+      },
+      {
+        "frame": 2267,
+        "beforeDbFS": -18.842,
+        "afterDbFS": -18.842
+      },
+      {
+        "frame": 2268,
+        "beforeDbFS": -14.556,
+        "afterDbFS": -14.556
+      }
+    ],
+    "tail2256Through2265PeakDbFS": -79.255,
+    "caveat": "比较 PCM，不替代听感审查。回充至机械触点之间的对白分轨仍有微小尾音或底噪。其余各分轨并非全程逐样本相同。"
+  },
+  "archiveSha256": "8009c71b871d81ecc913b5d5300409376b558cec4d6e0e745299f07fc0129dcb",
+  "newMixerSha256": "83561bd540c2999fcca41021c9146e63f7196a1c82dc1c1c24a9c02d9df53997",
+  "scriptSha256": "e7afa6f7433452aadd24cf58d246b4616c0c6d5d4bd4e36e6c0af45a15f76d82",
+  "scope": "原生编辑清单、逐帧日账、字幕和 WAV 分轨。未检查发行编码、播放器切换、最终画面像素或听感。"
+}

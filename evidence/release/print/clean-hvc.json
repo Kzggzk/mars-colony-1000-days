@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "utcStart": "2026-12-28T18:38:17.476+00:00",
+  "first": 0,
+  "last": 3455,
+  "frames": 3456,
+  "profile": "hevc",
+  "clean": true,
+  "width": 3840,
+  "height": 2160,
+  "inputSize": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "bytesPerChannelSample": 3,
+  "utcUpdated": "2026-12-28T18:47:14.374+00:00",
+  "elapsed": 536.897,
+  "source": {
+    "finish.py": "5516331dcd72e140e439abfe55705cf924568064551e23ae0d082d88602b2167",
+    "frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+    "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    "mix.wav": "a8deab98aff9c32d7845308caae477639d20b792506efe05e958b6e410cfa54c",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330"
+  },
+  "plateListSha256": "bb8fbd6266047584af0288f5bb9cf0536edb2bb3c28a76340cc8289d1ebdd0de",
+  "ffmpeg": "ffmpeg version 7.1",
+  "encode": [
+    "-filter_complex",
+    "[0:v]trim=end_frame=3456,setpts=PTS-STARTPTS,format=rgb24[base];[base]scale=3840:2160:flags=lanczos+accurate_rnd+full_chroma_int:in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p10le,setsar=1,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709[out];[1:a]atrim=start_sample=0:end_sample=6912000,asetpts=PTS-STARTPTS[aud]",
+    "-map",
+    "[out]",
+    "-map",
+    "[aud]",
+    "-map_metadata",
+    "-1",
+    "-map_chapters",
+    "2",
+    "-c:v",
+    "libx265",
+    "-crf",
+    "15",
+    "-preset",
+    "medium",
+    "-x265-params",
+    "keyint=48:min-keyint=12:aq-mode=3:log-level=error:repeat-headers=0:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+    "-tag:v",
+    "hvc1",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "-r",
+    "24",
+    "-fps_mode",
+    "cfr",
+    "-ar",
+    "48000",
+    "-ac",
+    "2",
+    "-c:a",
+    "pcm_s24le",
+    "-metadata",
+    "title=赤昼 / SOL 1000 · 无字",
+    "-metadata",
+    "comment=Original simulated reconstruction. Sol 1 to Sol 1000.",
+    "-movie_timescale",
+    "48000",
+    "-video_track_timescale",
+    "48000",
+    "-movflags",
+    "+faststart+write_colr"
+  ],
+  "streams": [
+    {
+      "codec_name": "hevc",
+      "profile": "Main 10",
+      "codec_tag_string": "hvc1",
+      "width": 3840,
+      "height": 2160,
+      "pix_fmt": "yuv420p10le",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "nb_read_frames": "3456"
+    },
+    {
+      "codec_name": "pcm_s24le",
+      "codec_tag_string": "in24",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "bits_per_raw_sample": "24",
+      "nb_read_frames": "6750"
+    }
+  ],
+  "colourAtom": "colrnclc:1-1-1",
+  "audioPCM24Sha256": "bc055c1cd61336c49db5d0b7bbf35a247293da0bc67172d4867dca83dd941314",
+  "chapters": [
+    {
+      "start_time": "0.000000",
+      "end_time": "16.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "16.000000",
+      "end_time": "30.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "30.000000",
+      "end_time": "51.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "51.000000",
+      "end_time": "63.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "63.000000",
+      "end_time": "78.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "78.000000",
+      "end_time": "89.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "89.000000",
+      "end_time": "107.916667",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "107.916667",
+      "end_time": "117.833333",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "117.833333",
+      "end_time": "127.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "127.000000",
+      "end_time": "136.000000",
+      "tags": {
+        "title": ""
+      }
+    },
+    {
+      "start_time": "136.000000",
+      "end_time": "144.000000",
+      "tags": {
+        "title": ""
+      }
+    }
+  ],
+  "sha256": "858a02723ff23edffeef8e69d3fa25e70e04b07ca4c462c61a63ef59a71cbc85",
+  "bytes": 592563870,
+  "file": "赤昼-4K无字版.mov"
+}

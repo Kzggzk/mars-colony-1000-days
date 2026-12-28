@@ -48,8 +48,11 @@ export function directed(clock){
   case 'street':return rel([14,2.4,17],[8,.2,17],add(c,[0,-.45,0]),7)
   case 'aisle':
   case 'inside':{
-    const step=seconds*7.82
-    return point(add(a.eye,[s*3.5,Math.sin(step)*.017,Math.sin(step*.5)*.023]),add(a.pov,[0,-.05,.1*m]),4)
+    // Author the two head-bob axes on a picometre grid. ECMAScript engines
+    // otherwise disagree by a last bit of sin() on this path. Keep exact
+    // pose equality between the live view, the editor and frame receipts.
+    const step=seconds*7.82,bob=(angle,m)=>Math.round(Math.sin(angle)*m*1e12)/1e12
+    return point(add(a.eye,[s*3.5,bob(step,.017),bob(step*.5,.023)]),add(a.pov,[0,-.05,.1*m]),4)
   }
   case 'garden':return rel([16,8,16],[7,4,19],add(c,[.4,-.3,.1]))
   case 'wellOpen':return point(lerp(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),pace((clock.frame-864)/95)),c,7)
@@ -125,7 +128,9 @@ export function directed(clock){
   }
   case 'tripBank':{
     const t=(clock.frame<2256?pace((clock.frame-2116)/39):1-pace((clock.frame-2256)/13))
-    return point(add(a.tripEye,[.10-.25*t,.11-.12*t,.3-.17*t]),a.trip,8)
+    // Keep all seven breakers and their ID plates in frame. The sensor
+    // shift leaves the camera centre (and the acoustic receiver) in place.
+    return {...point(add(a.tripEye,[.10-.25*t,.11-.12*t,.3-.17*t]),a.trip,8),shiftX:-6.55}
   }
   case 'busBank':return move(add(a.busEye,[.61,.34,1.9]),add(a.busEye,[.04,.07,1.55]),a.bus,9)
   case 'storage':return move(add(a.storeEye,[-.63,.08,.095]),add(a.storeEye,[-.12,-.06,-.11]),add(a.store,[-.421,.045,.04]),9)

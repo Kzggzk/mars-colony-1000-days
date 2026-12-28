@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "status": "PASS",
+  "started": "2026-12-28T17:40:58.064Z",
+  "finished": "2026-12-28T17:41:06.400Z",
+  "elapsedMs": 8336,
+  "through": 1000,
+  "task": "x4",
+  "settings": {
+    "w": 3840,
+    "h": 2160,
+    "samples": 4,
+    "ext": "png",
+    "quality": 0.985,
+    "cinema": true,
+    "clock": 24,
+    "seed": 240919,
+    "three": "0.180.0"
+  },
+  "workers": 1,
+  "inputSha256": {
+    "scene/apron.js": "47f28ebaecfe8924634a5e704e77553b7708a5466a30c3e37465e7d8474e022f",
+    "scene/atmosphere.js": "9c879dec7b3cf59d227fc528a2eb091ba20019781d17e83a020702db72842479",
+    "scene/bus.js": "00259c40a14f5d208331c150be3b3f7f4383154e088ea88383e29938170439ea",
+    "scene/cabin.js": "7558458bc813a2d888cae31ae3be81e699ce2a81050aeefe08ccbea162b9ff2e",
+    "scene/crew.js": "8d56d58e3b59347da8a478f887df88e4b3a83e0baef8c6d47fa01a5081cbcefd",
+    "scene/distribution.js": "b606609efb75a744367844bfc8d7207c749fd21a6459d77bb82b3d296e786385",
+    "scene/finale.js": "f1882b28f640b8fb35b89886cf51b77338354de31f4ce6226d3b8a8a209fc11a",
+    "scene/finish.js": "2013a90be39fe2400b150941750a8746b58086cb17f47782ea8ad21fd18da723",
+    "scene/footing.js": "2e8423306d02481a427d2a397ef278dc703f3b8e711a8f17325955e8b9670776",
+    "scene/habitat.js": "9ef592cce489e85c3e6d3da04058837b830e71d0f64962a81f1d2b6553a56d22",
+    "scene/helmet.js": "d56a8646ee31a6303428038fa5c78f9ad6c70a3465f70390656a40ca480bab49",
+    "scene/ice.js": "3ea331ee51a7ef7750e887e8174e3ecbdcd17fba9f6dd16fd621e34ad699bbfa",
+    "scene/index.js": "4e84da4b403e0409c676ec0bf1fcc11c421f2ab24869ab2824aa2b27efd36ac5",
+    "scene/industry.js": "6346c1e8e6df53624f07a4b375e0054d310854dbc54014afce3a005bc7c0ddae",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "scene/lab-water.js": "6589d97e96812f014e84a7f84c432408f512d3532d6c768de9e2877b6c47caa3",
+    "scene/lab.js": "b3036916fd162891d9a4fdd237ad673e7333982d4a43505f9d0f141acfb69508",
+    "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+    "scene/layout.js": "bdb20ac7e52f42c19629512fd86dca99194baf5686112b92f4daec7075cd3bbd",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+    "scene/pad.js": "878906edb36223c421a5312f01020b505d0b9188a6f7be4b37345cdb2010b98b",
+    "scene/permit.js": "bef04c9ccd8e67d9071ba459f5018e4f935d6b9a3a862c4f0442150c43296d93",
+    "scene/power.js": "4fdecea7530630c2e03d817aac6a5f0932eb7f75a1ed2a21539c8ba06b17d2f0",
+    "scene/receipt.js": "69f9fbc4ae7da2a954847fe4523f74361aedb67700f7fbcaa225875f9124b81d",
+    "scene/restraints.js": "4076286b6248815f6aeab855a069443ef8eee23911ab14baa2cd0a123aa2e888",
+    "scene/service.js": "0ab78959cd00ed3a7fd81dfe7cbc95bbb3f6237d595f88247cfa5f86a8a66a33",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "scene/surface.js": "82f51d51d4d8b38d3ba601a408517fc5e2721f1b6b3dfe5c94d8e88abfa50ffb",
+    "scene/terminal.js": "89971bc1228c39c0357c48b5ba7b0ad41d67cc3e742a77634c3edc55e1b33d3d",
+    "scene/terrain.js": "d55a6b8efcf671a86a119ea1e16336ae16fdf0c1cb141835eec9123769293fbd",
+    "scene/welcome.js": "84dd1066a7412a9be30ac8014a38617ec7fd8319850a9e7efca20abdc744f23c",
+    "scene/wind-grid.js": "358582a325ce101931a9d680ac0ed62406ef39c88b6ee603e61b1066dd35fa81",
+    "ui/render.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "ui/polish.js": "0d6a9513ba71681083e0343da637b46361cacf1ad50a1b4fc04383e07f2eca10",
+    "ui/watch.js": "29771f5ae629740f18afbdf06dd5e6913550bd9fdb7c273c1351806522aea7c3",
+    "ui/studio.js": "ab089401e6c7cdea81aaca141136c6cb7574d226a4581951a7fe75006896dc3f",
+    "film/survey.js": "c0332c00038156f48fb415fc1ff05967bb1693839df31efc43d006a1441111b6",
+    "tools/studio.mjs": "183cc26678c2bffe722071259c5081c3d9cd1fb256390ff879dc7ff0baad20c4",
+    "tools/launch.mjs": "45668ac5bad142e6fc25b28f80c2c0495f107ce58dff0f198ebab5023c9bc865",
+    "tools/render.mjs": "d9d4d97ac6985b53b3c59508521119280fb1da9c38035811402b1d7e4659ccdc",
+    "node_modules/three/build/three.module.js": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+    "node_modules/three/build/three.core.js": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5",
+    "package-lock.json": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af"
+  },
+  "shared": "016e8a692963059b61c8b556469264f50f79246009cc1bdaa66f25dc5b560b40",
+  "command": [
+    "node",
+    "tools/render.mjs",
+    "--out",
+    "../../work/render/msqa4",
+    "--ranges",
+    "21,71,329,2006,3071,3080,3168,3264,3347,3417",
+    "--task",
+    "x4",
+    "--samples",
+    "4",
+    "--workers",
+    "1"
+  ],
+  "browsers": [
+    "159.0.8154.113"
+  ],
+  "devices": [
+    "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)"
+  ],
+  "requested": 10,
+  "reused": 0,
+  "created": 10,
+  "retries": 0,
+  "peakNodeRSS": 425459712,
+  "bytes": 95929228,
+  "uniqueImages": 10,
+  "sequenceSHA256": "6f2869b95b845c70b33c4982681fbbd9e517c68e3ddcb52487ddc3cfe03a2024",
+  "rows": [
+    [
+      21,
+      1,
+      "01",
+      "4b4dc164f4b27345aa4ad77c9377cc9fb0009ce779b8225e17dfb1a90a98da26",
+      9267043,
+      2634
+    ],
+    [
+      71,
+      1,
+      "01",
+      "ed2e2f356a264db4ea64fbf538aa901753090663fc45bbd534f43b746bace277",
+      7276374,
+      187
+    ],
+    [
+      329,
+      30,
+      "05",
+      "fbdb64fcdf45501aa219d7cdd9adeb5f1915ed0bb5dab59dd214a0004db92b90",
+      9356239,
+      545
+    ],
+    [
+      2006,
+      573,
+      "26B",
+      "6742c86c19b30791a33c0b1a48fbc1ecdf2b589b999f1e29d25b9dc3f1000304",
+      7893730,
+      720
+    ],
+    [
+      3071,
+      967,
+      "39B",
+      "b5e366b87e2829e42b20fcd4b7d3d20f5da1e844e0a3ffa66fffa1c6664cf956",
+      6735111,
+      210
+    ],
+    [
+      3080,
+      967,
+      "39B",
+      "ab38731c24b33f11e16d7a678422ca2cb46db5c60bcb5e724d76ad100adaf761",
+      6790925,
+      171
+    ],
+    [
+      3168,
+      974,
+      "40A",
+      "38bf6352feeb0d5b5aee9dce8aee02bd5b5f453823c7eaae40a3b3273152b1bf",
+      11305348,
+      269
+    ],
+    [
+      3264,
+      1000,
+      "41A",
+      "59e9f2f4820494b5885e92e0dd7ac44ee77ca1b0e2e5fa9af3a2d266901ade1f",
+      15729595,
+      528
+    ],
+    [
+      3347,
+      1000,
+      "41A",
+      "da645801e2af9e405c75b3e788effb2e38ecdb1cb65afbfb1c6a257905cd0aaf",
+      15549606,
+      372
+    ],
+    [
+      3417,
+      1000,
+      "41B",
+      "13196a6daf01ff7397254179911698abadbe15ba4ce99333318b8ebba60bbc0b",
+      6025257,
+      774
+    ]
+  ]
+}

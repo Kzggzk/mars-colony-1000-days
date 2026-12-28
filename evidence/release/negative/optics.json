@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "frames": 3456,
+  "newLenses": {
+    "27B": {
+      "in": 2116,
+      "from_mm": "36.2",
+      "to_mm": "24.1",
+      "changed": 20
+    },
+    "28A": {
+      "in": 2136,
+      "from_mm": "36.2",
+      "to_mm": "24.1",
+      "changed": 20
+    },
+    "28C": {
+      "in": 2196,
+      "from_mm": "45.2",
+      "to_mm": "32.8",
+      "changed": 60
+    },
+    "29A": {
+      "in": 2256,
+      "from_mm": "36.2",
+      "to_mm": "24.1",
+      "changed": 14
+    },
+    "29B": {
+      "in": 2270,
+      "from_mm": "45.2",
+      "to_mm": "32.8",
+      "changed": 58
+    }
+  },
+  "deltaShift_mm": -6.55,
+  "nShifted": 54,
+  "conform": [
+    "p02",
+    "p04"
+  ],
+  "soundIdentical": {
+    "flight.json": "d07e51678790dfaa9779b8947d2c411b2a8eca628ed16ad649007b1ee30f1f9c",
+    "ambience.wav": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+    "site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+    "streams.json": "12e98acba2ef9487be8150214b555b6f8600a40dbddef7f6903c2af243698e09",
+    "mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "foley.wav": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+    "mix.json": "99a3e1ec546bac883d10d663e8d895a539ae9855f971794cd938eaf922160ac7",
+    "sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+    "score.wav": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+    "dialogue.wav": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e"
+  }
+}

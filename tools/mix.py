@@ -96,6 +96,7 @@ def local(sec):return np.arange(round(sec*SR))/SR
 def db(amp):return round(float(20*np.log10(max(1e-12,amp))),3)
 speech,fx,air,music=[buf() for _ in range(4)]
 cue=[]
+spots=[]
 # The original performances are losslessly compressed and kept separately.
 v=decode('film/sources/dialogue.flac')
 src=decode('film/sources/score.flac')
@@ -112,6 +113,19 @@ for k,(a,b,at,en,zh) in enumerate(voice):
     m=np.linspace(0,1,round(.06*SR))
     x[:len(m)]*=m
     x[-len(m):]*=m[::-1]
+    if k==11:
+        # Cut six frames of *silence* between the two sentences.  The last
+        # voiced sibilant must clear the return to charging at f2256.
+        assert en=="Three feeds just dropped out. We're drawing on the batteries."
+        splice=2198*spf-round((at-.16)*SR)
+        gap=6*spf
+        overlap=480
+        assert splice>overlap and splice+gap+overlap<len(x)
+        assert np.max(np.abs(x[splice-overlap:splice+gap]))<.0005
+        fade=ramp(np.linspace(0,1,overlap))
+        x[splice-overlap:splice]=(1-fade)*x[splice-overlap:splice]+fade*x[splice+gap-overlap:splice+gap]
+        x[splice:-gap]=x[splice+gap:].copy()
+        x[-gap:]=0
     # 1 quiet early reflection, one very soft lower band return.
     add(speech,at-.16,x,0.0,1)
     add(speech,at-.129,x,-.34,.064)
@@ -221,6 +235,7 @@ def hit(sec,kind='steel',amp=.20,side=0.0,anchor=None,tag=None,mass=1.0,emitter=
     add(fx,sec+dist/240,wet,pan,.48*gain)
     add(fx,sec+.019+dist/250,wet,-pan*.47,.14*gain)
     add(fx,sec+.057+dist/240,wet,-pan*.82,.069*gain)
+    spots.append([round(sec*SR),emitter,kind,xyz,mass,amp,tag or kind])
     cue.append(dict(name=tag or kind,t=round(sec,5),frame=j,sol=int(r['sol']),id=r['id'],emitter=emitter,source_xyz_m=xyz,side=float(side),occluders=walls,resonance_ratio=mass,shape=kind,pan=round(float(pan),5),distance_m=round(dist,5),air_delay_s=round(dist/240,5)))
 def servo(start,end,gain,pan=.0,fr=255):
     if start>=length/SR:return
@@ -630,6 +645,7 @@ for name,y in tracks.items():
     n=np.rint(y*g[:,None]*8388608.).astype(np.int32)
     save(name,n);mix+=n
 save('mix',mix)
+(dest/'site.json').write_text(json.dumps(sorted(spots,key=lambda x:x[0]),separators=(',',':'),ensure_ascii=False)+'\n')
 (dest/'sound-cues.json').write_text(json.dumps(sorted(cue,key=lambda x:x['t']),ensure_ascii=False,indent=2)+'\n')
 (dest/'flight.json').write_text(json.dumps(flight_log,indent=1)+'\n')
 (dest/'streams.json').write_text(json.dumps(streams,indent=1,sort_keys=True)+'\n')

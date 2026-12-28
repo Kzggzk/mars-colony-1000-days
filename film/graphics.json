@@ -1,0 +1,11 @@
+[
+  {"in":72,"out":168,"type":"title","label":"赤昼","text":"1,000 个火星日","where":"top"},
+  {"in":288,"out":383,"type":"capacity","label":"H01 接入  /  全站","where":"top","station":"H01"},
+  {"in":816,"out":864,"type":"supply","label":"D01  /  当日接驳","where":"top","station":"D01","event":"E04"},
+  {"in":984,"out":1056,"type":"water","label":"I02 停机  /  取用存水","where":"top","station":"I02","event":"E05"},
+  {"in":1796,"out":1834,"type":"capacity","label":"第 5 批入住后  /  全站","where":"bottom","station":"L03"},
+  {"in":2156,"out":2196,"type":"battery","label":"3 路离线  /  储电净支出","where":"top","station":"P07","event":"E13"},
+  {"in":2384,"out":2443,"type":"capacity","label":"居住区  /  全站","where":"bottom","station":"H06"},
+  {"in":3189,"out":3264,"type":"food","label":"12 座温室  /  当日供粮","where":"top","station":"G12"},
+  {"in":3264,"out":3365,"type":"total","label":"全站联调","where":"top","station":"T01"}
+]

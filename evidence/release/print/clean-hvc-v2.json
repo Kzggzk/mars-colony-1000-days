@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "utcStart": "2026-12-28T18:49:00.348+00:00",
+  "first": 0,
+  "last": 3455,
+  "frames": 3456,
+  "profile": "hevc",
+  "clean": true,
+  "width": 3840,
+  "height": 2160,
+  "inputSize": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "bytesPerChannelSample": 3,
+  "utcUpdated": "2026-12-28T18:52:04.339+00:00",
+  "elapsed": 183.99,
+  "source": {
+    "finish.py": "7f3aaa78af5f12285c1c920611f85791564041017589285429f37f860568950c",
+    "frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+    "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    "mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330"
+  },
+  "plateListSha256": "bb8fbd6266047584af0288f5bb9cf0536edb2bb3c28a76340cc8289d1ebdd0de",
+  "ffmpeg": "ffmpeg version 7.1",
+  "retained": {
+    "receiptSha256": "d67aa47d0682d3aa8603465c14c81f491bcc64bc7391329c2409e38519a5dc5f",
+    "fileSha256": "858a02723ff23edffeef8e69d3fa25e70e04b07ca4c462c61a63ef59a71cbc85",
+    "elementaryVideoSha256": "d14b3c3281776b073d427365bcd47dfcf1add8cbc9b18c4ba7a6bc44bb76adc7"
+  },
+  "encode": [
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-map_metadata:g",
+    "-1",
+    "-map_chapters",
+    "2",
+    "-c",
+    "copy",
+    "-metadata",
+    "title=赤昼 / SOL 1000 · 无字",
+    "-metadata",
+    "comment=Original simulated reconstruction. Sol 1 to Sol 1000.",
+    "-movie_timescale",
+    "48000",
+    "-video_track_timescale",
+    "48000",
+    "-movflags",
+    "+faststart+write_colr"
+  ],
+  "streams": [
+    {
+      "codec_name": "hevc",
+      "profile": "Main 10",
+      "codec_tag_string": "hvc1",
+      "width": 3840,
+      "height": 2160,
+      "pix_fmt": "yuv420p10le",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "nb_read_frames": "3456"
+    },
+    {
+      "codec_name": "pcm_s24le",
+      "codec_tag_string": "in24",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "bits_per_raw_sample": "24",
+      "nb_read_frames": "6750"
+    },
+    {
+      "codec_name": "bin_data",
+      "codec_tag_string": "text",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000"
+    }
+  ],
+  "colourAtom": "colrnclc:1-1-1",
+  "audioPCM24Sha256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+  "chapterMaxErrorMs": 0.000333,
+  "chapters": [
+    {
+      "start_time": "0.000000",
+      "end_time": "16.000000",
+      "tags": {
+        "title": "第一顶帐篷"
+      }
+    },
+    {
+      "start_time": "16.000000",
+      "end_time": "30.000000",
+      "tags": {
+        "title": "先耗电的温室"
+      }
+    },
+    {
+      "start_time": "30.000000",
+      "end_time": "51.000000",
+      "tags": {
+        "title": "熔岩管与水罐"
+      }
+    },
+    {
+      "start_time": "51.000000",
+      "end_time": "63.000000",
+      "tags": {
+        "title": "失去阳光"
+      }
+    },
+    {
+      "start_time": "63.000000",
+      "end_time": "78.000000",
+      "tags": {
+        "title": "制氧冗余"
+      }
+    },
+    {
+      "start_time": "78.000000",
+      "end_time": "89.000000",
+      "tags": {
+        "title": "第二发射坪"
+      }
+    },
+    {
+      "start_time": "89.000000",
+      "end_time": "107.916667",
+      "tags": {
+        "title": "六天储电试验"
+      }
+    },
+    {
+      "start_time": "107.916667",
+      "end_time": "117.833333",
+      "tags": {
+        "title": "水回收率"
+      }
+    },
+    {
+      "start_time": "117.833333",
+      "end_time": "127.000000",
+      "tags": {
+        "title": "第二次尘暴"
+      }
+    },
+    {
+      "start_time": "127.000000",
+      "end_time": "136.000000",
+      "tags": {
+        "title": "最后一船"
+      }
+    },
+    {
+      "start_time": "136.000000",
+      "end_time": "144.000000",
+      "tags": {
+        "title": "第 1000 日"
+      }
+    }
+  ],
+  "sha256": "c5f07f86ac41666fd177cec44c569965c9e2ef39f97650ece7c4010a86ea6a00",
+  "bytes": 592565029,
+  "file": "赤昼-4K无字版.mov"
+}

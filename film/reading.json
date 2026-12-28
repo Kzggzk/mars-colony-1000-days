@@ -19,7 +19,7 @@
  [1876,1925,11,"Two landing pads now.","现在有 2 座着陆坪。"],
  [1931,1990,11,"Same limit on what we can carry.","每艘船仍最多载 16 人。"],
  [2137,2197,12,"Three feeds just dropped out.","3 路供电同时中断。"],
- [2211,2262,12,"We're drawing on the batteries.","基地正在用储备电。"],
+ [2205,2256,12,"We're drawing on the batteries.","基地正在用储备电。"],
  [2266,2301,13,"Power is back.","供电恢复了。"],
  [2621,2682,14,"Reclaiming water buys us room.","回收用过的水，就有了余量。"],
  [2702,2756,14,"A few points decide how much.","回收率相差几个百分点，余量就变了。"],

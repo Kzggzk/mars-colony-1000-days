@@ -1,0 +1,27 @@
+{
+  "pilot_sha256": "1a578f6f2c72661423be0523870127eaa6c6337a8fa6aed02b0de1b1919aeeb1",
+  "script": "27cc8ca05c89b47d450578437a58a3cad4beb5353524a6149e4424288c864a8c",
+  "timings": [
+    {
+      "file": "latch-v2.mov",
+      "frames": 72,
+      "separate_s": 3.221,
+      "combined_decode_s": 2.406,
+      "matches": true
+    },
+    {
+      "file": "landing.mov",
+      "frames": 96,
+      "separate_s": 3.953,
+      "combined_decode_s": 2.9293,
+      "matches": true
+    },
+    {
+      "file": "relay.mov",
+      "frames": 192,
+      "separate_s": 8.471,
+      "combined_decode_s": 5.3402,
+      "matches": true
+    }
+  ]
+}

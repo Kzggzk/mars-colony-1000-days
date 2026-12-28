@@ -1,0 +1,1854 @@
+{
+  "schema": "claims-p03-graphics-1",
+  "revision": "p03 尚在镜头调试的输入快照",
+  "scriptSha256": "c0af30af105c71f7e6099d714c42735960a028f158d90bbd43295b757265752c",
+  "sourceSha256": {
+    ".cache/conform-p02/bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+    ".cache/conform-p02/chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    ".cache/conform-p02/chapters.txt": "3cbc25c1e84328a0995e0385e460355a3d1a0daf87428c378373250b79d76218",
+    ".cache/conform-p02/compressor.json": "cb7b9f407fe2899e2bb37543b2eb8c7e28b3a45d21431aaa217d54eb25df190c",
+    ".cache/conform-p02/en.srt": "0415db87334f0bbaf51936f9273e3132d54cb5d76fa0032da47d2438dd4220ff",
+    ".cache/conform-p02/en.vtt": "38f8bb3374cfc813310f095d77439cf58087f564386b4da0f213c4bac1611392",
+    ".cache/conform-p02/events.csv": "166788269bb515125ed56fc831bcc096a54f3e525a58ff12def006082fb3ba23",
+    ".cache/conform-p02/finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+    ".cache/conform-p02/frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+    ".cache/conform-p02/identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+    ".cache/conform-p02/landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade",
+    ".cache/conform-p02/last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+    ".cache/conform-p02/layout.json": "972857fc6cc61d2e56765ef53cfc66e185685ec811c779c5d9ec1be940669855",
+    ".cache/conform-p02/lens-shift.json": "34ee33fcb33796a4c229162435db573164d8d862c20e282f6ee866257ba1841d",
+    ".cache/conform-p02/lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+    ".cache/conform-p02/permit.json": "0beb7e4466ab672843ab5363d7c39fd6d79e31afe838b92aa686e5511d773b65",
+    ".cache/conform-p02/plume.json": "320ffe9bd35d2df8f2d4e02af021b77e149094832ee09a1d3222bf871c91eabb",
+    ".cache/conform-p02/read-en.srt": "ebbb447725cc12eb9e50199ef998f7fd8fc74e022d78a37a69e749e8872d761f",
+    ".cache/conform-p02/read-en.vtt": "a24aef5e55baa5d090c8d4f8716295611652fd4d7a61865bed9362e443a33588",
+    ".cache/conform-p02/read-zh-Hans.srt": "da04a3831bebcd1e4d05c459d6f4e1d7afc627a010053b355b3e00de094181d7",
+    ".cache/conform-p02/read-zh-Hans.vtt": "7b6d9fa4f93fe2faf562f0ace2869e4ae2eb30a8d5fc9af8f3dc77b8abc5a214",
+    ".cache/conform-p02/receipt.json": "4e6b8b5562389b673df34f279d71066965ff11ef855d4a0c24da77b5688ae975",
+    ".cache/conform-p02/room-bridge.json": "25d64a6fa37542ada46ba767fe955f28c886e6c8d1b9fe043753f84606fe8f4b",
+    ".cache/conform-p02/shots.csv": "7be4c63c8eeae3ab8cfd4cb95bf3a19efaa6ddedc3aeb76446821dd8816a34a0",
+    ".cache/conform-p02/terminal.json": "f4f9f15c6a4f2008da7bae4881a2cd6ebbec8bd43fcc756c5f20d5a9a56e7811",
+    ".cache/conform-p02/water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+    ".cache/conform-p02/zh-Hans.srt": "83a3fc86b49fca7e1dbb0c55c0b67c2d6d91f56e1c9b5c5cd28874f52cb32ef8",
+    ".cache/conform-p02/zh-Hans.vtt": "a6d8fdf7dbd90bb238bb52a50ed620ac0b2a4d6cf14c3bfa6743ab279894eeea",
+    ".cache/conform-p03/bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+    ".cache/conform-p03/chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    ".cache/conform-p03/chapters.txt": "3cbc25c1e84328a0995e0385e460355a3d1a0daf87428c378373250b79d76218",
+    ".cache/conform-p03/compressor.json": "cb7b9f407fe2899e2bb37543b2eb8c7e28b3a45d21431aaa217d54eb25df190c",
+    ".cache/conform-p03/en.srt": "0415db87334f0bbaf51936f9273e3132d54cb5d76fa0032da47d2438dd4220ff",
+    ".cache/conform-p03/en.vtt": "38f8bb3374cfc813310f095d77439cf58087f564386b4da0f213c4bac1611392",
+    ".cache/conform-p03/events.csv": "166788269bb515125ed56fc831bcc096a54f3e525a58ff12def006082fb3ba23",
+    ".cache/conform-p03/finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+    ".cache/conform-p03/frames.csv": "f966157d1322c0eb96dc4afd223043f8ff10e5e530427fd7226eb8053cb3b5e7",
+    ".cache/conform-p03/identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+    ".cache/conform-p03/landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade",
+    ".cache/conform-p03/last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+    ".cache/conform-p03/layout.json": "972857fc6cc61d2e56765ef53cfc66e185685ec811c779c5d9ec1be940669855",
+    ".cache/conform-p03/lens-shift.json": "34ee33fcb33796a4c229162435db573164d8d862c20e282f6ee866257ba1841d",
+    ".cache/conform-p03/lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+    ".cache/conform-p03/permit.json": "0beb7e4466ab672843ab5363d7c39fd6d79e31afe838b92aa686e5511d773b65",
+    ".cache/conform-p03/plume.json": "320ffe9bd35d2df8f2d4e02af021b77e149094832ee09a1d3222bf871c91eabb",
+    ".cache/conform-p03/read-en.srt": "ebbb447725cc12eb9e50199ef998f7fd8fc74e022d78a37a69e749e8872d761f",
+    ".cache/conform-p03/read-en.vtt": "a24aef5e55baa5d090c8d4f8716295611652fd4d7a61865bed9362e443a33588",
+    ".cache/conform-p03/read-zh-Hans.srt": "da04a3831bebcd1e4d05c459d6f4e1d7afc627a010053b355b3e00de094181d7",
+    ".cache/conform-p03/read-zh-Hans.vtt": "7b6d9fa4f93fe2faf562f0ace2869e4ae2eb30a8d5fc9af8f3dc77b8abc5a214",
+    ".cache/conform-p03/receipt.json": "4e6b8b5562389b673df34f279d71066965ff11ef855d4a0c24da77b5688ae975",
+    ".cache/conform-p03/room-bridge.json": "25d64a6fa37542ada46ba767fe955f28c886e6c8d1b9fe043753f84606fe8f4b",
+    ".cache/conform-p03/shots.csv": "d79ea46dbd43804e5254a38dc5de670f3dabcedeff51f5a7edf950a332e3478b",
+    ".cache/conform-p03/terminal.json": "f4f9f15c6a4f2008da7bae4881a2cd6ebbec8bd43fcc756c5f20d5a9a56e7811",
+    ".cache/conform-p03/water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+    ".cache/conform-p03/zh-Hans.srt": "83a3fc86b49fca7e1dbb0c55c0b67c2d6d91f56e1c9b5c5cd28874f52cb32ef8",
+    ".cache/conform-p03/zh-Hans.vtt": "a6d8fdf7dbd90bb238bb52a50ed620ac0b2a4d6cf14c3bfa6743ab279894eeea",
+    ".cache/sound-p02/ambience.wav": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+    ".cache/sound-p02/dialogue.wav": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+    ".cache/sound-p02/flight.json": "d07e51678790dfaa9779b8947d2c411b2a8eca628ed16ad649007b1ee30f1f9c",
+    ".cache/sound-p02/foley.wav": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+    ".cache/sound-p02/mix.json": "99a3e1ec546bac883d10d663e8d895a539ae9855f971794cd938eaf922160ac7",
+    ".cache/sound-p02/mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    ".cache/sound-p02/score.wav": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+    ".cache/sound-p02/site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+    ".cache/sound-p02/sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+    ".cache/sound-p02/streams.json": "12e98acba2ef9487be8150214b555b6f8600a40dbddef7f6903c2af243698e09",
+    ".cache/sound-p03/ambience.wav": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+    ".cache/sound-p03/dialogue.wav": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+    ".cache/sound-p03/flight.json": "d07e51678790dfaa9779b8947d2c411b2a8eca628ed16ad649007b1ee30f1f9c",
+    ".cache/sound-p03/foley.wav": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+    ".cache/sound-p03/mix.json": "99a3e1ec546bac883d10d663e8d895a539ae9855f971794cd938eaf922160ac7",
+    ".cache/sound-p03/mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    ".cache/sound-p03/score.wav": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+    ".cache/sound-p03/site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+    ".cache/sound-p03/sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+    ".cache/sound-p03/streams.json": "12e98acba2ef9487be8150214b555b6f8600a40dbddef7f6903c2af243698e09",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "film/graphics.json": "32c46fc902d1ac816c7b5dfab4dbbcf57aa827362dfcb522f1f37e6503993815",
+    "tools/titles.py": "6be9acac552ad497d50f53fac1ef75b123c4c98c71c241e9f2e8159a33363ce8",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642"
+  },
+  "changedConformFiles": [
+    "frames.csv",
+    "shots.csv"
+  ],
+  "changedFrameColumns": {
+    "lens_mm": 172
+  },
+  "changedSoundFiles": [],
+  "soundFilesCompared": 10,
+  "checkedFrames": 624,
+  "nonzeroRampFrames": 606,
+  "cards": [
+    {
+      "label": "赤昼",
+      "type": "title",
+      "station": "T01",
+      "start": 72,
+      "endExclusive": 168,
+      "frames": 96,
+      "nonzeroRampFrames": 94,
+      "runs": [
+        {
+          "first": 72,
+          "solStart": 2,
+          "text": "1,000 个火星日",
+          "example": {},
+          "lastInclusive": 167,
+          "solEnd": 7
+        }
+      ]
+    },
+    {
+      "label": "H01 接入  /  全站",
+      "type": "capacity",
+      "station": "H01",
+      "start": 288,
+      "endExclusive": 383,
+      "frames": 95,
+      "nonzeroRampFrames": 93,
+      "runs": [
+        {
+          "first": 288,
+          "solStart": 24,
+          "text": "4 人   /   16 床",
+          "example": {
+            "people": 4,
+            "beds": 16
+          },
+          "lastInclusive": 382,
+          "solEnd": 39
+        }
+      ]
+    },
+    {
+      "label": "D01  /  当日接驳",
+      "type": "supply",
+      "station": "D01",
+      "start": 816,
+      "endExclusive": 864,
+      "frames": 48,
+      "nonzeroRampFrames": 46,
+      "runs": [
+        {
+          "first": 816,
+          "solStart": 177,
+          "text": "+12 人   /   1,450 kg 干粮",
+          "example": {
+            "peopleArriving": 12,
+            "dryFoodKg": 1450
+          },
+          "lastInclusive": 863,
+          "solEnd": 177
+        }
+      ]
+    },
+    {
+      "label": "I02 停机  /  取用存水",
+      "type": "water",
+      "station": "I02",
+      "start": 984,
+      "endExclusive": 1056,
+      "frames": 72,
+      "nonzeroRampFrames": 70,
+      "runs": [
+        {
+          "first": 984,
+          "solStart": 230,
+          "text": "4.6 kg / 日",
+          "example": {
+            "open": 1590.8000000000002,
+            "close": 1586.2000000000003,
+            "demand": 483.0,
+            "produced": 32.0,
+            "recycled": 446.40000000000003,
+            "dailyNetDraw": 4.599999999999966,
+            "unit": "kg/sol",
+            "offline": [
+              "I02"
+            ]
+          },
+          "lastInclusive": 1055,
+          "solEnd": 235
+        }
+      ]
+    },
+    {
+      "label": "第 5 批入住后  /  全站",
+      "type": "capacity",
+      "station": "L03",
+      "start": 1796,
+      "endExclusive": 1834,
+      "frames": 38,
+      "nonzeroRampFrames": 36,
+      "runs": [
+        {
+          "first": 1796,
+          "solStart": 467,
+          "text": "60 人   /   64 床",
+          "example": {
+            "people": 60,
+            "beds": 64
+          },
+          "lastInclusive": 1833,
+          "solEnd": 500
+        }
+      ]
+    },
+    {
+      "label": "3 路离线  /  储电净支出",
+      "type": "battery",
+      "station": "P07",
+      "start": 2156,
+      "endExclusive": 2196,
+      "frames": 40,
+      "nonzeroRampFrames": 38,
+      "runs": [
+        {
+          "first": 2156,
+          "solStart": 632,
+          "text": "716.2 kWh / 日",
+          "example": {
+            "open": 8883.7925788,
+            "close": 8167.585157599999,
+            "demand": 4566.9945252,
+            "produced": 3850.787104,
+            "recycled": 0.0,
+            "dailyNetDraw": 716.2074211999998,
+            "unit": "kWh/sol",
+            "offline": [
+              "P04",
+              "P05",
+              "P06"
+            ]
+          },
+          "lastInclusive": 2195,
+          "solEnd": 633
+        }
+      ]
+    },
+    {
+      "label": "居住区  /  全站",
+      "type": "capacity",
+      "station": "H06",
+      "start": 2384,
+      "endExclusive": 2443,
+      "frames": 59,
+      "nonzeroRampFrames": 57,
+      "runs": [
+        {
+          "first": 2384,
+          "solStart": 671,
+          "text": "84 人   /   100 床",
+          "example": {
+            "people": 84,
+            "beds": 100
+          },
+          "lastInclusive": 2419,
+          "solEnd": 705
+        },
+        {
+          "first": 2420,
+          "solStart": 706,
+          "text": "84 人   /   112 床",
+          "example": {
+            "people": 84,
+            "beds": 112
+          },
+          "lastInclusive": 2442,
+          "solEnd": 727
+        }
+      ]
+    },
+    {
+      "label": "12 座温室  /  当日供粮",
+      "type": "food",
+      "station": "G12",
+      "start": 3189,
+      "endExclusive": 3264,
+      "frames": 75,
+      "nonzeroRampFrames": 73,
+      "runs": [
+        {
+          "first": 3189,
+          "solStart": 980,
+          "text": "占需求的  18.75%",
+          "example": {
+            "mature": 12,
+            "dryFoodKg": 15.2890698,
+            "demandKg": 81.5417056,
+            "share": 0.1875
+          },
+          "lastInclusive": 3263,
+          "solEnd": 999
+        }
+      ]
+    },
+    {
+      "label": "全站联调",
+      "type": "total",
+      "station": "T01",
+      "start": 3264,
+      "endExclusive": 3365,
+      "frames": 101,
+      "nonzeroRampFrames": 99,
+      "runs": [
+        {
+          "first": 3264,
+          "solStart": 1000,
+          "text": "128 人   /   62 个模块",
+          "example": {
+            "people": 128,
+            "modules": 62
+          },
+          "lastInclusive": 3364,
+          "solEnd": 1000
+        }
+      ]
+    }
+  ],
+  "dayValues": [
+    {
+      "kind": "title",
+      "sol": 2,
+      "firstFrame": 72,
+      "values": {},
+      "lastFrameInclusive": 87
+    },
+    {
+      "kind": "title",
+      "sol": 3,
+      "firstFrame": 88,
+      "values": {},
+      "lastFrameInclusive": 103
+    },
+    {
+      "kind": "title",
+      "sol": 4,
+      "firstFrame": 104,
+      "values": {},
+      "lastFrameInclusive": 119
+    },
+    {
+      "kind": "title",
+      "sol": 5,
+      "firstFrame": 120,
+      "values": {},
+      "lastFrameInclusive": 135
+    },
+    {
+      "kind": "title",
+      "sol": 6,
+      "firstFrame": 136,
+      "values": {},
+      "lastFrameInclusive": 151
+    },
+    {
+      "kind": "title",
+      "sol": 7,
+      "firstFrame": 152,
+      "values": {},
+      "lastFrameInclusive": 167
+    },
+    {
+      "kind": "capacity",
+      "sol": 24,
+      "firstFrame": 288,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 293
+    },
+    {
+      "kind": "capacity",
+      "sol": 25,
+      "firstFrame": 294,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 299
+    },
+    {
+      "kind": "capacity",
+      "sol": 26,
+      "firstFrame": 300,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 305
+    },
+    {
+      "kind": "capacity",
+      "sol": 27,
+      "firstFrame": 306,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 311
+    },
+    {
+      "kind": "capacity",
+      "sol": 28,
+      "firstFrame": 312,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 317
+    },
+    {
+      "kind": "capacity",
+      "sol": 29,
+      "firstFrame": 318,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 323
+    },
+    {
+      "kind": "capacity",
+      "sol": 30,
+      "firstFrame": 324,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 329
+    },
+    {
+      "kind": "capacity",
+      "sol": 31,
+      "firstFrame": 330,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 335
+    },
+    {
+      "kind": "capacity",
+      "sol": 32,
+      "firstFrame": 336,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 341
+    },
+    {
+      "kind": "capacity",
+      "sol": 33,
+      "firstFrame": 342,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 347
+    },
+    {
+      "kind": "capacity",
+      "sol": 34,
+      "firstFrame": 348,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 353
+    },
+    {
+      "kind": "capacity",
+      "sol": 35,
+      "firstFrame": 354,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 359
+    },
+    {
+      "kind": "capacity",
+      "sol": 36,
+      "firstFrame": 360,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 365
+    },
+    {
+      "kind": "capacity",
+      "sol": 37,
+      "firstFrame": 366,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 371
+    },
+    {
+      "kind": "capacity",
+      "sol": 38,
+      "firstFrame": 372,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 377
+    },
+    {
+      "kind": "capacity",
+      "sol": 39,
+      "firstFrame": 378,
+      "values": {
+        "people": 4,
+        "beds": 16
+      },
+      "lastFrameInclusive": 382
+    },
+    {
+      "kind": "supply",
+      "sol": 177,
+      "firstFrame": 816,
+      "values": {
+        "peopleArriving": 12,
+        "dryFoodKg": 1450
+      },
+      "lastFrameInclusive": 863
+    },
+    {
+      "kind": "water",
+      "sol": 230,
+      "firstFrame": 984,
+      "values": {
+        "open": 1590.8000000000002,
+        "close": 1586.2000000000003,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 995
+    },
+    {
+      "kind": "water",
+      "sol": 231,
+      "firstFrame": 996,
+      "values": {
+        "open": 1586.2000000000003,
+        "close": 1581.6000000000004,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 1007
+    },
+    {
+      "kind": "water",
+      "sol": 232,
+      "firstFrame": 1008,
+      "values": {
+        "open": 1581.6000000000004,
+        "close": 1577.0000000000005,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 1019
+    },
+    {
+      "kind": "water",
+      "sol": 233,
+      "firstFrame": 1020,
+      "values": {
+        "open": 1577.0000000000005,
+        "close": 1572.4000000000005,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 1031
+    },
+    {
+      "kind": "water",
+      "sol": 234,
+      "firstFrame": 1032,
+      "values": {
+        "open": 1572.4000000000005,
+        "close": 1567.8000000000006,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 1043
+    },
+    {
+      "kind": "water",
+      "sol": 235,
+      "firstFrame": 1044,
+      "values": {
+        "open": 1567.8000000000006,
+        "close": 1563.2000000000007,
+        "demand": 483.0,
+        "produced": 32.0,
+        "recycled": 446.40000000000003,
+        "dailyNetDraw": 4.599999999999966,
+        "unit": "kg/sol",
+        "offline": [
+          "I02"
+        ]
+      },
+      "lastFrameInclusive": 1055
+    },
+    {
+      "kind": "capacity",
+      "sol": 467,
+      "firstFrame": 1796,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1797
+    },
+    {
+      "kind": "capacity",
+      "sol": 468,
+      "firstFrame": 1798,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1798
+    },
+    {
+      "kind": "capacity",
+      "sol": 469,
+      "firstFrame": 1799,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1799
+    },
+    {
+      "kind": "capacity",
+      "sol": 470,
+      "firstFrame": 1800,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1800
+    },
+    {
+      "kind": "capacity",
+      "sol": 471,
+      "firstFrame": 1801,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1801
+    },
+    {
+      "kind": "capacity",
+      "sol": 472,
+      "firstFrame": 1802,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1802
+    },
+    {
+      "kind": "capacity",
+      "sol": 473,
+      "firstFrame": 1803,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1803
+    },
+    {
+      "kind": "capacity",
+      "sol": 474,
+      "firstFrame": 1804,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1804
+    },
+    {
+      "kind": "capacity",
+      "sol": 475,
+      "firstFrame": 1805,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1806
+    },
+    {
+      "kind": "capacity",
+      "sol": 476,
+      "firstFrame": 1807,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1807
+    },
+    {
+      "kind": "capacity",
+      "sol": 477,
+      "firstFrame": 1808,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1808
+    },
+    {
+      "kind": "capacity",
+      "sol": 478,
+      "firstFrame": 1809,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1809
+    },
+    {
+      "kind": "capacity",
+      "sol": 479,
+      "firstFrame": 1810,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1810
+    },
+    {
+      "kind": "capacity",
+      "sol": 480,
+      "firstFrame": 1811,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1811
+    },
+    {
+      "kind": "capacity",
+      "sol": 481,
+      "firstFrame": 1812,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1812
+    },
+    {
+      "kind": "capacity",
+      "sol": 482,
+      "firstFrame": 1813,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1813
+    },
+    {
+      "kind": "capacity",
+      "sol": 483,
+      "firstFrame": 1814,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1814
+    },
+    {
+      "kind": "capacity",
+      "sol": 484,
+      "firstFrame": 1815,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1816
+    },
+    {
+      "kind": "capacity",
+      "sol": 485,
+      "firstFrame": 1817,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1817
+    },
+    {
+      "kind": "capacity",
+      "sol": 486,
+      "firstFrame": 1818,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1818
+    },
+    {
+      "kind": "capacity",
+      "sol": 487,
+      "firstFrame": 1819,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1819
+    },
+    {
+      "kind": "capacity",
+      "sol": 488,
+      "firstFrame": 1820,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1820
+    },
+    {
+      "kind": "capacity",
+      "sol": 489,
+      "firstFrame": 1821,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1821
+    },
+    {
+      "kind": "capacity",
+      "sol": 490,
+      "firstFrame": 1822,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1822
+    },
+    {
+      "kind": "capacity",
+      "sol": 491,
+      "firstFrame": 1823,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1823
+    },
+    {
+      "kind": "capacity",
+      "sol": 492,
+      "firstFrame": 1824,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1825
+    },
+    {
+      "kind": "capacity",
+      "sol": 493,
+      "firstFrame": 1826,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1826
+    },
+    {
+      "kind": "capacity",
+      "sol": 494,
+      "firstFrame": 1827,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1827
+    },
+    {
+      "kind": "capacity",
+      "sol": 495,
+      "firstFrame": 1828,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1828
+    },
+    {
+      "kind": "capacity",
+      "sol": 496,
+      "firstFrame": 1829,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1829
+    },
+    {
+      "kind": "capacity",
+      "sol": 497,
+      "firstFrame": 1830,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1830
+    },
+    {
+      "kind": "capacity",
+      "sol": 498,
+      "firstFrame": 1831,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1831
+    },
+    {
+      "kind": "capacity",
+      "sol": 499,
+      "firstFrame": 1832,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1832
+    },
+    {
+      "kind": "capacity",
+      "sol": 500,
+      "firstFrame": 1833,
+      "values": {
+        "people": 60,
+        "beds": 64
+      },
+      "lastFrameInclusive": 1833
+    },
+    {
+      "kind": "battery",
+      "sol": 632,
+      "firstFrame": 2156,
+      "values": {
+        "open": 8883.7925788,
+        "close": 8167.585157599999,
+        "demand": 4566.9945252,
+        "produced": 3850.787104,
+        "recycled": 0.0,
+        "dailyNetDraw": 716.2074211999998,
+        "unit": "kWh/sol",
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ]
+      },
+      "lastFrameInclusive": 2175
+    },
+    {
+      "kind": "battery",
+      "sol": 633,
+      "firstFrame": 2176,
+      "values": {
+        "open": 8167.585157599999,
+        "close": 7451.377736399998,
+        "demand": 4566.9945252,
+        "produced": 3850.787104,
+        "recycled": 0.0,
+        "dailyNetDraw": 716.2074211999998,
+        "unit": "kWh/sol",
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ]
+      },
+      "lastFrameInclusive": 2195
+    },
+    {
+      "kind": "capacity",
+      "sol": 671,
+      "firstFrame": 2384,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2385
+    },
+    {
+      "kind": "capacity",
+      "sol": 672,
+      "firstFrame": 2386,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2386
+    },
+    {
+      "kind": "capacity",
+      "sol": 673,
+      "firstFrame": 2387,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2387
+    },
+    {
+      "kind": "capacity",
+      "sol": 674,
+      "firstFrame": 2388,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2388
+    },
+    {
+      "kind": "capacity",
+      "sol": 675,
+      "firstFrame": 2389,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2389
+    },
+    {
+      "kind": "capacity",
+      "sol": 676,
+      "firstFrame": 2390,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2390
+    },
+    {
+      "kind": "capacity",
+      "sol": 677,
+      "firstFrame": 2391,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2391
+    },
+    {
+      "kind": "capacity",
+      "sol": 678,
+      "firstFrame": 2392,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2392
+    },
+    {
+      "kind": "capacity",
+      "sol": 679,
+      "firstFrame": 2393,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2393
+    },
+    {
+      "kind": "capacity",
+      "sol": 680,
+      "firstFrame": 2394,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2394
+    },
+    {
+      "kind": "capacity",
+      "sol": 681,
+      "firstFrame": 2395,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2395
+    },
+    {
+      "kind": "capacity",
+      "sol": 682,
+      "firstFrame": 2396,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2396
+    },
+    {
+      "kind": "capacity",
+      "sol": 683,
+      "firstFrame": 2397,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2397
+    },
+    {
+      "kind": "capacity",
+      "sol": 684,
+      "firstFrame": 2398,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2398
+    },
+    {
+      "kind": "capacity",
+      "sol": 685,
+      "firstFrame": 2399,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2399
+    },
+    {
+      "kind": "capacity",
+      "sol": 686,
+      "firstFrame": 2400,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2400
+    },
+    {
+      "kind": "capacity",
+      "sol": 687,
+      "firstFrame": 2401,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2401
+    },
+    {
+      "kind": "capacity",
+      "sol": 688,
+      "firstFrame": 2402,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2402
+    },
+    {
+      "kind": "capacity",
+      "sol": 689,
+      "firstFrame": 2403,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2403
+    },
+    {
+      "kind": "capacity",
+      "sol": 690,
+      "firstFrame": 2404,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2404
+    },
+    {
+      "kind": "capacity",
+      "sol": 691,
+      "firstFrame": 2405,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2405
+    },
+    {
+      "kind": "capacity",
+      "sol": 692,
+      "firstFrame": 2406,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2406
+    },
+    {
+      "kind": "capacity",
+      "sol": 693,
+      "firstFrame": 2407,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2407
+    },
+    {
+      "kind": "capacity",
+      "sol": 694,
+      "firstFrame": 2408,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2408
+    },
+    {
+      "kind": "capacity",
+      "sol": 695,
+      "firstFrame": 2409,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2409
+    },
+    {
+      "kind": "capacity",
+      "sol": 696,
+      "firstFrame": 2410,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2410
+    },
+    {
+      "kind": "capacity",
+      "sol": 697,
+      "firstFrame": 2411,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2411
+    },
+    {
+      "kind": "capacity",
+      "sol": 698,
+      "firstFrame": 2412,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2412
+    },
+    {
+      "kind": "capacity",
+      "sol": 699,
+      "firstFrame": 2413,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2413
+    },
+    {
+      "kind": "capacity",
+      "sol": 700,
+      "firstFrame": 2414,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2414
+    },
+    {
+      "kind": "capacity",
+      "sol": 701,
+      "firstFrame": 2415,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2415
+    },
+    {
+      "kind": "capacity",
+      "sol": 702,
+      "firstFrame": 2416,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2416
+    },
+    {
+      "kind": "capacity",
+      "sol": 703,
+      "firstFrame": 2417,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2417
+    },
+    {
+      "kind": "capacity",
+      "sol": 704,
+      "firstFrame": 2418,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2418
+    },
+    {
+      "kind": "capacity",
+      "sol": 705,
+      "firstFrame": 2419,
+      "values": {
+        "people": 84,
+        "beds": 100
+      },
+      "lastFrameInclusive": 2419
+    },
+    {
+      "kind": "capacity",
+      "sol": 706,
+      "firstFrame": 2420,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2420
+    },
+    {
+      "kind": "capacity",
+      "sol": 707,
+      "firstFrame": 2421,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2422
+    },
+    {
+      "kind": "capacity",
+      "sol": 708,
+      "firstFrame": 2423,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2423
+    },
+    {
+      "kind": "capacity",
+      "sol": 709,
+      "firstFrame": 2424,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2424
+    },
+    {
+      "kind": "capacity",
+      "sol": 710,
+      "firstFrame": 2425,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2425
+    },
+    {
+      "kind": "capacity",
+      "sol": 711,
+      "firstFrame": 2426,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2426
+    },
+    {
+      "kind": "capacity",
+      "sol": 712,
+      "firstFrame": 2427,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2427
+    },
+    {
+      "kind": "capacity",
+      "sol": 713,
+      "firstFrame": 2428,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2428
+    },
+    {
+      "kind": "capacity",
+      "sol": 714,
+      "firstFrame": 2429,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2429
+    },
+    {
+      "kind": "capacity",
+      "sol": 715,
+      "firstFrame": 2430,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2430
+    },
+    {
+      "kind": "capacity",
+      "sol": 716,
+      "firstFrame": 2431,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2431
+    },
+    {
+      "kind": "capacity",
+      "sol": 717,
+      "firstFrame": 2432,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2432
+    },
+    {
+      "kind": "capacity",
+      "sol": 718,
+      "firstFrame": 2433,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2433
+    },
+    {
+      "kind": "capacity",
+      "sol": 719,
+      "firstFrame": 2434,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2434
+    },
+    {
+      "kind": "capacity",
+      "sol": 720,
+      "firstFrame": 2435,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2435
+    },
+    {
+      "kind": "capacity",
+      "sol": 721,
+      "firstFrame": 2436,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2436
+    },
+    {
+      "kind": "capacity",
+      "sol": 722,
+      "firstFrame": 2437,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2437
+    },
+    {
+      "kind": "capacity",
+      "sol": 723,
+      "firstFrame": 2438,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2438
+    },
+    {
+      "kind": "capacity",
+      "sol": 724,
+      "firstFrame": 2439,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2439
+    },
+    {
+      "kind": "capacity",
+      "sol": 725,
+      "firstFrame": 2440,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2440
+    },
+    {
+      "kind": "capacity",
+      "sol": 726,
+      "firstFrame": 2441,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2441
+    },
+    {
+      "kind": "capacity",
+      "sol": 727,
+      "firstFrame": 2442,
+      "values": {
+        "people": 84,
+        "beds": 112
+      },
+      "lastFrameInclusive": 2442
+    },
+    {
+      "kind": "food",
+      "sol": 980,
+      "firstFrame": 3189,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3192
+    },
+    {
+      "kind": "food",
+      "sol": 981,
+      "firstFrame": 3193,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3196
+    },
+    {
+      "kind": "food",
+      "sol": 982,
+      "firstFrame": 3197,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3200
+    },
+    {
+      "kind": "food",
+      "sol": 983,
+      "firstFrame": 3201,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3203
+    },
+    {
+      "kind": "food",
+      "sol": 984,
+      "firstFrame": 3204,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3207
+    },
+    {
+      "kind": "food",
+      "sol": 985,
+      "firstFrame": 3208,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3211
+    },
+    {
+      "kind": "food",
+      "sol": 986,
+      "firstFrame": 3212,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3215
+    },
+    {
+      "kind": "food",
+      "sol": 987,
+      "firstFrame": 3216,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3218
+    },
+    {
+      "kind": "food",
+      "sol": 988,
+      "firstFrame": 3219,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3222
+    },
+    {
+      "kind": "food",
+      "sol": 989,
+      "firstFrame": 3223,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3226
+    },
+    {
+      "kind": "food",
+      "sol": 990,
+      "firstFrame": 3227,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3230
+    },
+    {
+      "kind": "food",
+      "sol": 991,
+      "firstFrame": 3231,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3233
+    },
+    {
+      "kind": "food",
+      "sol": 992,
+      "firstFrame": 3234,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3237
+    },
+    {
+      "kind": "food",
+      "sol": 993,
+      "firstFrame": 3238,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3241
+    },
+    {
+      "kind": "food",
+      "sol": 994,
+      "firstFrame": 3242,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3245
+    },
+    {
+      "kind": "food",
+      "sol": 995,
+      "firstFrame": 3246,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3248
+    },
+    {
+      "kind": "food",
+      "sol": 996,
+      "firstFrame": 3249,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3252
+    },
+    {
+      "kind": "food",
+      "sol": 997,
+      "firstFrame": 3253,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3256
+    },
+    {
+      "kind": "food",
+      "sol": 998,
+      "firstFrame": 3257,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3260
+    },
+    {
+      "kind": "food",
+      "sol": 999,
+      "firstFrame": 3261,
+      "values": {
+        "mature": 12,
+        "dryFoodKg": 15.2890698,
+        "demandKg": 81.5417056,
+        "share": 0.1875
+      },
+      "lastFrameInclusive": 3263
+    },
+    {
+      "kind": "total",
+      "sol": 1000,
+      "firstFrame": 3264,
+      "values": {
+        "people": 128,
+        "modules": 62
+      },
+      "lastFrameInclusive": 3364
+    }
+  ],
+  "note": "逐帧按 Sol、启用日、名册、库存流量复算，与字幕脚本 value 的实值逐字核对。每张首尾帧渐变值为零。未验证成片像素、可见性和镜头构图。",
+  "limits": [
+    "日均指火星日。储电净支出为全站储能净下降，P07 是取景对象。",
+    "第 5 批仅数补给接驳，初始 4 人单列。",
+    "成熟温室供粮占当日干粮需求，未计营养组成。"
+  ]
+}

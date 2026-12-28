@@ -1,0 +1,2466 @@
+{
+  "archivedCsv": [
+    {
+      "through": 500,
+      "name": "frontier",
+      "rows": 500,
+      "fields": 200,
+      "csvToJsonCells": 100000
+    },
+    {
+      "through": 500,
+      "name": "daily",
+      "rows": 500,
+      "fields": 63,
+      "formulaCheckedCells": 31500
+    },
+    {
+      "through": 750,
+      "name": "frontier",
+      "rows": 750,
+      "fields": 200,
+      "csvToJsonCells": 150000
+    },
+    {
+      "through": 750,
+      "name": "cargo",
+      "rows": 7,
+      "fields": 33,
+      "csvToJsonCells": 231
+    },
+    {
+      "through": 750,
+      "name": "daily",
+      "rows": 750,
+      "fields": 63,
+      "formulaCheckedCells": 47250
+    },
+    {
+      "through": 1000,
+      "name": "frontier",
+      "rows": 1000,
+      "fields": 200,
+      "csvToJsonCells": 200000
+    },
+    {
+      "through": 1000,
+      "name": "cargo",
+      "rows": 10,
+      "fields": 33,
+      "csvToJsonCells": 330
+    },
+    {
+      "through": 1000,
+      "name": "daily",
+      "rows": 1000,
+      "fields": 63,
+      "formulaCheckedCells": 63000
+    }
+  ],
+  "frontierReplay": {
+    "rates": 3494,
+    "noExtrapolation": true,
+    "daySteps": 1553703,
+    "trialCells": 181740,
+    "trialRows": 6990,
+    "allPrefixRows": 1000,
+    "earlierRowsUnchanged": 1250
+  },
+  "script": "34a1ccc1f145de7aab49616d8da21a8511601c5f48a767e9b739fb51e771c927",
+  "schema": "claims-v1",
+  "through": 1000,
+  "sourceHashes": {
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "analysis/model.py": "d192d341c421252ad8fdb1636dbcfcb17389a75b4514a5af282f2901c86890bf",
+    "analysis/SOL-1000.ods": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a",
+    "SOURCES.md": "93740fedcc9756d34c72053e387ce902f345da00e75ebd30b72b4fa7be5faf0e",
+    "docs/DUST.md": "611ad7908067569084985c79bbd797b2dfc5b224e9261b6bb483b7dfd2df3d69",
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "evidence/milestones/0250/validated.json": "ba539777a5dd2223f0b323576ec6b0744ea1db3bb551b8cdda57abd9fcfa349e",
+    "evidence/milestones/0250/research.json": "33484cbad844538dea5d21800bf35578601442ad5e34d8b33e7202664a597803",
+    "evidence/milestones/0250/sheet-check.json": "95edbac34a179bdabe2dd2804fe1b021bbc14cf870516ab23ab66766f3ab8781",
+    "evidence/milestones/0500/validated.json": "fc7b53f2c16577671b16627433f2cc722ddef62d1791812924730c2255a64bcc",
+    "evidence/milestones/0500/research.json": "e6ee623cd254ae4b401f84db968b514839e038f87e44df86a1e39c3bf5b8c970",
+    "evidence/milestones/0500/sheet-check.json": "60b97fd40b0682f3f54b0ef469c9f3eb275d422850b71ada642bfee177ff36cd",
+    "evidence/milestones/0500/frontier.json": "983e53822536c30bb388e4178d07f05749f4e585e74eec8aa9c5039c4c8d0aac",
+    "evidence/milestones/0750/validated.json": "b44c308697c56306de2ca5297746e4bfd4e895e1d51b4cc06431f767b0d964a4",
+    "evidence/milestones/0750/research.json": "269cffd88dd486f972ca1eb2db36578577bd724d5bf8e63bf67f3b3ad2c1c67b",
+    "evidence/milestones/0750/sheet-check.json": "54a0b705949d4f2772d9a6c15e1c3b055bfd73b104e743543fd130cc87b92792",
+    "evidence/milestones/0750/frontier.json": "2731d7ddd1eb43296f71326066dc3b95ef8b6f97f3beaba8f04c615773ad5d8d",
+    "evidence/milestones/1000/validated.json": "05a5f7ff24d89b39b33393c970c4f19ce45627cb599730234baceac27c04ff05",
+    "evidence/milestones/1000/research.json": "28eb92a173bb81ea4dbd1a497679067793be66633b68d9707017c781aa46a4de",
+    "evidence/milestones/1000/sheet-check.json": "a347083f5f0e7920dd6e9a9a0406acd4bca48e75060b4978affe130966fb0644",
+    "evidence/milestones/1000/frontier.json": "e968b7ee48593a086763a63bba116d0b0ba9db937f99e5b471d0d865ecb9f519",
+    "evidence/milestones/0250/integrity.json": "4897f6a827bb2eee38ff06d3c35387d45aa48ae4c638ad23b0eef6a681fa7680",
+    "evidence/milestones/0250/E01.json": "e49fad1353612b6f00488af26c7f3d7367c3b7d14362c57aae36bfeaa896e8ba",
+    "evidence/milestones/0250/E02.json": "27910b8eb1fadfa598f605b77718d07c4b33e18b92cd2ce6aea3f24d23f0fede",
+    "evidence/milestones/0250/E03.json": "63cc8de4af07f11891b00e13476820b0a5f72a8d819250680342d12d722b59b8",
+    "evidence/milestones/0250/E04.json": "347381db28aeb399f51ab377b3a69e75fb2e7117d6c9d48537bfea1cb36dc33c",
+    "evidence/milestones/0250/E05.json": "bb9b50a1fe59648a9db32b7df0b61e2467cdc0bea2082d965e37a5a160bd8018",
+    "evidence/milestones/0250/brief.md": "a8be3352a0d20387f1cca3539f72e9db4adb0755aed9d1a1299d8ad4b9286f2b",
+    "evidence/milestones/0250/stack.json": "6fb05caa29f6cf901891f060756dcd63174fa2486b308a2f7a1deb30b416e1df",
+    "evidence/milestones/0250/pallet-contact.json": "b0e1c36a46f696a78912c79373546306c5188a644b26fb717637adbf2594bada",
+    "evidence/milestones/0250/guide-geometry.json": "430f0859969d1fc392af828a8b53589f050249bc9fd9838cf6fc77ce62e2404f",
+    "evidence/milestones/0250/passenger-support.json": "3e0c077a6b240c49ac45160f7fada681e47a7779ac9b2724e077e3ca0bc09d41",
+    "evidence/milestones/0250/boots.json": "7f390ea327c7091ac3a9fb5c47fa8f5d7f96583cde1b3391b610540f8c1a4aea",
+    "evidence/milestones/0250/browser.json": "727f29bb413a345c6302cba09e55c34406a434a4490ddd0a7933b879efec1110",
+    "evidence/milestones/0500/integrity.json": "76a4065591cec921067a38edfb9daf40df0e9a9a41f4ad3c3a5498171f0af05f",
+    "evidence/01/E01.json": "ba79ebe10afef3512eeb097107df9d764c160d93732041a6627be3f2238027f8",
+    "evidence/milestones/0500/E02.json": "d9f6e6bf7d76fa3a9579f96eb46eb21e7800aa780ecf0a659472ab037629b619",
+    "evidence/milestones/0500/E03.json": "5adac32ac51f1d5e1ef20d1eb22811883bced4a061a2da07df22280d16ac3a2b",
+    "evidence/02/E04.json": "085ddd3bc75dd36ffaee6720b6a7ecf16b31bd0c183c40a83a6f4556779c7032",
+    "evidence/03/E05.json": "bb9b50a1fe59648a9db32b7df0b61e2467cdc0bea2082d965e37a5a160bd8018",
+    "evidence/03/E06.json": "1e7159614c57873638a41a51b74428ef4419de6771e859c465385e8d84ae0466",
+    "evidence/04/E07.json": "ce9bd2fea113e32f603514e15e9279e7d8f49424323ed681911f1fc4459863b9",
+    "evidence/04/E08.json": "ebce59db4532d31f20758b33b67dd9ab807e2f71b3520582aaafdbf5b88d4dfd",
+    "evidence/milestones/0500/E09.json": "c70c36ea5cbd87bb74d8ab10e83261ce2031bd9246488637d68843181be19f5a",
+    "evidence/milestones/0500/E10.json": "12257b2d88fb088e76ec857c00f166d196e90e532f42b1e6323361a5b976742f",
+    "evidence/milestones/0500/brief.md": "28335a09045ff23e66dd22c67c8ca7a688ebfaa44cbfe0ceb73fd63699633eae",
+    "evidence/milestones/0750/integrity.json": "01a75163a88ab5ba93d3a41c004bc45f1951fee56507d99551989d27209ebdeb",
+    "evidence/milestones/0750/E01.json": "1ceeba7902a178e721fe0e0b58ec8e55161d6397e4290cb71a13bab980188c40",
+    "evidence/milestones/0750/E02.json": "81f97ac6f10506644125bf43751ae7757284dfb20bb6747d7e4e0faaa8642f45",
+    "evidence/milestones/0750/E03.json": "8a21611604ef25184b39607f461b322f69f52b95c5c0a2cbfe96497344d62fed",
+    "evidence/milestones/0750/E04.json": "420c88be9ebabc3b8d487025069d083c361ca3abd01953cdc6b52fc5b9c50e32",
+    "evidence/milestones/0750/E05.json": "3450edee3018ecd5aa945ee04c8e6402129add2b4398e350e13ed741cd5c33aa",
+    "evidence/milestones/0750/E06.json": "1da9d0dbe205fcc437f3dc4c8087a86f3800765cd08768835b776913ea1fd7f5",
+    "evidence/milestones/0750/E07.json": "dee643149d6ef2058a4ebd3f56439c738292a5e5f5fc9ab69960571037066a05",
+    "evidence/milestones/0750/E08.json": "f8af3e39dc71abf1dd62d6ba3b0eb68c154c80db744278a01697c872626de1a3",
+    "evidence/milestones/0750/E09.json": "82d81b840aa88fd8734c7a247b3a2ad6898f99df211335661192c31fc75501bd",
+    "evidence/milestones/0750/E10.json": "74ed3b476a69e5b5acc1351c16e296db26dbc172fee13990340baa68fb87bae6",
+    "evidence/milestones/0750/E11.json": "add87748e0ed6583336bff8e74af33a5d852b4f5414b87fe123112769bb7e9e1",
+    "evidence/milestones/0750/E12.json": "d701e3f2841fca49e5fc92b6db76e208faf4f07f414a2912b2e102704adfabd2",
+    "evidence/milestones/0750/E13.json": "a405bd2d6d9644cce4217d1660bb74c8586c40b981938824fd64d243fb30ef4a",
+    "evidence/milestones/0750/E14.json": "606ab9c1f7bb921d012bda92a27813fa8b586be352d02cca05c3c0994074f048",
+    "evidence/milestones/0750/brief.md": "15d7aa0abb49eb6d756b0b4bec383c7430ab262c2a11691ef3f9ba9a6f5b9b22",
+    "evidence/milestones/1000/integrity.json": "340c1a0a36adbcffede428ac4202cbdf699dd234c04a28427ffd000fa2937e7b",
+    "evidence/01/E02.json": "dba0bcafe2b21b032ce2e8b35b3ffb3ae4966152138c22c586798fca87529c9b",
+    "evidence/02/E03.json": "fc332ed0a57f933a708bdffab3ab25e791491f7c0b77cdfc2ee27d5beb2918bd",
+    "evidence/05/E09.json": "c70c36ea5cbd87bb74d8ab10e83261ce2031bd9246488637d68843181be19f5a",
+    "evidence/05/E10.json": "12257b2d88fb088e76ec857c00f166d196e90e532f42b1e6323361a5b976742f",
+    "evidence/06/E11.json": "8c0e48e20b348b2530c795e27a66138a39658d7a454244bd28920b89964ddb87",
+    "evidence/06/E12.json": "a5576028bcb52a860e53dc43039ed89c44f3a07a55950d9565d6d40ec1a05082",
+    "evidence/07/E13.json": "1b0e71750c0e9919201a08f1fa210274f7e96c70ad73ca006681e3c9d796444b",
+    "evidence/07/E14.json": "c6bfd6e8c654e3394405be0146254d4a70c81b73b880eb3009ad751218ff12b8",
+    "evidence/08/E15.json": "605ea41ca22054d9fef9c0e4f59919a10b2ec02237c07b07e57384d65ff026aa",
+    "evidence/09/E16.json": "1989e417380e2df5957c89258e3848561efc55c9a199ec048d1a7ec6ce1836e6",
+    "evidence/10/E17.json": "7efd41d3d9eb795c3595fb04738d13904115abb0f80458f09e8daeb1bdca6120",
+    "evidence/10/E18.json": "9fe7d99035816d019bceca589ccfeb51f50d6ca87556331b123f084438fd56bc",
+    "evidence/milestones/1000/brief.md": "f383732241a4aa4629507f8388d49bde6c53e875f58395194fc21fc824b6b1be",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "film/identity.js": "27d004f1aa9e6fb106bba9985c673c1d2a73953dcd7c0c3d52343aa088535a52",
+    "film/water.js": "dc5ba96997488c65ac5db7ba0214b4f8402cf1195242545386be1a07012273f8",
+    "tools/titles.py": "6be9acac552ad497d50f53fac1ef75b123c4c98c71c241e9f2e8159a33363ce8",
+    "tools/conform.mjs": "29b6f4eceb9e15330f03f640e76fe9b787be553b428b084173a430ff1c731853",
+    "engine/index.js": "5b15e7da5ebcc43d66b474d35b4463842694b5b3bcdc86ea6a104577f17f4ad0",
+    "engine/calendar.js": "0472a0b2fcd971458b45ecb88d6aec6f8319b05cb88563f850b1b5f61a7a506c",
+    "engine/water-boundary.js": "d5f318d60d59ec090c10a1835ad8de2442879e864c4c98cd3733fcc0d112038d",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "package.json": "cd8fb5239ce8d517aabfc03a530e539ffe4bc8fd87d00ec5b14aef95389eb66f",
+    "ui/panels.js": "6ffa670995f51d862dcee0d15554907f9ddcf430fcdb650515da3a6636e1ea7a",
+    "film/reading.json": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+    "film/voice.json": "b775a501b28e61e3d5ea599342e3ca288a3fa8740ae876eadeadf6ff180df5d9",
+    "evidence/milestones/0500/daily.csv": "01beae3c6e14c0a5d6e22ac0f05c14693d08319c0ae78d09fa137a116837a286",
+    "evidence/milestones/0500/interval.json": "040480fa3e7cbed1d46b6730ef993ac2d5fed24330933770def24cffb0e8ea44",
+    "evidence/milestones/0500/frontier.csv": "412b16ba4bf9bf22e9f5e090a92bbc22654a3993e9f880ac5d60b3303622bb16",
+    "evidence/milestones/0750/daily.csv": "1af949e402f8a999dc9d03d8b3caaa99777db9abb70bfe246a05ab4b13e944d4",
+    "evidence/milestones/0750/interval.json": "e976806e050e31efd21919c73ae90e26c76718071755d48344ceb532912e87f5",
+    "evidence/milestones/0750/frontier.csv": "c835ff001b880d8bd261b8e576cb591ef43b03046ad7eb7e94e722895e8fd756",
+    "evidence/milestones/0750/cargo.json": "29f7fa5a2c2275673f82845e0f7ec0ae472f88e3e50b1684d91c7d965b411711",
+    "evidence/milestones/0750/cargo.csv": "8126484ab3ece5a8191f5f7bcbbfc4a4f0fa596adeafec4b61cad677f6b8baff",
+    "evidence/milestones/1000/daily.csv": "c7f623187ce438ca2a084d0f45854f7b19bbaa7ce4d5343cf28e4443b3a40452",
+    "evidence/milestones/1000/interval.json": "9c9acbb842e133c6235b99ea7f0bb4a719ba47862ac77f5de4e20dcbc7dea312",
+    "evidence/milestones/1000/frontier.csv": "62c76f2b49d3bcd9746a8476ee90d6f0f5d5c55e4e433e30fed7d5291f7b1a88",
+    "evidence/milestones/1000/cargo.json": "6829e9706b1f3d266e339e8229513402d351b739715ea98c3387a1a3c1afead3",
+    "evidence/milestones/1000/cargo.csv": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7"
+  },
+  "parameterRows": 156,
+  "ods": {
+    "tabs": [
+      "简报",
+      "节点",
+      "参数",
+      "运行",
+      "氧气",
+      "用水",
+      "干粮",
+      "供电",
+      "回收对照",
+      "投产",
+      "事件",
+      "原始",
+      "差异"
+    ],
+    "formulaCells": 112288,
+    "parameterCells": 42,
+    "clockCells": 2,
+    "stageRows": 13,
+    "stageFormulaLinks": 117,
+    "checkedCells": 212,
+    "formulaCacheValues": 182,
+    "limits": "逐项复查工作簿节点及简报显示缓存、节点单元格依赖。公式数不代替 Calc 清缓存实算；后者按各期 sheet-check.json 单列。"
+  },
+  "csv": {
+    "ledger": {
+      "rows": 1000,
+      "columns": 78,
+      "cells": 78000
+    },
+    "modules": {
+      "rows": 62,
+      "columns": 4,
+      "cells": 248
+    },
+    "events": {
+      "rows": 18,
+      "columns": 11,
+      "cells": 198
+    },
+    "crew": {
+      "rows": 128,
+      "columns": 4,
+      "cells": 512
+    }
+  },
+  "dailyChecks": {
+    "numeric": 71000,
+    "other": 7000,
+    "maxAbsoluteDifference": 3.637978807091713e-12,
+    "location": "638.ledger.energy.spill"
+  },
+  "milestones": [
+    {
+      "through": 250,
+      "people": 24,
+      "beds": 40,
+      "modules": 18,
+      "stock": {
+        "oxygen": 620.0,
+        "water": 1600.0,
+        "food": 1247.8168955999881,
+        "energy": 4800.0
+      },
+      "bound": {
+        "bindingRawFraction": "32233/37920",
+        "bindingWindows": 1,
+        "criticalFraction": "32233/37920",
+        "criticalPercent": 85.00263713080169,
+        "bindingStart": 88,
+        "bindingEnd": 250,
+        "bindingOpeningLimitKg": 1200.0,
+        "bindingAvailableMiningKg": 7776.0,
+        "bindingGreenhouseKg": 445.5,
+        "bindingResidentGrossKg": 56880.0,
+        "intervals": 31375
+      },
+      "atBoundary": {
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 0.0,
+        "closeKWh": 4800,
+        "firstPower": null,
+        "dailyMining": 64.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1241.6788196,
+        "grossDemandKg": 64357.5,
+        "grossServedKg": 64357.5,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 10091.816455696204,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 54265.68354430359,
+        "extractedKg": 9641.816455696206,
+        "demandKWh": 221176.326819731,
+        "extractionKWh": 21211.99620253157,
+        "shortfallKWh": 0
+      },
+      "gridBelow": {
+        "percent": 85.002,
+        "firstShortfallSol": 250,
+        "shortfallDays": 1,
+        "closeKg": 0.0,
+        "closeKWh": 4800,
+        "firstPower": null,
+        "dailyMining": 64.0,
+        "dailyGrossShort": 2.416322176290172,
+        "dailyNetShort": 0.3624,
+        "dailyPowerGap": 0,
+        "powerMargin": 1241.6788196,
+        "grossDemandKg": 64357.5,
+        "grossServedKg": 64355.083677823706,
+        "grossShortfallKg": 2.416322176290172,
+        "netMakeupDemandKg": 10092.223199999993,
+        "netMakeupShortfallKg": 0.3624,
+        "recycledKg": 54263.22287782358,
+        "extractedKg": 9641.860799999999,
+        "demandKWh": 221176.42437719935,
+        "extractionKWh": 21212.09375999993,
+        "shortfallKWh": 0
+      },
+      "gridCeiling": {
+        "percent": 85.003,
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 0.2064,
+        "closeKWh": 4800,
+        "firstPower": null,
+        "dailyMining": 64.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1241.6788196,
+        "grossDemandKg": 64357.5,
+        "grossServedKg": 64357.5,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 10091.584799999999,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 54265.9152,
+        "extractedKg": 9641.791199999996,
+        "demandKWh": 221176.27125719938,
+        "extractionKWh": 21211.940639999928,
+        "shortfallKWh": 0
+      },
+      "trial90": {
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 1600.0,
+        "closeKWh": 4800,
+        "firstPower": null,
+        "dailyMining": 52.5,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1266.9788196,
+        "grossDemandKg": 64357.5,
+        "grossServedKg": 64357.5,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 6901.5,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 57456.0,
+        "extractedKg": 8051.5,
+        "demandKWh": 217677.63061719947,
+        "extractionKWh": 17713.300000000025,
+        "shortfallKWh": 0
+      },
+      "externalFood": {
+        "usedKg": 2033.4462834000094,
+        "localProducedKg": 331.26317899999987,
+        "initialPlusDeliveredKg": 2950,
+        "minimumExternalConsumedKg": 1702.1831044000096,
+        "maximumExternalConsumedKg": 2033.4462834000094,
+        "minimumLocalConsumedKg": 0,
+        "minimumExternalShareOfUse": 0.8370927318295748,
+        "maximumExternalShareOfUse": 1.0,
+        "localOutputOverUse": 0.16290726817042525,
+        "externalShareOfAllInflows": 0.899044008075891,
+        "lastSolLocalOutputOverDemand": 0.16666666666666669
+      },
+      "rateCases": 39,
+      "formulaCells": 28163
+    },
+    {
+      "through": 500,
+      "people": 60,
+      "beds": 64,
+      "modules": 32,
+      "stock": {
+        "oxygen": 980.0,
+        "water": 2400.0,
+        "food": 4672.022104986058,
+        "energy": 7200.0
+      },
+      "bound": {
+        "bindingRawFraction": "62641/69600",
+        "bindingWindows": 1,
+        "criticalFraction": "62641/69600",
+        "criticalPercent": 90.0014367816092,
+        "bindingStart": 264,
+        "bindingEnd": 500,
+        "bindingOpeningLimitKg": 1600.0,
+        "bindingAvailableMiningKg": 20864.0,
+        "bindingGreenhouseKg": 1587.0,
+        "bindingResidentGrossKg": 208800.0,
+        "intervals": 125250
+      },
+      "atBoundary": {
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 0.0,
+        "closeKWh": 7200,
+        "firstPower": null,
+        "dailyMining": 128.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1025.8551090000005,
+        "grossDemandKg": 281043.0,
+        "grossServedKg": 281043.0,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 30046.993103448338,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 250996.00689655286,
+        "extractedKg": 29596.993103448298,
+        "demandKWh": 907593.0712079844,
+        "extractionKWh": 65113.3848275857,
+        "shortfallKWh": 0
+      },
+      "gridBelow": {
+        "percent": 90.001,
+        "firstShortfallSol": 500,
+        "shortfallDays": 1,
+        "closeKg": 0.0,
+        "closeKWh": 7200,
+        "firstPower": null,
+        "dailyMining": 128.0,
+        "dailyGrossShort": 9.12091209120912,
+        "dailyNetShort": 0.912,
+        "dailyPowerGap": 0,
+        "powerMargin": 1025.8551090000005,
+        "grossDemandKg": 281043.0,
+        "grossServedKg": 281033.8790879088,
+        "grossShortfallKg": 9.12091209120912,
+        "netMakeupDemandKg": 30048.21119999995,
+        "netMakeupShortfallKg": 0.912,
+        "recycledKg": 250986.5798879069,
+        "extractedKg": 29597.299200000016,
+        "demandKWh": 907593.7446203987,
+        "extractionKWh": 65114.05823999957,
+        "shortfallKWh": 0
+      },
+      "gridCeiling": {
+        "percent": 90.002,
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 1.176,
+        "closeKWh": 7200,
+        "firstPower": null,
+        "dailyMining": 128.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1025.8551090000005,
+        "grossDemandKg": 281043.0,
+        "grossServedKg": 281043.0,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 30045.422400000036,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 250997.57760000072,
+        "extractedKg": 29596.59839999998,
+        "demandKWh": 907592.2028603987,
+        "extractionKWh": 65112.51647999948,
+        "shortfallKWh": 0
+      },
+      "trial90": {
+        "firstShortfallSol": 498,
+        "shortfallDays": 3,
+        "closeKg": 0.0,
+        "closeKWh": 7200,
+        "firstPower": null,
+        "dailyMining": 128.0,
+        "dailyGrossShort": 10.0,
+        "dailyNetShort": 1.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1025.8551090000005,
+        "grossDemandKg": 281043.0,
+        "grossServedKg": 281013.0,
+        "grossShortfallKg": 30.0,
+        "netMakeupDemandKg": 30051.0,
+        "netMakeupShortfallKg": 3.0,
+        "recycledKg": 250965.0,
+        "extractedKg": 29598.0,
+        "demandKWh": 907595.2863803982,
+        "extractionKWh": 65115.59999999958,
+        "shortfallKWh": 0
+      },
+      "externalFood": {
+        "usedKg": 8882.949553800043,
+        "localProducedKg": 1554.9716587861328,
+        "initialPlusDeliveredKg": 12000,
+        "minimumExternalConsumedKg": 7327.97789501391,
+        "maximumExternalConsumedKg": 8882.949553800043,
+        "minimumLocalConsumedKg": 0,
+        "minimumExternalShareOfUse": 0.8249487234652897,
+        "maximumExternalShareOfUse": 1.0,
+        "localOutputOverUse": 0.1750512765347103,
+        "externalShareOfAllInflows": 0.8852840346753346,
+        "lastSolLocalOutputOverDemand": 0.19999999999999996
+      },
+      "rateCases": 39,
+      "formulaCells": 56204
+    },
+    {
+      "through": 750,
+      "people": 84,
+      "beds": 112,
+      "modules": 48,
+      "stock": {
+        "oxygen": 1160.0,
+        "water": 2800.0,
+        "food": 5155.571717036075,
+        "energy": 10800.0
+      },
+      "bound": {
+        "bindingRawFraction": "258703/285480",
+        "bindingWindows": 1,
+        "criticalFraction": "258703/285480",
+        "criticalPercent": 90.62035869412918,
+        "bindingStart": 264,
+        "bindingEnd": 750,
+        "bindingOpeningLimitKg": 1600.0,
+        "bindingAvailableMiningKg": 56352.0,
+        "bindingGreenhouseKg": 4398.0,
+        "bindingResidentGrossKg": 570960.0,
+        "intervals": 281625
+      },
+      "atBoundary": {
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 0.0,
+        "closeKWh": 10800,
+        "firstPower": null,
+        "dailyMining": 160.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 2349.9339286000013,
+        "grossDemandKg": 646014.0,
+        "grossServedKg": 646014.0,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 65101.25262715384,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 580912.747372846,
+        "extractedKg": 64651.25262715431,
+        "demandKWh": 2055104.325247931,
+        "extractionKWh": 142232.75577973967,
+        "shortfallKWh": 0
+      },
+      "gridBelow": {
+        "percent": 90.62,
+        "firstShortfallSol": 750,
+        "shortfallDays": 1,
+        "closeKg": 0.0,
+        "closeKWh": 10800,
+        "firstPower": null,
+        "dailyMining": 160.0,
+        "dailyGrossShort": 21.83368869936034,
+        "dailyNetShort": 2.048,
+        "dailyPowerGap": 0,
+        "powerMargin": 2349.9339286000013,
+        "grossDemandKg": 646014.0,
+        "grossServedKg": 645992.1663113006,
+        "grossShortfallKg": 21.83368869936034,
+        "netMakeupDemandKg": 65103.55200000018,
+        "netMakeupShortfallKg": 2.048,
+        "recycledKg": 580890.6623113024,
+        "extractedKg": 64651.50400000003,
+        "demandKWh": 2055104.8782681911,
+        "extractionKWh": 142233.30880000032,
+        "shortfallKWh": 0
+      },
+      "gridCeiling": {
+        "percent": 90.621,
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 3.6616,
+        "closeKWh": 10800,
+        "firstPower": null,
+        "dailyMining": 160.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 2349.9339286000013,
+        "grossDemandKg": 646014.0,
+        "grossServedKg": 646014.0,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 65097.141599999915,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 580916.8583999982,
+        "extractedKg": 64650.80319999998,
+        "demandKWh": 2055103.3365081917,
+        "extractionKWh": 142231.7670400003,
+        "shortfallKWh": 0
+      },
+      "trial90": {
+        "firstShortfallSol": 498,
+        "shortfallDays": 220,
+        "closeKg": 0.0,
+        "closeKWh": 10800,
+        "firstPower": null,
+        "dailyMining": 160.0,
+        "dailyGrossShort": 215.0,
+        "dailyNetShort": 21.5,
+        "dailyPowerGap": 0,
+        "powerMargin": 2349.9339286000013,
+        "grossDemandKg": 646014.0,
+        "grossServedKg": 610594.0,
+        "grossShortfallKg": 35420.0,
+        "netMakeupDemandKg": 69078.0,
+        "netMakeupShortfallKg": 3542.0,
+        "recycledKg": 545058.0,
+        "extractedKg": 65086.0,
+        "demandKWh": 2056060.769468191,
+        "extractionKWh": 143189.2000000004,
+        "shortfallKWh": 0
+      },
+      "externalFood": {
+        "usedKg": 20418.55271790017,
+        "localProducedKg": 3824.124434936127,
+        "initialPlusDeliveredKg": 21750,
+        "minimumExternalConsumedKg": 16594.428282964043,
+        "maximumExternalConsumedKg": 20418.55271790017,
+        "minimumLocalConsumedKg": 0,
+        "minimumExternalShareOfUse": 0.8127132472232637,
+        "maximumExternalShareOfUse": 1.0,
+        "localOutputOverUse": 0.18728675277673634,
+        "externalShareOfAllInflows": 0.8504689986683536,
+        "lastSolLocalOutputOverDemand": 0.1904761904761905
+      },
+      "rateCases": 39,
+      "formulaCells": 84247
+    },
+    {
+      "through": 1000,
+      "people": 128,
+      "beds": 148,
+      "modules": 62,
+      "stock": {
+        "oxygen": 1520.0,
+        "water": 3600.0,
+        "food": 6371.70277374839,
+        "energy": 13200.0
+      },
+      "bound": {
+        "bindingRawFraction": "182243/200240",
+        "bindingWindows": 1,
+        "criticalFraction": "182243/200240",
+        "criticalPercent": 91.01228525769078,
+        "bindingStart": 573,
+        "bindingEnd": 1000,
+        "bindingOpeningLimitKg": 2400.0,
+        "bindingAvailableMiningKg": 75744.0,
+        "bindingGreenhouseKg": 6156.0,
+        "bindingResidentGrossKg": 800960.0,
+        "intervals": 500500
+      },
+      "atBoundary": {
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 0.0,
+        "closeKWh": 13200,
+        "firstPower": null,
+        "dailyMining": 224.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1788.2397152000003,
+        "grossDemandKg": 1175277.5,
+        "grossServedKg": 1175277.5,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 113855.82441070676,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 1061421.6755892981,
+        "extractedKg": 113405.82441070722,
+        "demandKWh": 3723013.0286127697,
+        "extractionKWh": 249492.81370355433,
+        "shortfallKWh": 0
+      },
+      "gridBelow": {
+        "percent": 91.012,
+        "firstShortfallSol": 1000,
+        "shortfallDays": 1,
+        "closeKg": 0.0,
+        "closeKWh": 13200,
+        "firstPower": null,
+        "dailyMining": 224.0,
+        "dailyGrossShort": 25.42056074766355,
+        "dailyNetShort": 2.2848,
+        "dailyPowerGap": 0,
+        "powerMargin": 1788.2397152000003,
+        "grossDemandKg": 1175277.5,
+        "grossServedKg": 1175252.0794392524,
+        "grossShortfallKg": 25.42056074766355,
+        "netMakeupDemandKg": 113859.15119999967,
+        "netMakeupShortfallKg": 2.2848,
+        "recycledKg": 1061395.2130392464,
+        "extractedKg": 113406.86640000009,
+        "demandKWh": 3723015.320989215,
+        "extractionKWh": 249495.10607999854,
+        "shortfallKWh": 0
+      },
+      "gridCeiling": {
+        "percent": 91.013,
+        "firstShortfallSol": null,
+        "shortfallDays": 0,
+        "closeKg": 5.7248,
+        "closeKWh": 13200,
+        "firstPower": null,
+        "dailyMining": 224.0,
+        "dailyGrossShort": 0.0,
+        "dailyNetShort": 0.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1788.2397152000003,
+        "grossDemandKg": 1175277.5,
+        "grossServedKg": 1175277.5,
+        "grossShortfallKg": 0.0,
+        "netMakeupDemandKg": 113847.48879999908,
+        "netMakeupShortfallKg": 0.0,
+        "recycledKg": 1061430.0112000015,
+        "extractedKg": 113403.21359999996,
+        "demandKWh": 3723007.284829214,
+        "extractionKWh": 249487.06991999852,
+        "shortfallKWh": 0
+      },
+      "trial90": {
+        "firstShortfallSol": 498,
+        "shortfallDays": 444,
+        "closeKg": 0.0,
+        "closeKWh": 13200,
+        "firstPower": null,
+        "dailyMining": 224.0,
+        "dailyGrossShort": 500.0,
+        "dailyNetShort": 50.0,
+        "dailyPowerGap": 0,
+        "powerMargin": 1788.2397152000003,
+        "grossDemandKg": 1175277.5,
+        "grossServedKg": 1068742.5,
+        "grossShortfallKg": 106535.0,
+        "netMakeupDemandKg": 125661.5,
+        "netMakeupShortfallKg": 10653.5,
+        "recycledKg": 953734.5,
+        "extractedKg": 114558.0,
+        "demandKWh": 3725547.8149092137,
+        "extractionKWh": 252027.59999999867,
+        "shortfallKWh": 0
+      },
+      "externalFood": {
+        "usedKg": 37147.343257400236,
+        "localProducedKg": 7069.046031148532,
+        "initialPlusDeliveredKg": 36450,
+        "minimumExternalConsumedKg": 30078.297226251703,
+        "maximumExternalConsumedKg": 36222.41799040002,
+        "minimumLocalConsumedKg": 924.925267000217,
+        "minimumExternalShareOfUse": 0.8097025140622867,
+        "maximumExternalShareOfUse": 0.9751011731689329,
+        "localOutputOverUse": 0.19029748593771334,
+        "externalShareOfAllInflows": 0.8375643154932924,
+        "lastSolLocalOutputOverDemand": 0.18749999999999997
+      },
+      "rateCases": 39,
+      "formulaCells": 112288
+    }
+  ],
+  "milestoneTables": {
+    "values": [
+      {
+        "through": 250,
+        "line": 11,
+        "column": 1,
+        "printed": "227",
+        "expected": 227,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 11,
+        "column": 2,
+        "printed": "2",
+        "expected": 2.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 11,
+        "column": 3,
+        "printed": "36.6",
+        "expected": 36.59999999999991,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 11,
+        "column": 4,
+        "printed": "483",
+        "expected": 483.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 11,
+        "column": 5,
+        "printed": "1,600",
+        "expected": 1600.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 11,
+        "column": 6,
+        "printed": "按需取冰",
+        "expected": "按需取冰",
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 1,
+        "printed": "228",
+        "expected": 228,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 2,
+        "printed": "1",
+        "expected": 1.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 3,
+        "printed": "32",
+        "expected": 32,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 4,
+        "printed": "483",
+        "expected": 483.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 5,
+        "printed": "1,595.4",
+        "expected": 1595.4,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 12,
+        "column": 6,
+        "printed": "I02 停机",
+        "expected": "I02 停机",
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 1,
+        "printed": "235",
+        "expected": 235,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 2,
+        "printed": "1",
+        "expected": 1.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 3,
+        "printed": "32",
+        "expected": 32,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 4,
+        "printed": "483",
+        "expected": 483.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 5,
+        "printed": "1,563.2",
+        "expected": 1563.2000000000007,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 13,
+        "column": 6,
+        "printed": "事件末日",
+        "expected": "事件末日",
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 1,
+        "printed": "236",
+        "expected": 236,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 2,
+        "printed": "2",
+        "expected": 2.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 3,
+        "printed": "64",
+        "expected": 64,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 4,
+        "printed": "484.5",
+        "expected": 484.5,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 5,
+        "printed": "1,589.1",
+        "expected": 1589.1000000000008,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 14,
+        "column": 6,
+        "printed": "I02 恢复且 G03 投运",
+        "expected": "I02 恢复且 G03 投运",
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 1,
+        "printed": "237",
+        "expected": 237,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 2,
+        "printed": "2",
+        "expected": 2.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 3,
+        "printed": "49",
+        "expected": 48.99999999999909,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 4,
+        "printed": "484.5",
+        "expected": 484.5,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 5,
+        "printed": "1,600",
+        "expected": 1600.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 15,
+        "column": 6,
+        "printed": "回到满仓",
+        "expected": "回到满仓",
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 39,
+        "column": "2.1",
+        "printed": "8",
+        "expected": 8.0,
+        "source": "pallet-contact.json + stack.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 39,
+        "column": "2.2",
+        "printed": "17.5",
+        "expected": 17.49999821185977,
+        "source": "pallet-contact.json + stack.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 40,
+        "column": "2.1",
+        "printed": "606",
+        "expected": 606,
+        "source": "guide-geometry.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 40,
+        "column": "2.2",
+        "printed": "852",
+        "expected": 852,
+        "source": "guide-geometry.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 40,
+        "column": "2.3",
+        "printed": "608",
+        "expected": 608,
+        "source": "guide-geometry.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 40,
+        "column": "2.4",
+        "printed": "853",
+        "expected": 853,
+        "source": "guide-geometry.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 41,
+        "column": "2.1",
+        "printed": "2,304",
+        "expected": 2304,
+        "source": "passenger-support.json + boots.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 41,
+        "column": "2.2",
+        "printed": "9,216",
+        "expected": 9216,
+        "source": "passenger-support.json + boots.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 41,
+        "column": "2.3",
+        "printed": "24",
+        "expected": 24,
+        "source": "passenger-support.json + boots.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 41,
+        "column": "2.4",
+        "printed": "6,344",
+        "expected": 6344,
+        "source": "passenger-support.json + boots.json",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 42,
+        "column": "2.1",
+        "printed": "6",
+        "expected": 6,
+        "source": "browser.json + C7",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 42,
+        "column": "2.2",
+        "printed": "93",
+        "expected": 93.0,
+        "source": "browser.json + C7",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 43,
+        "column": "2.1",
+        "printed": "623",
+        "expected": 623,
+        "source": "E01…E05 records",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 250,
+        "line": 43,
+        "column": "2.2",
+        "printed": "615",
+        "expected": 615,
+        "source": "E01…E05 records",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 11,
+        "column": 1,
+        "printed": "93%",
+        "expected": 93.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 11,
+        "column": 2,
+        "printed": "无",
+        "expected": "无",
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 11,
+        "column": 3,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 11,
+        "column": 4,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 11,
+        "column": 5,
+        "printed": "2,400 kg",
+        "expected": 2400.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 12,
+        "column": 1,
+        "printed": "90%",
+        "expected": 90.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 12,
+        "column": 2,
+        "printed": "498",
+        "expected": 498,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 12,
+        "column": 3,
+        "printed": "30 kg",
+        "expected": 30.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 12,
+        "column": 4,
+        "printed": "3 kg",
+        "expected": 3.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 12,
+        "column": 5,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 13,
+        "column": 1,
+        "printed": "90.001%",
+        "expected": 90.001,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 13,
+        "column": 2,
+        "printed": "500",
+        "expected": 500,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 13,
+        "column": 3,
+        "printed": "9.121 kg",
+        "expected": 9.12091209120912,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 13,
+        "column": 4,
+        "printed": "0.912 kg",
+        "expected": 0.912,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 13,
+        "column": 5,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 14,
+        "column": 1,
+        "printed": "90.002%",
+        "expected": 90.002,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 14,
+        "column": 2,
+        "printed": "无",
+        "expected": "无",
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 14,
+        "column": 3,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 14,
+        "column": 4,
+        "printed": "0",
+        "expected": 0.0,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 500,
+        "line": 14,
+        "column": 5,
+        "printed": "1.176 kg",
+        "expected": 1.176,
+        "source": "整数净水平衡",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 9,
+        "column": 2,
+        "printed": "84 / 100",
+        "expected": [
+          84,
+          100
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 9,
+        "column": 3,
+        "printed": "84 / 112",
+        "expected": [
+          84,
+          112
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 10,
+        "column": 2,
+        "printed": "44",
+        "expected": 44,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 10,
+        "column": 3,
+        "printed": "48",
+        "expected": 48,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 11,
+        "column": 2,
+        "printed": "1,160",
+        "expected": 1160.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 11,
+        "column": 3,
+        "printed": "1,160",
+        "expected": 1160.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 12,
+        "column": 2,
+        "printed": "2,800",
+        "expected": 2800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 12,
+        "column": 3,
+        "printed": "2,800",
+        "expected": 2800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 13,
+        "column": 2,
+        "printed": "7,321.52",
+        "expected": 7321.523272036067,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 13,
+        "column": 3,
+        "printed": "5,155.57",
+        "expected": 5155.571717036075,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 14,
+        "column": 2,
+        "printed": "9,600",
+        "expected": 9600.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 14,
+        "column": 3,
+        "printed": "10,800",
+        "expected": 10800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 9,
+        "column": "4.1",
+        "printed": "706",
+        "expected": 706,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 12,
+        "column": "4.1",
+        "printed": "750",
+        "expected": 750,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 12,
+        "column": "4.2",
+        "printed": "131.1",
+        "expected": 131.0999999999999,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 12,
+        "column": "4.3",
+        "printed": "13.5",
+        "expected": 13.5,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 13,
+        "column": "4.1",
+        "printed": "50",
+        "expected": 50,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 13,
+        "column": "4.2",
+        "printed": "2,165.95",
+        "expected": 2165.9515549999924,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 750,
+        "line": 14,
+        "column": "4.1",
+        "printed": "718",
+        "expected": 718,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 1,
+        "printed": "250",
+        "expected": 250,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 2,
+        "printed": "24 / 40",
+        "expected": [
+          24,
+          40
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 3,
+        "printed": "18",
+        "expected": 18,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 4,
+        "printed": "620",
+        "expected": 620.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 5,
+        "printed": "1,600",
+        "expected": 1600.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 6,
+        "printed": "1,247.817",
+        "expected": 1247.8168955999881,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 9,
+        "column": 7,
+        "printed": "4,800",
+        "expected": 4800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 1,
+        "printed": "500",
+        "expected": 500,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 2,
+        "printed": "60 / 64",
+        "expected": [
+          60,
+          64
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 3,
+        "printed": "32",
+        "expected": 32,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 4,
+        "printed": "980",
+        "expected": 980.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 5,
+        "printed": "2,400",
+        "expected": 2400.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 6,
+        "printed": "4,672.022",
+        "expected": 4672.022104986058,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 10,
+        "column": 7,
+        "printed": "7,200",
+        "expected": 7200.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 1,
+        "printed": "750",
+        "expected": 750,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 2,
+        "printed": "84 / 112",
+        "expected": [
+          84,
+          112
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 3,
+        "printed": "48",
+        "expected": 48,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 4,
+        "printed": "1,160",
+        "expected": 1160.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 5,
+        "printed": "2,800",
+        "expected": 2800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 6,
+        "printed": "5,155.572",
+        "expected": 5155.571717036075,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 11,
+        "column": 7,
+        "printed": "10,800",
+        "expected": 10800.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 1,
+        "printed": "1,000",
+        "expected": 1000,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 2,
+        "printed": "128 / 148",
+        "expected": [
+          128,
+          148
+        ],
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 3,
+        "printed": "62",
+        "expected": 62,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 4,
+        "printed": "1,520",
+        "expected": 1520.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 5,
+        "printed": "3,600",
+        "expected": 3600.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 6,
+        "printed": "6,371.703",
+        "expected": 6371.70277374839,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      },
+      {
+        "through": 1000,
+        "line": 12,
+        "column": 7,
+        "printed": "13,200",
+        "expected": 13200.0,
+        "source": "日账公式",
+        "rule": "按所列显示精度"
+      }
+    ],
+    "total": 111,
+    "rows": {
+      "250": 10,
+      "500": 4,
+      "750": 6,
+      "1000": 4
+    },
+    "receipts": [
+      {
+        "through": 250,
+        "frameCount": 1087,
+        "samplesPerChannel": 2174000,
+        "events": 5,
+        "fragmentFrames": 623,
+        "uniqueFrames": 615,
+        "fields": 11000,
+        "caught": 107
+      },
+      {
+        "through": 500,
+        "frameCount": 1834,
+        "samplesPerChannel": 3668000,
+        "events": 10,
+        "fragmentFrames": 1227,
+        "uniqueFrames": 1213,
+        "fields": 22000,
+        "caught": 164
+      },
+      {
+        "through": 750,
+        "frameCount": 2467,
+        "samplesPerChannel": 4934000,
+        "events": 14,
+        "fragmentFrames": 1871,
+        "uniqueFrames": 1773,
+        "fields": 33000,
+        "caught": 205
+      },
+      {
+        "through": 1000,
+        "frameCount": 3456,
+        "samplesPerChannel": 6912000,
+        "events": 18,
+        "fragmentFrames": 2884,
+        "uniqueFrames": 2757,
+        "fields": 44000,
+        "caught": 255
+      }
+    ],
+    "archiveDependencies": [
+      {
+        "through": 250,
+        "line": 39,
+        "category": "两层货箱",
+        "links": [
+          "stack.json",
+          "pallet-contact.json",
+          "r3d623load.jpg"
+        ],
+        "historicalOnly": [],
+        "note": "历史动作及“全部字段一致”须以原复验为准。拖动次数按相邻输入值变化计算。"
+      },
+      {
+        "through": 250,
+        "line": 40,
+        "category": "卸货车",
+        "links": [
+          "guide-geometry.json",
+          "r3w606hinge.jpg",
+          "r3w606toe.jpg"
+        ],
+        "historicalOnly": [],
+        "note": "历史动作及“全部字段一致”须以原复验为准。拖动次数按相邻输入值变化计算。"
+      },
+      {
+        "through": 250,
+        "line": 41,
+        "category": "舱内外人员",
+        "links": [
+          "boots-before.json",
+          "passenger-support.json",
+          "boots.json",
+          "r3shoe.jpg"
+        ],
+        "historicalOnly": [],
+        "note": "历史动作及“全部字段一致”须以原复验为准。拖动次数按相邻输入值变化计算。"
+      },
+      {
+        "through": 250,
+        "line": 42,
+        "category": "离线调参",
+        "links": [
+          "browser.json"
+        ],
+        "historicalOnly": [],
+        "note": "历史动作及“全部字段一致”须以原复验为准。拖动次数按相邻输入值变化计算。"
+      },
+      {
+        "through": 250,
+        "line": 43,
+        "category": "可见改动",
+        "links": [
+          "timing.json",
+          "critique.md"
+        ],
+        "historicalOnly": [],
+        "note": "历史动作及“全部字段一致”须以原复验为准。拖动次数按相邻输入值变化计算。"
+      }
+    ]
+  },
+  "prose": {
+    "printedValues": [
+      {
+        "prefix": 250,
+        "printed": "446.4",
+        "recomputed": 446.40000000000003
+      },
+      {
+        "prefix": 250,
+        "printed": "4.6",
+        "recomputed": 4.599999999999909
+      },
+      {
+        "prefix": 250,
+        "printed": "36.8",
+        "recomputed": 36.79999999999927
+      },
+      {
+        "prefix": 250,
+        "printed": "2.3%",
+        "recomputed": 2.2999999999999576
+      },
+      {
+        "prefix": 250,
+        "printed": "1,448",
+        "recomputed": 1448.0
+      },
+      {
+        "prefix": 250,
+        "printed": "1,915.2",
+        "recomputed": 1915.1999999999834
+      },
+      {
+        "prefix": 250,
+        "printed": "4,213.44",
+        "recomputed": 4213.439999999624
+      },
+      {
+        "prefix": 250,
+        "printed": "1.5",
+        "recomputed": 1.5
+      },
+      {
+        "prefix": 250,
+        "printed": "97.94",
+        "recomputed": 97.93795792076153
+      },
+      {
+        "prefix": 250,
+        "printed": "81.61",
+        "recomputed": 81.61496493396794
+      },
+      {
+        "prefix": 500,
+        "printed": "8,882.950",
+        "recomputed": 8882.949553800043
+      },
+      {
+        "prefix": 500,
+        "printed": "1,554.972",
+        "recomputed": 1554.9716587861328
+      },
+      {
+        "prefix": 500,
+        "printed": "17.51%",
+        "recomputed": 17.505127653471032
+      },
+      {
+        "prefix": 500,
+        "printed": "12,000",
+        "recomputed": 12000
+      },
+      {
+        "prefix": 750,
+        "printed": "34.51",
+        "recomputed": 34.51409636393
+      },
+      {
+        "prefix": 750,
+        "printed": "295",
+        "recomputed": 295
+      },
+      {
+        "prefix": 750,
+        "printed": "18.73%",
+        "recomputed": 18.728675277673634
+      },
+      {
+        "prefix": 750,
+        "printed": "85.05%",
+        "recomputed": 85.04689986683536
+      },
+      {
+        "prefix": 750,
+        "printed": "81.27%",
+        "recomputed": 81.27132472232637
+      },
+      {
+        "prefix": 750,
+        "printed": "2,898",
+        "recomputed": 2898
+      },
+      {
+        "prefix": 750,
+        "printed": "34.5",
+        "recomputed": 34.5
+      },
+      {
+        "prefix": 750,
+        "printed": "4,974",
+        "recomputed": 4974.0
+      },
+      {
+        "prefix": 750,
+        "printed": "2.048",
+        "recomputed": 2.048
+      },
+      {
+        "prefix": 750,
+        "printed": "3.6616",
+        "recomputed": 3.6616
+      },
+      {
+        "prefix": 1000,
+        "printed": "15.289",
+        "recomputed": 15.289069799999998
+      },
+      {
+        "prefix": 1000,
+        "printed": "81.542",
+        "recomputed": 81.5417056
+      },
+      {
+        "prefix": 1000,
+        "printed": "18.75%",
+        "recomputed": 18.749999999999996
+      },
+      {
+        "prefix": 1000,
+        "printed": "110.221",
+        "recomputed": 110.2207208000018
+      },
+      {
+        "prefix": 1000,
+        "printed": "3,371.703",
+        "recomputed": 3371.7027737483963
+      },
+      {
+        "prefix": 1000,
+        "printed": "475.708",
+        "recomputed": 475.7076090515794
+      },
+      {
+        "prefix": 1000,
+        "printed": "106,535",
+        "recomputed": 106535.0
+      },
+      {
+        "prefix": 1000,
+        "printed": "444",
+        "recomputed": 444
+      },
+      {
+        "prefix": 1000,
+        "printed": "500,500",
+        "recomputed": 500500
+      },
+      {
+        "prefix": 1000,
+        "printed": "800,960",
+        "recomputed": 800960.0
+      },
+      {
+        "prefix": 1000,
+        "printed": "71,988",
+        "recomputed": 71988.0
+      }
+    ],
+    "omissionChecks": [
+      {
+        "omitSol": 670,
+        "through": 750,
+        "unservedKg": 294.42828296393,
+        "shortDays": 7,
+        "first": 744,
+        "firstGap": 34.51409636393,
+        "last": 750,
+        "physicalClosingKg": 0
+      },
+      {
+        "omitSol": 872,
+        "through": 1000,
+        "unservedKg": 475.7076090515794,
+        "shortDays": 9,
+        "first": 958,
+        "firstGap": 27.228228251579466,
+        "last": 966,
+        "physicalClosingKg": 747.4103827999999
+      },
+      {
+        "omitSol": 967,
+        "through": 1000,
+        "unservedKg": 0,
+        "shortDays": 0,
+        "first": null,
+        "firstGap": null,
+        "last": null,
+        "physicalClosingKg": 3371.7027737483963
+      }
+    ]
+  },
+  "weather": [
+    {
+      "peak": 355,
+      "day": 0.9,
+      "start": 348,
+      "end": 365,
+      "dayAndInterval": {
+        "光伏电量": [
+          [
+            457.6,
+            45.75999999999999
+          ],
+          [
+            8236.800000000001,
+            4324.320000000001
+          ]
+        ],
+        "全部发电": [
+          [
+            3850.787104,
+            3438.947104
+          ],
+          [
+            69314.167872,
+            65401.687872
+          ]
+        ],
+        "成熟温室干粮": [
+          [
+            3.8222674499999996,
+            2.2742491327499996
+          ],
+          [
+            68.8008141,
+            54.094640086125
+          ]
+        ],
+        "总负载": [
+          [
+            2304.497262600001,
+            2725.6972626000006
+          ],
+          [
+            41751.11072680001,
+            45752.510726800014
+          ]
+        ]
+      },
+      "pvPercentLoss": 90.0,
+      "allPowerPercentLoss": 10.69495635248705,
+      "harvestPercentLoss": 40.5,
+      "extraLoadKWh": 421.1999999999998
+    },
+    {
+      "peak": 936,
+      "day": 0.96,
+      "start": 928,
+      "end": 945,
+      "dayAndInterval": {
+        "光伏电量": [
+          [
+            1144.0,
+            45.76000000000004
+          ],
+          [
+            20592.0,
+            10158.72
+          ]
+        ],
+        "全部发电": [
+          [
+            9626.967760000001,
+            8528.727760000002
+          ],
+          [
+            173285.41968000002,
+            162852.13968000002
+          ]
+        ],
+        "成熟温室干粮": [
+          [
+            14.01498065,
+            7.960509009200001
+          ],
+          [
+            252.2696517,
+            194.7521711124
+          ]
+        ],
+        "总负载": [
+          [
+            7020.7470392,
+            8418.5070392
+          ],
+          [
+            126944.6467056,
+            140223.3667056
+          ]
+        ]
+      },
+      "pvPercentLoss": 96.0,
+      "allPowerPercentLoss": 11.407953442652852,
+      "harvestPercentLoss": 43.199999999999996,
+      "extraLoadKWh": 1397.7600000000002
+    }
+  ],
+  "film": {
+    "fps": 24,
+    "frames": 3456,
+    "shots": 92,
+    "days": 1000,
+    "subtitles": 30,
+    "voices": {
+      "1": {
+        "sourceInSeconds": 0.45,
+        "sourceOutSeconds": 2.4,
+        "filmInSeconds": 1.3,
+        "filmOutSeconds": 3.25,
+        "english": "Seal confirmed.",
+        "chinese": "密封确认。",
+        "chineseReading": "密封确认。"
+      },
+      "2": {
+        "sourceInSeconds": 3.2,
+        "sourceOutSeconds": 8.5,
+        "filmInSeconds": 4.15,
+        "filmOutSeconds": 9.45,
+        "english": "Four of us, one shelter. How many more can we bring down?",
+        "chinese": "地面只有 4 个人、1 顶帐篷。还能接多少人下来？",
+        "chineseReading": "地面只有 4 个人、1 顶帐篷。还能接多少人下来？"
+      },
+      "3": {
+        "sourceInSeconds": 9.3,
+        "sourceOutSeconds": 14.8,
+        "filmInSeconds": 10.45,
+        "filmOutSeconds": 15.95,
+        "english": "Ice gives us water. Splitting carbon dioxide gives us oxygen.",
+        "chinese": "从冰里取水，从二氧化碳里分离出氧。",
+        "chineseReading": "从冰里取水。从二氧化碳里分离出氧。"
+      },
+      "4": {
+        "sourceInSeconds": 15.6,
+        "sourceOutSeconds": 20.0,
+        "filmInSeconds": 16.95,
+        "filmOutSeconds": 21.35,
+        "english": "The greenhouse draws power for thirty-five days before the first harvest.",
+        "chinese": "温室先耗电 35 个火星日，才有第一批收成。",
+        "chineseReading": "温室先耗电 35 个火星日，才有第一批收成。"
+      },
+      "5": {
+        "sourceInSeconds": 20.9,
+        "sourceOutSeconds": 26.3,
+        "filmInSeconds": 23.2,
+        "filmOutSeconds": 28.6,
+        "english": "The next crew was waiting in orbit. They brought their own food.",
+        "chinese": "这批人此前在近火轨道等候，干粮随船下来。",
+        "chineseReading": "这批人此前在近火轨道等候。他们自带干粮。"
+      },
+      "6": {
+        "sourceInSeconds": 27.2,
+        "sourceOutSeconds": 31.6,
+        "filmInSeconds": 30.25,
+        "filmOutSeconds": 34.650000000000006,
+        "english": "We count the cave as shelter. It adds no permanent beds.",
+        "chinese": "模型把洞穴算作避险处，常住床位却一个也没多。",
+        "chineseReading": "模型把洞穴算作避险处。常住床位却一个也没多。"
+      },
+      "7": {
+        "sourceInSeconds": 32.5,
+        "sourceOutSeconds": 36.4,
+        "filmInSeconds": 39.7,
+        "filmOutSeconds": 43.599999999999994,
+        "english": "Hear that gap? The second ice pump has stopped.",
+        "chinese": "听见中间空的那一拍了吗？2 号取冰泵停了。",
+        "chineseReading": "听见空出来的那一拍了吗？2 号取冰泵停了。"
+      },
+      "8": {
+        "sourceInSeconds": 37.4,
+        "sourceOutSeconds": 41.4,
+        "filmInSeconds": 44.18,
+        "filmOutSeconds": 48.18,
+        "english": "The tank covered the difference for eight days.",
+        "chinese": "水罐补了整整 8 天的差额。",
+        "chineseReading": "水罐补了整整 8 天的差额。"
+      },
+      "9": {
+        "sourceInSeconds": 42.3,
+        "sourceOutSeconds": 47.7,
+        "filmInSeconds": 54.75,
+        "filmOutSeconds": 60.150000000000006,
+        "english": "Dust takes nine tenths of the solar output. The steady supply stays on.",
+        "chinese": "尘暴最强时，光伏少发了 90% 的电，基荷电源仍在运行。",
+        "chineseReading": "尘暴最强时，光伏少发了 90% 的电。基荷电源仍在运行。"
+      },
+      "10": {
+        "sourceInSeconds": 48.6,
+        "sourceOutSeconds": 52.8,
+        "filmInSeconds": 67.2,
+        "filmOutSeconds": 71.4,
+        "english": "One compressor is down. The other units can keep up.",
+        "chinese": "1 台压缩机停机，其余机组能接手。",
+        "chineseReading": "1 台压缩机停了。其余机组能接手。"
+      },
+      "11": {
+        "sourceInSeconds": 53.6,
+        "sourceOutSeconds": 58.1,
+        "filmInSeconds": 78.25,
+        "filmOutSeconds": 82.75,
+        "english": "Two landing pads now. Same limit on what we can carry.",
+        "chinese": "新坪启用，每艘船仍最多载 16 人。",
+        "chineseReading": "现在有 2 座着陆坪。每艘船仍最多载 16 人。"
+      },
+      "12": {
+        "sourceInSeconds": 59.0,
+        "sourceOutSeconds": 64.0,
+        "filmInSeconds": 89.15,
+        "filmOutSeconds": 94.15,
+        "english": "Three feeds just dropped out. We're drawing on the batteries.",
+        "chinese": "3 路供电同时中断。基地正在用储备电。",
+        "chineseReading": "3 路供电同时中断。基地正在用储备电。"
+      },
+      "13": {
+        "sourceInSeconds": 64.9,
+        "sourceOutSeconds": 66.13,
+        "filmInSeconds": 94.48,
+        "filmOutSeconds": 95.71000000000001,
+        "english": "Power is back.",
+        "chinese": "供电恢复了。",
+        "chineseReading": "供电恢复了。"
+      },
+      "14": {
+        "sourceInSeconds": 70.6,
+        "sourceOutSeconds": 76.0,
+        "filmInSeconds": 109.25,
+        "filmOutSeconds": 114.65,
+        "english": "Reclaiming water buys us room. A few points decide how much.",
+        "chinese": "水回收率差几个百分点，就能改变可用的余量。",
+        "chineseReading": "回收用过的水，就有了余量。回收率相差几个百分点，余量就变了。"
+      },
+      "15": {
+        "sourceInSeconds": 76.9,
+        "sourceOutSeconds": 82.0,
+        "filmInSeconds": 117.0,
+        "filmOutSeconds": 122.1,
+        "english": "Less light means a smaller harvest, just as heating takes more power.",
+        "chinese": "光照变弱，收成减少，保温却要多耗电。",
+        "chineseReading": "光照变弱，收成减少。保温却要多耗电。"
+      },
+      "16": {
+        "sourceInSeconds": 83.0,
+        "sourceOutSeconds": 87.4,
+        "filmInSeconds": 126.8,
+        "filmOutSeconds": 131.2,
+        "english": "Last landing. Sixteen people and three tonnes of food.",
+        "chinese": "最后一艘船带来 16 个人和 3 吨干粮。",
+        "chineseReading": "最后一艘船。16 个人，3 吨干粮。"
+      },
+      "17": {
+        "sourceInSeconds": 88.3,
+        "sourceOutSeconds": 94.5,
+        "filmInSeconds": 134.3,
+        "filmOutSeconds": 140.5,
+        "english": "We're a hundred and twenty-eight now. We still need the next shipment.",
+        "chinese": "现在地面有 128 人。下一批补给，依然少不了。",
+        "chineseReading": "现在地面有 128 人。下一批补给，依然少不了。"
+      }
+    },
+    "identityFrames": {
+      "visor": 54,
+      "homes": 45
+    },
+    "assignedHomes": {
+      "E18/H10": 12,
+      "E18/H11": 4
+    },
+    "waterPairFrames": 47,
+    "waterPairSamples": 94,
+    "waterPairFirst": 2635,
+    "waterPairLast": 2681,
+    "overlaps": []
+  },
+  "comparison": {
+    "seconds": 88775.244,
+    "exactEarthDaysPerSol": "821993/800000",
+    "decimalEarthDaysPerSol": 1.02749125,
+    "citedApproximation": 1.027491251,
+    "differencePerSolMicroseconds": 86.4,
+    "differenceIn1000SolsSeconds": 0.0864,
+    "beverageOnly120PeopleAdditionalMakeupKg": 13.16832786,
+    "modeledTotal120PeopleAdditionalMakeupKg": 72.0,
+    "G09TrialSol728Through750": {
+      "growingPowerKWh": 2760,
+      "standbyKWh": 138,
+      "bothKWh": 2898,
+      "netWaterKg": 34.5
+    },
+    "oxygenPerSolKg": 0.8528177374999999,
+    "MOXIEPeakScaledKgPerSol": 0.29591748,
+    "solarClearKWhPerStation": 114.4,
+    "steadyKWhPerStation": 848.2967759999999,
+    "fixedRecoveryExperiment": "同样 120 人，饮食子集较 93% 多补约 13.17 kg；模型全周转的满供情景多补 72 kg。两数不可叠加。"
+  },
+  "testedRateCases": 156,
+  "thresholdRows": 2250,
+  "uniqueIntervals": 500500,
+  "probe": {
+    "waterRate": "9/10",
+    "water": {
+      "firstShortfallSol": 498,
+      "shortfallDays": 444,
+      "closeKg": 0.0,
+      "closeKWh": 13200,
+      "firstPower": null,
+      "dailyMining": 224.0,
+      "dailyGrossShort": 500.0,
+      "dailyNetShort": 50.0,
+      "dailyPowerGap": 0,
+      "powerMargin": 1788.2397152000003,
+      "grossDemandKg": 1175277.5,
+      "grossServedKg": 1068742.5,
+      "grossShortfallKg": 106535.0,
+      "netMakeupDemandKg": 125661.5,
+      "netMakeupShortfallKg": 10653.5,
+      "recycledKg": 953734.5,
+      "extractedKg": 114558.0,
+      "demandKWh": 3725547.8149092137,
+      "extractionKWh": 252027.59999999867,
+      "shortfallKWh": 0
+    },
+    "food": {
+      "sourceSol": 1000,
+      "people": 128,
+      "harvestFactor": "1",
+      "stockKg": 6371.70277374839,
+      "demandKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "netDepletionKg": 66.2526358,
+      "fullDays": 96,
+      "boundary": "仅按第 1000 日库存除以所列固定净耗。净耗非正时无有限耗尽日。未重算人员变化的氧、水、住房、能源、作物或日历。"
+    }
+  },
+  "sameRateStaticFood": {
+    "sourceSol": 1000,
+    "people": 128,
+    "harvestFactor": "1",
+    "stockKg": 6371.70277374839,
+    "demandKg": 81.5417056,
+    "harvestKg": 15.2890698,
+    "netDepletionKg": 66.2526358,
+    "fullDays": 96,
+    "boundary": "仅按第 1000 日库存除以所列固定净耗。净耗非正时无有限耗尽日。未重算人员变化的氧、水、住房、能源、作物或日历。"
+  },
+  "noHarvestStaticFood": {
+    "sourceSol": 1000,
+    "people": 128,
+    "harvestFactor": "0",
+    "stockKg": 6371.70277374839,
+    "demandKg": 81.5417056,
+    "harvestKg": 0.0,
+    "netDepletionKg": 81.5417056,
+    "fullDays": 78,
+    "boundary": "仅按第 1000 日库存除以所列固定净耗。净耗非正时无有限耗尽日。未重算人员变化的氧、水、住房、能源、作物或日历。"
+  },
+  "outputHashes": {
+    "parameter-origins.tsv": "07bef041babcdaeb597c10937435f34f0453e150bd9d321064b58b6767988500",
+    "narration-scope.tsv": "68245f6e04def4eb2d7e685042b36bb3a13025356a6c291bf101fd401f6c1dc0"
+  },
+  "limits": "基准四环、显示数量、字幕身份与已封表项重新计算。文献原文位置按本地既有引文转录，未联网、未重演影像、未重听混音、未证明实地安全。"
+}

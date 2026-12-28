@@ -39,6 +39,15 @@ class Plates:
         self.pairs={p['frame']:p for p in read(conform/'water-pair.json')}
         self.tags={p['frame']:p for p in read(conform/'identities.json')}
         self.extra=read(D/'film/graphics.json') if (D/'film/graphics.json').exists() else []
+        self.state=read(D/'data/state.json')
+        self.days=self.state['days']
+        self.events={e['id']:e for e in self.state['events']}
+        self.cues={}
+        for g in self.extra:
+            assert 0<=g['in']<g['out']<=len(self.frames) and g['out']-g['in']>=24
+            for f in range(g['in'],g['out']):
+                assert f not in self.cues and f not in self.tags and f not in self.pairs
+                self.cues[f]=g
         self.glyphs=set()
         self.v=self.vertical
         self.ml=66 if self.v else 85
@@ -53,7 +62,7 @@ class Plates:
         if isinstance(col,str):col=tuple(bytes.fromhex(col[1:]))
         box=self.draw.textbbox((tx,ty),s,**args)
         assert box[0]>=0 and box[1]>=0 and box[2]<=self.w and box[3]<=self.h,(s,box)
-        self.draw.text((tx,ty),s,fill=(*col,a),stroke_width=self.dim(outline),stroke_fill=(8,16,18,211),**args)
+        self.draw.text((tx,ty),s,fill=(*col,a),stroke_width=self.dim(outline),stroke_fill=(8,16,18,round(a*.86)),**args)
         return (box[2]-box[0])/self.scale
     def boxfill(self,x,y,w,h,fill):self.draw.rectangle(self.box(x,y,x+w,y+h),fill=fill)
     @lru_cache(maxsize=8)
@@ -71,12 +80,14 @@ class Plates:
         y=98 if not self.v else 140
         r=16 if not self.v else 21
         # The gauge follows the geometry of the open hatch ring.
+        self.draw.arc(self.box(x-1.1,y-2*r-1.1,x+2*r+1.1,y+1.1),-58,252,fill=(10,17,17,179),width=self.dim(5.2))
+        self.draw.line(self.box(x+r*.64,y+.19*r,x+2.22*r,y-2.23*r),fill=(10,17,17,193),width=self.dim(5))
         self.draw.arc(self.box(x,y-2*r,x+2*r,y),-56,250,fill=white,width=self.dim(3))
         self.draw.line(self.box(x+r*.64,y+.19*r,x+2.22*r,y-2.23*r),fill=amber,width=self.dim(3))
         x+=r*2+18
-        self.words(x,y-3,'SOL',22 if not self.v else 29,True)
-        self.words(x+(54 if not self.v else 71),y-2,str(int(d['sol'])).zfill(4),38 if not self.v else 47,True)
-        self.words(self.W-self.ml,y-6,'火星  /  模拟重建',23 if not self.v else 31,False,'rs')
+        self.words(x,y-3,'SOL',23 if not self.v else 29,True,outline=1.25)
+        self.words(x+(54 if not self.v else 71),y-2,str(int(d['sol'])).zfill(4),38 if not self.v else 47,True,outline=1.5)
+        self.words(self.W-self.ml,y-6,'火星  /  模拟重建',24 if not self.v else 31,False,'rs',outline=1.25)
     def identify(self,d,q):
         assert q['sol']==int(d['sol']) and q['shot']==d['shot']
         if q['kind']=='visor':
@@ -109,12 +120,72 @@ class Plates:
             self.words(off+size+9*s,y+98*s,'kg',21*s,False,shadow=False)
         self.boxfill(x+185*s,y+20*s,1,86*s,(227,244,241,104))
         self.words(x,y+159*s,'日末存水   /   同日对照',23*s,True)
+    def value(self,d,g):
+        q=self.days[int(d['sol'])-1]
+        assert q['sol']==int(d['sol']) and q['population']==int(d['people']) and q['moduleCount']==int(d['modules'])
+        assert g.get('station','T01') in q['active']
+        kind=g['type']
+        if 'event' in g:
+            e=self.events[g['event']]
+            assert e['id'] in q['eventIds'] and e['start']<=q['sol']<=e['end']
+        if kind=='title':return g['text']
+        if kind=='capacity':return f"{q['population']} 人   /   {q['beds']} 床"
+        if kind=='supply':
+            assert q['ledger']['food']['delivered']==e['food'] and q['population']-self.days[q['sol']-2]['population']==e['people']
+            return f"+{e['people']} 人   /   {e['food']:,} kg 干粮"
+        if kind=='water':
+            account=q['ledger']['water']
+            assert g['station'] in q['offline'] and account['open']>account['close']
+            return f"{account['open']-account['close']:.1f} kg / 日"
+        if kind=='battery':
+            account=q['ledger']['energy']
+            assert [s for s in q['offline'] if s.startswith('P')]==['P04','P05','P06'] and account['open']>account['close']
+            return f"{account['open']-account['close']:,.1f} kWh / 日"
+        if kind=='food':
+            account=q['ledger']['food']
+            assert q['mature']==12 and account['shortfall']==0
+            return '占需求的  '+format(account['produced']/account['demand'],'.2%')
+        if kind=='total':
+            assert q['sol']==1000
+            return f"{q['population']} 人   /   {q['moduleCount']} 个模块"
+        raise ValueError(kind)
+    def graphic(self,d,f,g):
+        label=g['label']
+        value=self.value(d,g)
+        ramp=ease(min(f-g['in'],g['out']-1-f)/(9 if g['type']=='title' else 5))
+        if not ramp:return
+        x=self.ml
+        s=1.28 if self.v else 1.
+        y=(192 if self.v else 130) if g['where']=='top' or self.v else 835
+        alpha=round(255*ramp)
+        if g['type']=='title':
+            # The second cut makes room to see the human figures and hatch.
+            y+=58*s
+            self.boxfill(x,y,75*s*ramp,5*s,(255,128,67,alpha))
+            self.words(x-4*s,y+135*s,label[0],114*s,True,a=alpha,outline=1.45)
+            self.words(x+121*s,y+135*s,label[1],114*s,True,a=alpha,outline=1.45)
+            self.words(x,y+190*s,value,33*s,True,a=alpha,outline=1.2)
+            return
+        body=38 if g['type'] in ('water','supply','battery') else 40
+        labelsize=23.5
+        length=max(face(self.dim(fontSize*s),True).getlength(t) for fontSize,t in [(labelsize,label),(body,value)])/self.scale
+        w=length+48*s
+        # Fixed visual width within a cut, even as the bed count increases.
+        if g['type']=='capacity':w=max(321*s,w)
+        assert x+w<self.W-self.ml
+        self.boxfill(x,y,w,115*s,(11,23,24,round(202*ramp)))
+        tint=amber if g['type'] in ('water','food','battery') else frost
+        self.boxfill(x,y,4*s,115*s,(*bytes.fromhex(tint[1:]),alpha))
+        self.words(x+24*s,y+37*s,label,labelsize*s,True,col=tint,a=alpha,shadow=False)
+        self.words(x+22*s,y+94*s,value,body*s,True,a=alpha,shadow=False)
     def caption(self,line,frame):
         px=44 if self.v else 41
         lines=wrap_words(line,19 if self.v else 34)
         baseline=self.H-(218 if self.v else 85)
         for i,t in enumerate(lines):
-            self.words(self.W/2,baseline-(len(lines)-1-i)*(px+16),t,px,False,'ms',outline=2.1)
+            x=self.W/2
+            if not self.v and frame<72:x=self.W*.173
+            self.words(x,baseline-(len(lines)-1-i)*(px+16),t,px,False,'ms',outline=2.1)
     def frame(self,f):
         d=self.frames[f]
         assert int(d['frame'])==f
@@ -124,6 +195,7 @@ class Plates:
         self.dial(d)
         if f in self.tags:self.identify(d,self.tags[f])
         if f in self.pairs:self.water(self.pairs[f])
+        if f in self.cues:self.graphic(d,f,self.cues[f])
         if line:self.caption(line,f)
         return self.rgba
     def check(self):
