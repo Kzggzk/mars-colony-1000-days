@@ -1,0 +1,12 @@
+node_modules/
+.cache/
+render-cache/
+.DS_Store
+*.local.*
+__pycache__/
+*.pyc
+*.dat
+*.env
+.env*
+*.part
+*.tmp
