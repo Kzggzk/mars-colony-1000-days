@@ -1,4 +1,5 @@
 import {layout} from './layout.js';
+import {fitRestraints} from './restraints.js';
 import {landingPose,cabinSpec,cabinStation,crewScale} from './motion.js';
 import {C,TWO,PI,Q} from './kit.js';
 
@@ -111,6 +112,25 @@ function display(k,g,event,isInside){
   b.flush();return screen;
 }
 
+// The forward pallet rail is vacant in E14. Mount the roster on the
+// exposed deck ahead of the four empty restraints, clear of their pads.
+function rosterPlate(k,body,flight,arrivals){
+  const plate=k.group(body,0,4.6795,2.125),b=k.batch(plate);
+  plate.rotation.x=-Q;plate.name='D • roster '+flight.id;
+  const serial=arrivals[0]+'-'+arrivals.at(-1).slice(1);
+  const seats=flight.people+'/'+cabinSpec.capacity;
+  plate.userData={first:arrivals[0],last:arrivals.at(-1),seats:flight.people,capacity:cabinSpec.capacity};
+  b.cube(0,0,.032,2.584,.453,.064,C.steel,null,'rubber');
+  b.cube(0,0,.071,2.513,.402,.014,C.ink);
+  b.cube(.209,0,.087,.016,.279,.015,C.steel);
+  b.text(serial,-.509,0,.089,.157,C.bright,'light');
+  b.text(seats,.729,0,.089,.164,C.ok,'light');
+  for(const side of [-1,1]){
+    b.cube(side*1.204,0,.084,.049,.361,.012,C.orange);
+    for(const sign of [-1,1])b.drum(side*1.12,sign*.16,.086,.021,.017,C.rim,[Q,0,0],'metal',6);
+  }
+  b.flush();return plate;
+}
 export function fitCabin(k,body,pad,events){
   const cabin=liner(k,body),hold=stores(k,body),deck=k.group(body),b=k.batch(deck);
   deck.name='D • seat indicators';deck.visible=false;
@@ -126,11 +146,17 @@ export function fitCabin(k,body,pad,events){
   }
   b.flush();
   const screens=events.map(e=>({event:e,inner:display(k,cabin,e,true),section:display(k,hold,e,false)}));
+  const restraints=fitRestraints(k,body);
+  let roster;
   return (flight,arrivals,offset,opt)=>{
+    restraints(flight,arrivals);
     const eye=opt.eye,y=eye?.[1]-offset;
     const inside=!!flight&&!!eye&&!opt.cut&&y>4.685&&y<6.862&&Math.hypot(eye[0]-pad.x,eye[2]-pad.z)<2.64;
     cabin.visible=inside;hold.visible=!!flight&&!!opt.cut;
     deck.visible=cabin.visible||hold.visible;
+    const show=hold.visible&&flight.id==='E14'&&arrivals.length===flight.people;
+    if(show&&!roster)roster=rosterPlate(k,body,flight,arrivals);
+    if(roster)roster.visible=show;
     for(const [i,g] of stations.entries()){
       g.userData.occupant=flight?arrivals[i]||null:null;
       g.visible=!!g.userData.occupant;

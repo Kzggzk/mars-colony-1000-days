@@ -1,3 +1,4 @@
+import {outageView} from './electrical.js'
 import {padReadout} from './pad.js'
 import {waterFrontier,missingPrimary} from './margin.js'
 import {layout} from '../scene/layout.js'
@@ -83,6 +84,7 @@ function daily(d,key){
  }[key]
  return `<button class="btnBack" data-tab="life">${icons('left')} 返回四环</button><div class="group"><h2>${label}日账</h2><small>Sol ${d.sol} · ${unit}</small></div>
  <div class="fig spaced">${num(r.close,3)}<small>${unit}</small></div>${plot(stockSeries[key],d.sol-1,color,true)}
+ ${key==='energy'&&state.days.length>=638?'<div class="gridlink"><button data-grid="636">看电池最低点 · E13</button></div>':''}
  <p>全期库存，竖线指向当前日。${why}</p><h3>日末结算</h3>${fields.map(([t,k])=>row(t,num(r[k],4),k==='close'?'total':'')).join('')}
  ${row('库容',r.cap===null?'随船配给':num(r.cap,1))}<h3>生产条件</h3>${more.map(([k,v])=>row(k,v)).join('')}
  <h3>上游设施</h3>${chips(available(d,inputs))}${key==='water'?'<button class="link" data-tab="test">试改废水回收率</button>':''}
@@ -109,7 +111,7 @@ function events(d,current){
  ${state.events.map(e=>{
    const on=d.sol>=e.start&&d.sol<=e.end,focus=current===e.id,kind=kinds[e.kind]
    return `<button class="event ${on?'active':''}" data-event="${e.id}" style="--tint:${kind[1]}">
-   <time>${e.id}</time><span><b>${e.title}</b><small>Sol ${e.start}${e.end!==e.start?'–'+e.end:''}　·　${kind[0]}　·　${e.targets.join(' ')}</small></span></button>${focus?`<div class="eventInfo"><p>${e.description}</p><div class="gridlink"><button data-replay="${e.id}">${icons('play')} 回放</button>${e.peak>e.start?`<button data-day="${e.peak}">峰值日</button>`:''}${e.id==='E01'&&n>=75?'<button data-firstcrop>看首收</button>':''}${e.targets.map(x=>`<button data-id="${x}">查 ${x}</button>`).join('')}</div></div>`:''}`
+   <time>${e.id}</time><span><b>${e.title}</b><small>Sol ${e.start}${e.end!==e.start?'–'+e.end:''}　·　${kind[0]}　·　${e.targets.join(' ')}</small></span></button>${focus?`<div class="eventInfo"><p>${e.description}</p><div class="gridlink"><button data-replay="${e.id}">${icons('play')} 回放</button>${e.id==='E13'?'<button data-grid="631">看四屏</button>':''}${e.peak>e.start?`<button data-day="${e.peak}">峰值日</button>`:''}${e.id==='E01'&&n>=75?'<button data-firstcrop>看首收</button>':''}${e.targets.map(x=>`<button data-id="${x}">查 ${x}</button>`).join('')}</div></div>`:''}`
  }).join('')}`
 }
 function object(d,id,member,frame){
@@ -124,6 +126,7 @@ function object(d,id,member,frame){
  ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z,1)+' m')}
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
  ${m.type==='D'&&!member?padReadout(d,id,frame):''}
+ ${m.type==='P'?outageView(d,frame):''}
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
  ${people.length?'<h3>常住名册</h3>'+chips(people.map(p=>p.id)):''}

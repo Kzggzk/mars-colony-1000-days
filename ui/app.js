@@ -1,4 +1,5 @@
 import state from '../data/state.json'
+import {outageFrame} from './electrical.js'
 import {simulate} from '../engine/index.js'
 import {artifacts} from '../engine/format.js'
 import {createStage} from './render.js'
@@ -50,7 +51,7 @@ by('ticks').innerHTML=axis.map((d,i)=>`<b style="left:${i===axis.length-1?100:fr
 by('marks').innerHTML=state.events.map(e=>`<button style="left:${100*frameOf(e.start)/max}%;--tint:${kinds[e.kind][1]}" title="${e.id} · Sol ${e.start} · ${e.title}" aria-label="${e.id} ${e.title}" data-event="${e.id}"><i></i></button>`).join('')
 let panelHash=''
 function panel(reset=false,force=false){
- const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent,ui.tab==='object'&&ui.id[0]==='D'&&!ui.member?ui.frame:''].join('/')
+ const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent,ui.tab==='object'&&['D','P'].includes(ui.id[0])&&!ui.member?ui.frame:''].join('/')
  if(!force&&key===panelHash)return
  const p=by('panel'),scroll=reset?0:p.scrollTop,old=by('rate'),focus=document.activeElement
  const hadFocus=p.contains(focus),idx=hadFocus?[...p.querySelectorAll('button,input')].indexOf(focus):-1
@@ -65,7 +66,11 @@ function panel(reset=false,force=false){
   by('rateResults').replaceChildren(...content.querySelector('#rateResults').childNodes)
   if(expanded)document.querySelector('#marginRead details').open=true
   if(+old.value!==ui.rate)old.value=ui.rate
- }else p.innerHTML=panelContent(ui)
+ }else{
+   const open=!reset&&!!p.querySelector('#daysLimit[open]')
+   p.innerHTML=panelContent(ui)
+   if(open&&p.querySelector('#daysLimit'))p.querySelector('#daysLimit').open=true
+ }
  if(idx!==-1&&!reset)p.querySelectorAll('button,input')[idx]?.focus({preventScroll:true})
  p.scrollTop=scroll
 }
@@ -170,7 +175,7 @@ function draw(){
  by('sceneMessage').textContent=live?live.id+'　'+live.title:film?'':d.commissioned.length&&d.sol>1?'新投运　'+d.commissioned.join(' · '):''
  by('inspect').innerHTML=`<b>${ui.id}</b> ${moduleById[ui.id].name} ${icons('right')}`
  by('cameraStat').innerHTML=`<b>${film?c.shot.id+' · '+c.shot.title:v.member?v.member+(v.aboard?' · 随船':' · 舱外'):names[ui.mode]}</b>　${v.preset.mm.toFixed(0)} mm　/　f ${String(c.frame).padStart(4,'0')}`
- by('views').innerHTML=multi?rec.views.map((v,i)=>`<div class="quad" style="left:${50*(i%2)}%;top:${i>1?50:0}%"><span>0${i+1}　${names[v.kind]} · ${v.target}　/　Sol ${d.sol}</span></div>`).join(''):isTest()?splits(d,ui.variant,ui.rate):''
+ by('views').innerHTML=multi?rec.views.map((v,i)=>`<div class="quad" style="left:${50*(i%2)}%;top:${i>1?50:0}%"><span>0${i+1}　${v.caption?.[0]??names[v.kind]} · ${v.target}　/　Sol ${d.sol}</span>${v.caption?'<b>'+v.caption[1]+'</b>':''}</div>`).join(''):isTest()?splits(d,ui.variant,ui.rate):''
  by('timecode').textContent=tc(ui.frame)
  visible(by('returnCam'),!film)
  if(document.activeElement!==by('jump'))by('jump').value=d.sol
@@ -338,7 +343,7 @@ function help(){
  modal('使用与查证',`<h3>一座可倒放的火星场站</h3>
  <p>这是模拟重建。第 1 个火星日只有 4 人和 1 顶帐篷。已装入 ${bounds} 个连续日账、${state.events.length} 起重大事件。模型假设浅冰、加固洞段和预置近火船队可用。</p>
  <h3>看电影，或自己找答案</h3><p>“观看正片”从头开始。空格播放或暂停，J / K / L 分别倒放、暂停、正放，倒放时声轨暂停。速度菜单可选慢放。← → 精确移 1 帧，↑ ↓ 移 1 天。按 / 找模块、成员或事件。按 R 从当前时码接回原镜头。字幕可切换中文、英文和关闭。</p>
- <p>拖动环绕，右键或 Shift 拖动平移，滚轮或双指缩放。按 1–6 切换视角。停在任意位置导出相机轨迹、PNG 或有声短片。自由相机允许穿过结构，标准机位用于核验。</p>
+ <p>拖动环绕，右键或 Shift 拖动平移，滚轮或双指缩放。按 1–6 切换视角。四屏模式可联查井泵、水仓、制氧、接驳和供电。输入 P07 进入汇流柜，选择第 630–638 日的柱子，检查接点、日发电和储能。停在任意位置导出相机轨迹、PNG 或有声短片。自由相机允许穿过结构，标准机位用于核验。</p>
  <h3>怎样读账</h3><p>点选 4 环查看计算明细，日账均为当日结清后的读数。影片为 24 帧/秒的压缩重演，帧内运动按日内相位编排。抵达日成员留在船内，常住名册已记入。温度来自季节与尘量代理。</p>
  <p>水回收率试验只改 1 个参数。选中滑块后，左右键步进 0.1 个百分点，Shift 加方向键步进 0.001 个百分点。库存、回收、取冰和电耗重新逐日计算。出现欠供后保留原人口计划以便量出缺口，不作生存承诺。</p>
  <div class="gridlink"><button data-act="csv">导出基准日账 CSV</button></div>
@@ -374,6 +379,7 @@ const commands={
 }
 const results=by('results'),find=by('find')
 function search(){
+ clearTimeout(toast);visible(by('notice'),false)
  results.innerHTML=lookup(find.value,ui.day.sol);visible(results,true);results.scrollTop=0
 }
 find.addEventListener('focus',search);find.addEventListener('input',search)
@@ -406,6 +412,14 @@ document.addEventListener('click',e=>{
  else if(a.loop){if(ui.tab!=='life')showTab('life');ui.loop=a.loop;panel(true,true)}
  else if(a.event)revealEvent(a.event)
  else if(a.replay)revealEvent(a.replay,true)
+ else if(a.grid){
+   const sol=Number(a.grid)
+   if(!state.days[sol-1]?.active.includes('P07'))return
+   pause();ui.shot=null;ui.member=null;ui.frame=outageFrame(sol);ui.id='P07'
+   ui.locked=true;ui.mode='multi';ui.free=null
+   if(ui.tab!=='object')showTab('object',{keep:true})
+   else draw()
+ }
  else if(a.scope){
    const c=atFrame(+a.scope)
    if(c.frame>max||!state.days[c.sol-1]?.active.includes(c.shot.target))return

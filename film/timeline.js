@@ -42,10 +42,10 @@ const rows=[
  ['25',78,535,572,'pad','D02',35,'第二发射坪','保留空坪，辨认与第一坪的间距。'],
  ['26',82,573,573,'landing','D02',30,'换一个入口','原地构图接船，核对第二坪开始使用。'],
  ['27',2054/24,574,630,'rack','P06',31,'七路发电','太阳板与传输端的秩序建立节奏。'],
- ['28',89,631,636,'blackout','P06',33,'汇流排断开','耳朵先察觉缺拍，看到断开的 3 路和储电下降。'],
- ['29',94,637,669,'blackout','P06',33,'重新充电','固定角度追踪恢复，电池随后回填。'],
+ ['28',89,631,636,'tripBank','P07',36.2,'汇流排断开','耳朵先察觉缺拍，看到断开的 3 路和储电下降。'],
+ ['29',94,637,669,'tripBank','P07',36.2,'重新充电','固定角度追踪恢复，电池随后回填。'],
  ['30',97,670,670,'tower','D02',33,'第 84 位居民','从已恢复的电站引向新着陆。'],
- ['31',99,671,779,'homes','H06',34,'生活区向南扩展','沿居住区侧向移动，让同规格舱体成为尺子。'],
+ ['31',2384/24,671,779,'homes','H06',34,'生活区向南扩展','沿居住区侧向移动，让同规格舱体成为尺子。'],
  ['32',104,780,780,'dock','D02',32,'接驳频率','在舷侧核对货重。'],
  ['33',106,781,871,'water','I05',31,'水的去向','回到采水区，在扩建之间显示净补水。'],
  ['34',111,872,872,'tower','D02',34,'单次增员 16 人','俯视着陆姿态与本批名单。'],
@@ -83,13 +83,26 @@ export const shots=spans.flatMap(s=>s.id==='15'?[
   {...s,id:'26A',rig:'padShadow',last:1987,end:1988/FPS,mm:28,title:'新坪首航',why:'保持东西轴，从高处看船影与落点逐渐重叠。'},
   {...s,id:'26B',rig:'shoe',first:1988,start:1988/FPS,last:2019,end:2020/FPS,mm:31,title:'新坪承重',why:'从坪面高度看悬架压缩、回弹和舱门展开。'},
   {...s,id:'26C',rig:'billSide',first:2020,start:2020/FPS,mm:40,title:'第六批的运单',why:'沿着第一车的滚动方向，核对货单上这一航班的总量。'}
+]:s.id==='27'?[
+  {...s,id:'27A',hi:616,last:2115,end:2116/FPS,title:'能源区再扩建',why:'以第 6 路为前景，保留第 7 路的待建地。'},
+  {...s,id:'27B',lo:617,first:2116,start:2116/FPS,rig:'tripBank',target:'P07',mm:36.2,title:'三路共用一只隔离器',why:'先看闭合母排，在切断前听到完整的机械节奏。'}
+]:s.id==='28'?[
+  {...s,id:'28A',hi:631,last:2155,end:2156/FPS,title:'三路缺拍',why:'保持原观察轴，三只接触器同时离开电极。'},
+  {...s,id:'28B',lo:632,hi:633,first:2156,last:2195,start:2156/FPS,end:2196/FPS,rig:'busBank',mm:28,title:'仍有四路',why:'同柜核对 3 路断电，4 路仍有供给，电池没有下线。'},
+  {...s,id:'28C',lo:634,first:2196,start:2196/FPS,rig:'storage',mm:45.2,title:'谁在补这 716 度电',why:'跟电流走到右侧，同一刻度对比每日发电、用电与余量。'}
+]:s.id==='29'?[
+  {...s,id:'29A',hi:637,last:2269,end:2270/FPS,title:'重新合闸',why:'跟着机械回声，回到切断时的位置，看横梁重新接触。'},
+  {...s,id:'29B',first:2270,start:2270/FPS,rig:'storage',mm:45.2,title:'晚一天才回满',why:'同一块储电表先见 637 日的未满读数，再确认 638 日已回满。'}
+]:s.id==='30'?[
+  {...s,id:'30A',last:2350,end:2351/FPS,rig:'roster',mm:35,title:'12 名新成员',why:'从仓内约束位看 12 人与空余的 4 席，核对名单。'},
+  {...s,id:'30B',first:2351,start:2351/FPS,rig:'verge',mm:33,title:'第 84 位居民',why:'切到灯带旁，先见脚下余隙，再看接地和卸货。'}
 ]:s.id==='09'?[
   {...s,id:'09A',hi:105,last:650,end:651/FPS,rig:'residents',target:'H01',mm:33,title:'12 人在地面',why:'第一批新成员在 H01 门廊聚齐，装货声延续至场内。'},
   {...s,id:'09B',lo:106,hi:134,first:651,last:695,start:651/FPS,end:696/FPS,rig:'bunks',target:'H02',mm:36,title:'空出的 12 张床',why:'剖开 H02，左右各两列三层铺位。先有床位，人员随后抵达。'},
   {...s,id:'09C',lo:135,first:696,start:696/FPS,rig:'twoHomes',target:'H02',mm:31,title:'两座常住舱',why:'让两座常住舱同框，接入不增加床位的应急避难站。'}
 ]:[s])
 // Dwell on an actuator cue while still reserving >=1 frame for every other sol.
-const holdFrames={74:9,151:56,236:10,367:22,455:16,535:35,637:13,946:13}
+const holdFrames={74:9,151:56,236:10,367:22,455:16,535:35,637:32,946:13}
 function boundary(s,day){
  const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
  if(!k)return s.first
@@ -103,7 +116,7 @@ function boundary(s,day){
 // Retime the cut to the unloaded pallet. This is a strictly increasing
 // bijection, including the parked interval, so every frame has its own phase.
 // Piecewise points are (relative frame, kinematic phase).
-const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]],573:[[0,0],[28,.58],[36,36/47],[56,.9991],[85,1]]}
+const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]],573:[[0,0],[28,.58],[36,36/47],[56,.9991],[85,1]],670:[[0,0],[32,.58],[55,1]]}
 function mapTime(knots,t,inv=false){
  const a=inv?1:0,b=1-a
  if(t<=knots[0][a])return knots[0][b]

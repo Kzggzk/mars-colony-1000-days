@@ -131,3 +131,15 @@ body.filming #meta{gap:10px}
 #panel .flightRow b{color:#91dac4}
 #panel .flightRow span:last-child{text-align:right}
 #panel .flightRow:hover{background:#23332f}
+#views .quad b{position:absolute;bottom:10px;right:12px;color:#f9f4eb;padding:5px 9px;border-radius:4px;background:#101919df;font:600 12px/1.25 var(--mono);font-variant-numeric:tabular-nums}
+#views .quad:nth-child(3) b{left:12px;right:auto}
+@media(max-width:840px){#views .quad b{font-size:10px;right:6px;padding:4px 6px}#views .quad:nth-child(n+3) b{bottom:50px}}
+.loadPlot{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;height:91px;margin:8px 0 16px;background:linear-gradient(#44505066 1px,transparent 1px) 0 0/100% 33.333%}
+#panel .loadPlot button{display:flex;justify-content:flex-end;align-items:center;flex-direction:column;padding:0;margin:0;height:91px;min-width:0;background:transparent;opacity:.8}
+#panel .loadPlot button i{display:block;width:65%;border-top:2px solid currentColor;background:currentColor;opacity:.74;max-height:72px}
+#panel .loadPlot button span{font:10px/19px var(--mono);flex:0 0 19px}
+#panel .loadPlot button.chosen,#panel .loadPlot button:hover{opacity:1;background:#ffffff21}
+#panel .loadPlot button.chosen i{border-color:white;opacity:1}
+#panel .loadPlot button.chosen span{font-weight:700;color:white}
+#panel #daysLimit summary{cursor:pointer;color:#9cddc6}
+#panel #daysLimit{padding:10px 0;font-size:13px;line-height:1.6}

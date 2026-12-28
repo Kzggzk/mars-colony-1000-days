@@ -146,6 +146,30 @@ try{
    log('D02 contact, dual beacon columns, E12 unloading and same-frame camera',2024)
    await search('C005')
  }
+ if(limit>=700){
+   await search('E13');await check(631)
+   await click('#panel [data-grid="631"]')
+   a=await check(631);assert.equal(a.tab,'object');assert.equal(a.mode,'multi')
+   const display=async()=>p.evaluate(()=>sol1000.app.record.views.map(v=>[v.target,...v.caption]))
+   assert.deepEqual(await display(),[['P04','日发电','0.0 kWh'],['P07','三路联动','触隙 480.0 mm'],['P03','对照路','962.7 kWh / sol'],['P07','日末储电','8883.8 kWh']])
+   await click('#panel .loadPlot [data-grid="636"]');await check(636)
+   assert.deepEqual((await display()).at(-1),['P07','日末储电','5302.8 kWh'])
+   await shot('03-power')
+   await click('#daysLimit summary')
+   const risk=await control('#daysLimit');assert(risk.includes('756.42')&&risk.includes('473.43'))
+   for(const [sol,key] of [[637,'7474.6 kWh'],[638,'9600.0 kWh'],[630,'9600.0 kWh'],[631,'8883.8 kWh']]){
+    await click('#panel .loadPlot [data-grid="'+sol+'"]');const state=await check(sol)
+    assert.equal(state.views,4)
+    const screen=await display();assert.equal(screen[3][2],key)
+    assert.equal(screen[1][2],sol===631?'触隙 480.0 mm':'触隙 0.0 mm')
+   }
+   await p.evaluate(()=>sol1000.seek(2136));assert.equal((await display())[1][2],'触隙 0.0 mm')
+   await p.evaluate(()=>sol1000.seek(2137));assert.equal((await display())[1][2],'触隙 13.4 mm')
+   const box=await p.locator('.loadPlot button[data-grid="636"] i').boundingBox()
+   assert(Math.abs(box.height-72*baseline.days[635].ledger.energy.close/9600)<.05)
+   log('Four physical monitors, on-frame gap, calibrated discharge and envelope',risk)
+   await search('C005')
+ }
  await search(baseline.crew.at(-1).id)
  const member=await check(baseline.crew.at(-1).sol)
  assert.equal(member.member,baseline.crew.at(-1).id)

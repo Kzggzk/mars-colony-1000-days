@@ -1,6 +1,7 @@
 import {ice} from './ice.js';
 import {fitOxygen} from './oxygen.js';
 import {powerMeters} from './power.js';
+import {installBus,busPose,busSpec} from './bus.js';
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
 import {casing,pedestal,plaque} from './habitat.js';
 
@@ -20,7 +21,9 @@ function latch(k,root,b,x,y,z){
     const obj=k.group(root,x,y+.298,z+.065),lamp=k.batch(obj);
     lamp.cube(0,0,0,.277,.052,.018,tint,null,'light');lamp.flush();return obj;
   });
-  return level=>{rocker.rotation.x=(1-level)*2.76+.18;status[0].visible=level<.97;status[1].visible=!status[0].visible};
+  return (level,contact=level>=.97)=>{
+    rocker.rotation.x=(1-level)*2.76+.18;status[0].visible=!contact;status[1].visible=contact;
+  };
 }
 function power(k,rec,root){
   const b=k.batch(root),lid=k.group(root),solar=k.batch(lid);
@@ -46,6 +49,8 @@ function power(k,rec,root){
   b.cube(0,1.28,5.3,1.571,2.36,2.21,C.ivory);
   const lever=latch(k,root,b,0,1.5,6.65);plaque(b,rec.id,0,2.164,6.424,1.045,C.ochre);
   const readMeters=powerMeters(k,b,root);
+  const bus=rec.id==='P07'?installBus(k,root):null;
+  const linked=busSpec.feeders.some(f=>f.linked&&f.id===rec.id);
   for(const s of [-1,1]){
     b.cube(s*8.91,1.89,4.224,.218,3.746,.258,C.steel);
     b.drum(s*8.91,.062,4.224,.267,.162,C.deep,null,'paint',10);
@@ -57,10 +62,13 @@ function power(k,rec,root){
   b.flush();solar.flush();
   const update=(day,t,opt)=>{
     lid.visible=!opt.cut;
-    lever(opt.offline?0:opt.activation);
-    readMeters(day,opt.offline);
+    const pose=linked&&(day.sol===631||day.sol===637)?busPose(day,opt.phase,t):null;
+    // The first P07 frame already shows this feeder closed at the new bank.
+    lever(pose?1-pose.gap/busSpec.stroke:opt.offline?0:bus?1:opt.activation,pose?.closed);
+    bus?.(day,t,opt);
+    readMeters(day,opt.offline,pose?.closed);
   };
-  update.reset=()=>{delete root.userData.power;lid.visible=true};
+  update.reset=()=>{delete root.userData.power;bus?.reset();lid.visible=true};
   return update;
 }
 function oxygen(k,rec,root,events){

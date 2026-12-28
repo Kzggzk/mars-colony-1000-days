@@ -59,10 +59,11 @@ function meter(k,b,root,side){
     loop.ball(px,py,6.509,.026,.026,.026,led,null,'light',10);
   }
   loop.flush();
-  return value=>{
+  return (value,connected)=>{
     const ratio=clamp(value/(pv?ratedPV:ratedBase));
     scale.scale.x=ratio;scale.visible=ratio>0;
-    tracer.visible=ratio>0;tip.position.x=start+width*ratio;
+    // Instantaneous contact indication is distinct from a full-sol total.
+    tracer.visible=connected??(ratio>0);tip.position.x=start+width*ratio;
     scale.userData.kWh=value;scale.userData.fraction=ratio;
     return ratio;
   };
@@ -70,10 +71,10 @@ function meter(k,b,root,side){
 
 export function powerMeters(k,b,root){
   const pv=meter(k,b,root,-1),base=meter(k,b,root,1);
-  return (day,offline)=>{
+  return (day,offline,connected)=>{
     const on=day.active.filter(id=>id[0]==='P'&&!day.offline.includes(id)).length;
     const per=on&&!offline?1/on:0;
     const solar=day.solar*per,basePower=day.basePower*per;
-    root.userData.power={solar,basePower,pvFraction:pv(solar),baseFraction:base(basePower)};
+    root.userData.power={solar,basePower,pvFraction:pv(solar,connected),baseFraction:base(basePower,connected)};
   };
 }

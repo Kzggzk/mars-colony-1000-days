@@ -105,7 +105,25 @@ export function directed(clock){
     return move(add(o,[6.9,.844,8.522]),add(o,[6.21,1.44,10.44]),add(o,lerp([2.02,1.29,2.46],[0,1.46,5.71],s)),8)
   }
   case 'pad':return rel([-30,22,26],[-21,14,33],add(c,[0,-.6,0]))
-  case 'rack':return rel([17,10,21],[1,8,25],add(c,[0,.25,0]))
+  case 'rack':{
+    const t=shot.id==='27A'?pace((clock.frame-2054)/81):s
+    return point(add(c,lerp([17,10,21],[1,8,25],t)),add(c,[0,.25,0]))
+  }
+  case 'tripBank':{
+    const t=(clock.frame<2256?pace((clock.frame-2116)/39):1-pace((clock.frame-2256)/13))
+    return point(add(a.tripEye,[.10-.25*t,.11-.12*t,.3-.17*t]),a.trip,8)
+  }
+  case 'busBank':return move(add(a.busEye,[.61,.34,1.9]),add(a.busEye,[.04,.07,1.55]),a.bus,9)
+  case 'storage':return move(add(a.storeEye,[-.63,.08,.095]),add(a.storeEye,[-.12,-.06,-.11]),add(a.store,[-.421,.045,.04]),9)
+  case 'verge':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[16.91,2.37,14.1]),add(o,[16.38,3.57,13.5]),add(o,[0,3.67+2.42*Math.max(0,1-s/.36),1.68+s*1.4]),9.8)
+  }
+  case 'roster':{
+    const {altitude,suspension}=landingPose(clock.phase)
+    const o=[layout[id].x,altitude+suspension,layout[id].z]
+    return point(lerp(add(o,[-.13,15.63,3.54]),add(o,[.28,14.54,3.92]),s),add(o,[0,5.61,.16]),9,true)
+  }
   case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
   case 'residents':return move([-8.35,3.4,43.2],[-5.5,2.98,42.1],[0,2.05,29.29],7.1)
   case 'bunks':return move([-24.55,7.9,40.5],[-24,7.35,39.6],[-24,2.76,23.55],8,true)
@@ -115,7 +133,6 @@ export function directed(clock){
   case 'laboratory':return point(lerp(add(c,[18,5,15]),add(c,[7,9,19]),pace((clock.frame-1796)/75)),c,5)
   case 'earthwork':return move([57,59,101],[60,58.8,98],[132,0,64],9)
   case 'homes':return move([46,18,101],[46,24,62],[1,5,57],9)
-  case 'blackout':return move([124,41,96],[124,41,96],[89,2,39],8)
   case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
   case 'reveal':return move([102,135,282],[-7,161,318],[14,0,11],11)
   default:throw Error('Unknown rig '+rig)
@@ -127,6 +144,8 @@ export function inspection(kind,id,day,aspect=1.6){
    const {eye,at,mm}=overviewFit(day,aspect)
    return camera(eye,at,mm,11)
  }
+ if(id==='P07'&&kind==='macro')return camera(a.tripEye,a.trip,34*Math.min(1,aspect,1.82/aspect),8)
+ if(id==='P07'&&kind==='pov')return camera([139.55,1.68,39.41],a.store,34*Math.min(1,aspect,1.82/aspect),7)
  if(kind==='macro')return camera(a.close,a.macro,44,5)
  if(kind==='pov')return camera(a.eye,a.pov,21,4.5)
  if(kind==='section')return camera(a.section,add(a.center,[0,id[0]==='B'?-3.8:-.8,0]),24,8,true)

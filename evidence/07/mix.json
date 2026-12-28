@@ -1,0 +1,33 @@
+{
+  "frame_count": 2415,
+  "sample_rate": 48000,
+  "bits": 24,
+  "samples": 4830000,
+  "tracks": {
+    "dialogue": {
+      "sample_peak_dB": -4.113,
+      "rms_dB": -20.643,
+      "sha256": "4102931e111cfbbb147bc5ab9a857f9e9c606517fe8e2f07eda9b38afccc50e7"
+    },
+    "foley": {
+      "sample_peak_dB": -3.854,
+      "rms_dB": -30.317,
+      "sha256": "fbef4090c13a4155bdeaee7c6ca640acb03a8b61ed9f46153f815a92c3dd3139"
+    },
+    "ambience": {
+      "sample_peak_dB": -24.127,
+      "rms_dB": -43.209,
+      "sha256": "6e568497da7a2a0b17dc1bd584a7c49f821075ab6ab2d98116eca8d79004a73c"
+    },
+    "score": {
+      "sample_peak_dB": -9.188,
+      "rms_dB": -32.92,
+      "sha256": "7451d16dcb1197f7501d882e845bc8b14b89b084e76d5fa0d99fe8e588365241"
+    },
+    "mix": {
+      "sample_peak_dB": -3.536,
+      "rms_dB": -19.949,
+      "sha256": "c3cb459254d39f58787c3cf2fe1ed25efc100a8c74585798b7453e527f8a3cee"
+    }
+  }
+}

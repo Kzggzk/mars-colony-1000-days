@@ -1,0 +1,13 @@
+{
+  "signedMix": "960c79258d5f6b56ca4d4c5442bf8f2d8cb5ba3f696479a22e0116a769df7912",
+  "checkedFrames": 2081,
+  "pcm": {
+    "dialogue": "4f52ad021b6d8d6f3eb58d18d95650d655ba84ec2b9c02e75cbebb89985e6b77",
+    "foley": "c98ef5eb9c133d6c87a04913478932e19c646bdc6d153d736e4e943582cab17d",
+    "ambience": "684eeeb0400f81e5d67f41f422455aa6c9d26c60533eeba74b034a09e2be751b",
+    "score": "a9446169b814c76254ade887ca6b107c45fa239220d3bd93933da387f9fd14d6",
+    "mix": "30206fef0f9a68576422d6289bde00d21857f788e6fe9be63bbccdff2e28796f"
+  },
+  "fullFrameCSV": "529aef5e7a4d5b67227abb795ceecb0afcf1eb100effd1b3f27edd26a5162435",
+  "frameCSV": "f9ff79a0904429d48068edf3fe4609504749608028bfaebfdfebfaf5c1303f6f"
+}

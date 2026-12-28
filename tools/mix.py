@@ -27,7 +27,7 @@ def site(id,x,y,z):
     r=sites[id]
     return [r['x']+x,r['y']+y,r['z']+z]
 def emit(row,id,anchor):
-    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','tripBank':'trip','busBank':'bus','storage':'store','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
     anchor=anchor or keys.get(row['rig'],'center')
     return anchors[id][anchor] if isinstance(anchor,str) else anchor
 def location(row,source):
@@ -266,6 +266,63 @@ def flyby(ev):
     flight_log.extend(records)
 
 
+def grid_trip(ev):
+    b=json.loads((args.conform/'bus.json').read_text(encoding='utf-8'))
+    id=b['id']
+    assert ev['targets']==b['generatorIds'] and id=='P07'
+    # A 4 Hz cycle pickup drops its next expected low pulse. The three
+    # simultaneous electrical releases are distinct from the two end stops.
+    for j,p in enumerate(b['pilot']):
+        hit(p['f']/FPS,'foot',.158 if j%2==0 else .114,0,p['xyz'],'bus cycle',.385,p['origin'])
+    for feed,xyz in zip(ev['targets'],b['contacts']):
+        hit(b['open']/FPS,'relay',.092,0,xyz,feed+' disconnected',.79,id)
+        hit(b['seats']/FPS,'steel',.142,0,xyz,feed+' seated',1.23,id)
+    for j,stop in enumerate(b['stops']):
+        hit(b['bottom']/FPS,'clamp',.259,0,stop,'bus stop '+str(j+1),1.67,id)
+    # The drive is tied to the frame derivative of the 480 mm slide.
+    for lo,hi in [(b['first'],b['bottom']),(b['reset'],b['seats'])]:
+        points=[q for q in b['samples'] if lo<=q['f']<=hi]
+        x=local((hi-lo)/FPS)
+        gap=np.interp(x*FPS,range(len(points)),[q['gap'] for q in points])
+        speed=np.abs(np.gradient(gap))*SR
+        _,dist,pan=location(rows[lo],b['contacts'][1])
+        motor=osc(np.cumsum(76+89*speed)/SR)+.24*noise(len(x),443,2580,'trip drive',lo)
+        dry=motor*speed*ramp(x/.018)*ramp((x[-1]-x)/.018)
+        add(fx,lo/FPS,dry,pan,.037)
+        add(fx,lo/FPS+dist/240,filt(dry,60,3400),pan,.013)
+    # Converter whine represents instantaneous direction of the displayed
+    # daily net transfer, not an engineering prediction of current or load.
+    for first,last in [(b['bottom'],b['reset']),(b['seats'],b['full'])]:
+        samples=[q for q in b['samples'] if first<=q['f']<last]
+        sec=first/FPS
+        index=np.arange(len(samples)*spf)
+        t=index/SR
+        field=np.arange(len(samples))*spf
+        rate=np.interp(index,field,[s['delta']/2200 for s in samples])
+        distance=[];stereo=[]
+        for s in samples:
+            _,dist,pan=location(rows[s['f']],anchors[id]['store'])
+            distance.append(dist);stereo.append(pan)
+        d=np.interp(index,field,distance);pan=np.interp(index,field,stereo)
+        # The phase clock is the inverter, not the varying camera distance.
+        phase=np.cumsum(97+rate*8+.48*osc(t*2.1))/SR
+        body=.78*osc(phase)+.36*osc(phase*2)+.23*osc(phase*9)
+        dry=body*(.93+.07*osc(t*6))*ramp(t/.12)*ramp((t[-1]-t)/.16)
+        dry*=.026/(1+d/22)
+        # Avoid interpreting editorial cuts as a physical speed.
+        src=0
+        while src<len(samples):
+            stop=src+1
+            while stop<len(samples) and rows[first+stop]['shot']==rows[first+src]['shot']:stop+=1
+            a=src*spf;c=stop*spf
+            di=np.interp(index[a:c],field[src:stop],distance[src:stop])
+            reflected=np.interp(index[a:c]-di*SR/240,index,dry,left=0)
+            tissue=ramp((index[a:c]-a)/672)*ramp((c-1-index[a:c])/672)
+            l,r=a+first*spf,c+first*spf
+            for ch,direction in [(0,-1),(1,1)]:
+                fx[l:r,ch]+=np.sqrt((1+direction*np.clip(pan[a:c],-.84,.84))*.5)*(.62*dry[a:c]+.38*reflected*tissue)
+            src=stop
+
 def terminal(ev):
     bank=json.loads((args.conform/'terminal.json').read_text(encoding='utf-8'))
     pad=bank['id']
@@ -386,6 +443,8 @@ for ev in days['events']:
         hit(contact['stop']/FPS,'steel',.104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
     if ev['id']=='E09':
         compressor(ev)
+    elif ev['id']=='E13':
+        grid_trip(ev)
     elif ev['kind']=='fault':
         for index,t0 in enumerate(np.arange(lo-3.,lo-.11,.5)):
             hit(t0,'foot' if index%2==0 else 'relay',.124,-.28+.54*(index%2),tag='load pulse')

@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
+import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
 import {landingTable} from '../film/contact.js'
@@ -41,6 +42,21 @@ if(load('data/state.json').days.length>=236){
  const pulses=cues.filter(c=>c.frame>=967&&c.frame<1060&&c.name==='I01 pulse')
  assert.deepEqual(pulses.map(c=>[c.frame,c.emitter]),Array.from({length:8},(_,i)=>[968+12*i,'I01']))
  assert.equal(cues.filter(c=>c.frame>967&&c.frame<1060&&c.emitter==='I02'&&/pulse|load/.test(c.name)).length,0)
+}
+if(load('data/state.json').days.length>=638){
+ const b=load(dir+'/conform/bus.json')
+ assert.deepEqual(b,busTable(load('data/state.json')))
+ assert.deepEqual(b.generatorIds,['P04','P05','P06'])
+ assert.deepEqual([b.open,b.bottom,b.seats,b.full],[2137,2146,2266,2288])
+ for(const [k,id] of b.generatorIds.entries()){
+  match(id+' disconnected',b.open,'P07',b.contacts[k])
+  match(id+' seated',b.seats,'P07',b.contacts[k])
+ }
+ for(const [i,q] of b.stops.entries())match('bus stop '+(i+1),b.bottom,'P07',q)
+ for(const p of b.pilot)match('bus cycle',p.f,p.origin,p.xyz)
+ const taps=cues.filter(c=>c.name==='bus cycle')
+ assert.deepEqual(taps.map(c=>c.frame),[2100,2106,2112,2118,2124,2130,2272,2278,2284,2290,2296])
+ assert(!taps.some(c=>c.frame>=b.first&&c.frame<=b.seats))
 }
 if(load('data/state.json').days.length>=535){
  const bank=load(dir+'/conform/terminal.json'),id='D02'

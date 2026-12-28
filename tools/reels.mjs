@@ -17,8 +17,8 @@ try{
  for(const e of events){
   const dir=path.join(out,e.id)
   fs.mkdirSync(dir,{recursive:true})
-  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:24))
-  const end=frameOf(e.id==='E11'?572:e.id==='E01'?75:e.end,1)
+  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:e.id==='E13'?44:24))
+  const end=frameOf(e.id==='E11'?572:e.id==='E13'?669:e.id==='E01'?75:e.end,1)
   const last=Math.min(frameOf(data.days.length,1),end+(e.id==='E11'?12:24))
   const n=last-first+1
   const cut=path.join(dir,'review.mp4')

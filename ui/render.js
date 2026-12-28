@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {createWorld,layout,cabinView} from '../scene/index.js'
+import {quartet} from './watch.js'
 import {anchors} from '../scene/layout.js'
 import {atFrame,frameOf} from '../film/timeline.js'
 import {landingPose,cargoKinematics} from '../scene/motion.js'
@@ -102,16 +103,19 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   const mode=opt.mode||'film',quad=mode==='multi'
   const list=quad?['whole','inspection','macro','pov']:opt.compare?[mode,mode]:[mode]
   const cw=quad||opt.compare?Math.floor(w/2):w,ch=quad?Math.floor(h/2):h
+  const feeds=quad&&!opt.member?quartet(state,day,id,clock,cw/ch):null
   r.setScissorTest(false);r.setViewport(0,0,w,h);r.clear()
   views=[]
   list.forEach((kind,i)=>{
    const x=cw*(i%2),y=quad?ch*(1-Math.floor(i/2)):0,aspect=cw/ch
    const current=i===1&&opt.compare?opt.compare.days[day.sol-1]:day
-   const target=kind==='film'?clock.shot.target:id
+   const feed=feeds?.[i]
+   if(feed)kind=feed.kind
+   const target=feed?feed.target:kind==='film'?clock.shot.target:id
    const member=kind==='pov'&&opt.member&&world.crewObjects.has(opt.member)?opt.member:null
    const slot=member?current.arrivals.indexOf(member):-1
    const aboard=slot>=0&&target.startsWith('D')
-   let preset=kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
+   let preset=feed?feed.preset:kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
    if(aboard)preset=cabinView(target,clock.phase,slot,member)
    else if(member){
     // Sample the actual neck and ground orientation before masking the visor.
@@ -126,7 +130,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    }
    world.update(current,clock.seconds,{...options,selected:target,section:!!preset.section,eye:preset.eye})
    const matrix=viewMatrix(T,cam,preset,aspect)
-   const view={x,y,w:cw,h:ch,kind,preset,target,member,aboard,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
+   const view={x,y,w:cw,h:ch,kind,preset,target,member,aboard,caption:feed?[feed.title,feed.value]:null,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
    views.push(view)
    if(!i)mainPass={calls:0,triangles:0,points:0,passes:0}
    let metrics
@@ -143,7 +147,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
       prior.setPosition(0,prevCargo.y,prevCargo.z).premultiply(pallet.parent.matrixWorld)
       if(prevCargo.progress<1)cargo={now:pallet.matrixWorld,prior}
      }
-     if(clock.shot.rig==='manifest'){
+     if(['manifest','roster'].includes(clock.shot.rig)){
       const now=landingPose(clock.phase),previous=landingPose(atFrame(clock.frame-1).phase),site=layout[target]
       const dy=now.altitude+now.suspension
       body.set(site.x,dy,site.z,1)
@@ -159,7 +163,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   })
   r.setScissorTest(false)
   last={...clock,day,mode,id}
-  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target,member,aboard})=>({preset,kind,target,member,aboard})),width:w,height:h}
+  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target,member,aboard,caption})=>({preset,kind,target,member,aboard,caption})),width:w,height:h}
   return exportState
  }
  function pick(x,y) {

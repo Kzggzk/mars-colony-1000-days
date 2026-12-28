@@ -140,6 +140,19 @@ export function makeCrew(k,scene,state,support){
       // Clone child order follows build order. Stable across seeks and lighting changes.
       const head=g.children[1],left=g.children[2],right=g.children[3];
       head.rotation.y=.36*Math.sin(t*.82+4.37*i);head.rotation.x=.104+.139*Math.cos(t*.567+3.17*i);
+      head.rotation.z=0;
+      if(landing&&entry.start>=670){
+        // The upper body is braced by the yokes. Small differences in
+        // anticipation and impact response remain at the neck joint.
+        const phase=clamp(opt.phase);
+        const approach=smooth((phase-.155-(i%4)*.019)/.30);
+        const dt=Math.max(0,phase-.58);
+        const response=Math.sin(76*dt)*Math.exp(-25*dt);
+        const brace=approach*(1-smooth(dt/.17));
+        head.rotation.x=.051+.052*Math.cos(t*.798+2.321*i)+.103*brace+.149*response;
+        head.rotation.y=(.285-.143*brace)*Math.sin(t*.91+4.738*i);
+        head.rotation.z=.025*Math.sin(2.81*i)*brace+.021*Math.cos(i*.43)*response;
+      }
       // An eye inside its own helmet must see through the visor. Only this
       // child is masked. The same condition serves surface and flight shots.
       head.visible=!opt.eye||head.localToWorld(point.set(0,.213,0)).distanceToSquared(eye)>=.18**2;
