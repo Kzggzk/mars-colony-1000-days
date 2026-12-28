@@ -3,6 +3,7 @@ import {rampSpec,cargoKinematics,landingPose,cabinSpec,cabinStation} from './mot
 import {casing,plaque} from './habitat.js';
 import {fitCabin} from './cabin.js';
 import {layout} from './layout.js';
+import {fitTerminal} from './terminal.js';
 
 // Local +Y follows the track, +Z points into the leaf. At full deployment
 // the world drop is y sin(a) + z cos(a). Cut the toe against the pad plane
@@ -84,8 +85,36 @@ function palletParts(k,cargo){
       b.shape(block,sx*.443-.041,0,sz*rampSpec.base/2,1,1,1,C.steel,[0,Q,0]);
   });
 }
+// A single tag spans the two cases. The figures always refer to the
+// flight-wide manifest, never to the contents of either illustrated case.
+function palletDocument(k,cargo,flights){
+  const entries=flights.map(event=>{
+    const tag=k.group(cargo,.736,.975,0),b=k.batch(tag);
+    tag.name='D02 • batch '+event.id;tag.rotation.y=Q;
+    tag.userData={eventId:event.id,flightTotalKg:event.food,flightPassengers:event.people};
+    b.cube(0,0,-.014,.736,.690,.028,C.steel,null,'rubber');
+    b.cube(0,0,.0005,.703,.655,.001,C.ink);
+    b.cube(0,.153,.0015,.657,.009,.001,C.mint);
+    b.cube(.071,.238,.0015,.005,.096,.001,C.rim);
+    // F is drawn locally to avoid changing pre-existing equipment legends.
+    b.cube(-.302,.238,.002,.008,.056,.002,C.bright,null,'light');
+    b.cube(-.285,.263,.002,.035,.008,.002,C.bright,null,'light');
+    b.cube(-.287,.238,.002,.031,.008,.002,C.bright,null,'light');
+    b.text('LT '+event.id,-.107,.238,.002,.051,C.bright,'light');
+    b.text(String(event.people)+' P',.196,.238,.002,.051,C.ok,'light');
+    b.text('TOTAL',0,.047,.002,.078,C.bright,'light');
+    b.text(String(event.food)+' KG',0,-.104,.002,.087,C.hot,'light');
+    for(const side of [-1,1])for(const end of [-1,1]){
+      b.drum(side*.327,end*.299,.002,.012,.007,C.rim,[Q,0,0],'metal',8);
+    }
+    b.cube(0,-.199,.0015,.657,.009,.001,C.mint);
+    for(let i=0;i<18;i++)b.cube(-.265+i*.031,-.255,.002,.014,.05,.002,i%3?C.steel:C.mint,[0,0,-.31]);
+    tag.visible=false;b.flush();return {event,tag};
+  });
+  return flight=>{for(const {event,tag} of entries)tag.visible=flight===event};
+}
 export function pad(k,rec,root,vehicles,events){
-  const b=k.batch(root);
+  const b=k.batch(root),east=rec.id==='D02';
   b.drum(0,.076,0,16.8,.159,C.dark,null,'paint',48);
   b.drum(0,.159,0,16.51,.087,0x766e65,null,'rubber',48);
   b.drum(0,.2,0,9.91,.01,0x615955,null,'rubber',48);
@@ -97,15 +126,16 @@ export function pad(k,rec,root,vehicles,events){
   for(const r of [10.221,14.976,15.365]){
     const w=.064;
     const stripe=k.primitive('D:stripe:'+r,()=>new k.T.RingGeometry(r-w,r+w,96));
-    b.shape(stripe,0,.208,0,1,1,1,r>12?C.ochre:C.ceramic,[-Q,0,0],'paint');
+    b.shape(stripe,0,.208,0,1,1,1,r>12?(east?C.mint:C.ochre):C.ceramic,[-Q,0,0],'paint');
   }
   for(let j=0;j<24;j++){
     const a=j*TWO/24,x=Math.sin(a),z=Math.cos(a);
     b.cube(12.54*x,.213,12.54*z,.057,.023,7.611,C.dark,[0,a,0]);
-    if(j%3===0){
+    if(j%3===0&&(!east||j===12)){
       b.cube(12.12*x,.224,12.12*z,.479,.035,2.616,C.bright,[0,a,0]);
       b.cube(10.839*x,.224,10.839*z,1.673,.034,.473,C.bright,[0,a,0]);
     }
+    if(east)continue;
     b.drum(16.48*x,.281,16.48*z,.227,.28,C.dark,null,'paint',8);
     b.drum(16.48*x,.475,16.48*z,.143,.126,C.hot,null,'light',8);
   }
@@ -113,7 +143,7 @@ export function pad(k,rec,root,vehicles,events){
   for(const x of [-3.614,3.614])b.cube(x,.224,0,.822,.034,6.106,C.ceramic);
   b.cube(0,.224,0,7.75,.036,.824,C.ceramic);
   // Armoured service tower and deluge-free landing guidance beacons.
-  for(const sx of [-1,1]){
+  if(!east)for(const sx of [-1,1]){
     const x=sx*13.96,z=-7.893;
     b.drum(x,3.748,z,.157,7.104,C.steel,null,'paint',10);
     for(let j=0;j<6;j++)b.drum(x,.96+j*1.135,z,.168,.512,C.orange,null,'paint',10);
@@ -122,9 +152,10 @@ export function pad(k,rec,root,vehicles,events){
     b.pipe([x,5.91,z],[x-sx*1.78,.239,z-.472],.05,C.dark);
     b.pipe([x,5.91,z],[x+sx*.26,.239,z+2.22],.05,C.dark);
   }
-  casing(b,-12.536,1.138,9.658,3.644,2.053,1.984,C.orange);
-  plaque(b,rec.id,-12.536,1.333,10.725,2.333,C.ochre);
+  if(!east)casing(b,-12.536,1.138,9.658,3.644,2.053,1.984,C.orange);
+  if(!east)plaque(b,rec.id,-12.536,1.333,10.725,2.333,C.ochre);
   b.flush();
+  const terminal=east?fitTerminal(k,root):null;
   const ship=k.group(root),body=k.group(ship),cover=k.group(body),h=k.batch(cover),legs=k.group(ship),l=k.batch(legs);
   ship.visible=false;ship.name='Orbital courier • '+rec.id;vehicles.set(rec.id,ship);
   body.name='D • sprung cabin';cover.name='D • pressure shell';
@@ -304,12 +335,14 @@ export function pad(k,rec,root,vehicles,events){
   const cloud=new T.Points(grains,col);cloud.frustumCulled=false;root.add(cloud);
   const relevant=events.filter(e=>e.kind==='supply'&&e.targets.includes(rec.id));
   const cabin=fitCabin(k,body,layout[rec.id],relevant);
+  const batch=east?palletDocument(k,cargo,relevant):null;
   const reset=()=>{
-    cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
+    batch?.(null);cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
     cover.visible=true;pips.forEach(p=>p.visible=false);
   };
   const update=(day,time,opt)=>{
     const flight=relevant.find(e=>e.start===day.sol);
+    terminal?.(day,time,opt,flight);batch?.(flight);
     ship.visible=!!flight;cloud.visible=false;
     ship.userData.eventId=flight?.id||null;ship.userData.food=flight?.food||0;ship.userData.people=flight?.people||0;
     if(!flight){reset();return}
@@ -337,6 +370,6 @@ export function pad(k,rec,root,vehicles,events){
       position.needsUpdate=true;
     }
   };
-  update.reset=reset;
+  update.reset=()=>{reset();terminal?.reset()};
   return update;
 }

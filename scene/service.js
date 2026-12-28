@@ -43,13 +43,27 @@ export function service(k){
     }
     const pts=[];
     for(let t=tail;t;t=t[2]){
-      const [i,j]=t;network.add(gridKey(i,j));
+      const [i,j]=t;
+      // The final grid point at (108,96) lies beyond the D02 elbow. It is
+      // not a connection on the finished line and cannot seed a later takeoff.
+      if(id!=='D02'||t!==head)network.add(gridKey(i,j));
       let n=pts.length;
       if(n>1&&((pts[n-1][0]===pts[n-2][0]&&pts[n-1][0]===2*i)||(pts[n-1][1]===pts[n-2][1]&&pts[n-1][1]===2*j)))pts.pop();
       pts.push([2*i,2*j]);
     }
     const end={T:[-5.62,0],H:[0,-2.93],G:[0,-4.54],I:[0,-3.41],O:[0,-2.84],L:[0,-3.06],P:[0,4.47],D:[-16.22,0],B:[0,-10.88]}[id[0]];
+    // D02's western feed is one metre off the 2 m survey rows. Terminate
+    // the long north–south run at the true centreline instead of doubling
+    // back or running diagonally across the apron.
+    if(id==='D02')pts.at(-1)[1]=z+end[1];
     pts.push([x+end[0],z+end[1]]);
+    // Store this branch in the pad's own frame. Quantising the lead as a
+    // world-space Float32 at x=109.78 and the socket locally at x=-16.22
+    // would otherwise leave a 1.91 micrometre gap between mating faces.
+    if(id==='D02'&&parent.position){
+      for(const p of pts){p[0]+=parent.position.x;p[1]+=parent.position.z}
+      parent.position.set(0,0,0);
+    }
     const label={P:C.ochre,G:C.mint,I:C.tank,O:C.mint,H:C.orange,D:C.ochre,B:C.ivory,L:C.mint,T:C.orange}[id[0]];
     for(let i=1;i<pts.length;i++){
       const [x1,z1]=pts[i-1],[x2,z2]=pts[i],dist=Math.hypot(x2-x1,z2-z1);

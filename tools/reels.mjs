@@ -17,10 +17,12 @@ try{
  for(const e of events){
   const dir=path.join(out,e.id)
   fs.mkdirSync(dir,{recursive:true})
-  const first=Math.max(0,frameOf(e.start)-24),last=Math.min(frameOf(data.days.length,1),frameOf(e.id==='E01'?75:e.end,1)+24)
+  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:24))
+  const end=frameOf(e.id==='E11'?572:e.id==='E01'?75:e.end,1)
+  const last=Math.min(frameOf(data.days.length,1),end+(e.id==='E11'?12:24))
   const n=last-first+1
   const cut=path.join(dir,'review.mp4')
-  const args=['-v','error','-y','-f','image2pipe','-framerate','24','-c:v','mjpeg','-i','pipe:0','-ss',String(first/FPS),'-i',audio,'-t',String(n/FPS),'-c:v','libx264','-preset','fast','-crf','15','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',cut]
+  const args=['-v','error','-y','-f','image2pipe','-framerate','24','-c:v','mjpeg','-i','pipe:0','-ss',String(first/FPS),'-i',audio,'-t',String(n/FPS),'-c:v','libx264','-preset','fast','-crf','15','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movie_timescale','48000','-video_track_timescale','48000','-movflags','+faststart',cut]
   const proc=spawn('ffmpeg',args,{stdio:['pipe','ignore','inherit']})
   const done=once(proc,'close')
   const frameLog=[]

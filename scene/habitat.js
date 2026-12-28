@@ -1,4 +1,5 @@
 import {C,Q,PI,TWO,clamp,smooth} from './kit.js';
+import {labBench} from './lab.js';
 
 export function casing(b,x,y,z,w,h,d,accent=C.orange){
   b.cube(x,y,z,w,h,d,C.ceramic);
@@ -325,11 +326,14 @@ function residence(k,rec,root,lab){
   }
   const lock=airlock(k,root,rec.id,b,5.685,lab?C.mint:C.orange);
   plaque(b,rec.id,0,3.49,5.66,1.27,lab?C.mint:C.orange);
-  let dish,section,closed;
+  let dish,section,closed,labCut;
   if(lab){
+    if(rec.id==='L04')labCut=labBench(k,root,s);
     for(const x of [-5.5,-3.25,3.25,5.5]){
-      casing(b,x,1.89,-1.19,1.94,1.77,1.5,C.mint);
-      b.cube(x,3.09,-1.69,1.39,.71,.1,C.dark);b.cube(x,3.09,-1.625,1.17,.55,.021,C.deep);
+      if(!labCut){
+        casing(b,x,1.89,-1.19,1.94,1.77,1.5,C.mint);
+        b.cube(x,3.09,-1.69,1.39,.71,.1,C.dark);b.cube(x,3.09,-1.625,1.17,.55,.021,C.deep);
+      }
       s.cube(x,2.75,2.91,1.72,.83,.19,C.dark);
       for(let i=0;i<4;i++)s.cube(x,2.47+i*.18,3.029,1.61,.064,.09,C.rim);
     }
@@ -351,6 +355,7 @@ function residence(k,rec,root,lab){
   return (day,t,opt)=>{
     shell.visible=!opt.cut;lock(day,t,opt);
     if(section){section.visible=!!opt.cut;closed.visible=!opt.cut}
+    if(labCut)labCut.visible=!!opt.cut;
     if(dish)dish.rotation.y=PI+.98*Math.sin(.41*t+Number(rec.id.slice(1)));
   };
 }

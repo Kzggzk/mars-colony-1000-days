@@ -1,0 +1,481 @@
+{
+  "entrySha": "44edcd3cdae7186a34e647dc325c894180befa05dce22685c235f57836973e99",
+  "through": 600,
+  "checks": [
+    {
+      "name": "Boot in flight mode",
+      "detail": {
+        "modules": [
+          "T01"
+        ],
+        "crew": 4
+      }
+    },
+    {
+      "name": "Film clock with local audio",
+      "detail": [
+        1.213245,
+        87.208333,
+        4,
+        false
+      ]
+    },
+    {
+      "name": "Unrounded daily export",
+      "detail": {
+        "rows": 600
+      }
+    },
+    {
+      "name": "Seat-bound lens, helmet occlusion and round trip",
+      "detail": "C005"
+    },
+    {
+      "name": "C034 eye matches film in shot 15A",
+      "detail": [
+        111.511,
+        21.361291319544844,
+        -31.511
+      ]
+    },
+    {
+      "name": "D02 contact, dual beacon columns, E12 unloading and same-frame camera",
+      "detail": 2024
+    },
+    {
+      "name": "Indexed crew and arrival-to-home transfer",
+      "detail": "C072"
+    },
+    {
+      "name": "Ray-pick and six same-frame views",
+      "detail": {
+        "target": "T01",
+        "frame": 2092
+      }
+    },
+    {
+      "name": "Recovery boundary low",
+      "detail": {
+        "rate": 90.264,
+        "slider": 90.264,
+        "recalc": 0.90264,
+        "first": 600,
+        "unserved": 17.740345111176566
+      }
+    },
+    {
+      "name": "Recovery boundary high",
+      "detail": {
+        "rate": 90.265,
+        "slider": 90.265,
+        "recalc": 0.90265,
+        "unserved": 0
+      }
+    },
+    {
+      "name": "Continuous unbroken range drag",
+      "detail": [
+        92.9,
+        90.502,
+        87.094,
+        83.887,
+        86.693,
+        91.103,
+        95.513
+      ]
+    },
+    {
+      "name": "Counterfactual, restoring the control and CSV",
+      "detail": {
+        "at": 498,
+        "missing": {
+          "oxygen": 0,
+          "water": 8874.999999999982,
+          "food": 0,
+          "energy": 0
+        }
+      }
+    },
+    {
+      "name": "Encoder priming",
+      "detail": {
+        "frames": 48,
+        "lag": 2112,
+        "correlation": 0.9992616628087778,
+        "audio": "mp4a.40.2",
+        "video": "avc1.42001f",
+        "bytes": 2245892
+      }
+    },
+    {
+      "name": "Offline custom camera MP4, PNG and editable track",
+      "detail": {
+        "frames": 48,
+        "audioSamples": 96192
+      }
+    },
+    {
+      "name": "Import and automatic rejoin",
+      "detail": {
+        "at": 805,
+        "expected": 804
+      }
+    },
+    {
+      "name": "J/K/L rewind, pause, forward and wrap",
+      "detail": {
+        "from": 805,
+        "to": 794,
+        "resumed": 803,
+        "wrap": 2092
+      }
+    },
+    {
+      "name": "Phone, tablet and desktop geometry",
+      "detail": 10
+    }
+  ],
+  "downloads": {
+    "SOL-600-r93.000.csv": {
+      "bytes": 367524,
+      "sha256": "12c745e04c04dc10973bdb437c86f15ea237764bf95960e0ab04d922830f3f19"
+    },
+    "SOL-88-D01-f552.camera.json": {
+      "bytes": 514,
+      "sha256": "4e596c31be8cfae5e9aff4e60b19f72b275bcf0517e79c0eec3a3cb4aa4e27f4"
+    },
+    "SOL-600-r90.000.csv": {
+      "bytes": 360398,
+      "sha256": "0a3ec01e1e93b7b643700affd36538db7763b814ee6f6732a57c5b330c2da2c1"
+    },
+    "SOL-151-B01-f756.camera.json": {
+      "bytes": 435,
+      "sha256": "8d512e8d13b52828e046491fcdb4ad1a2dd7fb28bac6d5fda3766983ae9e5dba"
+    },
+    "SOL-151-B01-f756.png": {
+      "bytes": 1320367,
+      "sha256": "04246adfbdf5909cc984e611c24ac3f931ff146c10aa8f426bbee5a9be0ee4b1"
+    },
+    "SOL-151-B01-f756.mp4": {
+      "bytes": 2245892,
+      "sha256": "6b403039e61b1cb03f332207d83fd15397130357d323ce9dd7da72253a8f92a9"
+    }
+  },
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "sizes": {
+        "#shell": [
+          1440,
+          1440,
+          900
+        ],
+        "header": [
+          1440,
+          1440,
+          71
+        ],
+        "#stage": [
+          1080,
+          1080,
+          710
+        ],
+        "#transport": [
+          1380,
+          1380,
+          59
+        ],
+        "#panel": [
+          359,
+          359,
+          657
+        ]
+      }
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "sizes": {
+        "#shell": [
+          1280,
+          1280,
+          720
+        ],
+        "header": [
+          1280,
+          1280,
+          61
+        ],
+        "#stage": [
+          960,
+          960,
+          555
+        ],
+        "#transport": [
+          1226,
+          1226,
+          51
+        ],
+        "#panel": [
+          319,
+          319,
+          510
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "sizes": {
+        "#shell": [
+          1024,
+          1024,
+          768
+        ],
+        "header": [
+          1024,
+          1024,
+          71
+        ],
+        "#stage": [
+          720,
+          720,
+          578
+        ],
+        "#transport": [
+          990,
+          990,
+          59
+        ],
+        "#panel": [
+          303,
+          303,
+          525
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "sizes": {
+        "#shell": [
+          820,
+          820,
+          1180
+        ],
+        "header": [
+          820,
+          820,
+          58
+        ],
+        "#stage": [
+          820,
+          820,
+          640
+        ],
+        "#transport": [
+          794,
+          794,
+          50
+        ],
+        "#panel": [
+          820,
+          820,
+          342
+        ]
+      }
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "sizes": {
+        "#shell": [
+          932,
+          932,
+          430
+        ],
+        "header": [
+          932,
+          932,
+          46
+        ],
+        "#stage": [
+          632,
+          632,
+          305
+        ],
+        "#transport": [
+          898,
+          898,
+          41
+        ],
+        "#panel": [
+          299,
+          299,
+          260
+        ]
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "sizes": {
+        "#shell": [
+          430,
+          430,
+          932
+        ],
+        "header": [
+          430,
+          430,
+          58
+        ],
+        "#stage": [
+          430,
+          430,
+          484
+        ],
+        "#transport": [
+          404,
+          404,
+          50
+        ],
+        "#panel": [
+          430,
+          430,
+          250
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sizes": {
+        "#shell": [
+          390,
+          390,
+          844
+        ],
+        "header": [
+          390,
+          390,
+          58
+        ],
+        "#stage": [
+          390,
+          390,
+          429
+        ],
+        "#transport": [
+          364,
+          364,
+          50
+        ],
+        "#panel": [
+          390,
+          390,
+          217
+        ]
+      }
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "sizes": {
+        "#shell": [
+          375,
+          375,
+          812
+        ],
+        "header": [
+          375,
+          375,
+          58
+        ],
+        "#stage": [
+          375,
+          375,
+          409
+        ],
+        "#transport": [
+          349,
+          349,
+          50
+        ],
+        "#panel": [
+          375,
+          375,
+          205
+        ]
+      }
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "sizes": {
+        "#shell": [
+          360,
+          360,
+          740
+        ],
+        "header": [
+          360,
+          360,
+          58
+        ],
+        "#stage": [
+          360,
+          360,
+          364
+        ],
+        "#transport": [
+          334,
+          334,
+          50
+        ],
+        "#panel": [
+          360,
+          360,
+          178
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "sizes": {
+        "#shell": [
+          320,
+          320,
+          720
+        ],
+        "header": [
+          320,
+          320,
+          58
+        ],
+        "#stage": [
+          320,
+          320,
+          351
+        ],
+        "#transport": [
+          294,
+          294,
+          50
+        ],
+        "#panel": [
+          320,
+          320,
+          171
+        ]
+      }
+    }
+  ],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "version": "159.0.8154.113",
+  "network": [],
+  "browserErrors": [],
+  "result": "PASS"
+}

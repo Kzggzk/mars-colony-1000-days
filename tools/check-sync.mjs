@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
+import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
 import {landingTable} from '../film/contact.js'
 import {layout} from '../scene/layout.js'
@@ -40,6 +41,16 @@ if(load('data/state.json').days.length>=236){
  const pulses=cues.filter(c=>c.frame>=967&&c.frame<1060&&c.name==='I01 pulse')
  assert.deepEqual(pulses.map(c=>[c.frame,c.emitter]),Array.from({length:8},(_,i)=>[968+12*i,'I01']))
  assert.equal(cues.filter(c=>c.frame>967&&c.frame<1060&&c.emitter==='I02'&&/pulse|load/.test(c.name)).length,0)
+}
+if(load('data/state.json').days.length>=535){
+ const bank=load(dir+'/conform/terminal.json'),id='D02'
+ assert.deepEqual(bank,terminalTable(load('data/state.json')))
+ assert.deepEqual(bank.transitions.map(t=>t.frame),[1885,1891,1892])
+ assert.deepEqual(bank.circuits.map(t=>t.frame),Array.from({length:20},(_,i)=>1897+(i>>1)))
+ for(const t of bank.transitions)match(id+' '+t.name,t.frame,id,t.xyz)
+ for(const t of bank.circuits)match(t.name,t.frame,id,t.xyz)
+ assert.equal(cues.filter(c=>c.emitter===id&&c.sol===535).length,23)
+ assert(!cues.some(c=>c.emitter===id&&c.sol<535))
 }
 if(load('data/state.json').days.length>=466){
  const bank=load(dir+'/conform/compressor.json')

@@ -1,0 +1,53 @@
+{
+  "through": 600,
+  "exactPrefixes": {
+    "0.93": {
+      "prefixCount": 600,
+      "comparedRecords": 180300
+    },
+    "0.9": {
+      "prefixCount": 600,
+      "comparedRecords": 180300
+    }
+  },
+  "earlierReceipts": [
+    {
+      "from": 100,
+      "through": 200,
+      "hash": "7f872a61d90c45aff4f6788b9f873558291608a00ec0c7860dae16425125a889",
+      "identicalCsvPrefixes": 4
+    },
+    {
+      "from": 200,
+      "through": 250,
+      "hash": "cd899a8094045624223baa4512550d836e906a9986acdbef87f40a702269bf85",
+      "identicalCsvPrefixes": 4
+    },
+    {
+      "from": 250,
+      "through": 300,
+      "hash": "59faa2a91be465469d38f80f68a7a92a00b62213a28ca8c12452c0923535aebf",
+      "identicalCsvPrefixes": 4
+    },
+    {
+      "from": 300,
+      "through": 400,
+      "hash": "2ce2897d403a89c5e03932d78625da553e699c44e877bad31ca9f9311594c093",
+      "identicalCsvPrefixes": 4
+    },
+    {
+      "from": 400,
+      "through": 500,
+      "hash": "15b0d474afd2e46ed87013a027f0bdbb6ea703d4e02e947c3b6e8a19136ea831",
+      "identicalCsvPrefixes": 4
+    },
+    {
+      "from": 500,
+      "through": 600,
+      "hash": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198",
+      "identicalCsvPrefixes": 4
+    }
+  ],
+  "currentSha256": "8ac377ce8e5d56af24476e1722fa3b0ed22ab744e38f7c5adaa5a33ac260ba67",
+  "currentVariantSha256": "8efe12f1915ba25683b873a3e623f6aff4da4bd84fca65fb534554153a628b4f"
+}

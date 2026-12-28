@@ -1,0 +1,44 @@
+✔ mapping is onto, consecutive, bounded and reversible (7.46725ms)
+✔ no shot points to a future module across the verified prefix (0.243333ms)
+✔ E02 contact, compression, rebound, ramp and wheels (0.70625ms)
+✔ E04 contact, compression, rebound, ramp and wheels (0.187583ms)
+✔ E06 contact, compression, rebound, ramp and wheels (0.170084ms)
+✔ E08 contact, compression, rebound, ramp and wheels (0.219875ms)
+✔ E10 contact, compression, rebound, ramp and wheels (0.206ms)
+✔ E12 contact, compression, rebound, ramp and wheels (0.239291ms)
+✔ WebCodecs offset is measured from samples, including 0 and 2112 (66.076584ms)
+✔ input bounds and a complete exported day index (1.787833ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (23.235417ms)
+✔ no future state leaks into prefixes and no run or day aliases another (92.41375ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (3.102083ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (4.413459ms)
+✔ independent rate, maturation, weather, storage and energy calculations (2.756083ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.18375ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (42.425667ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.313917ms)
+✔ 03a | eight days without I02, then recovery with a newly connected G03 (2.392208ms)
+✔ 03b | D01 books C025–036 and 2500 kg once, G03 starts harvest on 271 (2.966083ms)
+✔ 04 | E07 dims every array, reduces the three mature harvests and raises heat demand (0.378459ms)
+✔ 04 | E08 puts C037–048 on the D01 manifest once and preserves the pre-storm balance (3.157333ms)
+✔ 05 | E09 cuts O02 capacity for nine sols, not dispatched group production or storage (0.478417ms)
+✔ 05 | E10 D01 receives C049–060 and 3850 kg once before the 500-sol checkpoint (0.227083ms)
+✔ 05 | 90% draws the last kg on 497, then misses 10 kg gross and 1 kg net on each sol (5.993917ms)
+✔ water | exact equality supplies all users even when the tank reaches zero (3.236125ms)
+✔ water | every observed prefix distinguishes its exact bound from each adjacent binary64 input (787.053417ms)
+✔ 06 | D02 commissioning keeps D01 intact and books no people or cargo (0.424375ms)
+✔ 06 | E12 uses the new pad once and 90% recovery cannot serve all residents (6.021666ms)
+✔ water-only lower bound covers every possible stock horizon (0.861792ms)
+✔ each stored milestone is bracketed to a thousandth of a percentage point (16.901292ms)
+✔ net replenishment and unserved gross demand have different units of account (2.892792ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (26.447292ms)
+✔ reversible subshots leave landing pose and arrival day continuous (2.277875ms)
+✔ ride-along tracks prove membership, local optics and end-exclusive handoff (8.718958ms)
+✔ a free rig can orbit, lock or return to the current shot with true clock (0.355709ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1043.096667

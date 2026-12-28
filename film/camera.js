@@ -1,6 +1,7 @@
 // One spatial authority for the film, the interactive viewer and sound positions.
+import {overviewFit} from './survey.js'
 import {layout,anchors} from '../scene/layout.js'
-import {landingPose} from '../scene/motion.js'
+import {landingPose,cargoKinematics} from '../scene/motion.js'
 import {cabinView} from '../scene/cabin.js'
 import {atFrame,shots} from './timeline.js'
 const mix=(a,b,u)=>a+(b-a)*u
@@ -87,6 +88,22 @@ export function directed(clock){
     const end=lerp(add(a.shaft,[2.4,.62,0]),add(a.collar,[-.64,.14,0]),travel)
     return point(add(eye,[exit*3.8,-exit*1.5,exit*.04]),lerp(end,add(a.refuge,[-1,0,0]),exit),6.3,k>=7)
   }
+  case 'connect':return move(add(a.close,[.24,.14,.3]),a.close,a.macro,6.3)
+  case 'beacons':return rel([15,22,28],[9.5,21,26],add(c,[0,-2.1,3.5]),8)
+  case 'dualPads':return move([257,116,110],[254,114,96],[122,0,45],10)
+  case 'padShadow':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[21,48,20]),add(o,[18.5,37,17.5]),add(o,[0,2.35+landingPose(clock.phase).altitude*.55,3.3]),9)
+  }
+  case 'billSide':{
+    const q=cargoKinematics(clock.phase)
+    const aim=[layout[id].x+.736,q.y+.975*Math.cos(q.pitch),layout[id].z+q.z+.975*Math.sin(q.pitch)]
+    return point(add(aim,lerp([2.66,.38,.56],[2.04,.22,.16],s)),aim,8.5)
+  }
+  case 'shoe':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[6.9,.844,8.522]),add(o,[6.21,1.44,10.44]),add(o,lerp([2.02,1.29,2.46],[0,1.46,5.71],s)),8)
+  }
   case 'pad':return rel([-30,22,26],[-21,14,33],add(c,[0,-.6,0]))
   case 'rack':return rel([17,10,21],[1,8,25],add(c,[0,.25,0]))
   case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
@@ -95,7 +112,8 @@ export function directed(clock){
   case 'twoHomes':return move([-14,15,63],[-10,16.6,64],[-12,2.3,23.5],9)
   case 'camp':return move([48,48,82],[21,55,90],[6,1,4],10)
   case 'water':return rel([-9,6,22],[11,7.5,23],add(c,[0,-.6,0]))
-  case 'laboratory':return rel([18,5,15],[7,9,19],c,5)
+  case 'laboratory':return point(lerp(add(c,[18,5,15]),add(c,[7,9,19]),pace((clock.frame-1796)/75)),c,5)
+  case 'earthwork':return move([57,59,101],[60,58.8,98],[132,0,64],9)
   case 'homes':return move([46,18,101],[46,24,62],[1,5,57],9)
   case 'blackout':return move([124,41,96],[124,41,96],[89,2,39],8)
   case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
@@ -105,14 +123,9 @@ export function directed(clock){
 }
 export function inspection(kind,id,day,aspect=1.6){
  const a=anchors[id]??anchors.T01
- const crowd=Math.max(1,day.moduleCount)
  if(kind==='whole'){
-   const active=day.active.map(k=>layout[k])
-   const x0=Math.min(...active.map(q=>q.x-q.radius)),x1=Math.max(...active.map(q=>q.x+q.radius)),z0=Math.min(...active.map(q=>q.z-q.radius)),z1=Math.max(...active.map(q=>q.z+q.radius))
-   const target=[(x0+x1)/2,1.2,(z0+z1)/2]
-   const wide=x1-x0,high=z1-z0
-   const dist=Math.max(29,(wide*.90+high*.39)*.98,(wide*.41+high*.92)*.64*aspect)
-   return camera(add(target,[dist*.39,dist*.655,dist*.643]),target,28,11)
+   const {eye,at,mm}=overviewFit(day,aspect)
+   return camera(eye,at,mm,11)
  }
  if(kind==='macro')return camera(a.close,a.macro,44,5)
  if(kind==='pov')return camera(a.eye,a.pov,21,4.5)

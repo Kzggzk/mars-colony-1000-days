@@ -550,3 +550,80 @@ test('water | every observed prefix distinguishes its exact bound from each adja
     assert.ok(upper[firstTight-1].ledger.water.close>0);
   }
 });
+
+if (end >= 600) test('06 | D02 commissioning keeps D01 intact and books no people or cargo', () => {
+  const section=state.days.slice(500,600);
+  assert.deepEqual(section.flatMap(d=>d.commissioned),['H06','P06','G07','D02','L04','H07']);
+  assert.deepEqual(section.flatMap(d=>d.eventIds),['E11','E12']);
+  const expansion=state.events.find(e=>e.id==='E11');
+  assert.deepEqual([expansion.start,expansion.end,expansion.kind,expansion.targets,expansion.people,expansion.food],
+                   [535,535,'expansion',['D02'],0,0]);
+  assert.deepEqual(state.modules.filter(m=>m.type==='D').map(m=>[m.id,m.sol]),[['D01',59],['D02',535]]);
+  for (const d of section) {
+    assert.deepEqual(d.active.filter(id=>id.startsWith('D')),d.sol<535?['D01']:['D01','D02']);
+    assert.equal(d.beds,d.sol<504 ? 64 : d.sol<581 ? 76 : 88);
+    assert.equal(d.population,d.sol<573 ? 60 : 72);
+    assert.equal(d.ledger.energy.cap,d.sol<518 ? 7200 : 8400);
+    assert.equal(d.ledger.energy.close,d.ledger.energy.cap);
+    assert.equal(d.mature,d.sol<561 ? 6 : 7);
+    closeTo(d.ledger.water.produced,d.sol<526 ? 93 : d.sol<573 ? 94.5 : 111.3);
+    assert.equal(d.ledger.water.close,2400);
+  }
+  assert.deepEqual(sol(535).commissioned,['D02']);
+  assert.deepEqual(sol(535).arrivals,[]);
+  assert.equal(sol(535).ledger.food.delivered,0);
+  assert.equal(sol(535).moduleCount,sol(534).moduleCount+1);
+  closeTo(sol(535).ledger.energy.demand-sol(534).ledger.energy.demand,6);
+  closeTo(sol(535).ledger.energy.spill-sol(534).ledger.energy.spill,-6);
+  assert.deepEqual([560,561].map(n=>sol(n).mature),[6,7]);
+  closeTo(sol(561).ledger.food.produced-sol(560).ledger.food.produced,2*.62*DAY);
+});
+
+if (end >= 600) test('06 | E12 uses the new pad once and 90% recovery cannot serve all residents', () => {
+  const section=state.days.slice(500,600);
+  const e=state.events.find(e=>e.id==='E12');
+  assert.deepEqual([e.kind,e.start,e.end,e.targets,e.food,e.people],['supply',573,573,['D02'],4300,12]);
+  assert.equal(state.events.filter(x=>x.kind==='supply' && x.targets.includes('D02') && x.start<=600).length,1);
+  assert.deepEqual([572,573,574].map(n=>sol(n).ledger.food.delivered),[0,4300,0]);
+  assert.equal(section.reduce((s,d)=>s+d.ledger.food.delivered,0),4300);
+  const ids=Array.from({length:12},(_,i)=>'C0'+(61+i));
+  assert.deepEqual(section.flatMap(d=>d.arrivals),ids);
+  assert.deepEqual(sol(573).arrivals,ids);
+  assert.deepEqual(state.crew.filter(c=>c.event==='E12'),
+                   ids.map((id,i)=>({id,sol:573,home:i<4?'H05':'H06',event:'E12'})));
+  assert.equal(sol(573).beds-sol(573).population,4);
+  assert.equal(sol(581).beds-sol(581).population,16);
+  closeTo(sol(573).ledger.food.close,sol(572).ledger.food.close+4300-58*.62*DAY);
+  closeTo(sol(600).ledger.food.close,sol(500).ledger.food.close+4300-
+          (72*60+28*72-60*12-40*14)*.62*DAY);
+  closeTo(sol(573).ledger.energy.demand-sol(572).ledger.energy.demand,
+          12*33+12*12*.83*DAY+2.2*16.8);
+  closeTo(sol(573).margins.water,16.7);
+  const alt=simulate(600,.90);
+  let gross=30;
+  for(const d of alt.days.slice(500)) {
+    const gap=d.sol<526 ? 10 : d.sol<573 ? 25 : 265;
+    gross+=gap;
+    const w=d.ledger.water;
+    closeTo(w.close,0);
+    closeTo(w.produced,128);
+    closeTo(w.shortfall,gap);
+    closeTo(d.waterGreenhouseUsed,d.sol<526?9:10.5);
+    closeTo(d.waterResidentUsed,d.sol<526?1190:1175);
+    closeTo(d.cumulativeShortfall.water,gross);
+    closeTo(20*d.population*.1+d.waterGreenhouseUsed-(w.used-w.recycled),gap*.1);
+    closeTo(d.ledger.energy.demand-sol(d.sol).ledger.energy.demand,2.2*(128-sol(d.sol).ledger.water.produced));
+    assert.equal(d.ledger.energy.shortfall,0);
+    assert.equal(d.feasible,false);
+  }
+  assert.equal(gross,8875);
+  const low=simulate(600,.90264), high=simulate(600,.90265);
+  assert.equal(low.days.find(d=>!d.feasible).sol,600);
+  assert.equal(high.days.at(-1).feasible,true);
+  // The binding window is 264–600. Keep both the rate grid and
+  // half-kilogram totals integral until the last division.
+  const netAt = ticks => (671040*ticks-605711*100000)/200000;
+  closeTo(low.days.at(-1).ledger.water.shortfall*(1-.90264),-netAt(90264));
+  closeTo(high.days.at(-1).ledger.water.close,netAt(90265));
+  assert.deepEqual(simulate(600,.93).days,state.days.slice(0,600));
+});

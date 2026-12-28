@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import {landingPose} from '../scene/motion.js'
+import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
 import {landingTable} from '../film/contact.js'
 import path from 'node:path'
@@ -18,7 +19,7 @@ const frames=[],round=x=>+x.toFixed(6)
 for(let i=0;i<=last;i++){
  const clock=atFrame(i),d=data.days[clock.sol-1],s=clock.shot,cam=directed(clock)
  if(!d.active.includes(s.target))throw Error('No '+s.target+' for '+d.sol)
- const source=anchors[s.target],near=source[({machine:'macro',latch:'macro',clutch:'drive',reserve:'waterColumn',cut:'collar',switch:'macro',rotor:'axis',oxygenGrid:'oxygenGrid',oxygenLine:'axis'})[s.rig]]||source.center
+ const source=anchors[s.target],near=source[({machine:'macro',latch:'macro',clutch:'drive',reserve:'waterColumn',cut:'collar',switch:'macro',connect:'macro',rotor:'axis',oxygenGrid:'oxygenGrid',oxygenLine:'axis'})[s.rig]]||source.center
  const delta=near.map((q,k)=>q-cam.eye[k]),fwd=cam.at.map((q,k)=>q-cam.eye[k]),distance=Math.hypot(...delta)
  const pan=(-fwd[2]*delta[0]+fwd[0]*delta[2])/(Math.hypot(fwd[0],fwd[2])*distance)
  frames.push([i,tc(i),clock.sol,round(clock.phase),s.id,s.target,s.rig,...cam.eye.map(round),...cam.at.map(round),cam.mm,cam.aperture,round(cam.focus),round(distance),round(pan),d.population,d.moduleCount,d.eventIds.join('|'),round(d.dust),...Object.values(d.ledger).map(x=>round(x.close))])
@@ -26,6 +27,7 @@ for(let i=0;i<=last;i++){
 csv('frames.csv',[['frame','tc','sol','phase','shot','id','rig','x','y','z','tx','ty','tz','lens_mm','fstop','focus_m','source_m','pan','people','modules','event','dust','oxygen_kg','water_kg','food_kg','energy_kWh'],...frames])
 csv('shots.csv',[['shot','in','out_exclusive','first_sol','last_sol','subject','camera','lens_mm','title','cut'],...shots.filter(s=>s.lo<=through).map(s=>[s.id,tc(s.first),tc(Math.min(s.last,last)+1),s.lo,Math.min(s.hi,through),s.target,s.rig,s.mm,s.title,s.why])])
 csv('events.csv',[['id','start_sol','peak_sol','end_sol','start_tc','peak_tc','out_exclusive','targets','title'],...data.events.map(e=>[e.id,e.start,e.peak,e.end,tc(frameOf(e.start)),tc(frameOf(e.peak,.58)),tc(frameOf(e.end,1)+1),e.targets.join('|'),e.title])])
+write('terminal.json',JSON.stringify(terminalTable(data),null,2)+'\n')
 write('compressor.json',JSON.stringify(compressorTable(data),null,1)+'\n')
 write('landings.json',JSON.stringify(landingTable(data),null,2)+'\n')
 const plume=[]

@@ -114,6 +114,38 @@ try{
    log('C034 eye matches film in shot 15A',passenger.eye)
    await search('C005')
  }
+ if(limit>=600){
+   await search('D02')
+   await check(535)
+   const readPad=async f=>{
+    const box=await p.locator('#padReadout').getAttribute('data-frame')
+    assert.equal(box,String(f))
+    return control('#padReadout')
+   }
+   for(const [f,q] of [[1885,'已接触'],[1891,'已闭锁'],[1906,'10 / 10 对']]){
+    await click('#panel [data-scope="'+f+'"]')
+    const r=await check(535)
+    assert.equal(r.id,'D02');assert.equal(r.frame,f);assert.equal(r.tab,'object')
+    assert((await readPad(f)).includes(q))
+   }
+   await shot('02-interlock')
+   await p.locator('#jump').fill('573');await p.locator('#jump').press('Enter')
+   await search('D02')
+   await click('#padReadout [data-scope="1996"]')
+   const q=await check(573)
+   assert.equal(q.frame,1996);assert.deepEqual(q.ships,['D02'])
+   assert((await readPad(1996)).includes('0.000 m'))
+   await click('#padReadout [data-scope="2024"]')
+   const text=await readPad(2024)
+   assert(text.includes('首车停稳')&&text.includes('4,300 kg')&&text.includes('12 人'))
+   const plan=await p.evaluate(()=>sol1000.app.record.views[0].preset)
+   await shot('02-bill')
+   await click('#returnCam')
+   const f=await check(573);assert.equal(f.frame,2024);assert.equal(f.mode,'film')
+   assert.deepEqual(await p.evaluate(()=>sol1000.app.record.views[0].preset),plan)
+   log('D02 contact, dual beacon columns, E12 unloading and same-frame camera',2024)
+   await search('C005')
+ }
  await search(baseline.crew.at(-1).id)
  const member=await check(baseline.crew.at(-1).sol)
  assert.equal(member.member,baseline.crew.at(-1).id)

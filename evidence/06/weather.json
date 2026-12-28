@@ -1,0 +1,908 @@
+{
+  "throughSol": 600,
+  "scope": "逐日静态对照，不将对照日末库存滚入下一日。",
+  "method": [
+    "固定各日原始期初储电、仓容、人员与设备、成熟温室、采水和制氧实产。仅将同日尘暴遮光强度设为零。",
+    "光伏少发 = 在线 P × 114.4 × d，居民热控增耗 = 13 × 人数 × d，少收干粮 = 晴天同日收成 × 0.45 × d。",
+    "变化量取正值表达尘暴造成的少发、增耗、减产或未消纳电减少。未消纳电取日账 spill，按发电、负载与容量重算。",
+    "光伏和热控分别单独移除，再联合移除。未消纳电减少加同日期末储电减少，等于光伏少发加热控增耗。",
+    "日期间不累计库存水平。累计储电差仅汇总逐日静态差异，不能解读为期末库存差。"
+  ],
+  "limitations": [
+    "要求各环足额供给、在线设备基荷足额发电，且无额外电力转入或储能损耗。满电时净电量差才可全部归于未消纳电。",
+    "晴天匹配仅核收成、发电和负载的计量条件。粮仓期初、季节角和环境温度不参与这些同日算式。",
+    "没有估计夜间供电、积尘残留、风损、作物生长滞后、调度反应或节余电力可转化的额外产量。",
+    "数值是冻结情景内的条件差额，不能证明真实气象影响或任务安全。"
+  ],
+  "combined": {
+    "dayCount": 18,
+    "allPowerServed": true,
+    "allEndedAtBatteryCapacity": true,
+    "observed": {
+      "generatedKWh": 65401.687872,
+      "demandKWh": 45752.5107268,
+      "spillKWh": 19649.1771452,
+      "solarKWh": 4324.32,
+      "residentLoadKWh": 25385.4,
+      "harvestKg": 54.094640086125
+    },
+    "withoutDust": {
+      "generatedKWh": 69314.167872,
+      "demandKWh": 41751.1107268,
+      "spillKWh": 27563.0571452,
+      "solarKWh": 8236.8,
+      "residentLoadKWh": 21384,
+      "harvestKg": 68.8008141
+    },
+    "effects": {
+      "solarReductionKWh": 3912.48,
+      "addedThermalDemandKWh": 4001.4,
+      "harvestReductionKg": 14.706174013875,
+      "netEnergyMarginReductionKWh": 7913.88,
+      "unusedElectricityReductionKWh": 7913.88,
+      "sameDayBatteryReductionKWh": 0,
+      "pvOnlySpillGainKWh": 3912.48,
+      "heatingOnlySpillGainKWh": 4001.4,
+      "spillInteractionKWh": 0.0
+    }
+  },
+  "events": [
+    {
+      "id": "E07",
+      "start": 348,
+      "through": 365,
+      "completed": true,
+      "totals": {
+        "dayCount": 18,
+        "allPowerServed": true,
+        "allEndedAtBatteryCapacity": true,
+        "observed": {
+          "generatedKWh": 65401.687872,
+          "demandKWh": 45752.5107268,
+          "spillKWh": 19649.1771452,
+          "solarKWh": 4324.32,
+          "residentLoadKWh": 25385.4,
+          "harvestKg": 54.094640086125
+        },
+        "withoutDust": {
+          "generatedKWh": 69314.167872,
+          "demandKWh": 41751.1107268,
+          "spillKWh": 27563.0571452,
+          "solarKWh": 8236.8,
+          "residentLoadKWh": 21384,
+          "harvestKg": 68.8008141
+        },
+        "effects": {
+          "solarReductionKWh": 3912.48,
+          "addedThermalDemandKWh": 4001.4,
+          "harvestReductionKg": 14.706174013875,
+          "netEnergyMarginReductionKWh": 7913.88,
+          "unusedElectricityReductionKWh": 7913.88,
+          "sameDayBatteryReductionKWh": 0,
+          "pvOnlySpillGainKWh": 3912.48,
+          "heatingOnlySpillGainKWh": 4001.4,
+          "spillInteractionKWh": 0.0
+        }
+      },
+      "daily": [
+        {
+          "sol": 348,
+          "dust": 0.1125,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3799.307104,
+            "demandKWh": 2444.2672626,
+            "spillKWh": 1355.0398414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 406.12,
+            "residentLoadKWh": 1240.65,
+            "harvestKg": 3.62876516034375
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2391.6172626,
+            "spillKWh": 1459.1698414,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 51.48,
+            "addedThermalDemandKWh": 52.65,
+            "harvestReductionKg": 0.19350228965625,
+            "netEnergyMarginReductionKWh": 104.13,
+            "unusedElectricityReductionKWh": 104.13,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 51.48,
+            "heatingOnlySpillGainKWh": 52.65,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 349,
+          "dust": 0.225,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3747.827104,
+            "demandKWh": 2496.9172626,
+            "spillKWh": 1250.9098414,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 354.64,
+            "residentLoadKWh": 1293.3,
+            "harvestKg": 3.4352628706875
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2391.6172626,
+            "spillKWh": 1459.1698414,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 102.96,
+            "addedThermalDemandKWh": 105.3,
+            "harvestReductionKg": 0.3870045793125,
+            "netEnergyMarginReductionKWh": 208.26,
+            "unusedElectricityReductionKWh": 208.26,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 102.96,
+            "heatingOnlySpillGainKWh": 105.3,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 350,
+          "dust": 0.3375,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3696.347104,
+            "demandKWh": 2549.5672626,
+            "spillKWh": 1146.7798414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 303.16,
+            "residentLoadKWh": 1345.95,
+            "harvestKg": 3.24176058103125
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2391.6172626,
+            "spillKWh": 1459.1698414,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 154.44,
+            "addedThermalDemandKWh": 157.95,
+            "harvestReductionKg": 0.58050686896875,
+            "netEnergyMarginReductionKWh": 312.39,
+            "unusedElectricityReductionKWh": 312.39,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 154.44,
+            "heatingOnlySpillGainKWh": 157.95,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 351,
+          "dust": 0.45,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3644.867104,
+            "demandKWh": 2523.897262600002,
+            "spillKWh": 1120.9698413999981,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 251.68,
+            "residentLoadKWh": 1398.6,
+            "harvestKg": 3.048258291375
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2313.297262600002,
+            "spillKWh": 1537.489841399998,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 205.92,
+            "addedThermalDemandKWh": 210.6,
+            "harvestReductionKg": 0.774009158625,
+            "netEnergyMarginReductionKWh": 416.52,
+            "unusedElectricityReductionKWh": 416.52,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 205.92,
+            "heatingOnlySpillGainKWh": 210.6,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 352,
+          "dust": 0.5625,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3593.387104,
+            "demandKWh": 2567.7472626,
+            "spillKWh": 1025.6398414,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 200.2,
+            "residentLoadKWh": 1451.25,
+            "harvestKg": 2.85475600171875
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 257.4,
+            "addedThermalDemandKWh": 263.25,
+            "harvestReductionKg": 0.96751144828125,
+            "netEnergyMarginReductionKWh": 520.65,
+            "unusedElectricityReductionKWh": 520.65,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 257.4,
+            "heatingOnlySpillGainKWh": 263.25,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 353,
+          "dust": 0.675,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3541.907104,
+            "demandKWh": 2620.3972626,
+            "spillKWh": 921.5098414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 148.72,
+            "residentLoadKWh": 1503.9,
+            "harvestKg": 2.6612537120625
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 308.88,
+            "addedThermalDemandKWh": 315.9,
+            "harvestReductionKg": 1.1610137379375,
+            "netEnergyMarginReductionKWh": 624.78,
+            "unusedElectricityReductionKWh": 624.78,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 308.88,
+            "heatingOnlySpillGainKWh": 315.9,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 354,
+          "dust": 0.7875,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3490.427104,
+            "demandKWh": 2673.0472626,
+            "spillKWh": 817.3798414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 97.24,
+            "residentLoadKWh": 1556.55,
+            "harvestKg": 2.46775142240625
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 360.36,
+            "addedThermalDemandKWh": 368.55,
+            "harvestReductionKg": 1.35451602759375,
+            "netEnergyMarginReductionKWh": 728.91,
+            "unusedElectricityReductionKWh": 728.91,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 360.36,
+            "heatingOnlySpillGainKWh": 368.55,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 355,
+          "dust": 0.9,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3438.947104,
+            "demandKWh": 2725.6972625999997,
+            "spillKWh": 713.2498414000002,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 45.76,
+            "residentLoadKWh": 1609.2,
+            "harvestKg": 2.27424913275
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 411.84,
+            "addedThermalDemandKWh": 421.2,
+            "harvestReductionKg": 1.54801831725,
+            "netEnergyMarginReductionKWh": 833.04,
+            "unusedElectricityReductionKWh": 833.04,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 411.84,
+            "heatingOnlySpillGainKWh": 421.2,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 356,
+          "dust": 0.8181818181818182,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3476.387104,
+            "demandKWh": 2687.406353509091,
+            "spillKWh": 788.9807504909091,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 83.2,
+            "residentLoadKWh": 1570.909090909091,
+            "harvestKg": 2.4149780706818182
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 374.4,
+            "addedThermalDemandKWh": 382.90909090909093,
+            "harvestReductionKg": 1.4072893793181818,
+            "netEnergyMarginReductionKWh": 757.3090909090909,
+            "unusedElectricityReductionKWh": 757.3090909090909,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 374.4,
+            "heatingOnlySpillGainKWh": 382.90909090909093,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 357,
+          "dust": 0.7363636363636363,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3513.827104,
+            "demandKWh": 2649.1154444181816,
+            "spillKWh": 864.7116595818183,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 120.64,
+            "residentLoadKWh": 1532.6181818181817,
+            "harvestKg": 2.5557070086136364
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 336.96,
+            "addedThermalDemandKWh": 344.6181818181818,
+            "harvestReductionKg": 1.2665604413863636,
+            "netEnergyMarginReductionKWh": 681.5781818181819,
+            "unusedElectricityReductionKWh": 681.5781818181819,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 336.96,
+            "heatingOnlySpillGainKWh": 344.6181818181818,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 358,
+          "dust": 0.6545454545454545,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3551.267104,
+            "demandKWh": 2610.8245353272728,
+            "spillKWh": 940.4425686727274,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 158.08,
+            "residentLoadKWh": 1494.3272727272727,
+            "harvestKg": 2.6964359465454546
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 299.52,
+            "addedThermalDemandKWh": 306.3272727272727,
+            "harvestReductionKg": 1.1258315034545454,
+            "netEnergyMarginReductionKWh": 605.8472727272728,
+            "unusedElectricityReductionKWh": 605.8472727272728,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 299.52,
+            "heatingOnlySpillGainKWh": 306.3272727272727,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 359,
+          "dust": 0.5727272727272728,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3588.707104,
+            "demandKWh": 2572.5336262363635,
+            "spillKWh": 1016.1734777636365,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 195.52,
+            "residentLoadKWh": 1456.0363636363636,
+            "harvestKg": 2.8371648844772728
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 262.08,
+            "addedThermalDemandKWh": 268.03636363636366,
+            "harvestReductionKg": 0.9851025655227272,
+            "netEnergyMarginReductionKWh": 530.1163636363636,
+            "unusedElectricityReductionKWh": 530.1163636363636,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 262.08,
+            "heatingOnlySpillGainKWh": 268.03636363636366,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 360,
+          "dust": 0.4909090909090909,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3626.147104,
+            "demandKWh": 2534.2427171454547,
+            "spillKWh": 1091.9043868545455,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 232.96,
+            "residentLoadKWh": 1417.7454545454545,
+            "harvestKg": 2.977893822409091
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 224.64,
+            "addedThermalDemandKWh": 229.74545454545455,
+            "harvestReductionKg": 0.8443736275909091,
+            "netEnergyMarginReductionKWh": 454.38545454545454,
+            "unusedElectricityReductionKWh": 454.38545454545454,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 224.64,
+            "heatingOnlySpillGainKWh": 229.74545454545455,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 361,
+          "dust": 0.4090909090909091,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3663.587104,
+            "demandKWh": 2495.9518080545454,
+            "spillKWh": 1167.6352959454546,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 270.4,
+            "residentLoadKWh": 1379.4545454545455,
+            "harvestKg": 3.118622760340909
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 187.2,
+            "addedThermalDemandKWh": 191.45454545454547,
+            "harvestReductionKg": 0.7036446896590909,
+            "netEnergyMarginReductionKWh": 378.6545454545454,
+            "unusedElectricityReductionKWh": 378.6545454545454,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 187.2,
+            "heatingOnlySpillGainKWh": 191.45454545454547,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 362,
+          "dust": 0.32727272727272727,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3701.027104,
+            "demandKWh": 2457.660898963636,
+            "spillKWh": 1243.3662050363637,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 307.84,
+            "residentLoadKWh": 1341.1636363636364,
+            "harvestKg": 3.2593516982727273
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 149.76,
+            "addedThermalDemandKWh": 153.16363636363636,
+            "harvestReductionKg": 0.5629157517272727,
+            "netEnergyMarginReductionKWh": 302.9236363636364,
+            "unusedElectricityReductionKWh": 302.9236363636364,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 149.76,
+            "heatingOnlySpillGainKWh": 153.16363636363636,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 363,
+          "dust": 0.24545454545454545,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3738.467104,
+            "demandKWh": 2419.3699898727273,
+            "spillKWh": 1319.0971141272728,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 345.28,
+            "residentLoadKWh": 1302.8727272727272,
+            "harvestKg": 3.4000806362045455
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 112.32,
+            "addedThermalDemandKWh": 114.87272727272727,
+            "harvestReductionKg": 0.42218681379545453,
+            "netEnergyMarginReductionKWh": 227.19272727272727,
+            "unusedElectricityReductionKWh": 227.19272727272727,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 112.32,
+            "heatingOnlySpillGainKWh": 114.87272727272727,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 364,
+          "dust": 0.16363636363636364,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3775.907104,
+            "demandKWh": 2381.079080781818,
+            "spillKWh": 1394.828023218182,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 382.72,
+            "residentLoadKWh": 1264.581818181818,
+            "harvestKg": 3.5408095741363637
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 74.88,
+            "addedThermalDemandKWh": 76.58181818181818,
+            "harvestReductionKg": 0.28145787586363635,
+            "netEnergyMarginReductionKWh": 151.4618181818182,
+            "unusedElectricityReductionKWh": 151.4618181818182,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 74.88,
+            "heatingOnlySpillGainKWh": 76.58181818181818,
+            "spillInteractionKWh": 0.0
+          }
+        },
+        {
+          "sol": 365,
+          "dust": 0.08181818181818182,
+          "population": 36,
+          "onlinePowerStations": 4,
+          "mature": 3,
+          "batteryOpenKWh": 6000,
+          "capacityKWh": 6000,
+          "basePowerKWh": 3393.187104,
+          "fullAfterActualDay": true,
+          "observed": {
+            "generatedKWh": 3813.347104,
+            "demandKWh": 2342.788171690909,
+            "spillKWh": 1470.558932309091,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 420.16,
+            "residentLoadKWh": 1226.290909090909,
+            "harvestKg": 3.681538512068182
+          },
+          "withoutDust": {
+            "generatedKWh": 3850.787104,
+            "demandKWh": 2304.4972626,
+            "spillKWh": 1546.2898414000001,
+            "batteryCloseKWh": 6000,
+            "solarKWh": 457.6,
+            "residentLoadKWh": 1188,
+            "harvestKg": 3.82226745
+          },
+          "effects": {
+            "solarReductionKWh": 37.44,
+            "addedThermalDemandKWh": 38.29090909090909,
+            "harvestReductionKg": 0.14072893793181818,
+            "netEnergyMarginReductionKWh": 75.7309090909091,
+            "unusedElectricityReductionKWh": 75.7309090909091,
+            "sameDayBatteryReductionKWh": 0,
+            "pvOnlySpillGainKWh": 37.44,
+            "heatingOnlySpillGainKWh": 38.29090909090909,
+            "spillInteractionKWh": 0.0
+          }
+        }
+      ],
+      "peakSol": 355,
+      "peakControlledInputs": {
+        "population": 36,
+        "active": [
+          "T01",
+          "P01",
+          "I01",
+          "O01",
+          "H01",
+          "G01",
+          "D01",
+          "L01",
+          "H02",
+          "P02",
+          "G02",
+          "B01",
+          "I02",
+          "O02",
+          "H03",
+          "P03",
+          "G03",
+          "L02",
+          "B02",
+          "O03",
+          "H04",
+          "P04",
+          "G04",
+          "I03"
+        ],
+        "offline": [],
+        "moduleCount": 24,
+        "mature": 3,
+        "basePower": 3393.187104,
+        "batteryOpenKWh": 6000,
+        "capacityKWh": 6000,
+        "extractedWaterKg": 56.39999999999996,
+        "oxygenProducedKg": 30.70143855,
+        "standbyKWh": 144,
+        "greenhouseKWh": 480,
+        "oxygenKWh": 368.41726259999996,
+        "waterKWh": 124.07999999999993
+      },
+      "priorClear": {
+        "sol": 347,
+        "matched": false,
+        "differingFactors": [
+          "extractedWaterKg",
+          "waterKWh"
+        ],
+        "measuredClear": {
+          "generatedKWh": 3850.787104,
+          "demandKWh": 2391.6172626,
+          "spillKWh": 1459.1698414,
+          "batteryCloseKWh": 6000,
+          "solarKWh": 457.6,
+          "residentLoadKWh": 1188,
+          "harvestKg": 3.82226745
+        },
+        "clearMinusEstimated": {
+          "generatedKWh": 0.0,
+          "demandKWh": 87.12000000000009,
+          "spillKWh": -87.12000000000009,
+          "batteryCloseKWh": 0,
+          "solarKWh": 0.0,
+          "residentLoadKWh": 0,
+          "harvestKg": 0.0
+        },
+        "peakMinusReferenceDemandKWh": 334.0799999999999
+      },
+      "nextClear": {
+        "sol": 366,
+        "matched": true,
+        "differingFactors": [],
+        "measuredClear": {
+          "generatedKWh": 3850.787104,
+          "demandKWh": 2304.4972626,
+          "spillKWh": 1546.2898414000001,
+          "batteryCloseKWh": 6000,
+          "solarKWh": 457.6,
+          "residentLoadKWh": 1188,
+          "harvestKg": 3.82226745
+        },
+        "clearMinusEstimated": {
+          "generatedKWh": 0.0,
+          "demandKWh": 0.0,
+          "spillKWh": 0.0,
+          "batteryCloseKWh": 0,
+          "solarKWh": 0.0,
+          "residentLoadKWh": 0,
+          "harvestKg": 0.0
+        },
+        "peakMinusReferenceDemandKWh": 421.2
+      }
+    }
+  ],
+  "sourceSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "data/state.json": "8ac377ce8e5d56af24476e1722fa3b0ed22ab744e38f7c5adaa5a33ac260ba67"
+  }
+}

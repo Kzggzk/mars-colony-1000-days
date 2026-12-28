@@ -1,0 +1,166 @@
+[
+  {
+    "sha256": "9e55307e66ef9c98d5927ba6a8510c5b36dafec0e89d3c198b227eb945c3a87f",
+    "rows": [
+      {
+        "f": 2020,
+        "strongX": 1579,
+        "strongY": 1325,
+        "xEnergy": 65122086
+      },
+      {
+        "f": 2021,
+        "strongX": 0,
+        "strongY": 922,
+        "xEnergy": 2692850
+      },
+      {
+        "f": 2022,
+        "strongX": 0,
+        "strongY": 902,
+        "xEnergy": 2586743
+      },
+      {
+        "f": 2023,
+        "strongX": 0,
+        "strongY": 976,
+        "xEnergy": 2683432
+      },
+      {
+        "f": 2024,
+        "strongX": 68,
+        "strongY": 1072,
+        "xEnergy": 11035024
+      },
+      {
+        "f": 2025,
+        "strongX": 1582,
+        "strongY": 1292,
+        "xEnergy": 63512723
+      }
+    ]
+  },
+  {
+    "sha256": "cc57f49221922a7e1335834b2bc5379cac4f3616268d8aa7e7bce6c323dbb7e3",
+    "rows": [
+      {
+        "f": 2020,
+        "strongX": 1579,
+        "strongY": 1325,
+        "xEnergy": 65022804
+      },
+      {
+        "f": 2021,
+        "strongX": 0,
+        "strongY": 918,
+        "xEnergy": 2670497
+      },
+      {
+        "f": 2022,
+        "strongX": 0,
+        "strongY": 890,
+        "xEnergy": 2567703
+      },
+      {
+        "f": 2023,
+        "strongX": 0,
+        "strongY": 965,
+        "xEnergy": 2683375
+      },
+      {
+        "f": 2024,
+        "strongX": 70,
+        "strongY": 1067,
+        "xEnergy": 11033897
+      },
+      {
+        "f": 2025,
+        "strongX": 1583,
+        "strongY": 1292,
+        "xEnergy": 63603852
+      }
+    ]
+  },
+  {
+    "sha256": "c8881170b02c5bd894d412c3c7aa9e5ef41e6ca3c899e7eb53333dc82af03700",
+    "rows": [
+      {
+        "f": 2020,
+        "strongX": 1579,
+        "strongY": 1322,
+        "xEnergy": 65080044
+      },
+      {
+        "f": 2021,
+        "strongX": 1570,
+        "strongY": 1309,
+        "xEnergy": 63929857
+      },
+      {
+        "f": 2022,
+        "strongX": 1570,
+        "strongY": 1305,
+        "xEnergy": 63153288
+      },
+      {
+        "f": 2023,
+        "strongX": 1564,
+        "strongY": 1297,
+        "xEnergy": 63213153
+      },
+      {
+        "f": 2024,
+        "strongX": 1577,
+        "strongY": 1282,
+        "xEnergy": 63119284
+      },
+      {
+        "f": 2025,
+        "strongX": 1582,
+        "strongY": 1291,
+        "xEnergy": 63554527
+      }
+    ]
+  },
+  {
+    "sha256": "445648e508c7ee35a00a82fac18f1c94ef864c7df7101ebfec9d407ff05c6989",
+    "rows": [
+      {
+        "f": 2020,
+        "strongX": 1579,
+        "strongY": 1322,
+        "xEnergy": 65073783
+      },
+      {
+        "f": 2021,
+        "strongX": 1570,
+        "strongY": 1309,
+        "xEnergy": 63926955
+      },
+      {
+        "f": 2022,
+        "strongX": 1568,
+        "strongY": 1305,
+        "xEnergy": 63146084
+      },
+      {
+        "f": 2023,
+        "strongX": 1564,
+        "strongY": 1296,
+        "xEnergy": 63186767
+      },
+      {
+        "f": 2024,
+        "strongX": 1577,
+        "strongY": 1281,
+        "xEnergy": 63131512
+      },
+      {
+        "f": 2025,
+        "strongX": 1583,
+        "strongY": 1290,
+        "xEnergy": 63595421
+      }
+    ]
+  }
+]

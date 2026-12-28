@@ -27,7 +27,7 @@ def site(id,x,y,z):
     r=sites[id]
     return [r['x']+x,r['y']+y,r['z']+z]
 def emit(row,id,anchor):
-    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
     anchor=anchor or keys.get(row['rig'],'center')
     return anchors[id][anchor] if isinstance(anchor,str) else anchor
 def location(row,source):
@@ -266,6 +266,30 @@ def flyby(ev):
     flight_log.extend(records)
 
 
+def terminal(ev):
+    bank=json.loads((args.conform/'terminal.json').read_text(encoding='utf-8'))
+    pad=bank['id']
+    assert (bank['event'],pad)==(ev['id'],'D02')
+    a,b,c=bank['transitions']
+    # The drive is not constant speed. Use the horizontal carriage speed and
+    # then vertical detent velocity, preserving the intervening hold.
+    for start,end,channel,at,fr,gain in [(bank['first'],a['frame'],'travel',a['xyz'],154,.034),
+                                          (a['frame']+1,b['frame'],'drop',b['xyz'],215,.029)]:
+        pts=[r for r in bank['samples'] if start<=r['f']<=end]
+        dx=np.maximum(np.gradient([r[channel] for r in pts]),0)
+        speed=np.interp(np.arange((end-start)*spf)/spf,np.arange(len(dx)),dx/np.max(dx))
+        t=np.arange(len(speed))/SR
+        drive=osc(np.cumsum(fr*(.48+.84*speed))/SR)
+        dry=(drive+.37*noise(len(t),287,2300,'D02 motor',channel))*speed*ramp(t/.031)*ramp((t[-1]-t)/.035)
+        _,d,p=location(rows[start],at)
+        add(fx,start/FPS,dry,p,gain*.72)
+        add(fx,start/FPS+d/240,dry,p,gain*.32/(1+d/26))
+    for item,kind,level,mass in [(a,'steel',.225,1.55),(b,'clamp',.251,1.08),(c,'relay',.104,.47)]:
+        hit(item['frame']/FPS,kind,level,0,item['xyz'],'D02 '+item['name'],mass,pad)
+    # Instrument telemetry from the two energised rows, not acoustic LED noise.
+    for pair in bank['circuits']:
+        hit(pair['frame']/FPS,'relay',.053,0,pair['xyz'],pair['name'],.61,pad)
+
 def compressor(ev):
     bank=json.loads((args.conform/'compressor.json').read_text(encoding='utf-8'))
     pad=bank['id']
@@ -335,7 +359,7 @@ for i,row in enumerate(rows):
     span[day][1]=i
 for rec in days['modules']:
     day=rec['sol']
-    if day==1:continue
+    if day==1 or rec['id']=='D02':continue
     first,last=span[day];at=(first+.55*(last-first))/FPS
     hit(at,'relay',.087,0,'macro',rec['id']+' commissioned',emitter=rec['id'])
 for ev in days['events']:
@@ -386,6 +410,8 @@ for ev in days['events']:
         servo(lo+.512*m,lo+.809*m,.017,.23,244)
         hit(lo+.809*m,'clamp',.189,.19,tag='B01 pressure door')
         hit(lo+.934*m,'relay',.116,.48,tag='B01 interlock')
+    elif ev['id']=='E11':
+        terminal(ev)
     elif ev['kind']=='expansion':
         servo(lo,lo+.71,.018,.31,327)
         hit(lo+.71,'clamp',.171,.2,tag=ev['id']+' connected')

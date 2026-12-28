@@ -41,7 +41,7 @@ const rows=[
  ['24',1796/24,467,534,'laboratory','L03',35,'走廊里的分工','沿实验室到走廊，转向第二个交通节点。'],
  ['25',78,535,572,'pad','D02',35,'第二发射坪','保留空坪，辨认与第一坪的间距。'],
  ['26',82,573,573,'landing','D02',30,'换一个入口','原地构图接船，核对第二坪开始使用。'],
- ['27',85,574,630,'rack','P06',31,'七路发电','太阳板与传输端的秩序建立节奏。'],
+ ['27',2054/24,574,630,'rack','P06',31,'七路发电','太阳板与传输端的秩序建立节奏。'],
  ['28',89,631,636,'blackout','P06',33,'汇流排断开','耳朵先察觉缺拍，看到断开的 3 路和储电下降。'],
  ['29',94,637,669,'blackout','P06',33,'重新充电','固定角度追踪恢复，电池随后回填。'],
  ['30',97,670,670,'tower','D02',33,'第 84 位居民','从已恢复的电站引向新着陆。'],
@@ -72,6 +72,17 @@ export const shots=spans.flatMap(s=>s.id==='15'?[
 ]:s.id==='23'?[
   {...s,id:'23A',last:1762,end:1763/FPS,title:'第 60 位居民',why:'剖视上层，12 个乘员位与 4 个空位随舱下落。'},
   {...s,id:'23B',first:1763,start:1763/FPS,rig:'waybill',mm:35,title:'第 5 张货单',why:'切到同一艘船的下层，卸下货车后留出货签与载员灯点。'}
+]:s.id==='24'?[
+  {...s,id:'24A',hi:500,last:1833,end:1834/FPS},
+  {...s,id:'24B',lo:501,first:1834,start:1834/FPS,rig:'earthwork',target:'P05',mm:26,title:'东侧平场',why:'把既有 P05 当参照物，比较第 518 日新配电端接入前后的坑缘。'}
+]:s.id==='25'?[
+  {...s,id:'25A',hi:535,rig:'connect',mm:39,last:1896,end:1897/FPS,title:'第二坪接电',why:'接头落座后，第一组灯才获得供电。'},
+  {...s,id:'25B',hi:548,rig:'beacons',mm:28,first:1897,last:1928,start:1897/FPS,end:1929/FPS,title:'引导灯自检',why:'跟着两列信号向着陆面移动。'},
+  {...s,id:'25C',lo:549,rig:'dualPads',mm:33,first:1929,start:1929/FPS,title:'两个入口',why:'把旧坪、新坪和两者间的供电阵列放回同一地形。'}
+]:s.id==='26'?[
+  {...s,id:'26A',rig:'padShadow',last:1987,end:1988/FPS,mm:28,title:'新坪首航',why:'保持东西轴，从高处看船影与落点逐渐重叠。'},
+  {...s,id:'26B',rig:'shoe',first:1988,start:1988/FPS,last:2019,end:2020/FPS,mm:31,title:'新坪承重',why:'从坪面高度看悬架压缩、回弹和舱门展开。'},
+  {...s,id:'26C',rig:'billSide',first:2020,start:2020/FPS,mm:40,title:'第六批的运单',why:'沿着第一车的滚动方向，核对货单上这一航班的总量。'}
 ]:s.id==='09'?[
   {...s,id:'09A',hi:105,last:650,end:651/FPS,rig:'residents',target:'H01',mm:33,title:'12 人在地面',why:'第一批新成员在 H01 门廊聚齐，装货声延续至场内。'},
   {...s,id:'09B',lo:106,hi:134,first:651,last:695,start:651/FPS,end:696/FPS,rig:'bunks',target:'H02',mm:36,title:'空出的 12 张床',why:'剖开 H02，左右各两列三层铺位。先有床位，人员随后抵达。'},
@@ -92,7 +103,7 @@ function boundary(s,day){
 // Retime the cut to the unloaded pallet. This is a strictly increasing
 // bijection, including the parked interval, so every frame has its own phase.
 // Piecewise points are (relative frame, kinematic phase).
-const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]]}
+const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]],573:[[0,0],[28,.58],[36,36/47],[56,.9991],[85,1]]}
 function mapTime(knots,t,inv=false){
  const a=inv?1:0,b=1-a
  if(t<=knots[0][a])return knots[0][b]

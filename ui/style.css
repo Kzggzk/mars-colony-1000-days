@@ -121,3 +121,13 @@ body.filming #meta{gap:10px}
 .marginRead .gap{color:#94ebd2;margin:3px 0 5px}.marginRead .lost{color:#ffd09f}
 .marginRead summary{cursor:pointer;color:#d1dcdb;font-size:11.5px}.marginRead summary:focus-visible{outline:2px solid #94ebd2}
 .marginRead .group{gap:6px;flex-wrap:wrap}
+
+.instruments{border:1px solid #364a46;border-radius:10px;padding:11px 12px 2px;background:#172321;margin:13px 0 16px;font-size:12px;font-variant-numeric:tabular-nums}
+.instruments .group b{color:#9cddc6;letter-spacing:.025em}
+#panel .instruments p{font-size:12px;line-height:1.55;color:#c3cdc6;margin:0 0 10px}
+#panel .instruments .group small{font:11px ui-monospace,monospace}
+#panel .instruments .gridlink{margin-bottom:10px}
+#panel .flightRow{display:grid;width:100%;border-bottom:1px solid #34403f;border-radius:0;padding:11px 4px;grid-template-columns:1fr 1.5fr 1fr 1.65fr;gap:4px;text-align:left;color:#d3d9d7;font-size:12px;font-variant-numeric:tabular-nums}
+#panel .flightRow b{color:#91dac4}
+#panel .flightRow span:last-child{text-align:right}
+#panel .flightRow:hover{background:#23332f}

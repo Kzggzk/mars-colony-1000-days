@@ -50,7 +50,7 @@ by('ticks').innerHTML=axis.map((d,i)=>`<b style="left:${i===axis.length-1?100:fr
 by('marks').innerHTML=state.events.map(e=>`<button style="left:${100*frameOf(e.start)/max}%;--tint:${kinds[e.kind][1]}" title="${e.id} · Sol ${e.start} · ${e.title}" aria-label="${e.id} ${e.title}" data-event="${e.id}"><i></i></button>`).join('')
 let panelHash=''
 function panel(reset=false,force=false){
- const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent].join('/')
+ const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent,ui.tab==='object'&&ui.id[0]==='D'&&!ui.member?ui.frame:''].join('/')
  if(!force&&key===panelHash)return
  const p=by('panel'),scroll=reset?0:p.scrollTop,old=by('rate'),focus=document.activeElement
  const hadFocus=p.contains(focus),idx=hadFocus?[...p.querySelectorAll('button,input')].indexOf(focus):-1
@@ -406,6 +406,12 @@ document.addEventListener('click',e=>{
  else if(a.loop){if(ui.tab!=='life')showTab('life');ui.loop=a.loop;panel(true,true)}
  else if(a.event)revealEvent(a.event)
  else if(a.replay)revealEvent(a.replay,true)
+ else if(a.scope){
+   const c=atFrame(+a.scope)
+   if(c.frame>max||!state.days[c.sol-1]?.active.includes(c.shot.target))return
+   pause();ui.shot=null;ui.member=null;ui.frame=c.frame;ui.id=c.shot.target;ui.locked=true
+   ui.mode='free';ui.free=directed(c);draw()
+ }
  else if(a.cabin){
    const person=crewById[a.cabin]
    if(!person||!eventById[person.event])return

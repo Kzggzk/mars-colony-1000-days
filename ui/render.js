@@ -2,7 +2,7 @@ import * as T from 'three'
 import {createWorld,layout,cabinView} from '../scene/index.js'
 import {anchors} from '../scene/layout.js'
 import {atFrame,frameOf} from '../film/timeline.js'
-import {landingPose} from '../scene/motion.js'
+import {landingPose,cargoKinematics} from '../scene/motion.js'
 import {directed,viewMatrix,inspection,cameraAt} from '../film/camera.js'
 
 // Physical depth-of-field and camera shutter on a linear HDR buffer.
@@ -12,12 +12,13 @@ function lens(r,w,h,msaa=2){
  const cap=r.extensions.has('EXT_color_buffer_float')
  const rt=new T.WebGLRenderTarget(w,h,{type:cap?T.HalfFloatType:T.UnsignedByteType,depthTexture:new T.DepthTexture(w,h),samples:msaa})
  const stage=new T.Scene(),quadCam=new T.OrthographicCamera(-1,1,1,-1,0,1)
- const uniforms={raw:{value:rt.texture},depth:{value:rt.depthTexture},inv:{value:new T.Matrix4()},prev:{value:new T.Matrix4()},wh:{value:new T.Vector2(w,h)},params:{value:new T.Vector4()},stop:{value:1},ride:{value:new T.Vector3()},airframe:{value:new T.Vector4()}}
+ const uniforms={raw:{value:rt.texture},depth:{value:rt.depthTexture},inv:{value:new T.Matrix4()},prev:{value:new T.Matrix4()},wh:{value:new T.Vector2(w,h)},params:{value:new T.Vector4()},stop:{value:1},ride:{value:new T.Vector3()},airframe:{value:new T.Vector4()},cargoNow:{value:new T.Matrix4()},cargoPrev:{value:new T.Matrix4()},cargoMoving:{value:false}}
  const shader=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms,
  vertexShader:'varying vec2 st; void main(){st=uv;gl_Position=vec4(position.xy,0.,1.);}',
  fragmentShader:`
  varying vec2 st; uniform sampler2D raw,depth;uniform mat4 inv,prev;uniform vec2 wh;
  uniform vec4 params;uniform float stop;uniform vec3 ride;uniform vec4 airframe;
+ uniform mat4 cargoNow,cargoPrev; uniform bool cargoMoving;
  float linearZ(float d){return (params.x*params.y)/(params.y-d*(params.y-params.x));}
  void main(){
   float d=texture2D(depth,st).x;
@@ -33,6 +34,14 @@ function lens(r,w,h,msaa=2){
     rider=(delta.y>=.16&&delta.y<9.2&&length(delta.xz)<(delta.y<4.6?6.2:3.35))?1.:0.;
   }
   world.xyz+=ride*world.w*rider;
+  if(cargoMoving){
+    // Transform only pixels inside the moving assembly to their previous
+    // material point. The deck, ramp and horizon retain camera parallax.
+    vec4 point=cargoNow*world;
+    vec3 local=point.xyz/point.w;
+    if(abs(local.x)<.756 && abs(local.z)<.575 && local.y>-.147 && local.y<1.88)
+      world=cargoPrev*point;
+  }
   vec4 p=prev*world;
   vec2 vel=clamp((p.xy/p.w-(st*2.-1.))*.25*wh,vec2(-18.),vec2(18.));
   float focus=params.z, f=params.w/1000.;
@@ -57,12 +66,17 @@ function lens(r,w,h,msaa=2){
   #include <colorspace_fragment>
  }`})
  const quad=new T.Mesh(new T.PlaneGeometry(2,2),shader);stage.add(quad)
- return {draw(scene,cam,preset,pv,prior,ride,body){
+ return {draw(scene,cam,preset,pv,prior,ride,body,cargo){
    r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
    r.render(scene,cam)
    const performance={...r.info.render}
    uniforms.inv.value.copy(pv).invert();uniforms.prev.value.copy(prior)
    uniforms.params.value.set(cam.near,cam.far,preset.focus,preset.mm)
+   uniforms.cargoMoving.value=!!cargo
+   if(cargo){
+    uniforms.cargoNow.value.copy(cargo.now).invert()
+    uniforms.cargoPrev.value.copy(cargo.prior)
+   }
    uniforms.stop.value=preset.aperture||6;uniforms.ride.value.copy(ride);uniforms.airframe.value.copy(body)
    r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
    return performance
@@ -119,8 +133,16 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    if(post&&list.length===1){
     const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
     const ride=new T.Vector3(),body=new T.Vector4(0,0,0,0)
+    let cargo=null
     if(kind==='film'&&clock.frame>clock.shot.first){
      if(clock.shot.rig==='cabin')ride.subVectors(priorCam.position,cam.position)
+     if(clock.shot.rig==='billSide'){
+      const pallet=world.vehicles.get(target).getObjectByName('Cargo pallet')
+      const prevCargo=cargoKinematics(atFrame(clock.frame-1).phase)
+      const prior=new T.Matrix4().makeRotationX(prevCargo.pitch)
+      prior.setPosition(0,prevCargo.y,prevCargo.z).premultiply(pallet.parent.matrixWorld)
+      if(prevCargo.progress<1)cargo={now:pallet.matrixWorld,prior}
+     }
      if(clock.shot.rig==='manifest'){
       const now=landingPose(clock.phase),previous=landingPose(atFrame(clock.frame-1).phase),site=layout[target]
       const dy=now.altitude+now.suspension
@@ -128,7 +150,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
       ride.y=previous.altitude+previous.suspension-dy
      }
     }
-    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride,body)
+    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride,body,cargo)
    }else{
     r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam);metrics=r.info.render
    }

@@ -1,3 +1,4 @@
+import {padReadout} from './pad.js'
 import {waterFrontier,missingPrimary} from './margin.js'
 import {layout} from '../scene/layout.js'
 import {frameOf,tc} from '../film/timeline.js'
@@ -111,7 +112,7 @@ function events(d,current){
    <time>${e.id}</time><span><b>${e.title}</b><small>Sol ${e.start}${e.end!==e.start?'–'+e.end:''}　·　${kind[0]}　·　${e.targets.join(' ')}</small></span></button>${focus?`<div class="eventInfo"><p>${e.description}</p><div class="gridlink"><button data-replay="${e.id}">${icons('play')} 回放</button>${e.peak>e.start?`<button data-day="${e.peak}">峰值日</button>`:''}${e.id==='E01'&&n>=75?'<button data-firstcrop>看首收</button>':''}${e.targets.map(x=>`<button data-id="${x}">查 ${x}</button>`).join('')}</div></div>`:''}`
  }).join('')}`
 }
-function object(d,id,member){
+function object(d,id,member,frame){
  const m=moduleById[id],p=layout[id],r=roles[m.type],people=residentsByHome[id]?.filter(v=>v.sol<=d.sol)??[]
  const off=d.offline.includes(id),from=eventById[member?.event]
  const hours=state.events.filter(e=>e.start<=d.sol&&e.targets.includes(id)).map(e=>e.id)
@@ -122,6 +123,7 @@ function object(d,id,member){
  ${member?`<div class="em"><strong>${member.id}</strong><p>Sol ${member.sol} · ${from?from.id+' 经 '+from.targets[0]+' 到达':'首批成员'}<br>分配至 ${member.home} ${from&&member.sol===d.sol?'· 当前随船':''}</p><div class="gridlink">${go(member.sol,'看抵达日')}<button data-mode="pov">本人视角</button>${from?`<button data-cabin="${member.id}">随船着陆</button>`:''}</div></div>`:''}
  ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z,1)+' m')}
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
+ ${m.type==='D'&&!member?padReadout(d,id,frame):''}
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
  ${people.length?'<h3>常住名册</h3>'+chips(people.map(p=>p.id)):''}
@@ -157,10 +159,10 @@ function test(d,b,rate){
  <div class="gridlink">${first?`<button data-day="${first.sol}">首个缺口</button>`:''}<button data-day="${n}">看期末</button><button data-rate="90">90%</button><button data-rate="93">同基准</button></div>
  <button class="ghost" data-act="variant">${icons('download')} 导出试验日账</button></div>`
 }
-export function panelContent({day,tab,loop,id,member,runningEvent,variant,rate}){
+export function panelContent({day,tab,loop,id,member,runningEvent,variant,rate,frame}){
  if(tab==='life')return loop?daily(day,loop):life(day)
  if(tab==='events')return events(day,runningEvent)
- if(tab==='object')return object(day,id,member)
+ if(tab==='object')return object(day,id,member,frame)
  return test(day,variant,rate)
 }
 export function splits(day,variant,rate){
