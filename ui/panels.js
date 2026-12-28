@@ -1,5 +1,7 @@
 import {cropCard,foodPanel,lockCard} from './facility.js'
 import {outageView} from './electrical.js'
+import {cargoCaseCard} from './cargo-case.js'
+import {stormCard} from './weather.js'
 import {storesCard} from './stores.js'
 import {padReadout} from './pad.js'
 import {waterFrontier,missingPrimary} from './margin.js'
@@ -89,7 +91,7 @@ function daily(d,key){
  ${key==='energy'&&state.days.length>=638?'<div class="gridlink"><button data-grid="636">看电池最低点 · E13</button></div>':''}
  <p>全期库存，竖线指向当前日。${why}</p><h3>日末结算</h3>${fields.map(([t,k])=>row(t,num(r[k],4),k==='close'?'total':'')).join('')}
  ${row('库容',r.cap===null?'随船配给':num(r.cap,1))}<h3>生产条件</h3>${more.map(([k,v])=>row(k,v)).join('')}
- ${key==='food'?foodPanel(d)+storesCard(state,d):''}
+ ${key==='food'?foodPanel(d)+storesCard(state,d)+cargoCaseCard(state,d):''}
  <h3>上游设施</h3>${chips(available(d,inputs))}${key==='water'?'<button class="link" data-tab="test">试改废水回收率</button>':''}
  <div class="hint">收支按未舍入值求和。逐日明细可从这里导出。</div>
  <button class="ghost" data-act="csv">${icons('download')} 导出所有日账</button>`
@@ -106,6 +108,7 @@ function life(d){
  }).join('')}</div>
  <div class="hint">${hint}</div>
  <div class="gridlink quick">${live?`<button data-event="${live.id}">回放 ${live.id}</button>`:next?`<button data-event="${next.id}">前往 ${next.id} ${icons('right')}</button>`:''}
+ ${n===1000?'<button data-final="3264">看 8 站联调</button>':''}
  <button data-day="${d.sol===n?1:n}">${d.sol===n?'回到首日':'查看第 '+n+' 日'}</button></div>`
 }
 function events(d,current){
@@ -114,7 +117,7 @@ function events(d,current){
  ${state.events.map(e=>{
    const on=d.sol>=e.start&&d.sol<=e.end,focus=current===e.id,kind=kinds[e.kind]
    return `<button class="event ${on?'active':''}" data-event="${e.id}" style="--tint:${kind[1]}">
-   <time>${e.id}</time><span><b>${e.title}</b><small>Sol ${e.start}${e.end!==e.start?'–'+e.end:''}　·　${kind[0]}　·　${e.targets.join(' ')}</small></span></button>${focus?`<div class="eventInfo"><p>${e.description}</p><div class="gridlink"><button data-replay="${e.id}">${icons('play')} 回放</button>${e.id==='E13'?'<button data-grid="631">看四屏</button>':''}${e.peak>e.start?`<button data-day="${e.peak}">峰值日</button>`:''}${e.id==='E01'&&n>=75?'<button data-firstcrop>看首收</button>':''}${e.targets.map(x=>`<button data-id="${x}">查 ${x}</button>`).join('')}</div></div>`:''}`
+   <time>${e.id}</time><span><b>${e.title}</b><small>Sol ${e.start}${e.end!==e.start?'–'+e.end:''}　·　${kind[0]}　·　${e.targets.join(' ')}</small></span></button>${focus?`<div class="eventInfo"><p>${e.description}</p><div class="gridlink"><button data-replay="${e.id}">${icons('play')} 回放</button>${e.id==='E13'?'<button data-grid="631">看四屏</button>':''}${e.id==='E17'?'<button data-storm="936">峰值四屏</button>':''}${e.id==='E18'?'<button data-arrive="3125">末批放行</button>':''}${e.peak>e.start?`<button data-day="${e.peak}">峰值日</button>`:''}${e.id==='E01'&&n>=75?'<button data-firstcrop>看首收</button>':''}${e.targets.map(x=>`<button data-id="${x}">查 ${x}</button>`).join('')}</div></div>`:''}`
  }).join('')}`
 }
 function object(d,id,member,frame){
@@ -129,6 +132,7 @@ function object(d,id,member,frame){
  ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z||0,1)+' m')}
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
  ${m.type==='D'&&!member?padReadout(d,id,frame):''}
+ ${id==='P10'?stormCard(d,frame):''}
  ${m.type==='P'?outageView(d,frame):''}
  ${id==='I06'?waterBoard(d):''}
  ${id==='L06'?`<div id="labWater" class="instruments"><div class="group"><b>水样室</b><small>H₂O</small></div>

@@ -181,9 +181,22 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
       ride.y=previous.altitude+previous.suspension-dy
      }
     }
+    // The final dolly is short enough for disocclusion to matter. Resample
+    // the joint, the camera and the still-visible mirror at shutter substeps.
+    // Do not add optical flow a second time to an integrated camera move.
+    const closeout=kind==='film'&&clock.shot.rig==='crown'&&clock.frame>=3391&&clock.frame<=3427
     const motion=kind==='film'&&clock.shot.rig==='latch'&&clock.frame>=11&&clock.frame<=26?
-      offset=>world.update(current,clock.seconds+offset/24,view.options):null
-    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride,body,cargo,motion)
+      offset=>world.update(current,clock.seconds+offset/24,view.options):closeout?offset=>{
+        const f=clock.frame+offset,seconds=f/24
+        const lens=directed({...clock,seconds,frame:f})
+        world.update(current,seconds,{...view.options,eye:lens.eye})
+        viewMatrix(T,cam,lens,aspect)
+        // A single probe samples the local incoming field. Refresh if an
+        // exposure spans a change of the H01 lamps, or after touching the
+        // latch, which has entered the field of the probe.
+        if([3391,3396,3402,3408,3414,3417].includes(clock.frame))polish.update(cam,ch,f)
+      }:null
+    metrics=post.draw(world.scene,cam,preset,matrix,closeout?matrix:prev,ride,body,cargo,motion)
     view.exposures=metrics.exposures
    }else{
     r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam);metrics=r.info.render

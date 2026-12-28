@@ -162,3 +162,12 @@ body.filming #meta{gap:10px}
 #filmWater span:last-child b{color:#ff9d65}
 #filmWater:hover{background:#132b2b}
 @media(max-width:660px){#filmWater{font-size:12px;top:12px;right:12px;padding:.5em .75em}}
+.chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:10px}
+.chain button{font:12px ui-monospace,monospace;border:1px solid #425554;padding:7px 0;border-radius:5px;background:#192b2a}
+.chain button.active{color:#ffe8ae;background:#664a2d;border-color:#bd9355}
+.chain button.echo{color:#c3fff0;background:#2d574f;border-color:#7ecca9}
+.chain button:hover{border-color:white}
+#who{position:absolute;top:5%;right:4%;display:flex;gap:8px}
+#who button{font-size:clamp(13px,1.2vw,22px);background:#0f1719eb;letter-spacing:.015em;color:#f8f7e9;border-left:3px solid #7addc3;padding:.5em .8em}
+#who button:hover{background:#173531}
+@media(max-width:660px){#who{top:12px;right:12px}#who button{font-size:12px;padding:.45em .56em}}

@@ -1,10 +1,11 @@
 // Output is an authorization to exit. It is not a second arrival or
 // a claim that the passengers have already moved to their homes.
 import {frameOf,atFrame} from './timeline.js'
-import {permitSpec,permitPose} from '../scene/permit.js'
+import {permitSpec as firstSpec,lastPermitSpec,permitPose} from '../scene/permit.js'
 import {touchdown} from './contact.js'
 
-export function permitTable(state){
+export function lastPermitTable(state){return permitTable(state,lastPermitSpec)}
+export function permitTable(state,permitSpec=firstSpec){
  const ev=state.events.find(e=>e.id===permitSpec.event)
  if(!ev)return null
  const d=state.days[ev.start-1],{id,ramp,stop}=touchdown(ev),exit=frameOf(ev.start,permitSpec.end)

@@ -7,8 +7,15 @@ import {frameOf,atFrame,tc,FPS} from '../film/timeline.js'
 import {inspection,directed} from '../film/camera.js'
 import {panelContent,splits,lookup,icons,num,crewById,eventById,moduleById,kinds} from './panels.js'
 import {takeDialog,loadTake,beginShot,clipAt,save,exportVideo} from './take.js'
+import {cameraLabel} from '../film/identity.js'
 import {waterPair} from '../film/water.js'
-import words from '../film/voice.json'
+import words from '../film/reading.json'
+import speech from '../film/voice.json'
+for(const [i,recording] of speech.entries()){
+ const text=words.filter(s=>s[2]===i+1)
+ if(!text.length||text.map(s=>s[3]).join(' ')!==recording[3])throw Error('Caption source mismatch '+(i+1))
+ for(const [start,end] of text)if(start/FPS<recording[2]-.21||end/FPS>recording[2]+recording[1]-recording[0]+.51||end-start<24)throw Error('Subtitle timing '+(i+1))
+}
 import {installNavigation} from './navigate.js'
 
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
@@ -195,8 +202,15 @@ function draw(){
  if(document.activeElement!==by('jump'))by('jump').value=d.sol
  scrub.value=ui.frame;by('fill').style.width=100*ui.frame/max+'%'
  scrub.setAttribute('aria-valuetext','Sol '+d.sol+'，'+tc(c.frame))
- const line=words.find(t=>c.seconds>=t[2]-.06&&c.seconds<t[2]+t[1]-t[0]+.18)
+ const line=words.find(t=>c.frame>=t[0]&&c.frame<t[1])
  visible(by('caption'),!!(line&&ui.cc&&(film||ui.playing)&&!multi&&!isTest()))
+ const tag=film&&cameraLabel(state,c),who=by('who')
+ visible(who,!!tag)
+ if(tag){
+   who.dataset.frame=c.frame
+   who.innerHTML=tag.kind==='visor'?`<button data-visor="${tag.id}" title="暂停在这个画面，检查头盔视线">${tag.id}　·　头盔视角</button>`:
+    [...tag.groups].reverse().map(q=>`<button data-id="${q.home}" title="查看 ${q.home} 常住名册">${q.home}　${q.n} 人</button>`).join('')
+ }else{who.replaceChildren();delete who.dataset.frame}
  const pair=film&&waterPair(state,c)
  visible(by('filmWater'),!!pair)
  if(pair)by('filmWater').innerHTML=`<small>回收率　/　${pair.label}　·　${pair.unit}</small>`+pair.items.map(v=>`<span>${Math.round(100*v.rate)}% <b>${num(v.stored,0)}</b></span>`).join('')
@@ -448,6 +462,15 @@ document.addEventListener('click',e=>{
    if(c.frame>max||!state.days[c.sol-1]?.active.includes(c.shot.target))return
    pause();ui.shot=null;ui.member=null;ui.frame=c.frame;ui.id=c.shot.target;ui.locked=true
    ui.mode='free';ui.free=directed(c);draw()
+ }
+ else if(a.storm||a.final||a.arrive){
+   const f=a.final?+a.final:a.arrive?+a.arrive:a.stay!==undefined?+a.stay:frameOf(+a.storm,.8)
+   const id=a.final?'T01':a.arrive?'D02':'P10'
+   if(!Number.isSafeInteger(f)||f<0||f>max||!state.days[atFrame(f).sol-1]?.active.includes(id))return
+   pause();ui.shot=null;ui.member=null;ui.frame=f;ui.id=id
+   ui.locked=true;ui.mode='multi';ui.free=null
+   if(ui.tab!=='object')showTab('object',{keep:true})
+   else draw()
  }
  else if(a.launchwatch){
    if(!ui.day.active.includes(a.launchwatch))return

@@ -1,0 +1,924 @@
+{
+  "through": 1000,
+  "sourceSha256": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+  "unexplainedAnomalies": [],
+  "prefix": {
+    "fromSol": 900,
+    "identicalDailyRows": 900,
+    "identicalDailyFields": 48,
+    "weatherEventsUnchanged": false,
+    "earlierWeatherUnchanged": true,
+    "newWeatherEvents": [
+      "E17"
+    ],
+    "oldVariantUnchanged": true,
+    "frontierJsonRowsIdentical": 900,
+    "frontierCsvPrefixBytesIdentical": true,
+    "exactReplays": {
+      "0.93": {
+        "prefixCount": 1000,
+        "comparedRecords": 500500
+      },
+      "0.9": {
+        "prefixCount": 1000,
+        "comparedRecords": 500500
+      }
+    },
+    "priorStepsChecked": 11
+  },
+  "baseline": {
+    "fullySupplied": true,
+    "terminalStocks": {
+      "oxygen": 1520,
+      "water": 3600,
+      "food": 6371.70277374839,
+      "energy": 13200
+    },
+    "residents": 128,
+    "beds": 148,
+    "modules": 62,
+    "events": 18
+  },
+  "events": [
+    {
+      "id": "E17",
+      "peak": 936,
+      "end": 945,
+      "people": 0,
+      "food": 0,
+      "kind": "storm",
+      "start": 928,
+      "targets": [
+        "P10"
+      ],
+      "peakDust": 0.96,
+      "title": "第二次尘暴",
+      "description": "以 P10 为观测点，Sol 936 全场遮光强度达 96%。光伏与收成下降，热控耗电增加。"
+    },
+    {
+      "id": "E18",
+      "peak": 967,
+      "end": 967,
+      "people": 16,
+      "food": 3000,
+      "kind": "supply",
+      "start": 967,
+      "targets": [
+        "D02"
+      ],
+      "title": "D02 · 16 人抵达",
+      "description": "近火轨道接驳船在 D02 降落。16 人当天入住，3000 kg 预置干粮一次入库。"
+    }
+  ],
+  "snapshots": [
+    {
+      "sol": 900,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 124,
+      "count": 56,
+      "mature": 11,
+      "foodKg": 9455.661933835985,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 173.2999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 12000,
+      "generationKWh": 8664.270984,
+      "demandKWh": 6879.4470392,
+      "variantBatteryKWh": 12000,
+      "trial90WaterShortfallKg": 484.99999999999955
+    },
+    {
+      "sol": 904,
+      "events": [],
+      "offline": [],
+      "commissioned": [
+        "H11"
+      ],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 57,
+      "mature": 11,
+      "foodKg": 9226.32588683598,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 173.2999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 12000,
+      "generationKWh": 8664.270984,
+      "demandKWh": 6885.4470392,
+      "variantBatteryKWh": 12000,
+      "trial90WaterShortfallKg": 484.99999999999955
+    },
+    {
+      "sol": 916,
+      "events": [],
+      "offline": [],
+      "commissioned": [
+        "P10"
+      ],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 58,
+      "mature": 11,
+      "foodKg": 8538.317745835968,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 173.2999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 6891.4470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 484.99999999999955
+    },
+    {
+      "sol": 924,
+      "events": [],
+      "offline": [],
+      "commissioned": [
+        "G12"
+      ],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 8079.645651835962,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7020.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 927,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7907.643616585964,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7020.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 928,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7849.636885764765,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9504.941093333335,
+      "demandKWh": 7176.053705866666,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 935,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7424.753636022767,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 8650.754426666668,
+      "demandKWh": 8263.200372533332,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 936,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7361.365152631967,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 8528.727760000002,
+      "demandKWh": 8418.5070392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 937,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7298.582116405248,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 8638.551760000002,
+      "demandKWh": 8278.7310392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 940,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 59,
+      "mature": 11,
+      "foodKg": 7113.865690709569,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 8968.023760000002,
+      "demandKWh": 7859.4030391999995,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 941,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [
+        "I07"
+      ],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 7053.50444313917,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 224,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9077.84776,
+      "demandKWh": 7833.8670392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 945,
+      "events": [
+        "E17"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 6818.113924498372,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 224,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9517.14376,
+      "demandKWh": 7274.7630392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 946,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 6760.779912748373,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 224,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7134.9870392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 948,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 6646.111889248375,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 224,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7134.9870392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 949,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 6588.777877498375,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 181.19999999999408,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7040.827039199987,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 950,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 60,
+      "mature": 11,
+      "foodKg": 6531.443865748376,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1340,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7026.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 955,
+      "events": [],
+      "offline": [],
+      "commissioned": [
+        "O07"
+      ],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 11,
+      "foodKg": 6244.77380699838,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1417.1029434,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7957.98236,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 956,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 11,
+      "foodKg": 6187.4397952483805,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1494.2058868,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7957.98236,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 957,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 11,
+      "foodKg": 6130.105783498381,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7342.276397600001,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 958,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 11,
+      "foodKg": 6072.771771748382,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7032.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 959,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 12,
+      "foodKg": 6016.7118491483825,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7032.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 966,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 112,
+      "beds": 136,
+      "count": 61,
+      "mature": 12,
+      "foodKg": 5624.292390948386,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 174.7999999999999,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7032.7470392,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 179.99999999999955
+    },
+    {
+      "sol": 967,
+      "events": [
+        "E18"
+      ],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [
+        "C113",
+        "C114",
+        "C115",
+        "C116",
+        "C117",
+        "C118",
+        "C119",
+        "C120",
+        "C121",
+        "C122",
+        "C123",
+        "C124",
+        "C125",
+        "C126",
+        "C127",
+        "C128"
+      ],
+      "people": 128,
+      "beds": 136,
+      "count": 61,
+      "mature": 12,
+      "foodKg": 8558.039755148386,
+      "foodDeliveryKg": 3000,
+      "waterExtractionKg": 197.19999999999987,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7773.7680448,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 968,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 128,
+      "beds": 136,
+      "count": 61,
+      "mature": 12,
+      "foodKg": 8491.787119348384,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 197.19999999999987,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7773.7680448,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 988,
+      "events": [],
+      "offline": [],
+      "commissioned": [
+        "H12"
+      ],
+      "arrivals": [],
+      "people": 128,
+      "beds": 148,
+      "count": 62,
+      "mature": 12,
+      "foodKg": 7166.734403348385,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 197.19999999999987,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7779.7680448,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    },
+    {
+      "sol": 1000,
+      "events": [],
+      "offline": [],
+      "commissioned": [],
+      "arrivals": [],
+      "people": 128,
+      "beds": 148,
+      "count": 62,
+      "mature": 12,
+      "foodKg": 6371.70277374839,
+      "foodDeliveryKg": 0,
+      "waterExtractionKg": 197.19999999999987,
+      "oxygenKg": 1520,
+      "batteryKWh": 13200,
+      "generationKWh": 9626.967760000001,
+      "demandKWh": 7779.7680448,
+      "variantBatteryKWh": 13200,
+      "trial90WaterShortfallKg": 499.99999999999955
+    }
+  ],
+  "variant90": {
+    "fullySupplied": false,
+    "firstEmptySol": 497,
+    "firstShortfallSol": 498,
+    "lastObservedSol": 1000,
+    "grossShortfallKg": 106535,
+    "netMakeupShortfallKg": 10653.5,
+    "interpretation": "90% 回收试验第 901–923 日居民日毛缺水 485 kg。G12 使第 924–940 日毛缺升至 500 kg。I07 第 941 日投入后降为 180 kg，E18 再使第 967–1,000 日毛缺升至 500 kg，净缺 50 kg。"
+  },
+  "exactlyCritical": {
+    "numberOfIntervals": 500500,
+    "bindingWindows": 1,
+    "binding": {
+      "start": 573,
+      "end": 1000,
+      "openingLimitKg": 2400.0,
+      "availableMiningKg": 75744.0,
+      "greenhouseKg": 6156.0,
+      "grossResidentialKg": 800960.0,
+      "primaryWaterBalanceAt85Kg": -48156.0
+    },
+    "exactRate": "182243/200240",
+    "requiredPercent": 91.01228525769078,
+    "unclippedRate": "182243/200240",
+    "rollingVerification": {
+      "prefixesVerified": 1000,
+      "independentWaterReplays": 1995,
+      "lowerProbeStep": "1/100000000"
+    },
+    "deltaRate": "1/1000000",
+    "lowerProbeRun": true,
+    "criticalSupportedByPower": true,
+    "provedMinimumForAllResources": true,
+    "onlyWaterBoundUnlessAllResourcesPass": true
+  },
+  "boundaryChecks": {
+    "gridTrials": 1694,
+    "distinctPrefixes": 1000,
+    "adjacentBinary64Trials": 2985,
+    "maximumGridError": 1.303931185248075e-09
+  },
+  "energy": {
+    "allIntervalsPerScenario": 500500,
+    "base93": {
+      "intervalsChecked": 500500,
+      "allMet": true,
+      "maximumCumulativeDeficitKWh": 4297.2445272,
+      "minimumFullConstantBatteryKWh": 4297.2445272,
+      "maximumDeficitStartSol": 631,
+      "maximumDeficitEndSol": 636,
+      "minimumInitialEnergyKWh": 414.0,
+      "minimumIntervalReserveKWh": 786.0,
+      "minimumReserveInterval": [
+        1,
+        3
+      ],
+      "lowestClosingEnergyKWh": 786.0,
+      "lowestClosingSol": 3,
+      "peakOneDayDeficitKWh": 716.2074212,
+      "peakOneDayDeficitSol": 631,
+      "minimumProportionalStorageFraction": "1790518553/4000000000",
+      "minimumProportionalStoragePercent": 44.762963825,
+      "proportionalStorageBindingInterval": [
+        631,
+        636
+      ]
+    },
+    "comparison90": {
+      "intervalsChecked": 500500,
+      "allMet": true,
+      "maximumCumulativeDeficitKWh": 4497.8845272,
+      "minimumFullConstantBatteryKWh": 4497.8845272,
+      "maximumDeficitStartSol": 631,
+      "maximumDeficitEndSol": 636,
+      "minimumInitialEnergyKWh": 414.0,
+      "minimumIntervalReserveKWh": 786.0,
+      "minimumReserveInterval": [
+        1,
+        3
+      ],
+      "lowestClosingEnergyKWh": 786.0,
+      "lowestClosingSol": 3,
+      "peakOneDayDeficitKWh": 749.6474212,
+      "peakOneDayDeficitSol": 631,
+      "minimumProportionalStorageFraction": "1874118553/4000000000",
+      "minimumProportionalStoragePercent": 46.852963825,
+      "proportionalStorageBindingInterval": [
+        631,
+        636
+      ]
+    },
+    "alternativeDurationAndOverlayChecks": 5998,
+    "sourceSha256": "d22fc0f1fdd97ccf5a454d0922ca02ca62d1c0547f0b5780066668a5457af369",
+    "independentScriptSha256": "b0f9d9069f3d2eb47a535b13f231860303f8d42ebb80ae1051df1192ad0b5c35"
+  },
+  "research": {
+    "ratesChecked": 39,
+    "numericFieldsChecked": 663,
+    "maximumAbsoluteError": 5.4e-10,
+    "fullySuppliedCount": 16,
+    "lowestFullySuppliedPercent": 91.5
+  },
+  "cargo": {
+    "throughSol": 1000,
+    "batchCount": 10,
+    "initialStockKg": 650,
+    "intervalsChecked": 1690078,
+    "arithmeticUnitKg": "1/8800000000000",
+    "maxAbsBaselineErrorKg": 1.64e-10,
+    "shortestObservedDeadline": [
+      "E08"
+    ],
+    "highestRequiredShare": [
+      "E06"
+    ],
+    "largestRequiredMass": [
+      "E14"
+    ],
+    "smallestRemovableMass": [
+      "E02"
+    ],
+    "censored": [
+      "E18"
+    ]
+  },
+  "formulaCount": 112288,
+  "tamperedWorksheet": {
+    "anomalousDays": 1.0,
+    "firstSol": "异常"
+  },
+  "unitNote": "氧、水、粮以 kg 计，电量以 kWh 计。用电池补足的发电缺口不计欠供。居民毛用水未供量和净补水未供量分列。",
+  "negativeControlsInMemory": [
+    {
+      "file": "data/state.json",
+      "sol": 916,
+      "path": "ledger.energy.cap",
+      "rejected": "Sol 916 energy_cap discrepancy"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 936,
+      "path": "powerLoads.residents",
+      "rejected": "Sol 936 powerLoads_residents discrepancy"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 941,
+      "path": "powerLoads.water",
+      "rejected": "Sol 941 powerLoads_water discrepancy"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 955,
+      "path": "powerLoads.oxygen",
+      "rejected": "Sol 955 powerLoads_oxygen discrepancy"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 958,
+      "path": "mature",
+      "rejected": "Sol 958 mature mismatch"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 967,
+      "path": "ledger.food.delivered",
+      "rejected": "Sol 967 food.delivered exceeds SPEC tolerance, received 0, wanted 3000"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 968,
+      "path": "ledger.food.delivered",
+      "rejected": "Sol 968 food.delivered exceeds SPEC tolerance, received 3000, wanted 0"
+    },
+    {
+      "file": "data/state.json",
+      "sol": 988,
+      "path": "beds",
+      "rejected": "Sol 988 beds mismatch"
+    },
+    {
+      "file": "variant.json",
+      "sol": 967,
+      "path": "ledger.water.shortfall",
+      "rejected": "Sol 967 water.shortfall exceeds SPEC tolerance, received 180, wanted 500"
+    }
+  ],
+  "sourceUnchanged": true,
+  "crops": {
+    "base93": {
+      "exactPrefix": 900,
+      "maxAbsError": 1.64e-10,
+      "checkedFields": 48000,
+      "javascript": {
+        "sharedFieldsChecked": 237825,
+        "maxAbsError": 5.238689482212067e-09,
+        "daysChecked": 1000,
+        "moduleDaysChecked": 6025
+      }
+    },
+    "comparison90": {
+      "exactPrefix": 900,
+      "maxAbsError": 1.64e-10,
+      "checkedFields": 24000,
+      "javascript": {
+        "sharedFieldsChecked": 237825,
+        "maxAbsError": 1.1641532182693481e-10,
+        "daysChecked": 1000,
+        "moduleDaysChecked": 6025
+      }
+    }
+  },
+  "deliveryUI": {
+    "prefixes": 1000,
+    "visibleShipments": 4776,
+    "hiddenCards": 990,
+    "reconstructedFields": 3116,
+    "adjacentDifferences": 1640,
+    "htmlValuesAndChanges": 620,
+    "allInputBytesUnchanged": true,
+    "maxAbsError": 1.41e-10,
+    "shipments": 10,
+    "earlierRowsIdentical": 9
+  },
+  "externalFoodUse": {
+    "chronologyChecked": true,
+    "boundsFromExactAllocation": {
+      "usedKg": 37147.3432574,
+      "producedKg": 7069.046031148525,
+      "openingPlusDeliveredKg": 36450.0,
+      "localCoverage": 0.19029748593771437,
+      "externalDrawKg": 30078.297226251474,
+      "minimumExternalShareOfUse": 0.8097025140622857,
+      "maximumExternalShareOfUse": 0.9751011731689385,
+      "externalShareOfAllInflows": 0.8375643154932925,
+      "snapshot": {
+        "stockKg": 6371.702773748525,
+        "consumptionKgPerSol": 81.5417056,
+        "harvestKgPerSol": 15.2890698,
+        "netDepletionKgPerSol": 66.2526358,
+        "staticNetCoverSols": 96.17281934235928,
+        "completeNetCoverSols": 96,
+        "stockOverGrossDemandSols": 78.14041571566692,
+        "lastSolLocalShare": 0.1875
+      },
+      "minimumExternalUsedKg": 30078.297226251474,
+      "maximumExternalUsedKg": 36222.4179904,
+      "maxAbsLedgerErrorKg": 1.64e-10
+    },
+    "independentPrefixCheck": {
+      "basis": "初存与接驳干粮均为外来。以逐日累计实供超过累计自产或累计外来量的最大正差，分别界定必吃的外来粮和自产粮。按先吃自产或先吃外来分别可达两端。未标记实际批次。",
+      "usedKg": 37147.3432574,
+      "localProducedKg": 7069.046031148525,
+      "initialPlusDeliveredKg": 36450.0,
+      "netExternalDrawKg": 30078.297226251478,
+      "minimumExternalConsumedKg": 30078.297226251474,
+      "maximumExternalConsumedKg": 36222.4179904,
+      "minimumLocalConsumedKg": 924.9252670000004,
+      "minimumLocalBindingSol": 966,
+      "minimumExternalBindingSol": 1000,
+      "minimumExternalShareOfUse": 0.8097025140622855,
+      "maximumExternalShareOfUse": 0.9751011731689384,
+      "localOutputOverUse": 0.19029748593771434,
+      "externalShareOfAllInflows": 0.8375643154932925,
+      "lastSolLocalOutputOverDemand": 0.1875,
+      "lastStockInLastSolRations": 78.14041571566527,
+      "warning": "外来量与全部入库之比包括剩余库存。末日口粮可用天数按当日消耗折算，未预测下一日。"
+    }
+  },
+  "coverage": {
+    "earlierShipmentsIdentical": 9,
+    "csvFields": 18000,
+    "maxAbsError": 1.64e-10,
+    "selfTest": {
+      "passed": 13,
+      "emptyStock": true,
+      "zeroNet": true,
+      "negativeNet": true,
+      "exactDivision": true,
+      "adjacentStepKg": "1/1000000000000",
+      "negativeInputsRejected": 3
+    },
+    "observedAndClearCoincide": true
+  }
+}

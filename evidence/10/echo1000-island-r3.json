@@ -1,0 +1,789 @@
+{
+  "method": "Per-frame horizontal spans for both returns in the 960 × 540 decoded mirror band, retaining the largest row by coloured pixel count (split columns at gap >7 pixels), [260..639] × [209..278]. Amber r>232,g>191,g-b>22. Aqua b>199,g>207,g-r>16. Ratio=8*aquaSpan/(aquaSpan+amberSpan), decoded nearest integer. Endpoint geometry from clock, weight by 13-point half-frame trapezoid at T01.",
+  "hashes": {
+    "audio-proof/sol1000-r3/frames.csv": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+    "audio-proof/sol1000-r3/finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+    "events-10-r3/E18/review.mp4": "aaf5ac59aadef53ee984591a2f3d1298898506bc8ac5d317caf7cfe12f77b77e"
+  },
+  "samples": [
+    {
+      "f": 3366,
+      "amber": [
+        429,
+        554
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3367,
+      "amber": [
+        428,
+        554
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3368,
+      "amber": [
+        428,
+        554
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3369,
+      "amber": [
+        428,
+        554
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3370,
+      "amber": [
+        427,
+        555
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3371,
+      "amber": [
+        427,
+        555
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3372,
+      "amber": [
+        426,
+        555
+      ],
+      "green": null,
+      "decoded": 0,
+      "ratio": 0.0,
+      "geometry": 0,
+      "weight": 0.0
+    },
+    {
+      "f": 3373,
+      "amber": [
+        426,
+        538
+      ],
+      "green": [
+        542,
+        555
+      ],
+      "decoded": 1,
+      "ratio": 0.8818897637795275,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3374,
+      "amber": [
+        425,
+        538
+      ],
+      "green": [
+        542,
+        555
+      ],
+      "decoded": 1,
+      "ratio": 0.875,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3375,
+      "amber": [
+        424,
+        538
+      ],
+      "green": [
+        542,
+        555
+      ],
+      "decoded": 1,
+      "ratio": 0.8682170542635659,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3376,
+      "amber": [
+        424,
+        539
+      ],
+      "green": [
+        542,
+        556
+      ],
+      "decoded": 1,
+      "ratio": 0.916030534351145,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3377,
+      "amber": [
+        423,
+        539
+      ],
+      "green": [
+        542,
+        556
+      ],
+      "decoded": 1,
+      "ratio": 0.9090909090909091,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3378,
+      "amber": [
+        422,
+        539
+      ],
+      "green": [
+        542,
+        556
+      ],
+      "decoded": 1,
+      "ratio": 0.9022556390977443,
+      "geometry": 1,
+      "weight": 0.0
+    },
+    {
+      "f": 3379,
+      "amber": [
+        421,
+        521
+      ],
+      "green": [
+        525,
+        556
+      ],
+      "decoded": 2,
+      "ratio": 1.9248120300751879,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3380,
+      "amber": [
+        420,
+        521
+      ],
+      "green": [
+        525,
+        557
+      ],
+      "decoded": 2,
+      "ratio": 1.9555555555555555,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3381,
+      "amber": [
+        419,
+        521
+      ],
+      "green": [
+        525,
+        557
+      ],
+      "decoded": 2,
+      "ratio": 1.9411764705882353,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3382,
+      "amber": [
+        418,
+        521
+      ],
+      "green": [
+        525,
+        557
+      ],
+      "decoded": 2,
+      "ratio": 1.927007299270073,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3383,
+      "amber": [
+        416,
+        521
+      ],
+      "green": [
+        524,
+        557
+      ],
+      "decoded": 2,
+      "ratio": 1.9428571428571428,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3384,
+      "amber": [
+        415,
+        520
+      ],
+      "green": [
+        524,
+        557
+      ],
+      "decoded": 2,
+      "ratio": 1.9428571428571428,
+      "geometry": 2,
+      "weight": 0.0
+    },
+    {
+      "f": 3385,
+      "amber": [
+        414,
+        501
+      ],
+      "green": [
+        505,
+        557
+      ],
+      "decoded": 3,
+      "ratio": 3.00709219858156,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3386,
+      "amber": [
+        413,
+        501
+      ],
+      "green": [
+        505,
+        558
+      ],
+      "decoded": 3,
+      "ratio": 3.020979020979021,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3387,
+      "amber": [
+        412,
+        500
+      ],
+      "green": [
+        504,
+        558
+      ],
+      "decoded": 3,
+      "ratio": 3.0555555555555554,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3388,
+      "amber": [
+        411,
+        500
+      ],
+      "green": [
+        504,
+        558
+      ],
+      "decoded": 3,
+      "ratio": 3.0344827586206895,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3389,
+      "amber": [
+        409,
+        499
+      ],
+      "green": [
+        504,
+        558
+      ],
+      "decoded": 3,
+      "ratio": 3.0136986301369864,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3390,
+      "amber": [
+        408,
+        499
+      ],
+      "green": [
+        503,
+        558
+      ],
+      "decoded": 3,
+      "ratio": 3.027027027027027,
+      "geometry": 3,
+      "weight": 0.0
+    },
+    {
+      "f": 3391,
+      "amber": [
+        407,
+        479
+      ],
+      "green": [
+        483,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.080536912751678,
+      "geometry": 4,
+      "weight": 0.0
+    },
+    {
+      "f": 3392,
+      "amber": [
+        407,
+        479
+      ],
+      "green": [
+        483,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.080536912751678,
+      "geometry": 4,
+      "weight": 0.0
+    },
+    {
+      "f": 3393,
+      "amber": [
+        406,
+        478
+      ],
+      "green": [
+        482,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.1066666666666665,
+      "geometry": 4,
+      "weight": 0.0
+    },
+    {
+      "f": 3394,
+      "amber": [
+        405,
+        478
+      ],
+      "green": [
+        482,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.079470198675497,
+      "geometry": 4,
+      "weight": 0.0
+    },
+    {
+      "f": 3395,
+      "amber": [
+        404,
+        477
+      ],
+      "green": [
+        482,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.079470198675497,
+      "geometry": 4,
+      "weight": 0.0
+    },
+    {
+      "f": 3396,
+      "amber": [
+        403,
+        477
+      ],
+      "green": [
+        481,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.078431372549019,
+      "geometry": 5,
+      "weight": 0.041666666666666664
+    },
+    {
+      "f": 3397,
+      "amber": [
+        403,
+        456
+      ],
+      "green": [
+        460,
+        558
+      ],
+      "decoded": 5,
+      "ratio": 5.176470588235294,
+      "geometry": 5,
+      "weight": 1.0
+    },
+    {
+      "f": 3398,
+      "amber": [
+        402,
+        456
+      ],
+      "green": [
+        460,
+        558
+      ],
+      "decoded": 5,
+      "ratio": 5.142857142857143,
+      "geometry": 5,
+      "weight": 1.0
+    },
+    {
+      "f": 3399,
+      "amber": [
+        402,
+        456
+      ],
+      "green": [
+        459,
+        557
+      ],
+      "decoded": 5,
+      "ratio": 5.142857142857143,
+      "geometry": 5,
+      "weight": 1.0
+    },
+    {
+      "f": 3400,
+      "amber": [
+        401,
+        454
+      ],
+      "green": [
+        458,
+        555
+      ],
+      "decoded": 5,
+      "ratio": 5.157894736842105,
+      "geometry": 5,
+      "weight": 1.0
+    },
+    {
+      "f": 3401,
+      "amber": [
+        399,
+        451
+      ],
+      "green": [
+        454,
+        550
+      ],
+      "decoded": 5,
+      "ratio": 5.173333333333333,
+      "geometry": 5,
+      "weight": 1.0
+    },
+    {
+      "f": 3402,
+      "amber": [
+        446,
+        446
+      ],
+      "green": [
+        450,
+        544
+      ],
+      "decoded": 8,
+      "ratio": 7.916666666666667,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3403,
+      "amber": [
+        392,
+        423
+      ],
+      "green": [
+        426,
+        535
+      ],
+      "decoded": 6,
+      "ratio": 6.197183098591549,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3404,
+      "amber": [
+        388,
+        417
+      ],
+      "green": [
+        420,
+        526
+      ],
+      "decoded": 6,
+      "ratio": 6.248175182481752,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3405,
+      "amber": [
+        383,
+        411
+      ],
+      "green": [
+        414,
+        515
+      ],
+      "decoded": 6,
+      "ratio": 6.229007633587786,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3406,
+      "amber": [
+        377,
+        404
+      ],
+      "green": [
+        406,
+        503
+      ],
+      "decoded": 6,
+      "ratio": 6.222222222222222,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3407,
+      "amber": [
+        371,
+        397
+      ],
+      "green": [
+        399,
+        490
+      ],
+      "decoded": 6,
+      "ratio": 6.184873949579832,
+      "geometry": 6,
+      "weight": 1.0
+    },
+    {
+      "f": 3408,
+      "amber": [
+        365,
+        375
+      ],
+      "green": [
+        378,
+        477
+      ],
+      "decoded": 7,
+      "ratio": 7.207207207207207,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3409,
+      "amber": [
+        359,
+        368
+      ],
+      "green": [
+        370,
+        464
+      ],
+      "decoded": 7,
+      "ratio": 7.238095238095238,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3410,
+      "amber": [
+        352,
+        361
+      ],
+      "green": [
+        364,
+        451
+      ],
+      "decoded": 7,
+      "ratio": 7.183673469387755,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3411,
+      "amber": [
+        346,
+        354
+      ],
+      "green": [
+        356,
+        437
+      ],
+      "decoded": 7,
+      "ratio": 7.208791208791209,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3412,
+      "amber": [
+        340,
+        347
+      ],
+      "green": [
+        348,
+        425
+      ],
+      "decoded": 7,
+      "ratio": 7.255813953488372,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3413,
+      "amber": [
+        334,
+        341
+      ],
+      "green": [
+        342,
+        413
+      ],
+      "decoded": 7,
+      "ratio": 7.2,
+      "geometry": 7,
+      "weight": 1.0
+    },
+    {
+      "f": 3414,
+      "amber": null,
+      "green": [
+        328,
+        401
+      ],
+      "decoded": 8,
+      "ratio": 8.0,
+      "geometry": 8,
+      "weight": 1.0
+    },
+    {
+      "f": 3415,
+      "amber": null,
+      "green": [
+        322,
+        391
+      ],
+      "decoded": 8,
+      "ratio": 8.0,
+      "geometry": 8,
+      "weight": 1.0
+    },
+    {
+      "f": 3416,
+      "amber": null,
+      "green": [
+        318,
+        381
+      ],
+      "decoded": 8,
+      "ratio": 8.0,
+      "geometry": 8,
+      "weight": 1.0
+    },
+    {
+      "f": 3417,
+      "amber": null,
+      "green": [
+        313,
+        373
+      ],
+      "decoded": 8,
+      "ratio": 8.0,
+      "geometry": 8,
+      "weight": 1.0
+    }
+  ],
+  "exceptions": [
+    {
+      "f": 3396,
+      "amber": [
+        403,
+        477
+      ],
+      "green": [
+        481,
+        558
+      ],
+      "decoded": 4,
+      "ratio": 4.078431372549019,
+      "geometry": 5,
+      "weight": 0.041666666666666664
+    },
+    {
+      "f": 3402,
+      "amber": [
+        446,
+        446
+      ],
+      "green": [
+        450,
+        544
+      ],
+      "decoded": 8,
+      "ratio": 7.916666666666667,
+      "geometry": 6,
+      "weight": 1.0
+    }
+  ]
+}

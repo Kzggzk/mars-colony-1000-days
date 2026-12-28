@@ -16,7 +16,7 @@ def check(file,digest):
 lic=check('OFL.txt','6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2')
 (o.out/'OFL.txt').write_text('© 2014-2021 Adobe (http://www.adobe.com/).\nDerived selection, renamed Sol Sans. Original release 2.004.\n\n'+lic.read_text())
 glyphs=set(''.join(map(chr,range(32,127)))+'　。…°≈×÷‰±㎡²³·→←−–—，。、？％“”《》（）＋｜／：αβ₂₃色光川百拾给种列占底追多零第尺度使上就是此台日')
-paths=[Path(k) for k in ('film/voice.json','film/timeline.js','SPEC.md','tools/titles.py','tools/poster.py','film/graphics.json','docs/DIRECTION.md','ui/panels.js','engine/index.js','film/water.js','data/events.csv')]
+paths=[Path(k) for k in ('film/voice.json','film/reading.json','film/timeline.js','SPEC.md','tools/titles.py','tools/poster.py','film/graphics.json','docs/DIRECTION.md','ui/panels.js','engine/index.js','film/water.js','data/events.csv')]
 for p in paths:
     if p.exists():glyphs.update(p.read_text())
 manifest={}

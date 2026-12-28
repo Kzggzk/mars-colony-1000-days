@@ -1,0 +1,1001 @@
+{
+  "schema": "static-food-coverage-1",
+  "throughSol": 1000,
+  "inputSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "SOURCES.md": "93740fedcc9756d34c72053e387ce902f345da00e75ebd30b72b4fa7be5faf0e",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1"
+  },
+  "assumptions": [
+    "只取现有日账中的截点。以当天闭仓干粮除以当天净耗量，向下取整。",
+    "固定该日人口和口粮，无新增到货。三种分母采用实际收成、零收成及同日在线成熟温室无尘收成。",
+    "三组只替换分母中的日产粮量，不改已结算的库存。没有生成后续日历、耗尽日期或供给承诺。",
+    "净耗为零或负时不定义有限整日数。直接用电为在线温室热控等加已装温室待机，不含采水、施工或其他间接电耗。"
+  ],
+  "shipments": [
+    {
+      "sol": 88,
+      "eventId": "E02",
+      "pad": "D01",
+      "deliveryKg": 850,
+      "population": 12,
+      "matureGreenhouses": 1,
+      "dust": 0,
+      "closingKg": 1288.5012011,
+      "demandKgPerSol": 7.6445349,
+      "closingExactKg": "12885012011/10000000",
+      "demandExactKgPerSol": "76445349/10000000",
+      "observed": {
+        "harvestKgPerSol": 1.27408915,
+        "netKgPerSol": 6.37044575,
+        "status": "finite",
+        "equivalentSols": 202.26233008891097,
+        "wholeSols": 202,
+        "remainderKg": 1.6711596,
+        "additionalKgForOneMoreWholeSol": 4.69928615,
+        "exact": {
+          "harvestKgPerSol": "25481783/20000000",
+          "netKgPerSol": "25481783/4000000",
+          "equivalentSols": "25770024022/127408915",
+          "remainderKg": "4177899/2500000",
+          "additionalKgForOneMoreWholeSol": "93985723/20000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 7.6445349,
+        "status": "finite",
+        "equivalentSols": 168.55194174075913,
+        "wholeSols": 168,
+        "remainderKg": 4.2193379,
+        "additionalKgForOneMoreWholeSol": 3.425197,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "76445349/10000000",
+          "equivalentSols": "12885012011/76445349",
+          "remainderKg": "42193379/10000000",
+          "additionalKgForOneMoreWholeSol": "3425197/1000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 1.27408915,
+        "netKgPerSol": 6.37044575,
+        "status": "finite",
+        "equivalentSols": 202.26233008891097,
+        "wholeSols": 202,
+        "remainderKg": 1.6711596,
+        "additionalKgForOneMoreWholeSol": 4.69928615,
+        "exact": {
+          "harvestKgPerSol": "25481783/20000000",
+          "netKgPerSol": "25481783/4000000",
+          "equivalentSols": "25770024022/127408915",
+          "remainderKg": "4177899/2500000",
+          "additionalKgForOneMoreWholeSol": "93985723/20000000"
+        }
+      }
+    },
+    {
+      "sol": 177,
+      "eventId": "E04",
+      "pad": "D01",
+      "deliveryKg": 1450,
+      "population": 24,
+      "matureGreenhouses": 2,
+      "dust": 0,
+      "closingKg": 2177.9019751,
+      "demandKgPerSol": 15.2890698,
+      "closingExactKg": "21779019751/10000000",
+      "demandExactKgPerSol": "76445349/5000000",
+      "observed": {
+        "harvestKgPerSol": 2.5481783,
+        "netKgPerSol": 12.7408915,
+        "status": "finite",
+        "equivalentSols": 170.93795792076244,
+        "wholeSols": 170,
+        "remainderKg": 11.9504201,
+        "additionalKgForOneMoreWholeSol": 0.7904714,
+        "exact": {
+          "harvestKgPerSol": "25481783/10000000",
+          "netKgPerSol": "25481783/2000000",
+          "equivalentSols": "21779019751/127408915",
+          "remainderKg": "119504201/10000000",
+          "additionalKgForOneMoreWholeSol": "3952357/5000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 15.2890698,
+        "status": "finite",
+        "equivalentSols": 142.44829826730205,
+        "wholeSols": 142,
+        "remainderKg": 6.8540635,
+        "additionalKgForOneMoreWholeSol": 8.4350063,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "76445349/5000000",
+          "equivalentSols": "21779019751/152890698",
+          "remainderKg": "13708127/2000000",
+          "additionalKgForOneMoreWholeSol": "84350063/10000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 2.5481783,
+        "netKgPerSol": 12.7408915,
+        "status": "finite",
+        "equivalentSols": 170.93795792076244,
+        "wholeSols": 170,
+        "remainderKg": 11.9504201,
+        "additionalKgForOneMoreWholeSol": 0.7904714,
+        "exact": {
+          "harvestKgPerSol": "25481783/10000000",
+          "netKgPerSol": "25481783/2000000",
+          "equivalentSols": "21779019751/127408915",
+          "remainderKg": "119504201/10000000",
+          "additionalKgForOneMoreWholeSol": "3952357/5000000"
+        }
+      }
+    },
+    {
+      "sol": 264,
+      "eventId": "E06",
+      "pad": "D01",
+      "deliveryKg": 2500,
+      "population": 36,
+      "matureGreenhouses": 2,
+      "dust": 0,
+      "closingKg": 3561.7998797,
+      "demandKgPerSol": 22.9336047,
+      "closingExactKg": "35617998797/10000000",
+      "demandExactKgPerSol": "229336047/10000000",
+      "observed": {
+        "harvestKgPerSol": 2.5481783,
+        "netKgPerSol": 20.3854264,
+        "status": "finite",
+        "equivalentSols": 174.72285395511767,
+        "wholeSols": 174,
+        "remainderKg": 14.7356861,
+        "additionalKgForOneMoreWholeSol": 5.6497403,
+        "exact": {
+          "harvestKgPerSol": "25481783/10000000",
+          "netKgPerSol": "25481783/1250000",
+          "equivalentSols": "35617998797/203854264",
+          "remainderKg": "147356861/10000000",
+          "additionalKgForOneMoreWholeSol": "56497403/10000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 22.9336047,
+        "status": "finite",
+        "equivalentSols": 155.30920351566013,
+        "wholeSols": 155,
+        "remainderKg": 7.0911512,
+        "additionalKgForOneMoreWholeSol": 15.8424535,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "229336047/10000000",
+          "equivalentSols": "35617998797/229336047",
+          "remainderKg": "8863939/1250000",
+          "additionalKgForOneMoreWholeSol": "31684907/2000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 2.5481783,
+        "netKgPerSol": 20.3854264,
+        "status": "finite",
+        "equivalentSols": 174.72285395511767,
+        "wholeSols": 174,
+        "remainderKg": 14.7356861,
+        "additionalKgForOneMoreWholeSol": 5.6497403,
+        "exact": {
+          "harvestKgPerSol": "25481783/10000000",
+          "netKgPerSol": "25481783/1250000",
+          "equivalentSols": "35617998797/203854264",
+          "remainderKg": "147356861/10000000",
+          "additionalKgForOneMoreWholeSol": "56497403/10000000"
+        }
+      }
+    },
+    {
+      "sol": 377,
+      "eventId": "E08",
+      "pad": "D01",
+      "deliveryKg": 2700,
+      "population": 48,
+      "matureGreenhouses": 4,
+      "dust": 0,
+      "closingKg": 4086.238507286125,
+      "demandKgPerSol": 30.5781396,
+      "closingExactKg": "32689908058289/8000000000",
+      "demandExactKgPerSol": "76445349/2500000",
+      "observed": {
+        "harvestKgPerSol": 5.0963566,
+        "netKgPerSol": 25.481783,
+        "status": "finite",
+        "equivalentSols": 160.35920670410405,
+        "wholeSols": 160,
+        "remainderKg": 9.153227286125,
+        "additionalKgForOneMoreWholeSol": 16.328555713875,
+        "exact": {
+          "harvestKgPerSol": "25481783/5000000",
+          "netKgPerSol": "25481783/1000000",
+          "equivalentSols": "32689908058289/203854264000",
+          "remainderKg": "73225818289/8000000000",
+          "additionalKgForOneMoreWholeSol": "130628445711/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 30.5781396,
+        "status": "finite",
+        "equivalentSols": 133.63267225342005,
+        "wholeSols": 133,
+        "remainderKg": 19.345940486125,
+        "additionalKgForOneMoreWholeSol": 11.232199113875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "76445349/2500000",
+          "equivalentSols": "32689908058289/244625116800",
+          "remainderKg": "154767523889/8000000000",
+          "additionalKgForOneMoreWholeSol": "89857592911/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 5.0963566,
+        "netKgPerSol": 25.481783,
+        "status": "finite",
+        "equivalentSols": 160.35920670410405,
+        "wholeSols": 160,
+        "remainderKg": 9.153227286125,
+        "additionalKgForOneMoreWholeSol": 16.328555713875,
+        "exact": {
+          "harvestKgPerSol": "25481783/5000000",
+          "netKgPerSol": "25481783/1000000",
+          "equivalentSols": "32689908058289/203854264000",
+          "remainderKg": "73225818289/8000000000",
+          "additionalKgForOneMoreWholeSol": "130628445711/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 466,
+      "eventId": "E10",
+      "pad": "D01",
+      "deliveryKg": 3850,
+      "population": 60,
+      "matureGreenhouses": 5,
+      "dust": 0,
+      "closingKg": 5711.678851386125,
+      "demandKgPerSol": 38.2226745,
+      "closingExactKg": "45693430811089/8000000000",
+      "demandExactKgPerSol": "76445349/2000000",
+      "observed": {
+        "harvestKgPerSol": 6.37044575,
+        "netKgPerSol": 31.85222875,
+        "status": "finite",
+        "equivalentSols": 179.31802814225756,
+        "wholeSols": 179,
+        "remainderKg": 10.129905136125,
+        "additionalKgForOneMoreWholeSol": 21.722323613875,
+        "exact": {
+          "harvestKgPerSol": "25481783/4000000",
+          "netKgPerSol": "25481783/800000",
+          "equivalentSols": "45693430811089/254817830000",
+          "remainderKg": "81039241089/8000000000",
+          "additionalKgForOneMoreWholeSol": "173778588911/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 38.2226745,
+        "status": "finite",
+        "equivalentSols": 149.43169011854795,
+        "wholeSols": 149,
+        "remainderKg": 16.500350886125,
+        "additionalKgForOneMoreWholeSol": 21.722323613875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "76445349/2000000",
+          "equivalentSols": "45693430811089/305781396000",
+          "remainderKg": "132002807089/8000000000",
+          "additionalKgForOneMoreWholeSol": "173778588911/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 6.37044575,
+        "netKgPerSol": 31.85222875,
+        "status": "finite",
+        "equivalentSols": 179.31802814225756,
+        "wholeSols": 179,
+        "remainderKg": 10.129905136125,
+        "additionalKgForOneMoreWholeSol": 21.722323613875,
+        "exact": {
+          "harvestKgPerSol": "25481783/4000000",
+          "netKgPerSol": "25481783/800000",
+          "equivalentSols": "45693430811089/254817830000",
+          "remainderKg": "81039241089/8000000000",
+          "additionalKgForOneMoreWholeSol": "173778588911/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 573,
+      "eventId": "E12",
+      "pad": "D02",
+      "deliveryKg": 4300,
+      "population": 72,
+      "matureGreenhouses": 7,
+      "dust": 0,
+      "closingKg": 6748.736538236125,
+      "demandKgPerSol": 45.8672094,
+      "closingExactKg": "53989892305889/8000000000",
+      "demandExactKgPerSol": "229336047/5000000",
+      "observed": {
+        "harvestKgPerSol": 8.91862405,
+        "netKgPerSol": 36.94858535,
+        "status": "finite",
+        "equivalentSols": 182.65209545393665,
+        "wholeSols": 182,
+        "remainderKg": 24.094004536125,
+        "additionalKgForOneMoreWholeSol": 12.854580813875,
+        "exact": {
+          "harvestKgPerSol": "178372481/20000000",
+          "netKgPerSol": "738971707/20000000",
+          "equivalentSols": "1861720424341/10192713200",
+          "remainderKg": "192752036289/8000000000",
+          "additionalKgForOneMoreWholeSol": "102836646511/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 45.8672094,
+        "status": "finite",
+        "equivalentSols": 147.1364102267823,
+        "wholeSols": 147,
+        "remainderKg": 6.256756436125,
+        "additionalKgForOneMoreWholeSol": 39.610452963875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "229336047/5000000",
+          "equivalentSols": "53989892305889/366937675200",
+          "remainderKg": "50054051489/8000000000",
+          "additionalKgForOneMoreWholeSol": "316883623711/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 8.91862405,
+        "netKgPerSol": 36.94858535,
+        "status": "finite",
+        "equivalentSols": 182.65209545393665,
+        "wholeSols": 182,
+        "remainderKg": 24.094004536125,
+        "additionalKgForOneMoreWholeSol": 12.854580813875,
+        "exact": {
+          "harvestKgPerSol": "178372481/20000000",
+          "netKgPerSol": "738971707/20000000",
+          "equivalentSols": "1861720424341/10192713200",
+          "remainderKg": "192752036289/8000000000",
+          "additionalKgForOneMoreWholeSol": "102836646511/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 670,
+      "eventId": "E14",
+      "pad": "D02",
+      "deliveryKg": 5450,
+      "population": 84,
+      "matureGreenhouses": 8,
+      "dust": 0,
+      "closingKg": 8621.094205036125,
+      "demandKgPerSol": 53.5117443,
+      "closingExactKg": "68968753640289/8000000000",
+      "demandExactKgPerSol": "535117443/10000000",
+      "observed": {
+        "harvestKgPerSol": 10.1927132,
+        "netKgPerSol": 43.3190311,
+        "status": "finite",
+        "equivalentSols": 199.01401268958958,
+        "wholeSols": 199,
+        "remainderKg": 0.607016136125,
+        "additionalKgForOneMoreWholeSol": 42.712014963875,
+        "exact": {
+          "harvestKgPerSol": "25481783/2500000",
+          "netKgPerSol": "433190311/10000000",
+          "equivalentSols": "68968753640289/346552248800",
+          "remainderKg": "4856129089/8000000000",
+          "additionalKgForOneMoreWholeSol": "341696119711/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 53.5117443,
+        "status": "finite",
+        "equivalentSols": 161.1065817010963,
+        "wholeSols": 161,
+        "remainderKg": 5.703372736125,
+        "additionalKgForOneMoreWholeSol": 47.808371563875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "535117443/10000000",
+          "equivalentSols": "22989584546763/142697984800",
+          "remainderKg": "45626981889/8000000000",
+          "additionalKgForOneMoreWholeSol": "382466972511/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 10.1927132,
+        "netKgPerSol": 43.3190311,
+        "status": "finite",
+        "equivalentSols": 199.01401268958958,
+        "wholeSols": 199,
+        "remainderKg": 0.607016136125,
+        "additionalKgForOneMoreWholeSol": 42.712014963875,
+        "exact": {
+          "harvestKgPerSol": "25481783/2500000",
+          "netKgPerSol": "433190311/10000000",
+          "equivalentSols": "68968753640289/346552248800",
+          "remainderKg": "4856129089/8000000000",
+          "additionalKgForOneMoreWholeSol": "341696119711/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 780,
+      "eventId": "E15",
+      "pad": "D02",
+      "deliveryKg": 5600,
+      "population": 96,
+      "matureGreenhouses": 9,
+      "dust": 0,
+      "closingKg": 9471.289853836124,
+      "demandKgPerSol": 61.1562792,
+      "closingExactKg": "75770318830689/8000000000",
+      "demandExactKgPerSol": "76445349/1250000",
+      "observed": {
+        "harvestKgPerSol": 11.46680235,
+        "netKgPerSol": 49.68947685,
+        "status": "finite",
+        "equivalentSols": 190.60957076339443,
+        "wholeSols": 190,
+        "remainderKg": 30.289252336125,
+        "additionalKgForOneMoreWholeSol": 19.400224513875,
+        "exact": {
+          "harvestKgPerSol": "229336047/20000000",
+          "netKgPerSol": "993789537/20000000",
+          "equivalentSols": "25256772943563/132505271600",
+          "remainderKg": "242314018689/8000000000",
+          "additionalKgForOneMoreWholeSol": "155201796111/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 61.1562792,
+        "status": "finite",
+        "equivalentSols": 154.870276245258,
+        "wholeSols": 154,
+        "remainderKg": 53.222857036125,
+        "additionalKgForOneMoreWholeSol": 7.933422163875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "76445349/1250000",
+          "equivalentSols": "25256772943563/163083411200",
+          "remainderKg": "425782856289/8000000000",
+          "additionalKgForOneMoreWholeSol": "63467377311/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 11.46680235,
+        "netKgPerSol": 49.68947685,
+        "status": "finite",
+        "equivalentSols": 190.60957076339443,
+        "wholeSols": 190,
+        "remainderKg": 30.289252336125,
+        "additionalKgForOneMoreWholeSol": 19.400224513875,
+        "exact": {
+          "harvestKgPerSol": "229336047/20000000",
+          "netKgPerSol": "993789537/20000000",
+          "equivalentSols": "25256772943563/132505271600",
+          "remainderKg": "242314018689/8000000000",
+          "additionalKgForOneMoreWholeSol": "155201796111/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 872,
+      "eventId": "E16",
+      "pad": "D02",
+      "deliveryKg": 6100,
+      "population": 112,
+      "matureGreenhouses": 11,
+      "dust": 0,
+      "closingKg": 11061.014262836125,
+      "demandKgPerSol": 71.3489924,
+      "closingExactKg": "88488114102689/8000000000",
+      "demandExactKgPerSol": "178372481/2500000",
+      "observed": {
+        "harvestKgPerSol": 14.01498065,
+        "netKgPerSol": 57.33401175,
+        "status": "finite",
+        "equivalentSols": 192.92238455363494,
+        "wholeSols": 192,
+        "remainderKg": 52.884006836125,
+        "additionalKgForOneMoreWholeSol": 4.450004913875,
+        "exact": {
+          "harvestKgPerSol": "280299613/20000000",
+          "netKgPerSol": "229336047/4000000",
+          "equivalentSols": "88488114102689/458672094000",
+          "remainderKg": "423072054689/8000000000",
+          "additionalKgForOneMoreWholeSol": "35600039311/8000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 71.3489924,
+        "status": "finite",
+        "equivalentSols": 155.02691615917095,
+        "wholeSols": 155,
+        "remainderKg": 1.920440836125,
+        "additionalKgForOneMoreWholeSol": 69.428551563875,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "178372481/2500000",
+          "equivalentSols": "12641159157527/81541705600",
+          "remainderKg": "15363526689/8000000000",
+          "additionalKgForOneMoreWholeSol": "555428412511/8000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 14.01498065,
+        "netKgPerSol": 57.33401175,
+        "status": "finite",
+        "equivalentSols": 192.92238455363494,
+        "wholeSols": 192,
+        "remainderKg": 52.884006836125,
+        "additionalKgForOneMoreWholeSol": 4.450004913875,
+        "exact": {
+          "harvestKgPerSol": "280299613/20000000",
+          "netKgPerSol": "229336047/4000000",
+          "equivalentSols": "88488114102689/458672094000",
+          "remainderKg": "423072054689/8000000000",
+          "additionalKgForOneMoreWholeSol": "35600039311/8000000000"
+        }
+      }
+    },
+    {
+      "sol": 967,
+      "eventId": "E18",
+      "pad": "D02",
+      "deliveryKg": 3000,
+      "population": 128,
+      "matureGreenhouses": 12,
+      "dust": 0,
+      "closingKg": 8558.039755148526,
+      "demandKgPerSol": 81.5417056,
+      "closingExactKg": "342321590205941/40000000000",
+      "demandExactKgPerSol": "25481783/312500",
+      "observed": {
+        "harvestKgPerSol": 15.2890698,
+        "netKgPerSol": 66.2526358,
+        "status": "finite",
+        "equivalentSols": 129.17281934235928,
+        "wholeSols": 129,
+        "remainderKg": 11.449736948525,
+        "additionalKgForOneMoreWholeSol": 54.802898851475,
+        "exact": {
+          "harvestKgPerSol": "76445349/5000000",
+          "netKgPerSol": "331263179/5000000",
+          "equivalentSols": "342321590205941/2650105432000",
+          "remainderKg": "457989477941/40000000000",
+          "additionalKgForOneMoreWholeSol": "2192115954059/40000000000"
+        }
+      },
+      "zeroHarvest": {
+        "harvestKgPerSol": 0,
+        "netKgPerSol": 81.5417056,
+        "status": "finite",
+        "equivalentSols": 104.95291571566692,
+        "wholeSols": 104,
+        "remainderKg": 77.702372748525,
+        "additionalKgForOneMoreWholeSol": 3.839332851475,
+        "exact": {
+          "harvestKgPerSol": "0",
+          "netKgPerSol": "25481783/312500",
+          "equivalentSols": "342321590205941/3261668224000",
+          "remainderKg": "3108094909941/40000000000",
+          "additionalKgForOneMoreWholeSol": "153573314059/40000000000"
+        }
+      },
+      "clearSky": {
+        "harvestKgPerSol": 15.2890698,
+        "netKgPerSol": 66.2526358,
+        "status": "finite",
+        "equivalentSols": 129.17281934235928,
+        "wholeSols": 129,
+        "remainderKg": 11.449736948525,
+        "additionalKgForOneMoreWholeSol": 54.802898851475,
+        "exact": {
+          "harvestKgPerSol": "76445349/5000000",
+          "netKgPerSol": "331263179/5000000",
+          "equivalentSols": "342321590205941/2650105432000",
+          "remainderKg": "457989477941/40000000000",
+          "additionalKgForOneMoreWholeSol": "2192115954059/40000000000"
+        }
+      }
+    }
+  ],
+  "extrema": {
+    "observed": {
+      "lowestWholeSols": 129,
+      "highestWholeSols": 202,
+      "lowestEvents": [
+        "E18"
+      ],
+      "highestEvents": [
+        "E02"
+      ]
+    },
+    "zeroHarvest": {
+      "lowestWholeSols": 104,
+      "highestWholeSols": 168,
+      "lowestEvents": [
+        "E18"
+      ],
+      "highestEvents": [
+        "E02"
+      ]
+    },
+    "clearSky": {
+      "lowestWholeSols": 129,
+      "highestWholeSols": 202,
+      "lowestEvents": [
+        "E18"
+      ],
+      "highestEvents": [
+        "E02"
+      ]
+    }
+  },
+  "highestObservedDust": {
+    "sol": 936,
+    "eventId": null,
+    "pad": null,
+    "deliveryKg": 0,
+    "population": 112,
+    "matureGreenhouses": 11,
+    "dust": 0.96,
+    "closingKg": 7361.365152632125,
+    "demandKgPerSol": 71.3489924,
+    "closingExactKg": "58890921221057/8000000000",
+    "demandExactKgPerSol": "178372481/2500000",
+    "observed": {
+      "harvestKgPerSol": 7.9605090092,
+      "netKgPerSol": 63.3884833908,
+      "status": "finite",
+      "equivalentSols": 116.13095563823711,
+      "wholeSols": 116,
+      "remainderKg": 8.301079299325,
+      "additionalKgForOneMoreWholeSol": 55.087404091475,
+      "exact": {
+        "harvestKgPerSol": "19901272523/2500000000",
+        "netKgPerSol": "158471208477/2500000000",
+        "equivalentSols": "294454606105285/2535539335632",
+        "remainderKg": "332043171973/40000000000",
+        "additionalKgForOneMoreWholeSol": "2203496163659/40000000000"
+      }
+    },
+    "zeroHarvest": {
+      "harvestKgPerSol": 0,
+      "netKgPerSol": 71.3489924,
+      "status": "finite",
+      "equivalentSols": 103.1740590163138,
+      "wholeSols": 103,
+      "remainderKg": 12.418935432125,
+      "additionalKgForOneMoreWholeSol": 58.930056967875,
+      "exact": {
+        "harvestKgPerSol": "0",
+        "netKgPerSol": "178372481/2500000",
+        "equivalentSols": "58890921221057/570791939200",
+        "remainderKg": "99351483457/8000000000",
+        "additionalKgForOneMoreWholeSol": "471440455743/8000000000"
+      }
+    },
+    "clearSky": {
+      "harvestKgPerSol": 14.01498065,
+      "netKgPerSol": 57.33401175,
+      "status": "finite",
+      "equivalentSols": 128.39438455363495,
+      "wholeSols": 128,
+      "remainderKg": 22.611648632125,
+      "additionalKgForOneMoreWholeSol": 34.722363117875,
+      "exact": {
+        "harvestKgPerSol": "280299613/20000000",
+        "netKgPerSol": "229336047/4000000",
+        "equivalentSols": "58890921221057/458672094000",
+        "remainderKg": "180893189057/8000000000",
+        "additionalKgForOneMoreWholeSol": "277778904943/8000000000"
+      }
+    }
+  },
+  "terminal": {
+    "sol": 1000,
+    "eventId": null,
+    "pad": null,
+    "deliveryKg": 0,
+    "population": 128,
+    "matureGreenhouses": 12,
+    "dust": 0,
+    "closingKg": 6371.702773748525,
+    "demandKgPerSol": 81.5417056,
+    "closingExactKg": "254868110949941/40000000000",
+    "demandExactKgPerSol": "25481783/312500",
+    "observed": {
+      "harvestKgPerSol": 15.2890698,
+      "netKgPerSol": 66.2526358,
+      "status": "finite",
+      "equivalentSols": 96.17281934235928,
+      "wholeSols": 96,
+      "remainderKg": 11.449736948525,
+      "additionalKgForOneMoreWholeSol": 54.802898851475,
+      "exact": {
+        "harvestKgPerSol": "76445349/5000000",
+        "netKgPerSol": "331263179/5000000",
+        "equivalentSols": "254868110949941/2650105432000",
+        "remainderKg": "457989477941/40000000000",
+        "additionalKgForOneMoreWholeSol": "2192115954059/40000000000"
+      }
+    },
+    "zeroHarvest": {
+      "harvestKgPerSol": 0,
+      "netKgPerSol": 81.5417056,
+      "status": "finite",
+      "equivalentSols": 78.14041571566692,
+      "wholeSols": 78,
+      "remainderKg": 11.449736948525,
+      "additionalKgForOneMoreWholeSol": 70.091968651475,
+      "exact": {
+        "harvestKgPerSol": "0",
+        "netKgPerSol": "25481783/312500",
+        "equivalentSols": "254868110949941/3261668224000",
+        "remainderKg": "457989477941/40000000000",
+        "additionalKgForOneMoreWholeSol": "2803678746059/40000000000"
+      }
+    },
+    "clearSky": {
+      "harvestKgPerSol": 15.2890698,
+      "netKgPerSol": 66.2526358,
+      "status": "finite",
+      "equivalentSols": 96.17281934235928,
+      "wholeSols": 96,
+      "remainderKg": 11.449736948525,
+      "additionalKgForOneMoreWholeSol": 54.802898851475,
+      "exact": {
+        "harvestKgPerSol": "76445349/5000000",
+        "netKgPerSol": "331263179/5000000",
+        "equivalentSols": "254868110949941/2650105432000",
+        "remainderKg": "457989477941/40000000000",
+        "additionalKgForOneMoreWholeSol": "2192115954059/40000000000"
+      }
+    }
+  },
+  "greenhouses": [
+    {
+      "id": "G01",
+      "commissionedSol": 40,
+      "firstHarvestSol": 75,
+      "serviceSols": 961,
+      "onlineSols": 961,
+      "harvestSols": 926,
+      "foodKg": 1169.675633023775,
+      "dustLossKg": 10.130919876225,
+      "operatingKWh": 115320,
+      "standbyKWh": 5766,
+      "establishmentKWh": 4410,
+      "directKWh": 121086,
+      "directKWhPerKg": 103.52100751810633,
+      "exactFoodKg": "46787025320951/40000000000"
+    },
+    {
+      "id": "G02",
+      "commissionedSol": 132,
+      "firstHarvestSol": 167,
+      "serviceSols": 869,
+      "onlineSols": 869,
+      "harvestSols": 834,
+      "foodKg": 1052.459431223775,
+      "dustLossKg": 10.130919876225,
+      "operatingKWh": 104280,
+      "standbyKWh": 5214,
+      "establishmentKWh": 4410,
+      "directKWh": 109494,
+      "directKWhPerKg": 104.03631413391675,
+      "exactFoodKg": "42098377248951/40000000000"
+    },
+    {
+      "id": "G03",
+      "commissionedSol": 236,
+      "firstHarvestSol": 271,
+      "serviceSols": 765,
+      "onlineSols": 765,
+      "harvestSols": 730,
+      "foodKg": 919.954159623775,
+      "dustLossKg": 10.130919876225,
+      "operatingKWh": 91800,
+      "standbyKWh": 4590,
+      "establishmentKWh": 4410,
+      "directKWh": 96390,
+      "directKWhPerKg": 104.77695979919228,
+      "exactFoodKg": "36798166384951/40000000000"
+    },
+    {
+      "id": "G04",
+      "commissionedSol": 332,
+      "firstHarvestSol": 367,
+      "serviceSols": 669,
+      "onlineSols": 669,
+      "harvestSols": 634,
+      "foodKg": 802.5436592284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 80280,
+      "standbyKWh": 4014,
+      "establishmentKWh": 4410,
+      "directKWh": 84294,
+      "directKWhPerKg": 105.03353808943413,
+      "exactFoodKg": "2006359148071/2500000000"
+    },
+    {
+      "id": "G05",
+      "commissionedSol": 392,
+      "firstHarvestSol": 427,
+      "serviceSols": 609,
+      "onlineSols": 609,
+      "harvestSols": 574,
+      "foodKg": 726.0983102284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 73080,
+      "standbyKWh": 3654,
+      "establishmentKWh": 4410,
+      "directKWh": 76734,
+      "directKWhPerKg": 105.67990438631197,
+      "exactFoodKg": "1815245775571/2500000000"
+    },
+    {
+      "id": "G06",
+      "commissionedSol": 432,
+      "firstHarvestSol": 467,
+      "serviceSols": 569,
+      "onlineSols": 569,
+      "harvestSols": 534,
+      "foodKg": 675.1347442284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 68280,
+      "standbyKWh": 3414,
+      "establishmentKWh": 4410,
+      "directKWh": 71694,
+      "directKWhPerKg": 106.19213514472263,
+      "exactFoodKg": "1687836860571/2500000000"
+    },
+    {
+      "id": "G07",
+      "commissionedSol": 526,
+      "firstHarvestSol": 561,
+      "serviceSols": 475,
+      "onlineSols": 475,
+      "harvestSols": 440,
+      "foodKg": 555.3703641284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 57000,
+      "standbyKWh": 2850,
+      "establishmentKWh": 4410,
+      "directKWh": 59850,
+      "directKWhPerKg": 107.76592318520413,
+      "exactFoodKg": "1388425910321/2500000000"
+    },
+    {
+      "id": "G08",
+      "commissionedSol": 625,
+      "firstHarvestSol": 660,
+      "serviceSols": 376,
+      "onlineSols": 376,
+      "harvestSols": 341,
+      "foodKg": 429.2355382784,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 45120,
+      "standbyKWh": 2256,
+      "establishmentKWh": 4410,
+      "directKWh": 47376,
+      "directKWhPerKg": 110.37296722917702,
+      "exactFoodKg": "8383506607/19531250"
+    },
+    {
+      "id": "G09",
+      "commissionedSol": 728,
+      "firstHarvestSol": 763,
+      "serviceSols": 273,
+      "onlineSols": 273,
+      "harvestSols": 238,
+      "foodKg": 298.0043558284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 32760,
+      "standbyKWh": 1638,
+      "establishmentKWh": 4410,
+      "directKWh": 34398,
+      "directKWhPerKg": 115.42784300712509,
+      "exactFoodKg": "745010889571/2500000000"
+    },
+    {
+      "id": "G10",
+      "commissionedSol": 788,
+      "firstHarvestSol": 823,
+      "serviceSols": 213,
+      "onlineSols": 213,
+      "harvestSols": 178,
+      "foodKg": 221.5590068284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 25560,
+      "standbyKWh": 1278,
+      "establishmentKWh": 4410,
+      "directKWh": 26838,
+      "directKWhPerKg": 121.13251627268008,
+      "exactFoodKg": "553897517071/2500000000"
+    },
+    {
+      "id": "G11",
+      "commissionedSol": 832,
+      "firstHarvestSol": 867,
+      "serviceSols": 169,
+      "onlineSols": 169,
+      "harvestSols": 134,
+      "foodKg": 165.4990842284,
+      "dustLossKg": 5.2288618716,
+      "operatingKWh": 20280,
+      "standbyKWh": 1014,
+      "establishmentKWh": 4410,
+      "directKWh": 21294,
+      "directKWhPerKg": 128.66536452016152,
+      "exactFoodKg": "413747710571/2500000000"
+    },
+    {
+      "id": "G12",
+      "commissionedSol": 924,
+      "firstHarvestSol": 959,
+      "serviceSols": 77,
+      "onlineSols": 77,
+      "harvestSols": 42,
+      "foodKg": 53.5117443,
+      "dustLossKg": 0,
+      "operatingKWh": 9240,
+      "standbyKWh": 462,
+      "establishmentKWh": 4410,
+      "directKWh": 9702,
+      "directKWhPerKg": 181.30599416846144,
+      "exactFoodKg": "535117443/10000000"
+    }
+  ],
+  "totals": {
+    "deliveriesKg": 35800,
+    "harvestKg": 7069.046031148525,
+    "consumedKg": 37147.3432574,
+    "closingKg": 6371.702773748525,
+    "directKWh": 759150,
+    "exactHarvestKg": "282761841245941/40000000000",
+    "directKWhPerKg": 107.3907280635799
+  },
+  "checks": {
+    "csvFields": 18000,
+    "maxAbsError": 1.64e-10,
+    "selfTest": {
+      "passed": 13,
+      "emptyStock": true,
+      "zeroNet": true,
+      "negativeNet": true,
+      "exactDivision": true,
+      "adjacentStepKg": "1/1000000000000",
+      "negativeInputsRejected": 3
+    },
+    "observedAndClearCoincide": true
+  }
+}

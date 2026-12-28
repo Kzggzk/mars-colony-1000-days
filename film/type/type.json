@@ -2,13 +2,13 @@
   "SolSans-Bold": {
     "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Bold.otf",
     "original": "b5f0d1a190a7f9b43c310a8850630af12553df32c4c050543f9059732d9b4c0a",
-    "derived": "309576eee36c4caaceb287f83cd7b2e72ce51e322c6f5ce5444e4d1d78e3eed9",
-    "codepoints": 986
+    "derived": "ebacc148a3bf11687abb3941a4ffdf183a473126d0bba9e530e8e1777300732a",
+    "codepoints": 1006
   },
   "SolSans-Regular": {
     "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
     "original": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
-    "derived": "fb73cf27be92e705ed80a6f6b1b147bed379dcdb045e40ab2406d09e48b436bc",
-    "codepoints": 986
+    "derived": "18c42b20512947d0783d98e69ad22ec2168aba948b26b038c3f415f5e023af33",
+    "codepoints": 1006
   }
 }

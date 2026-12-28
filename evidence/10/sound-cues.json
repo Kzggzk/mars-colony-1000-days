@@ -1,0 +1,5718 @@
+[
+  {
+    "name": "T01 guide",
+    "t": 0.42,
+    "frame": 10,
+    "sol": 1,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0.7819963136823187,
+      1.7749444384776856,
+      7.144
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.13165,
+    "distance_m": 2.22961,
+    "air_delay_s": 0.00929,
+    "emissionSample": 20160,
+    "firstExposure": 11
+  },
+  {
+    "name": "T01 contact",
+    "t": 0.88,
+    "frame": 21,
+    "sol": 1,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      1.185,
+      1.69,
+      7.144
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": 0.12755,
+    "distance_m": 2.03155,
+    "air_delay_s": 0.00846,
+    "emissionSample": 42240,
+    "firstExposure": 22
+  },
+  {
+    "name": "T01 settle",
+    "t": 1.047,
+    "frame": 25,
+    "sol": 1,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0.975,
+      1.69,
+      7.242
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "steel",
+    "pan": -0.04576,
+    "distance_m": 1.97658,
+    "air_delay_s": 0.00824,
+    "emissionSample": 50256,
+    "firstExposure": 26
+  },
+  {
+    "name": "VO01",
+    "t": 1.3,
+    "words": "Seal confirmed."
+  },
+  {
+    "name": "acknowledgement",
+    "t": 1.816,
+    "frame": 44,
+    "sol": 1,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0,
+      2.6,
+      0
+    ],
+    "side": -0.43,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.27101,
+    "distance_m": 8.84648,
+    "air_delay_s": 0.03686
+  },
+  {
+    "name": "VO02",
+    "t": 4.15,
+    "words": "Four of us, one shelter. How many more can we bring down?"
+  },
+  {
+    "name": "P01 commissioned",
+    "t": 4.67708,
+    "frame": 112,
+    "sol": 4,
+    "id": "T01",
+    "emitter": "P01",
+    "source_xyz_m": [
+      52,
+      1.5,
+      30.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 43.77281,
+    "air_delay_s": 0.18239
+  },
+  {
+    "name": "well piston",
+    "t": 7.1,
+    "frame": 170,
+    "sol": 8,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48,
+      3.9,
+      -24
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21,
+    "distance_m": 27.32782,
+    "air_delay_s": 0.11387
+  },
+  {
+    "name": "I01 commissioned",
+    "t": 7.20625,
+    "frame": 173,
+    "sol": 8,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48.76,
+      2.48,
+      -21.28
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.13096,
+    "distance_m": 25.9917,
+    "air_delay_s": 0.1083
+  },
+  {
+    "name": "well piston",
+    "t": 7.55,
+    "frame": 181,
+    "sol": 9,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48,
+      3.9,
+      -24
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21,
+    "distance_m": 26.37753,
+    "air_delay_s": 0.10991
+  },
+  {
+    "name": "well piston",
+    "t": 8.0,
+    "frame": 192,
+    "sol": 10,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48,
+      3.9,
+      -24
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21,
+    "distance_m": 24.89283,
+    "air_delay_s": 0.10372
+  },
+  {
+    "name": "well piston",
+    "t": 8.45,
+    "frame": 203,
+    "sol": 11,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48,
+      3.9,
+      -24
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21,
+    "distance_m": 23.47404,
+    "air_delay_s": 0.09781
+  },
+  {
+    "name": "well piston",
+    "t": 8.9,
+    "frame": 214,
+    "sol": 12,
+    "id": "I01",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -48,
+      3.9,
+      -24
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21,
+    "distance_m": 22.66488,
+    "air_delay_s": 0.09444
+  },
+  {
+    "name": "O01 commissioned",
+    "t": 9.1375,
+    "frame": 219,
+    "sol": 13,
+    "id": "O01",
+    "emitter": "O01",
+    "source_xyz_m": [
+      -24,
+      1.94,
+      3.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.0568,
+    "distance_m": 3.10179,
+    "air_delay_s": 0.01292
+  },
+  {
+    "name": "well piston",
+    "t": 9.4,
+    "frame": 226,
+    "sol": 14,
+    "id": "O01",
+    "emitter": "O01",
+    "source_xyz_m": [
+      -24,
+      1.94,
+      3.66
+    ],
+    "side": -0.21,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.26568,
+    "distance_m": 3.06784,
+    "air_delay_s": 0.01278
+  },
+  {
+    "name": "VO03",
+    "t": 10.45,
+    "words": "Ice gives us water. Splitting carbon dioxide gives us oxygen."
+  },
+  {
+    "name": "H01 commissioned",
+    "t": 12.11458,
+    "frame": 291,
+    "sol": 24,
+    "id": "H01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      0.83,
+      1.69,
+      29.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.26234,
+    "distance_m": 17.54439,
+    "air_delay_s": 0.0731
+  },
+  {
+    "name": "G01 commissioned",
+    "t": 16.57292,
+    "frame": 398,
+    "sol": 40,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      25.55,
+      1.43,
+      5.6
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.0,
+    "distance_m": 2.60442,
+    "air_delay_s": 0.01085
+  },
+  {
+    "name": "E01 connected",
+    "t": 16.71,
+    "frame": 401,
+    "sol": 40,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      25.55,
+      1.43,
+      5.6
+    ],
+    "side": 0.2,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": 0.2,
+    "distance_m": 2.49118,
+    "air_delay_s": 0.01038
+  },
+  {
+    "name": "VO04",
+    "t": 16.95,
+    "words": "The greenhouse draws power for thirty-five days before the first harvest."
+  },
+  {
+    "name": "D01 commissioned",
+    "t": 17.95833,
+    "frame": 431,
+    "sol": 59,
+    "id": "G01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.45,
+      -28.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 90.64644,
+    "air_delay_s": 0.37769
+  },
+  {
+    "name": "L01 commissioned",
+    "t": 18.54167,
+    "frame": 445,
+    "sol": 72,
+    "id": "G01",
+    "emitter": "L01",
+    "source_xyz_m": [
+      3.2,
+      7.1,
+      -24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.35016,
+    "distance_m": 51.22577,
+    "air_delay_s": 0.21344
+  },
+  {
+    "name": "first harvest",
+    "t": 20.54167,
+    "frame": 493,
+    "sol": 75,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      29.02,
+      0.159,
+      7.3595
+    ],
+    "side": -0.17,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": -0.47182,
+    "distance_m": 3.86473,
+    "air_delay_s": 0.0161
+  },
+  {
+    "name": "walkway transducer",
+    "t": 20.71,
+    "frame": 497,
+    "sol": 76,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      24,
+      2.5,
+      0
+    ],
+    "side": -0.2096728224620647,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.20421,
+    "distance_m": 6.01141,
+    "air_delay_s": 0.02505
+  },
+  {
+    "name": "walkway transducer",
+    "t": 21.27,
+    "frame": 510,
+    "sol": 79,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      24,
+      2.5,
+      0
+    ],
+    "side": 0.20967290854038656,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.20732,
+    "distance_m": 5.36317,
+    "air_delay_s": 0.02235
+  },
+  {
+    "name": "walkway transducer",
+    "t": 21.83,
+    "frame": 524,
+    "sol": 82,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      24,
+      2.5,
+      0
+    ],
+    "side": -0.20967299460739247,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.21172,
+    "distance_m": 4.22753,
+    "air_delay_s": 0.01761
+  },
+  {
+    "name": "walkway transducer",
+    "t": 22.39,
+    "frame": 537,
+    "sol": 84,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      24,
+      2.5,
+      0
+    ],
+    "side": 0.20967308066308252,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.20162,
+    "distance_m": 3.21126,
+    "air_delay_s": 0.01338
+  },
+  {
+    "name": "walkway transducer",
+    "t": 22.95,
+    "frame": 551,
+    "sol": 87,
+    "id": "G01",
+    "emitter": "G01",
+    "source_xyz_m": [
+      24,
+      2.5,
+      0
+    ],
+    "side": -0.20967316670745642,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.23529,
+    "distance_m": 2.61261,
+    "air_delay_s": 0.01089
+  },
+  {
+    "name": "VO05",
+    "t": 23.2,
+    "words": "The next crew was waiting in orbit. They brought their own food."
+  },
+  {
+    "name": "E02 strut 1",
+    "t": 24.75,
+    "frame": 594,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.05185,
+    "distance_m": 35.94306,
+    "air_delay_s": 0.14976
+  },
+  {
+    "name": "E02 strut 2",
+    "t": 24.75,
+    "frame": 594,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.18142,
+    "distance_m": 42.34533,
+    "air_delay_s": 0.17644
+  },
+  {
+    "name": "E02 strut 3",
+    "t": 24.75,
+    "frame": 594,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": -0.04068,
+    "distance_m": 45.81084,
+    "air_delay_s": 0.19088
+  },
+  {
+    "name": "E02 strut 4",
+    "t": 24.75,
+    "frame": 594,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.19221,
+    "distance_m": 39.96761,
+    "air_delay_s": 0.16653
+  },
+  {
+    "name": "E02 peak compression",
+    "t": 24.79167,
+    "frame": 595,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.4849910013870953,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.0,
+    "distance_m": 40.46386,
+    "air_delay_s": 0.1686
+  },
+  {
+    "name": "E02 suspension settled",
+    "t": 25.20833,
+    "frame": 605,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.562,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.0,
+    "distance_m": 39.98002,
+    "air_delay_s": 0.16658
+  },
+  {
+    "name": "E02 ramp",
+    "t": 25.25,
+    "frame": 606,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.29896285938202
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": -0.00079,
+    "distance_m": 35.57213,
+    "air_delay_s": 0.14822
+  },
+  {
+    "name": "E02 pallet",
+    "t": 25.95833,
+    "frame": 623,
+    "sol": 88,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.357,
+      -24.826999999999998
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.37509,
+    "distance_m": 33.84343,
+    "air_delay_s": 0.14101
+  },
+  {
+    "name": "H02 commissioned",
+    "t": 27.125,
+    "frame": 651,
+    "sol": 106,
+    "id": "H02",
+    "emitter": "H02",
+    "source_xyz_m": [
+      -23.17,
+      1.69,
+      29.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.12501,
+    "distance_m": 12.40528,
+    "air_delay_s": 0.05169
+  },
+  {
+    "name": "P02 commissioned",
+    "t": 27.89792,
+    "frame": 670,
+    "sol": 118,
+    "id": "H02",
+    "emitter": "P02",
+    "source_xyz_m": [
+      80,
+      1.5,
+      30.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 104.93907,
+    "air_delay_s": 0.43725
+  },
+  {
+    "name": "G02 commissioned",
+    "t": 28.81458,
+    "frame": 692,
+    "sol": 132,
+    "id": "H02",
+    "emitter": "G02",
+    "source_xyz_m": [
+      49.55,
+      1.43,
+      5.6
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 81.2676,
+    "air_delay_s": 0.33861
+  },
+  {
+    "name": "VO06",
+    "t": 30.25,
+    "words": "We count the cave as shelter. It adds no permanent beds."
+  },
+  {
+    "name": "B01 commissioned",
+    "t": 31.26042,
+    "frame": 750,
+    "sol": 151,
+    "id": "B01",
+    "emitter": "B01",
+    "source_xyz_m": [
+      -91.17,
+      1.69,
+      61.9
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.21907,
+    "distance_m": 6.25826,
+    "air_delay_s": 0.02608
+  },
+  {
+    "name": "B01 lift seat",
+    "t": 31.28562,
+    "frame": 751,
+    "sol": 151,
+    "id": "B01",
+    "emitter": "B01",
+    "source_xyz_m": [
+      -95.07,
+      -7.47,
+      55.63
+    ],
+    "side": -0.23,
+    "occluders": 0,
+    "resonance_ratio": 1.9,
+    "shape": "foot",
+    "pan": -0.48361,
+    "distance_m": 15.50863,
+    "air_delay_s": 0.06462
+  },
+  {
+    "name": "B01 pressure door",
+    "t": 31.85396,
+    "frame": 764,
+    "sol": 151,
+    "id": "B01",
+    "emitter": "B01",
+    "source_xyz_m": [
+      -91.603,
+      -5.91,
+      55.63
+    ],
+    "side": 0.19,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": 0.28166,
+    "distance_m": 10.28534,
+    "air_delay_s": 0.04286
+  },
+  {
+    "name": "B01 interlock",
+    "t": 32.14042,
+    "frame": 771,
+    "sol": 151,
+    "id": "B01",
+    "emitter": "B01",
+    "source_xyz_m": [
+      -91.603,
+      -5.91,
+      55.63
+    ],
+    "side": 0.48,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.53027,
+    "distance_m": 10.29185,
+    "air_delay_s": 0.04288
+  },
+  {
+    "name": "I02 commissioned",
+    "t": 33.10625,
+    "frame": 795,
+    "sol": 163,
+    "id": "B01",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72.76,
+      2.48,
+      -21.28
+    ],
+    "side": 0.0,
+    "occluders": 1,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.50253,
+    "distance_m": 88.19088,
+    "air_delay_s": 0.36746
+  },
+  {
+    "name": "O02 commissioned",
+    "t": 33.625,
+    "frame": 807,
+    "sol": 171,
+    "id": "B01",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -48,
+      1.94,
+      3.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 73.21531,
+    "air_delay_s": 0.30506
+  },
+  {
+    "name": "E04 strut 1",
+    "t": 35.16667,
+    "frame": 844,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.21024,
+    "distance_m": 36.8572,
+    "air_delay_s": 0.15357
+  },
+  {
+    "name": "E04 strut 2",
+    "t": 35.16667,
+    "frame": 844,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.03674,
+    "distance_m": 42.53885,
+    "air_delay_s": 0.17725
+  },
+  {
+    "name": "E04 strut 3",
+    "t": 35.16667,
+    "frame": 844,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": -0.19942,
+    "distance_m": 38.85711,
+    "air_delay_s": 0.1619
+  },
+  {
+    "name": "E04 strut 4",
+    "t": 35.16667,
+    "frame": 844,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.04803,
+    "distance_m": 32.53881,
+    "air_delay_s": 0.13558
+  },
+  {
+    "name": "E04 peak compression",
+    "t": 35.16667,
+    "frame": 844,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.4809954910178136,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.0,
+    "distance_m": 37.20837,
+    "air_delay_s": 0.15503
+  },
+  {
+    "name": "E04 suspension settled",
+    "t": 35.45833,
+    "frame": 851,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.562,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.0,
+    "distance_m": 37.08319,
+    "air_delay_s": 0.15451
+  },
+  {
+    "name": "E04 ramp",
+    "t": 35.5,
+    "frame": 852,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.29896285938202
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": 0.25957,
+    "distance_m": 32.84032,
+    "air_delay_s": 0.13683
+  },
+  {
+    "name": "E04 pallet",
+    "t": 35.95833,
+    "frame": 863,
+    "sol": 177,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.357,
+      -24.826999999999998
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.04161,
+    "distance_m": 31.5185,
+    "air_delay_s": 0.13133
+  },
+  {
+    "name": "load pulse",
+    "t": 37.0,
+    "frame": 888,
+    "sol": 190,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72,
+      3.9,
+      -24
+    ],
+    "side": -0.28,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.28,
+    "distance_m": 23.91725,
+    "air_delay_s": 0.09966
+  },
+  {
+    "name": "load pulse",
+    "t": 37.5,
+    "frame": 900,
+    "sol": 196,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72,
+      3.9,
+      -24
+    ],
+    "side": 0.26,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.26,
+    "distance_m": 22.98207,
+    "air_delay_s": 0.09576
+  },
+  {
+    "name": "load pulse",
+    "t": 38.0,
+    "frame": 912,
+    "sol": 203,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": -0.28,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.00814,
+    "distance_m": 5.69794,
+    "air_delay_s": 0.02374
+  },
+  {
+    "name": "H03 commissioned",
+    "t": 38.35625,
+    "frame": 921,
+    "sol": 207,
+    "id": "I02",
+    "emitter": "H03",
+    "source_xyz_m": [
+      24.83,
+      1.69,
+      29.85
+    ],
+    "side": 0.0,
+    "occluders": 1,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 108.02021,
+    "air_delay_s": 0.45008
+  },
+  {
+    "name": "load pulse",
+    "t": 38.5,
+    "frame": 924,
+    "sol": 209,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.26,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.55229,
+    "distance_m": 5.65378,
+    "air_delay_s": 0.02356
+  },
+  {
+    "name": "load pulse",
+    "t": 39.0,
+    "frame": 936,
+    "sol": 215,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": -0.28,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.02038,
+    "distance_m": 5.57104,
+    "air_delay_s": 0.02321
+  },
+  {
+    "name": "P03 commissioned",
+    "t": 39.23125,
+    "frame": 942,
+    "sol": 218,
+    "id": "I02",
+    "emitter": "P03",
+    "source_xyz_m": [
+      52,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 145.64882,
+    "air_delay_s": 0.60687
+  },
+  {
+    "name": "load pulse",
+    "t": 39.5,
+    "frame": 948,
+    "sol": 221,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.26,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.57058,
+    "distance_m": 5.47255,
+    "air_delay_s": 0.0228
+  },
+  {
+    "name": "VO07",
+    "t": 39.7,
+    "words": "Hear that gap? The second ice pump has stopped."
+  },
+  {
+    "name": "E05 trip",
+    "t": 39.925,
+    "frame": 958,
+    "sol": 226,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": -0.24,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": 0.07925,
+    "distance_m": 5.39349,
+    "air_delay_s": 0.02247
+  },
+  {
+    "name": "I02 isolation",
+    "t": 40.04167,
+    "frame": 961,
+    "sol": 228,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": -0.31,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.01168,
+    "distance_m": 5.37204,
+    "air_delay_s": 0.02238
+  },
+  {
+    "name": "I02 brake",
+    "t": 40.29167,
+    "frame": 967,
+    "sol": 228,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.07,
+    "occluders": 0,
+    "resonance_ratio": 1.95,
+    "shape": "foot",
+    "pan": 0.3961,
+    "distance_m": 5.33388,
+    "air_delay_s": 0.02222
+  },
+  {
+    "name": "I01 pulse",
+    "t": 40.33,
+    "frame": 968,
+    "sol": 228,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 26.53205,
+    "air_delay_s": 0.11055
+  },
+  {
+    "name": "I01 pulse",
+    "t": 40.83,
+    "frame": 980,
+    "sol": 229,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 26.56808,
+    "air_delay_s": 0.1107
+  },
+  {
+    "name": "I01 pulse",
+    "t": 41.33,
+    "frame": 992,
+    "sol": 230,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 19.48602,
+    "air_delay_s": 0.08119
+  },
+  {
+    "name": "I01 pulse",
+    "t": 41.83,
+    "frame": 1004,
+    "sol": 231,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 19.62003,
+    "air_delay_s": 0.08175
+  },
+  {
+    "name": "I01 pulse",
+    "t": 42.33,
+    "frame": 1016,
+    "sol": 232,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 19.80308,
+    "air_delay_s": 0.08251
+  },
+  {
+    "name": "I01 pulse",
+    "t": 42.83,
+    "frame": 1028,
+    "sol": 233,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 19.99756,
+    "air_delay_s": 0.08332
+  },
+  {
+    "name": "I01 pulse",
+    "t": 43.33,
+    "frame": 1040,
+    "sol": 234,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 20.16552,
+    "air_delay_s": 0.08402
+  },
+  {
+    "name": "I01 pulse",
+    "t": 43.83,
+    "frame": 1052,
+    "sol": 235,
+    "id": "I02",
+    "emitter": "I01",
+    "source_xyz_m": [
+      -47.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 20.26882,
+    "air_delay_s": 0.08445
+  },
+  {
+    "name": "E05 reclose",
+    "t": 44.0,
+    "frame": 1056,
+    "sol": 236,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72.76,
+      2.48,
+      -21.28
+    ],
+    "side": -0.49,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "steel",
+    "pan": -0.49,
+    "distance_m": 6.08905,
+    "air_delay_s": 0.02537
+  },
+  {
+    "name": "I02 live",
+    "t": 44.16667,
+    "frame": 1060,
+    "sol": 236,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": -0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": 0.21209,
+    "distance_m": 5.28387,
+    "air_delay_s": 0.02202
+  },
+  {
+    "name": "VO08",
+    "t": 44.18,
+    "words": "The tank covered the difference for eight days."
+  },
+  {
+    "name": "load returns",
+    "t": 44.18,
+    "frame": 1060,
+    "sol": 236,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.35,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.68209,
+    "distance_m": 5.28387,
+    "air_delay_s": 0.02202
+  },
+  {
+    "name": "G03 commissioned",
+    "t": 44.20625,
+    "frame": 1061,
+    "sol": 236,
+    "id": "I02",
+    "emitter": "G03",
+    "source_xyz_m": [
+      25.55,
+      1.43,
+      -18.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 99.51568,
+    "air_delay_s": 0.41465
+  },
+  {
+    "name": "load returns",
+    "t": 44.68,
+    "frame": 1072,
+    "sol": 240,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -71.79,
+      2.53,
+      -20.13
+    ],
+    "side": 0.35,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": 0.67522,
+    "distance_m": 5.34146,
+    "air_delay_s": 0.02226
+  },
+  {
+    "name": "L02 commissioned",
+    "t": 45.125,
+    "frame": 1083,
+    "sol": 248,
+    "id": "I02",
+    "emitter": "L02",
+    "source_xyz_m": [
+      3.2,
+      7.1,
+      -48
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 96.71914,
+    "air_delay_s": 0.403
+  },
+  {
+    "name": "load returns",
+    "t": 45.18,
+    "frame": 1084,
+    "sol": 249,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72,
+      3.9,
+      -24
+    ],
+    "side": 0.35,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.05114,
+    "distance_m": 45.16475,
+    "air_delay_s": 0.18819
+  },
+  {
+    "name": "load returns",
+    "t": 45.68,
+    "frame": 1096,
+    "sol": 252,
+    "id": "I02",
+    "emitter": "I02",
+    "source_xyz_m": [
+      -72,
+      3.9,
+      -24
+    ],
+    "side": 0.35,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "foot",
+    "pan": -0.05261,
+    "distance_m": 45.06929,
+    "air_delay_s": 0.18779
+  },
+  {
+    "name": "B02 commissioned",
+    "t": 46.40625,
+    "frame": 1114,
+    "sol": 255,
+    "id": "I02",
+    "emitter": "B02",
+    "source_xyz_m": [
+      -57.17,
+      1.69,
+      61.9
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.36837,
+    "distance_m": 45.94291,
+    "air_delay_s": 0.19143
+  },
+  {
+    "name": "E06 strut 1",
+    "t": 49.95833,
+    "frame": 1199,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.08724,
+    "distance_m": 37.31967,
+    "air_delay_s": 0.1555
+  },
+  {
+    "name": "E06 strut 2",
+    "t": 49.95833,
+    "frame": 1199,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.19807,
+    "distance_m": 41.52637,
+    "air_delay_s": 0.17303
+  },
+  {
+    "name": "E06 strut 3",
+    "t": 49.95833,
+    "frame": 1199,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": -0.04125,
+    "distance_m": 43.36929,
+    "air_delay_s": 0.18071
+  },
+  {
+    "name": "E06 strut 4",
+    "t": 49.95833,
+    "frame": 1199,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.17171,
+    "distance_m": 39.36005,
+    "air_delay_s": 0.164
+  },
+  {
+    "name": "E06 peak compression",
+    "t": 49.95833,
+    "frame": 1199,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.4861218152988354,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.01875,
+    "distance_m": 39.11644,
+    "air_delay_s": 0.16299
+  },
+  {
+    "name": "E06 suspension settled",
+    "t": 50.33333,
+    "frame": 1208,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.562,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.01776,
+    "distance_m": 38.54031,
+    "air_delay_s": 0.16058
+  },
+  {
+    "name": "E06 ramp",
+    "t": 50.375,
+    "frame": 1209,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.29896285938202
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": 0.04232,
+    "distance_m": 36.56345,
+    "air_delay_s": 0.15235
+  },
+  {
+    "name": "E06 pallet",
+    "t": 50.95833,
+    "frame": 1223,
+    "sol": 264,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.357,
+      -24.826999999999998
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.31857,
+    "distance_m": 35.12941,
+    "air_delay_s": 0.14637
+  },
+  {
+    "name": "O03 commissioned",
+    "t": 51.70833,
+    "frame": 1241,
+    "sol": 279,
+    "id": "P03",
+    "emitter": "O03",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      3.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.78231,
+    "distance_m": 154.58397,
+    "air_delay_s": 0.6441
+  },
+  {
+    "name": "H04 commissioned",
+    "t": 53.04167,
+    "frame": 1273,
+    "sol": 307,
+    "id": "P03",
+    "emitter": "H04",
+    "source_xyz_m": [
+      0.83,
+      1.69,
+      53.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 58.76881,
+    "air_delay_s": 0.24487
+  },
+  {
+    "name": "P04 commissioned",
+    "t": 53.48125,
+    "frame": 1284,
+    "sol": 316,
+    "id": "P04",
+    "emitter": "P04",
+    "source_xyz_m": [
+      80,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.12327,
+    "distance_m": 22.2491,
+    "air_delay_s": 0.0927
+  },
+  {
+    "name": "G04 commissioned",
+    "t": 54.25,
+    "frame": 1302,
+    "sol": 332,
+    "id": "P04",
+    "emitter": "G04",
+    "source_xyz_m": [
+      49.55,
+      1.43,
+      -18.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.19011,
+    "distance_m": 104.0431,
+    "air_delay_s": 0.43351
+  },
+  {
+    "name": "I03 commissioned",
+    "t": 54.68958,
+    "frame": 1313,
+    "sol": 341,
+    "id": "P04",
+    "emitter": "I03",
+    "source_xyz_m": [
+      -48.76,
+      2.48,
+      -45.28
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.44962,
+    "distance_m": 186.60358,
+    "air_delay_s": 0.77751
+  },
+  {
+    "name": "VO09",
+    "t": 54.75,
+    "words": "Dust takes nine tenths of the solar output. The steady supply stays on."
+  },
+  {
+    "name": "fourth harvest",
+    "t": 60.45833,
+    "frame": 1451,
+    "sol": 367,
+    "id": "G04",
+    "emitter": "G04",
+    "source_xyz_m": [
+      53.019999999999996,
+      0.159,
+      -16.6405
+    ],
+    "side": -0.17,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "clamp",
+    "pan": -0.47864,
+    "distance_m": 4.02452,
+    "air_delay_s": 0.01677
+  },
+  {
+    "name": "L03 commissioned",
+    "t": 60.79167,
+    "frame": 1459,
+    "sol": 373,
+    "id": "G04",
+    "emitter": "L03",
+    "source_xyz_m": [
+      -20.8,
+      7.1,
+      -24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 77.33985,
+    "air_delay_s": 0.32225
+  },
+  {
+    "name": "E08 strut 1",
+    "t": 62.16667,
+    "frame": 1492,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.09507,
+    "distance_m": 25.86563,
+    "air_delay_s": 0.10777
+  },
+  {
+    "name": "E08 strut 2",
+    "t": 62.16667,
+    "frame": 1492,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.22913,
+    "distance_m": 32.78911,
+    "air_delay_s": 0.13662
+  },
+  {
+    "name": "E08 strut 3",
+    "t": 62.16667,
+    "frame": 1492,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": -0.06871,
+    "distance_m": 35.79018,
+    "air_delay_s": 0.14913
+  },
+  {
+    "name": "E08 strut 4",
+    "t": 62.16667,
+    "frame": 1492,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.254,
+    "distance_m": 29.57773,
+    "air_delay_s": 0.12324
+  },
+  {
+    "name": "E08 peak compression",
+    "t": 62.16667,
+    "frame": 1492,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.4809954910178136,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.0,
+    "distance_m": 30.64682,
+    "air_delay_s": 0.1277
+  },
+  {
+    "name": "E08 suspension settled",
+    "t": 62.45833,
+    "frame": 1499,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.562,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.3305,
+    "distance_m": 14.15296,
+    "air_delay_s": 0.05897
+  },
+  {
+    "name": "E08 ramp",
+    "t": 62.5,
+    "frame": 1500,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.29896285938202
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": 0.02591,
+    "distance_m": 9.75465,
+    "air_delay_s": 0.04064
+  },
+  {
+    "name": "E08 front wheels",
+    "t": 63.0,
+    "frame": 1512,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -25.855983645474513
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.06252,
+    "distance_m": 8.46778,
+    "air_delay_s": 0.03528
+  },
+  {
+    "name": "E08 rear wheels",
+    "t": 63.04167,
+    "frame": 1513,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.201131991354732
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.00961,
+    "distance_m": 8.61149,
+    "air_delay_s": 0.03588
+  },
+  {
+    "name": "E08 pallet",
+    "t": 63.25,
+    "frame": 1518,
+    "sol": 377,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.357,
+      -24.826999999999998
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.37809,
+    "distance_m": 7.25732,
+    "air_delay_s": 0.03024
+  },
+  {
+    "name": "G05 commissioned",
+    "t": 64.31458,
+    "frame": 1544,
+    "sol": 392,
+    "id": "O02",
+    "emitter": "G05",
+    "source_xyz_m": [
+      73.55,
+      1.43,
+      5.6
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 109.33932,
+    "air_delay_s": 0.45558
+  },
+  {
+    "name": "H05 commissioned",
+    "t": 65.0,
+    "frame": 1560,
+    "sol": 406,
+    "id": "O02",
+    "emitter": "H05",
+    "source_xyz_m": [
+      -23.17,
+      1.69,
+      53.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.43427,
+    "distance_m": 40.87315,
+    "air_delay_s": 0.1703
+  },
+  {
+    "name": "P05 commissioned",
+    "t": 65.52292,
+    "frame": 1573,
+    "sol": 416,
+    "id": "O02",
+    "emitter": "P05",
+    "source_xyz_m": [
+      108,
+      1.5,
+      30.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 146.78754,
+    "air_delay_s": 0.61161
+  },
+  {
+    "name": "O02 blade signal",
+    "t": 65.83333,
+    "frame": 1580,
+    "sol": 422,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -48,
+      1.94,
+      3.7
+    ],
+    "blades": 8,
+    "shape": "drive",
+    "pan": -0.25489,
+    "side": 0,
+    "air_delay_s": 0.01808,
+    "distance_m": 4.33963,
+    "haltFrame": 1624,
+    "contactFrame": 1685,
+    "nominalFrame": 1695,
+    "stoppedDirectPeak": 0.0
+  },
+  {
+    "name": "G06 commissioned",
+    "t": 66.33333,
+    "frame": 1592,
+    "sol": 432,
+    "id": "O02",
+    "emitter": "G06",
+    "source_xyz_m": [
+      73.55,
+      1.43,
+      -18.4
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 123.44414,
+    "air_delay_s": 0.51435
+  },
+  {
+    "name": "O04 commissioned",
+    "t": 66.70833,
+    "frame": 1601,
+    "sol": 440,
+    "id": "O02",
+    "emitter": "O04",
+    "source_xyz_m": [
+      -48,
+      1.94,
+      27.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.13657,
+    "distance_m": 19.78482,
+    "air_delay_s": 0.08244
+  },
+  {
+    "name": "O02 pole 1 opens",
+    "t": 67.04167,
+    "frame": 1609,
+    "sol": 446,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -46.48,
+      2.1,
+      3.86
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.98,
+    "shape": "relay",
+    "pan": 0.28494,
+    "distance_m": 4.07578,
+    "air_delay_s": 0.01698
+  },
+  {
+    "name": "O02 pole 2 opens",
+    "t": 67.04167,
+    "frame": 1609,
+    "sol": 446,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -46.12,
+      2.1,
+      3.86
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.98,
+    "shape": "relay",
+    "pan": 0.41032,
+    "distance_m": 4.14542,
+    "air_delay_s": 0.01727
+  },
+  {
+    "name": "VO10",
+    "t": 67.2,
+    "words": "One compressor is down. The other units can keep up."
+  },
+  {
+    "name": "O02 limit",
+    "t": 67.25,
+    "frame": 1614,
+    "sol": 446,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -46.3,
+      1.71,
+      3.86
+    ],
+    "side": 0.02,
+    "occluders": 0,
+    "resonance_ratio": 1.23,
+    "shape": "clamp",
+    "pan": 0.36652,
+    "distance_m": 4.1321,
+    "air_delay_s": 0.01722
+  },
+  {
+    "name": "O03 response",
+    "t": 68.16667,
+    "frame": 1636,
+    "sol": 447,
+    "id": "O02",
+    "emitter": "O03",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      3.7
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "relay",
+    "pan": -0.54977,
+    "distance_m": 32.06393,
+    "air_delay_s": 0.1336
+  },
+  {
+    "name": "O03 response",
+    "t": 68.66667,
+    "frame": 1648,
+    "sol": 449,
+    "id": "O02",
+    "emitter": "O03",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      3.7
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "relay",
+    "pan": -0.53251,
+    "distance_m": 31.7548,
+    "air_delay_s": 0.13231
+  },
+  {
+    "name": "O03 response",
+    "t": 69.16667,
+    "frame": 1660,
+    "sol": 451,
+    "id": "O03",
+    "emitter": "O03",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      3.7
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "relay",
+    "pan": 0.23743,
+    "distance_m": 5.86825,
+    "air_delay_s": 0.02445
+  },
+  {
+    "name": "O03 response",
+    "t": 69.66667,
+    "frame": 1672,
+    "sol": 453,
+    "id": "O03",
+    "emitter": "O03",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      3.7
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "relay",
+    "pan": 0.23743,
+    "distance_m": 5.86825,
+    "air_delay_s": 0.02445
+  },
+  {
+    "name": "O02 pole 1 seats",
+    "t": 70.20833,
+    "frame": 1685,
+    "sol": 455,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -46.48,
+      2.1,
+      3.86
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.12,
+    "shape": "clamp",
+    "pan": 0.28653,
+    "distance_m": 4.05998,
+    "air_delay_s": 0.01692
+  },
+  {
+    "name": "O02 pole 2 seats",
+    "t": 70.20833,
+    "frame": 1685,
+    "sol": 455,
+    "id": "O02",
+    "emitter": "O02",
+    "source_xyz_m": [
+      -46.12,
+      2.1,
+      3.86
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.12,
+    "shape": "clamp",
+    "pan": 0.41206,
+    "distance_m": 4.13293,
+    "air_delay_s": 0.01722
+  },
+  {
+    "name": "B03 commissioned",
+    "t": 71.00417,
+    "frame": 1704,
+    "sol": 458,
+    "id": "O03",
+    "emitter": "B03",
+    "source_xyz_m": [
+      -57.17,
+      1.69,
+      97.9
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.40419,
+    "distance_m": 90.01701,
+    "air_delay_s": 0.37507
+  },
+  {
+    "name": "E10 strut 1",
+    "t": 73.16667,
+    "frame": 1756,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.32783,
+    "distance_m": 11.03744,
+    "air_delay_s": 0.04599
+  },
+  {
+    "name": "E10 strut 2",
+    "t": 73.16667,
+    "frame": 1756,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      115.7264527368531,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.46998,
+    "distance_m": 15.24422,
+    "air_delay_s": 0.06352
+  },
+  {
+    "name": "E10 strut 3",
+    "t": 73.16667,
+    "frame": 1756,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -35.726452736853105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": -0.20983,
+    "distance_m": 16.38344,
+    "air_delay_s": 0.06826
+  },
+  {
+    "name": "E10 strut 4",
+    "t": 73.16667,
+    "frame": 1756,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      108.2735472631469,
+      0.2145,
+      -28.273547263146895
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.55584,
+    "distance_m": 12.56408,
+    "air_delay_s": 0.05235
+  },
+  {
+    "name": "E10 peak compression",
+    "t": 73.16667,
+    "frame": 1756,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.4809954910178136,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.00756,
+    "distance_m": 11.95046,
+    "air_delay_s": 0.04979
+  },
+  {
+    "name": "E10 suspension settled",
+    "t": 73.45833,
+    "frame": 1763,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      1.562,
+      -32
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": -0.00552,
+    "distance_m": 8.82604,
+    "air_delay_s": 0.03678
+  },
+  {
+    "name": "E10 ramp",
+    "t": 73.5,
+    "frame": 1764,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.29896285938202
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": -0.18997,
+    "distance_m": 4.40778,
+    "air_delay_s": 0.01837
+  },
+  {
+    "name": "E10 front wheels",
+    "t": 73.95833,
+    "frame": 1775,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -26.017056416275604
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.3292,
+    "distance_m": 3.70082,
+    "air_delay_s": 0.01542
+  },
+  {
+    "name": "E10 rear wheels",
+    "t": 74.04167,
+    "frame": 1777,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.2145,
+      -25.94364995170651
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.32942,
+    "distance_m": 3.54744,
+    "air_delay_s": 0.01478
+  },
+  {
+    "name": "E10 pallet",
+    "t": 74.20833,
+    "frame": 1781,
+    "sol": 466,
+    "id": "D01",
+    "emitter": "D01",
+    "source_xyz_m": [
+      112,
+      0.357,
+      -24.826999999999998
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.62071,
+    "distance_m": 3.01451,
+    "air_delay_s": 0.01256
+  },
+  {
+    "name": "I04 commissioned",
+    "t": 75.58333,
+    "frame": 1814,
+    "sol": 483,
+    "id": "L03",
+    "emitter": "I04",
+    "source_xyz_m": [
+      -72.76,
+      2.48,
+      -45.28
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.3729,
+    "distance_m": 74.96336,
+    "air_delay_s": 0.31235
+  },
+  {
+    "name": "H06 commissioned",
+    "t": 76.58333,
+    "frame": 1838,
+    "sol": 504,
+    "id": "P05",
+    "emitter": "H06",
+    "source_xyz_m": [
+      24.83,
+      1.69,
+      53.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 80.8515,
+    "air_delay_s": 0.33688
+  },
+  {
+    "name": "P06 commissioned",
+    "t": 77.23125,
+    "frame": 1854,
+    "sol": 518,
+    "id": "P05",
+    "emitter": "P06",
+    "source_xyz_m": [
+      108,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.26601,
+    "distance_m": 85.9186,
+    "air_delay_s": 0.35799
+  },
+  {
+    "name": "G07 commissioned",
+    "t": 77.60625,
+    "frame": 1863,
+    "sol": 526,
+    "id": "P05",
+    "emitter": "G07",
+    "source_xyz_m": [
+      25.55,
+      1.43,
+      -42.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 155.83207,
+    "air_delay_s": 0.6493
+  },
+  {
+    "name": "VO11",
+    "t": 78.25,
+    "words": "Two landing pads now. Same limit on what we can carry."
+  },
+  {
+    "name": "D02 plug",
+    "t": 78.54167,
+    "frame": 1885,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      113.74,
+      1.62,
+      102.98
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.55,
+    "shape": "steel",
+    "pan": 0.07877,
+    "distance_m": 4.54999,
+    "air_delay_s": 0.01896
+  },
+  {
+    "name": "D02 retainer",
+    "t": 78.79167,
+    "frame": 1891,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      113.38,
+      1.92,
+      102.98
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.08,
+    "shape": "clamp",
+    "pan": -0.04026,
+    "distance_m": 4.45664,
+    "air_delay_s": 0.01857
+  },
+  {
+    "name": "D02 armed",
+    "t": 78.83333,
+    "frame": 1892,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      114.686,
+      1.4600000000000002,
+      103.334
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.47,
+    "shape": "relay",
+    "pan": 0.41348,
+    "distance_m": 4.1903,
+    "air_delay_s": 0.01746
+  },
+  {
+    "name": "D02-B01 west",
+    "t": 79.04167,
+    "frame": 1897,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.46472,
+    "distance_m": 39.19863,
+    "air_delay_s": 0.16333
+  },
+  {
+    "name": "D02-B01 east",
+    "t": 79.04167,
+    "frame": 1897,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      105
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.26475,
+    "distance_m": 30.34687,
+    "air_delay_s": 0.12645
+  },
+  {
+    "name": "D02-B02 west",
+    "t": 79.08333,
+    "frame": 1898,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      102.77777777777777
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.40972,
+    "distance_m": 40.21963,
+    "air_delay_s": 0.16758
+  },
+  {
+    "name": "D02-B02 east",
+    "t": 79.08333,
+    "frame": 1898,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      102.77777777777777
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.30898,
+    "distance_m": 31.68846,
+    "air_delay_s": 0.13204
+  },
+  {
+    "name": "D02-B03 west",
+    "t": 79.125,
+    "frame": 1899,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      100.55555555555556
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.35709,
+    "distance_m": 41.31021,
+    "air_delay_s": 0.17213
+  },
+  {
+    "name": "D02-B03 east",
+    "t": 79.125,
+    "frame": 1899,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      100.55555555555556
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.34876,
+    "distance_m": 33.10953,
+    "air_delay_s": 0.13796
+  },
+  {
+    "name": "D02-B04 west",
+    "t": 79.16667,
+    "frame": 1900,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      98.33333333333333
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.30704,
+    "distance_m": 42.46528,
+    "air_delay_s": 0.17694
+  },
+  {
+    "name": "D02-B04 east",
+    "t": 79.16667,
+    "frame": 1900,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      98.33333333333333
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.38433,
+    "distance_m": 34.59961,
+    "air_delay_s": 0.14417
+  },
+  {
+    "name": "D02-B05 west",
+    "t": 79.20833,
+    "frame": 1901,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      96.11111111111111
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.25973,
+    "distance_m": 43.68017,
+    "air_delay_s": 0.182
+  },
+  {
+    "name": "D02-B05 east",
+    "t": 79.20833,
+    "frame": 1901,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      96.11111111111111
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.41596,
+    "distance_m": 36.14972,
+    "air_delay_s": 0.15062
+  },
+  {
+    "name": "D02-B06 west",
+    "t": 79.25,
+    "frame": 1902,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      93.88888888888889
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.21522,
+    "distance_m": 44.95058,
+    "air_delay_s": 0.18729
+  },
+  {
+    "name": "D02-B06 east",
+    "t": 79.25,
+    "frame": 1902,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      93.88888888888889
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.44396,
+    "distance_m": 37.75219,
+    "air_delay_s": 0.1573
+  },
+  {
+    "name": "D02-B07 west",
+    "t": 79.29167,
+    "frame": 1903,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      91.66666666666667
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.17355,
+    "distance_m": 46.27264,
+    "air_delay_s": 0.1928
+  },
+  {
+    "name": "D02-B07 east",
+    "t": 79.29167,
+    "frame": 1903,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      91.66666666666667
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.46863,
+    "distance_m": 39.40052,
+    "air_delay_s": 0.16417
+  },
+  {
+    "name": "D02-B08 west",
+    "t": 79.33333,
+    "frame": 1904,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      89.44444444444444
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.13469,
+    "distance_m": 47.64279,
+    "air_delay_s": 0.19851
+  },
+  {
+    "name": "D02-B08 east",
+    "t": 79.33333,
+    "frame": 1904,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      89.44444444444444
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.49026,
+    "distance_m": 41.08924,
+    "air_delay_s": 0.17121
+  },
+  {
+    "name": "D02-B09 west",
+    "t": 79.375,
+    "frame": 1905,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      87.22222222222223
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.09859,
+    "distance_m": 49.05788,
+    "air_delay_s": 0.20441
+  },
+  {
+    "name": "D02-B09 east",
+    "t": 79.375,
+    "frame": 1905,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      87.22222222222223
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.50911,
+    "distance_m": 42.81372,
+    "air_delay_s": 0.17839
+  },
+  {
+    "name": "D02-B10 west",
+    "t": 79.41667,
+    "frame": 1906,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      115.74,
+      0.432,
+      85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": -0.06518,
+    "distance_m": 50.51505,
+    "air_delay_s": 0.21048
+  },
+  {
+    "name": "D02-B10 east",
+    "t": 79.41667,
+    "frame": 1906,
+    "sol": 535,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      136.26,
+      0.432,
+      85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.61,
+    "shape": "relay",
+    "pan": 0.52542,
+    "distance_m": 44.57005,
+    "air_delay_s": 0.18571
+  },
+  {
+    "name": "L04 commissioned",
+    "t": 80.60625,
+    "frame": 1935,
+    "sol": 552,
+    "id": "D02",
+    "emitter": "L04",
+    "source_xyz_m": [
+      -20.8,
+      7.1,
+      -48
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.10225,
+    "distance_m": 336.7941,
+    "air_delay_s": 1.40331
+  },
+  {
+    "name": "E12 strut 1",
+    "t": 83.16667,
+    "frame": 1996,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.27939,
+    "distance_m": 6.03028,
+    "air_delay_s": 0.02513
+  },
+  {
+    "name": "E12 strut 2",
+    "t": 83.16667,
+    "frame": 1996,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.69897,
+    "distance_m": 12.98859,
+    "air_delay_s": 0.05412
+  },
+  {
+    "name": "E12 strut 3",
+    "t": 83.16667,
+    "frame": 1996,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": 0.04223,
+    "distance_m": 16.4208,
+    "air_delay_s": 0.06842
+  },
+  {
+    "name": "E12 strut 4",
+    "t": 83.16667,
+    "frame": 1996,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.57181,
+    "distance_m": 11.71765,
+    "air_delay_s": 0.04882
+  },
+  {
+    "name": "E12 peak compression",
+    "t": 83.20833,
+    "frame": 1997,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.4810220363721722,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.12831,
+    "distance_m": 11.21874,
+    "air_delay_s": 0.04674
+  },
+  {
+    "name": "E12 suspension settled",
+    "t": 83.5,
+    "frame": 2004,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.562,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.30188,
+    "distance_m": 11.56016,
+    "air_delay_s": 0.04817
+  },
+  {
+    "name": "E12 ramp",
+    "t": 83.5,
+    "frame": 2004,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.70103714061798
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": -0.22995,
+    "distance_m": 7.6332,
+    "air_delay_s": 0.0318
+  },
+  {
+    "name": "E12 front wheels",
+    "t": 84.04167,
+    "frame": 2017,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      101.00781590485207
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.06329,
+    "distance_m": 7.71233,
+    "air_delay_s": 0.03213
+  },
+  {
+    "name": "E12 rear wheels",
+    "t": 84.125,
+    "frame": 2019,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.97030968712107
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.04009,
+    "distance_m": 7.74881,
+    "air_delay_s": 0.03229
+  },
+  {
+    "name": "E12 pallet",
+    "t": 84.33333,
+    "frame": 2024,
+    "sol": 573,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.357,
+      102.173
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.28046,
+    "distance_m": 3.65891,
+    "air_delay_s": 0.01525
+  },
+  {
+    "name": "H07 commissioned",
+    "t": 86.04167,
+    "frame": 2065,
+    "sol": 581,
+    "id": "P06",
+    "emitter": "H07",
+    "source_xyz_m": [
+      0.83,
+      1.69,
+      77.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 123.55202,
+    "air_delay_s": 0.5148
+  },
+  {
+    "name": "bus cycle",
+    "t": 87.5,
+    "frame": 2100,
+    "sol": 605,
+    "id": "P06",
+    "emitter": "P06",
+    "source_xyz_m": [
+      108,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.14884,
+    "distance_m": 20.46931,
+    "air_delay_s": 0.08529
+  },
+  {
+    "name": "H08 commissioned",
+    "t": 87.54167,
+    "frame": 2101,
+    "sol": 606,
+    "id": "P06",
+    "emitter": "H08",
+    "source_xyz_m": [
+      -23.17,
+      1.69,
+      77.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 138.70423,
+    "air_delay_s": 0.57793
+  },
+  {
+    "name": "bus cycle",
+    "t": 87.75,
+    "frame": 2106,
+    "sol": 610,
+    "id": "P06",
+    "emitter": "P06",
+    "source_xyz_m": [
+      108,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.11928,
+    "distance_m": 20.18872,
+    "air_delay_s": 0.08412
+  },
+  {
+    "name": "bus cycle",
+    "t": 88.0,
+    "frame": 2112,
+    "sol": 614,
+    "id": "P06",
+    "emitter": "P06",
+    "source_xyz_m": [
+      108,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.09015,
+    "distance_m": 20.04601,
+    "air_delay_s": 0.08353
+  },
+  {
+    "name": "P07 commissioned",
+    "t": 88.18958,
+    "frame": 2117,
+    "sol": 617,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136,
+      1.5,
+      30.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.17308,
+    "distance_m": 8.00108,
+    "air_delay_s": 0.03334
+  },
+  {
+    "name": "bus cycle",
+    "t": 88.25,
+    "frame": 2118,
+    "sol": 618,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.28111,
+    "distance_m": 5.44251,
+    "air_delay_s": 0.02268
+  },
+  {
+    "name": "bus cycle",
+    "t": 88.5,
+    "frame": 2124,
+    "sol": 622,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      135.1,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": 0.0,
+    "distance_m": 5.31721,
+    "air_delay_s": 0.02216
+  },
+  {
+    "name": "G08 commissioned",
+    "t": 88.66667,
+    "frame": 2128,
+    "sol": 625,
+    "id": "P07",
+    "emitter": "G08",
+    "source_xyz_m": [
+      49.55,
+      1.43,
+      -42.4
+    ],
+    "side": 0.0,
+    "occluders": 1,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 117.74594,
+    "air_delay_s": 0.49061
+  },
+  {
+    "name": "bus cycle",
+    "t": 88.75,
+    "frame": 2130,
+    "sol": 626,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136.12,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": 0.28394,
+    "distance_m": 5.38842,
+    "air_delay_s": 0.02245
+  },
+  {
+    "name": "P04 disconnected",
+    "t": 89.04167,
+    "frame": 2137,
+    "sol": 631,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.79,
+    "shape": "relay",
+    "pan": -0.2873,
+    "distance_m": 5.3247,
+    "air_delay_s": 0.02219
+  },
+  {
+    "name": "P05 disconnected",
+    "t": 89.04167,
+    "frame": 2137,
+    "sol": 631,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      135.1,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.79,
+    "shape": "relay",
+    "pan": 0.0,
+    "distance_m": 5.2433,
+    "air_delay_s": 0.02185
+  },
+  {
+    "name": "P06 disconnected",
+    "t": 89.04167,
+    "frame": 2137,
+    "sol": 631,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136.12,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.79,
+    "shape": "relay",
+    "pan": 0.28549,
+    "distance_m": 5.35844,
+    "air_delay_s": 0.02233
+  },
+  {
+    "name": "VO12",
+    "t": 89.15,
+    "words": "Three feeds just dropped out. We're drawing on the batteries."
+  },
+  {
+    "name": "bus stop 1",
+    "t": 89.41667,
+    "frame": 2146,
+    "sol": 631,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      1.118,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.67,
+    "shape": "clamp",
+    "pan": -0.28323,
+    "distance_m": 5.39936,
+    "air_delay_s": 0.0225
+  },
+  {
+    "name": "bus stop 2",
+    "t": 89.41667,
+    "frame": 2146,
+    "sol": 631,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136.12,
+      1.118,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.67,
+    "shape": "clamp",
+    "pan": 0.28009,
+    "distance_m": 5.45983,
+    "air_delay_s": 0.02275
+  },
+  {
+    "name": "P04 seated",
+    "t": 94.41667,
+    "frame": 2266,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.23,
+    "shape": "steel",
+    "pan": -0.28272,
+    "distance_m": 5.41168,
+    "air_delay_s": 0.02255
+  },
+  {
+    "name": "P05 seated",
+    "t": 94.41667,
+    "frame": 2266,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      135.1,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.23,
+    "shape": "steel",
+    "pan": 0.0,
+    "distance_m": 5.31258,
+    "air_delay_s": 0.02214
+  },
+  {
+    "name": "P06 seated",
+    "t": 94.41667,
+    "frame": 2266,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136.12,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.23,
+    "shape": "steel",
+    "pan": 0.28294,
+    "distance_m": 5.40755,
+    "air_delay_s": 0.02253
+  },
+  {
+    "name": "VO13",
+    "t": 94.48,
+    "words": "Power is back."
+  },
+  {
+    "name": "bus cycle",
+    "t": 94.66667,
+    "frame": 2272,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.86,
+    "distance_m": 8.39688,
+    "air_delay_s": 0.03499
+  },
+  {
+    "name": "bus cycle",
+    "t": 94.91667,
+    "frame": 2278,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      135.1,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.7703,
+    "distance_m": 7.8632,
+    "air_delay_s": 0.03276
+  },
+  {
+    "name": "bus cycle",
+    "t": 95.16667,
+    "frame": 2284,
+    "sol": 637,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      136.12,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.61002,
+    "distance_m": 7.42353,
+    "air_delay_s": 0.03093
+  },
+  {
+    "name": "bus cycle",
+    "t": 95.41667,
+    "frame": 2290,
+    "sol": 639,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      134.08,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.86,
+    "distance_m": 8.43359,
+    "air_delay_s": 0.03514
+  },
+  {
+    "name": "I05 commissioned",
+    "t": 95.56458,
+    "frame": 2294,
+    "sol": 642,
+    "id": "P07",
+    "emitter": "I05",
+    "source_xyz_m": [
+      -48.76,
+      2.48,
+      -69.28
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 217.32413,
+    "air_delay_s": 0.90552
+  },
+  {
+    "name": "bus cycle",
+    "t": 95.66667,
+    "frame": 2296,
+    "sol": 644,
+    "id": "P07",
+    "emitter": "P07",
+    "source_xyz_m": [
+      135.1,
+      2.12,
+      33.22
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.385,
+    "shape": "foot",
+    "pan": -0.76785,
+    "distance_m": 7.89053,
+    "air_delay_s": 0.03288
+  },
+  {
+    "name": "O05 commissioned",
+    "t": 96.125,
+    "frame": 2307,
+    "sol": 653,
+    "id": "P07",
+    "emitter": "O05",
+    "source_xyz_m": [
+      -72,
+      1.94,
+      27.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 211.58657,
+    "air_delay_s": 0.88161
+  },
+  {
+    "name": "E14 strut 1",
+    "t": 98.33333,
+    "frame": 2360,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.06633,
+    "distance_m": 16.78231,
+    "air_delay_s": 0.06993
+  },
+  {
+    "name": "E14 strut 2",
+    "t": 98.33333,
+    "frame": 2360,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.46132,
+    "distance_m": 22.13412,
+    "air_delay_s": 0.09223
+  },
+  {
+    "name": "E14 strut 3",
+    "t": 98.33333,
+    "frame": 2360,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": 0.1365,
+    "distance_m": 27.20845,
+    "air_delay_s": 0.11337
+  },
+  {
+    "name": "E14 strut 4",
+    "t": 98.33333,
+    "frame": 2360,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.23341,
+    "distance_m": 23.06569,
+    "air_delay_s": 0.09611
+  },
+  {
+    "name": "E14 peak compression",
+    "t": 98.375,
+    "frame": 2361,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.4786215059212497,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.11357,
+    "distance_m": 21.85217,
+    "air_delay_s": 0.09105
+  },
+  {
+    "name": "E14 suspension settled",
+    "t": 98.70833,
+    "frame": 2369,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.562,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.14375,
+    "distance_m": 21.6062,
+    "air_delay_s": 0.09003
+  },
+  {
+    "name": "E14 ramp",
+    "t": 98.75,
+    "frame": 2370,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.70103714061798
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": -0.08958,
+    "distance_m": 18.64402,
+    "air_delay_s": 0.07768
+  },
+  {
+    "name": "E14 front wheels",
+    "t": 99.125,
+    "frame": 2379,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      101.32513013090306
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.23064,
+    "distance_m": 18.22481,
+    "air_delay_s": 0.07594
+  },
+  {
+    "name": "E14 rear wheels",
+    "t": 99.16667,
+    "frame": 2380,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      101.0801658309444
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": -0.21082,
+    "distance_m": 18.31251,
+    "air_delay_s": 0.0763
+  },
+  {
+    "name": "E14 pallet",
+    "t": 99.29167,
+    "frame": 2383,
+    "sol": 670,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.357,
+      102.173
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.51019,
+    "distance_m": 17.85101,
+    "air_delay_s": 0.07438
+  },
+  {
+    "name": "B04 commissioned",
+    "t": 99.91667,
+    "frame": 2398,
+    "sol": 684,
+    "id": "H06",
+    "emitter": "B04",
+    "source_xyz_m": [
+      -91.17,
+      1.69,
+      97.9
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 138.18227,
+    "air_delay_s": 0.57576
+  },
+  {
+    "name": "H09 commissioned",
+    "t": 100.83333,
+    "frame": 2420,
+    "sol": 706,
+    "id": "H09",
+    "emitter": "H09",
+    "source_xyz_m": [
+      24.83,
+      1.69,
+      77.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.08221,
+    "distance_m": 13.00598,
+    "air_delay_s": 0.05419
+  },
+  {
+    "name": "P08 commissioned",
+    "t": 101.375,
+    "frame": 2433,
+    "sol": 718,
+    "id": "H09",
+    "emitter": "P08",
+    "source_xyz_m": [
+      136,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 113.04076,
+    "air_delay_s": 0.471
+  },
+  {
+    "name": "G09 commissioned",
+    "t": 101.79167,
+    "frame": 2443,
+    "sol": 728,
+    "id": "G09",
+    "emitter": "G09",
+    "source_xyz_m": [
+      73.55,
+      1.43,
+      -42.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.01164,
+    "distance_m": 15.80382,
+    "air_delay_s": 0.06585
+  },
+  {
+    "name": "L05 commissioned",
+    "t": 102.375,
+    "frame": 2457,
+    "sol": 742,
+    "id": "G09",
+    "emitter": "L05",
+    "source_xyz_m": [
+      3.2,
+      7.1,
+      -72
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 83.10448,
+    "air_delay_s": 0.34627
+  },
+  {
+    "name": "ninth harvest",
+    "t": 104.04167,
+    "frame": 2497,
+    "sol": 763,
+    "id": "G09",
+    "emitter": "G09",
+    "source_xyz_m": [
+      77.02,
+      0.159,
+      -40.6405
+    ],
+    "side": -0.17,
+    "occluders": 0,
+    "resonance_ratio": 0.96,
+    "shape": "clamp",
+    "pan": -0.48073,
+    "distance_m": 4.10846,
+    "air_delay_s": 0.01712
+  },
+  {
+    "name": "I06 commissioned",
+    "t": 104.125,
+    "frame": 2499,
+    "sol": 765,
+    "id": "G09",
+    "emitter": "I06",
+    "source_xyz_m": [
+      -72.76,
+      2.48,
+      -69.28
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 155.76896,
+    "air_delay_s": 0.64904
+  },
+  {
+    "name": "E15 strut 1",
+    "t": 105.91667,
+    "frame": 2542,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": 0.22983,
+    "distance_m": 13.7075,
+    "air_delay_s": 0.05711
+  },
+  {
+    "name": "E15 strut 2",
+    "t": 105.91667,
+    "frame": 2542,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": 0.55226,
+    "distance_m": 20.14715,
+    "air_delay_s": 0.08395
+  },
+  {
+    "name": "E15 strut 3",
+    "t": 105.91667,
+    "frame": 2542,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": 0.13649,
+    "distance_m": 24.1289,
+    "air_delay_s": 0.10054
+  },
+  {
+    "name": "E15 strut 4",
+    "t": 105.91667,
+    "frame": 2542,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": -0.24538,
+    "distance_m": 19.0838,
+    "air_delay_s": 0.07952
+  },
+  {
+    "name": "E15 peak compression",
+    "t": 105.91667,
+    "frame": 2542,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.4809954910178136,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.1712,
+    "distance_m": 18.81919,
+    "air_delay_s": 0.07841
+  },
+  {
+    "name": "E15 suspension settled",
+    "t": 106.20833,
+    "frame": 2549,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.562,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.41067,
+    "distance_m": 12.01856,
+    "air_delay_s": 0.05008
+  },
+  {
+    "name": "E15 ramp",
+    "t": 106.25,
+    "frame": 2550,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.70103714061798
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": -0.02353,
+    "distance_m": 7.81517,
+    "air_delay_s": 0.03256
+  },
+  {
+    "name": "E15 front wheels",
+    "t": 106.54167,
+    "frame": 2557,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.91192760589975
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.00883,
+    "distance_m": 7.47416,
+    "air_delay_s": 0.03114
+  },
+  {
+    "name": "E15 rear wheels",
+    "t": 106.58333,
+    "frame": 2558,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.84848858978388
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.04854,
+    "distance_m": 7.48424,
+    "air_delay_s": 0.03118
+  },
+  {
+    "name": "E15 pallet",
+    "t": 106.70833,
+    "frame": 2561,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.357,
+      102.173
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.34404,
+    "distance_m": 6.64021,
+    "air_delay_s": 0.02767
+  },
+  {
+    "name": "E15 shoe 1",
+    "t": 107.29167,
+    "frame": 2575,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      125.267,
+      0.517,
+      101.72800000000001
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "foot",
+    "pan": -0.19047,
+    "distance_m": 4.0949,
+    "air_delay_s": 0.01706
+  },
+  {
+    "name": "E15 shoe 2",
+    "t": 107.29167,
+    "frame": 2575,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      125.267,
+      0.517,
+      102.618
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "foot",
+    "pan": -0.49439,
+    "distance_m": 3.73811,
+    "air_delay_s": 0.01558
+  },
+  {
+    "name": "E15 shoe 3",
+    "t": 107.29167,
+    "frame": 2575,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126.733,
+      0.517,
+      101.72800000000001
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "foot",
+    "pan": 0.18498,
+    "distance_m": 2.91475,
+    "air_delay_s": 0.01214
+  },
+  {
+    "name": "E15 shoe 4",
+    "t": 107.29167,
+    "frame": 2575,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126.733,
+      0.517,
+      102.618
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.33,
+    "shape": "foot",
+    "pan": -0.22153,
+    "distance_m": 2.38768,
+    "air_delay_s": 0.00995
+  },
+  {
+    "name": "E15 jaw",
+    "t": 107.70833,
+    "frame": 2585,
+    "sol": 780,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126.741,
+      0.547,
+      102.618
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.09,
+    "shape": "clamp",
+    "pan": -0.23066,
+    "distance_m": 2.24888,
+    "air_delay_s": 0.00937
+  },
+  {
+    "name": "G10 commissioned",
+    "t": 108.25,
+    "frame": 2598,
+    "sol": 788,
+    "id": "I06",
+    "emitter": "G10",
+    "source_xyz_m": [
+      25.55,
+      1.43,
+      -66.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 93.4674,
+    "air_delay_s": 0.38945
+  },
+  {
+    "name": "H10 commissioned",
+    "t": 108.95833,
+    "frame": 2615,
+    "sol": 805,
+    "id": "I06",
+    "emitter": "H10",
+    "source_xyz_m": [
+      0.83,
+      1.69,
+      101.85
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.49674,
+    "distance_m": 176.38981,
+    "air_delay_s": 0.73496
+  },
+  {
+    "name": "VO14",
+    "t": 109.25,
+    "words": "Reclaiming water buys us room. A few points decide how much."
+  },
+  {
+    "name": "P09 commissioned",
+    "t": 109.5,
+    "frame": 2628,
+    "sol": 818,
+    "id": "I06",
+    "emitter": "P09",
+    "source_xyz_m": [
+      164,
+      1.5,
+      30.65
+    ],
+    "side": 0.0,
+    "occluders": 2,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 249.43139,
+    "air_delay_s": 1.0393
+  },
+  {
+    "name": "G11 commissioned",
+    "t": 110.08333,
+    "frame": 2642,
+    "sol": 832,
+    "id": "I06",
+    "emitter": "G11",
+    "source_xyz_m": [
+      49.55,
+      1.43,
+      -66.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.28165,
+    "distance_m": 181.3618,
+    "air_delay_s": 0.75567
+  },
+  {
+    "name": "O06 commissioned",
+    "t": 110.66667,
+    "frame": 2656,
+    "sol": 846,
+    "id": "I06",
+    "emitter": "O06",
+    "source_xyz_m": [
+      -96,
+      1.94,
+      3.66
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 82.76593,
+    "air_delay_s": 0.34486
+  },
+  {
+    "name": "B05 commissioned",
+    "t": 111.58333,
+    "frame": 2678,
+    "sol": 868,
+    "id": "I06",
+    "emitter": "B05",
+    "source_xyz_m": [
+      -125.17,
+      1.69,
+      61.9
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 115.27482,
+    "air_delay_s": 0.48031
+  },
+  {
+    "name": "E16 strut 1",
+    "t": 112.91667,
+    "frame": 2710,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": -0.26007,
+    "distance_m": 6.75171,
+    "air_delay_s": 0.02813
+  },
+  {
+    "name": "E16 strut 2",
+    "t": 112.91667,
+    "frame": 2710,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": -0.75736,
+    "distance_m": 8.23514,
+    "air_delay_s": 0.03431
+  },
+  {
+    "name": "E16 strut 3",
+    "t": 112.91667,
+    "frame": 2710,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": 0.42277,
+    "distance_m": 9.47321,
+    "air_delay_s": 0.03947
+  },
+  {
+    "name": "E16 strut 4",
+    "t": 112.91667,
+    "frame": 2710,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": 0.86,
+    "distance_m": 8.21644,
+    "air_delay_s": 0.03424
+  },
+  {
+    "name": "E16 peak compression",
+    "t": 112.95833,
+    "frame": 2711,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.4810220363721722,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.21635,
+    "distance_m": 5.06704,
+    "air_delay_s": 0.02111
+  },
+  {
+    "name": "E16 suspension settled",
+    "t": 113.25,
+    "frame": 2718,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.562,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": -0.13241,
+    "distance_m": 20.23308,
+    "air_delay_s": 0.0843
+  },
+  {
+    "name": "E16 ramp",
+    "t": 113.25,
+    "frame": 2718,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.70103714061798
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": 0.18154,
+    "distance_m": 15.31882,
+    "air_delay_s": 0.06383
+  },
+  {
+    "name": "E16 front wheels",
+    "t": 113.70833,
+    "frame": 2729,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.98294358372439
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.04904,
+    "distance_m": 14.46972,
+    "air_delay_s": 0.06029
+  },
+  {
+    "name": "E16 rear wheels",
+    "t": 113.79167,
+    "frame": 2731,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      101.05635004829348
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.04838,
+    "distance_m": 14.31357,
+    "air_delay_s": 0.05964
+  },
+  {
+    "name": "E16 pallet",
+    "t": 113.95833,
+    "frame": 2735,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.357,
+      102.173
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.30906,
+    "distance_m": 6.03684,
+    "air_delay_s": 0.02515
+  },
+  {
+    "name": "E16 exit permit",
+    "t": 114.70833,
+    "frame": 2753,
+    "sol": 872,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126.042,
+      5.244,
+      98.044
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.22,
+    "shape": "relay",
+    "pan": 0.01161,
+    "distance_m": 6.0421,
+    "air_delay_s": 0.02518
+  },
+  {
+    "name": "L06 commissioned",
+    "t": 116.125,
+    "frame": 2787,
+    "sol": 889,
+    "id": "L06",
+    "emitter": "L06",
+    "source_xyz_m": [
+      -20.8,
+      7.1,
+      -72
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.15157,
+    "distance_m": 9.4484,
+    "air_delay_s": 0.03937
+  },
+  {
+    "name": "H11 commissioned",
+    "t": 116.79167,
+    "frame": 2803,
+    "sol": 904,
+    "id": "L06",
+    "emitter": "H11",
+    "source_xyz_m": [
+      -23.17,
+      1.69,
+      101.85
+    ],
+    "side": 0.0,
+    "occluders": 3,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.21859,
+    "distance_m": 166.19247,
+    "air_delay_s": 0.69247
+  },
+  {
+    "name": "VO15",
+    "t": 117.0,
+    "words": "Less light means a smaller harvest, just as heating takes more power."
+  },
+  {
+    "name": "P10 commissioned",
+    "t": 117.33333,
+    "frame": 2816,
+    "sol": 916,
+    "id": "G11",
+    "emitter": "P10",
+    "source_xyz_m": [
+      164,
+      1.5,
+      58.65
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.21395,
+    "distance_m": 153.92612,
+    "air_delay_s": 0.64136
+  },
+  {
+    "name": "G12 commissioned",
+    "t": 117.66667,
+    "frame": 2824,
+    "sol": 924,
+    "id": "G11",
+    "emitter": "G12",
+    "source_xyz_m": [
+      73.55,
+      1.43,
+      -66.4
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.86,
+    "distance_m": 22.80371,
+    "air_delay_s": 0.09502
+  },
+  {
+    "name": "I07 commissioned",
+    "t": 123.02083,
+    "frame": 2952,
+    "sol": 941,
+    "id": "I07",
+    "emitter": "I07",
+    "source_xyz_m": [
+      -96.76,
+      2.48,
+      -45.28
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.1021,
+    "distance_m": 29.40776,
+    "air_delay_s": 0.12253
+  },
+  {
+    "name": "O07 commissioned",
+    "t": 126.14792,
+    "frame": 3028,
+    "sol": 955,
+    "id": "G12",
+    "emitter": "O07",
+    "source_xyz_m": [
+      -96,
+      1.94,
+      27.66
+    ],
+    "side": 0.0,
+    "occluders": 3,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": -0.86,
+    "distance_m": 190.57041,
+    "air_delay_s": 0.79404
+  },
+  {
+    "name": "VO16",
+    "t": 126.8,
+    "words": "Last landing. Sixteen people and three tonnes of food."
+  },
+  {
+    "name": "E18 strut 1",
+    "t": 128.33333,
+    "frame": 3080,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.66,
+    "shape": "foot",
+    "pan": -0.25397,
+    "distance_m": 6.84352,
+    "air_delay_s": 0.02851
+  },
+  {
+    "name": "E18 strut 2",
+    "t": 128.33333,
+    "frame": 3080,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      129.7264527368531,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7,
+    "shape": "foot",
+    "pan": -0.75374,
+    "distance_m": 8.31969,
+    "air_delay_s": 0.03467
+  },
+  {
+    "name": "E18 strut 3",
+    "t": 128.33333,
+    "frame": 3080,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      91.2735472631469
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.74,
+    "shape": "foot",
+    "pan": 0.41353,
+    "distance_m": 9.54774,
+    "air_delay_s": 0.03978
+  },
+  {
+    "name": "E18 strut 4",
+    "t": 128.33333,
+    "frame": 3080,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      122.2735472631469,
+      0.2145,
+      98.7264527368531
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.7800000000000002,
+    "shape": "foot",
+    "pan": 0.86,
+    "distance_m": 8.29313,
+    "air_delay_s": 0.03455
+  },
+  {
+    "name": "E18 peak compression",
+    "t": 128.375,
+    "frame": 3081,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.4810220363721722,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.14,
+    "shape": "steel",
+    "pan": 0.20639,
+    "distance_m": 5.16809,
+    "air_delay_s": 0.02153
+  },
+  {
+    "name": "E18 suspension settled",
+    "t": 128.66667,
+    "frame": 3088,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      1.562,
+      95
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.19,
+    "shape": "relay",
+    "pan": 0.32877,
+    "distance_m": 14.16812,
+    "air_delay_s": 0.05903
+  },
+  {
+    "name": "E18 ramp",
+    "t": 128.66667,
+    "frame": 3088,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.70103714061798
+    ],
+    "side": 0.12,
+    "occluders": 0,
+    "resonance_ratio": 1.44,
+    "shape": "clamp",
+    "pan": 0.02145,
+    "distance_m": 9.81595,
+    "air_delay_s": 0.0409
+  },
+  {
+    "name": "E18 front wheels",
+    "t": 129.16667,
+    "frame": 3100,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.84785565260246
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.01614,
+    "distance_m": 8.29765,
+    "air_delay_s": 0.03457
+  },
+  {
+    "name": "E18 rear wheels",
+    "t": 129.25,
+    "frame": 3102,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.2145,
+      100.89049387919081
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.865,
+    "shape": "foot",
+    "pan": 0.03848,
+    "distance_m": 8.04699,
+    "air_delay_s": 0.03353
+  },
+  {
+    "name": "E18 pallet",
+    "t": 129.45833,
+    "frame": 3107,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126,
+      0.357,
+      102.173
+    ],
+    "side": -0.22,
+    "occluders": 0,
+    "resonance_ratio": 1.35,
+    "shape": "steel",
+    "pan": -0.30906,
+    "distance_m": 6.03684,
+    "air_delay_s": 0.02515
+  },
+  {
+    "name": "E18 exit permit",
+    "t": 130.20833,
+    "frame": 3125,
+    "sol": 967,
+    "id": "D02",
+    "emitter": "D02",
+    "source_xyz_m": [
+      126.042,
+      5.244,
+      98.044
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.22,
+    "shape": "relay",
+    "pan": 0.0116,
+    "distance_m": 6.07181,
+    "air_delay_s": 0.0253
+  },
+  {
+    "name": "H12 commissioned",
+    "t": 134.19375,
+    "frame": 3221,
+    "sol": 988,
+    "id": "H12",
+    "emitter": "H12",
+    "source_xyz_m": [
+      24.83,
+      1.69,
+      101.85
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.0,
+    "shape": "relay",
+    "pan": 0.04632,
+    "distance_m": 18.02608,
+    "air_delay_s": 0.07511
+  },
+  {
+    "name": "VO17",
+    "t": 134.3,
+    "words": "We're a hundred and twenty-eight now. We still need the next shipment."
+  },
+  {
+    "name": "I07 outward",
+    "t": 136.21,
+    "frame": 3269,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "I07",
+    "source_xyz_m": [
+      -98.3,
+      12.13,
+      -48
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.23,
+    "shape": "relay",
+    "pan": -0.4265,
+    "distance_m": 451.27126,
+    "air_delay_s": 1.8803,
+    "emissionSample": 6538080,
+    "firstExposure": 3270
+  },
+  {
+    "name": "B04 outward",
+    "t": 136.558,
+    "frame": 3277,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "B04",
+    "source_xyz_m": [
+      -95.07,
+      7.52,
+      91.63
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.183,
+    "shape": "relay",
+    "pan": -0.58083,
+    "distance_m": 342.23932,
+    "air_delay_s": 1.426,
+    "emissionSample": 6554784,
+    "firstExposure": 3278
+  },
+  {
+    "name": "H08 outward",
+    "t": 136.906,
+    "frame": 3286,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H08",
+    "source_xyz_m": [
+      -24,
+      8.93,
+      72
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.136,
+    "shape": "relay",
+    "pan": -0.27068,
+    "distance_m": 332.86011,
+    "air_delay_s": 1.38692,
+    "emissionSample": 6571488,
+    "firstExposure": 3286
+  },
+  {
+    "name": "T01 outward",
+    "t": 137.254,
+    "frame": 3294,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0.597,
+      8.93,
+      0
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.089,
+    "shape": "relay",
+    "pan": -0.125,
+    "distance_m": 387.70259,
+    "air_delay_s": 1.61543,
+    "emissionSample": 6588192,
+    "firstExposure": 3295
+  },
+  {
+    "name": "G08 outward",
+    "t": 137.602,
+    "frame": 3302,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "G08",
+    "source_xyz_m": [
+      48.65,
+      8.32,
+      -48
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.042,
+    "shape": "relay",
+    "pan": 0.05979,
+    "distance_m": 427.33342,
+    "air_delay_s": 1.78056,
+    "emissionSample": 6604896,
+    "firstExposure": 3303
+  },
+  {
+    "name": "P03 outward",
+    "t": 137.95,
+    "frame": 3311,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "P03",
+    "source_xyz_m": [
+      60.91,
+      7.54,
+      56.224000000000004
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.995,
+    "shape": "relay",
+    "pan": 0.11876,
+    "distance_m": 340.98618,
+    "air_delay_s": 1.42078,
+    "emissionSample": 6621600,
+    "firstExposure": 3311
+  },
+  {
+    "name": "P06 outward",
+    "t": 138.298,
+    "frame": 3319,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "P06",
+    "source_xyz_m": [
+      116.91,
+      7.54,
+      56.224000000000004
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.948,
+    "shape": "relay",
+    "pan": 0.35746,
+    "distance_m": 350.59112,
+    "air_delay_s": 1.4608,
+    "emissionSample": 6638304,
+    "firstExposure": 3320
+  },
+  {
+    "name": "P10 outward",
+    "t": 138.646,
+    "frame": 3328,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "P10",
+    "source_xyz_m": [
+      172.91,
+      8.93,
+      56.224000000000004
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.901,
+    "shape": "relay",
+    "pan": 0.56974,
+    "distance_m": 369.00279,
+    "air_delay_s": 1.53751,
+    "emissionSample": 6655008,
+    "firstExposure": 3328
+  },
+  {
+    "name": "P10 array answer",
+    "t": 139.42,
+    "frame": 3346,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "P10",
+    "source_xyz_m": [
+      164,
+      6.8,
+      56.224000000000004
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 2.75,
+    "shape": "foot",
+    "pan": 0.53539,
+    "distance_m": 370.55489,
+    "air_delay_s": 1.54398,
+    "emissionSample": 6692160,
+    "firstExposure": 3347
+  },
+  {
+    "name": "P10 repeat",
+    "t": 140.54,
+    "frame": 3373,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      4.864999999999999,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.126,
+    "shape": "relay",
+    "pan": 0.17668,
+    "distance_m": 18.01674,
+    "air_delay_s": 0.07507,
+    "emissionSample": 6745920,
+    "firstExposure": 3373
+  },
+  {
+    "name": "P06 repeat",
+    "t": 140.78,
+    "frame": 3379,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      3.4749999999999996,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.088,
+    "shape": "relay",
+    "pan": 0.08121,
+    "distance_m": 17.77852,
+    "air_delay_s": 0.07408,
+    "emissionSample": 6757440,
+    "firstExposure": 3379
+  },
+  {
+    "name": "P03 repeat",
+    "t": 141.02,
+    "frame": 3384,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      2.085,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.05,
+    "shape": "relay",
+    "pan": -0.01607,
+    "distance_m": 17.64503,
+    "air_delay_s": 0.07352,
+    "emissionSample": 6768960,
+    "firstExposure": 3385
+  },
+  {
+    "name": "T01 withdraw",
+    "t": 141.25,
+    "frame": 3390,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      1.185,
+      1.69,
+      7.144
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.96,
+    "shape": "steel",
+    "pan": 0.86,
+    "distance_m": 0.54693,
+    "air_delay_s": 0.00228,
+    "emissionSample": 6780000,
+    "firstExposure": 3390
+  },
+  {
+    "name": "G08 repeat",
+    "t": 141.26,
+    "frame": 3390,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      0.695,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1.012,
+    "shape": "relay",
+    "pan": -0.10989,
+    "distance_m": 17.62125,
+    "air_delay_s": 0.07342,
+    "emissionSample": 6780480,
+    "firstExposure": 3391
+  },
+  {
+    "name": "T01 repeat",
+    "t": 141.5,
+    "frame": 3396,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      -0.695,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.974,
+    "shape": "relay",
+    "pan": -0.20966,
+    "distance_m": 17.69973,
+    "air_delay_s": 0.07375,
+    "emissionSample": 6792000,
+    "firstExposure": 3396
+  },
+  {
+    "name": "H08 repeat",
+    "t": 141.74,
+    "frame": 3402,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      -2.085,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.9359999999999999,
+    "shape": "relay",
+    "pan": -0.34208,
+    "distance_m": 17.85707,
+    "air_delay_s": 0.0744,
+    "emissionSample": 6803520,
+    "firstExposure": 3402
+  },
+  {
+    "name": "T01 final guide",
+    "t": 141.9,
+    "frame": 3406,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0.7819963136823187,
+      1.7749444384776856,
+      7.144
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1,
+    "shape": "relay",
+    "pan": -0.14607,
+    "distance_m": 0.51836,
+    "air_delay_s": 0.00216,
+    "emissionSample": 6811200,
+    "firstExposure": 3406
+  },
+  {
+    "name": "B04 repeat",
+    "t": 141.98,
+    "frame": 3408,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      -3.4749999999999996,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.898,
+    "shape": "relay",
+    "pan": -0.52301,
+    "distance_m": 18.043,
+    "air_delay_s": 0.07518,
+    "emissionSample": 6815040,
+    "firstExposure": 3408
+  },
+  {
+    "name": "I07 repeat",
+    "t": 142.22,
+    "frame": 3413,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "H01",
+    "source_xyz_m": [
+      -4.864999999999999,
+      8.08,
+      24
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 0.86,
+    "shape": "relay",
+    "pan": -0.68211,
+    "distance_m": 18.28831,
+    "air_delay_s": 0.0762,
+    "emissionSample": 6826560,
+    "firstExposure": 3414
+  },
+  {
+    "name": "T01 final contact",
+    "t": 142.36,
+    "frame": 3417,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      1.185,
+      1.69,
+      7.144
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1,
+    "shape": "clamp",
+    "pan": 0.42637,
+    "distance_m": 0.94021,
+    "air_delay_s": 0.00392,
+    "emissionSample": 6833280,
+    "firstExposure": 3417
+  },
+  {
+    "name": "T01 final settle",
+    "t": 142.527,
+    "frame": 3421,
+    "sol": 1000,
+    "id": "T01",
+    "emitter": "T01",
+    "source_xyz_m": [
+      0.975,
+      1.69,
+      7.242
+    ],
+    "side": 0.0,
+    "occluders": 0,
+    "resonance_ratio": 1,
+    "shape": "steel",
+    "pan": -0.00281,
+    "distance_m": 1.07297,
+    "air_delay_s": 0.00447,
+    "emissionSample": 6841296,
+    "firstExposure": 3421
+  }
+]

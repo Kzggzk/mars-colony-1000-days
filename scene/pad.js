@@ -94,7 +94,7 @@ function palletDocument(k,cargo,flights){
     const tag=k.group(cargo,.736,.975,0),b=k.batch(tag);
     tag.name='D02 • batch '+event.id;tag.rotation.y=Q;
     tag.userData={eventId:event.id,flightTotalKg:event.food,flightPassengers:event.people};
-    if(event.id==='E15'){
+    if(event.id==='E15'||event.id==='E18'){
       tag.visible=false;return {event,tag,register:manifest(k,tag,event)};
     }
     b.cube(0,0,-.014,.736,.690,.028,C.steel,null,'rubber');
@@ -344,8 +344,8 @@ export function pad(k,rec,root,vehicles,events){
   const relevant=events.filter(e=>e.kind==='supply'&&e.targets.includes(rec.id));
   const cabin=fitCabin(k,body,layout[rec.id],relevant);
   const batch=east?palletDocument(k,cargo,relevant):null;
-  const full=relevant.find(e=>e.id==='E16');
-  const permit=full?fitPermit(k,cover,pips,full):null;
+  const full=relevant.filter(e=>e.id==='E16'||e.id==='E18').map(e=>fitPermit(k,cover,pips,e));
+  const permit=(...args)=>{for(const update of full)update(...args)};
   const intake=relevant.find(e=>e.id==='E15');
   const receive=intake?receiver(k,root,intake):null;
   const reset=()=>{

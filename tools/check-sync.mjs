@@ -4,7 +4,10 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {lockTable} from '../film/lock.js'
 import {latchPose} from '../scene/latch.js'
-import {permitTable} from '../film/permit.js'
+import {permitTable,lastPermitTable} from '../film/permit.js'
+import {finaleTable} from '../film/finale.js'
+import {finaleSpec,finalePose} from '../scene/finale.js'
+import {windPose} from '../scene/wind-grid.js'
 import {receiptTable} from '../film/receipt.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
@@ -74,6 +77,59 @@ if(permit){
  assert.equal(path.find(q=>q.permitted).f,exit)
  match('E16 exit permit',exit,id,contact)
  assert.equal(cues.filter(c=>c.name==='E16 exit permit').length,1)
+}
+const full=load('data/state.json')
+if(full.days.length===1000){
+ const p=lastPermitTable(full)
+ assert.deepEqual(load(dir+'/conform/last-permit.json'),p)
+ assert.deepEqual([p.event,p.id,p.stop,p.exit,p.crew[0],p.crew.at(-1),p.crew.length],['E18','D02',3107,3125,'C113','C128',16])
+ assert.equal(p.stop,table.E18.stop)
+ assert.equal(p.path.length,96)
+ for(const t of p.path){
+   assert.equal(t.parked,t.f>=3107)
+   assert.equal(t.permitted,t.f>=3125)
+   assert.equal(t.gap===0,t.permitted)
+ }
+ match('E18 exit permit',p.exit,p.id,p.contact)
+ assert.equal(cues.filter(c=>c.name==='E18 exit permit').length,1)
+ assert.deepEqual(windPose(full.days[935]).display,['45.76','1397.76','110.22'])
+ const z=finaleTable(full)
+ assert.deepEqual(load(dir+'/conform/finale.json'),z)
+ const shots=z.cues
+ assert.equal(shots.length,21)
+ assert.deepEqual(shots.filter(x=>x.kind==='out').map(x=>x.firstExposure),[3270,3278,3286,3295,3303,3311,3320,3328])
+ assert.deepEqual(shots.filter(x=>x.kind==='out').map(x=>x.emitter),['I07','B04','H08','T01','G08','P03','P06','P10'])
+ assert.deepEqual(shots.filter(x=>x.kind==='in').map(x=>x.firstExposure),[3373,3379,3385,3391,3396,3402,3408,3414])
+ for(const [i,s] of shots.filter(x=>x.kind==='in').entries()){
+   const sample=14054*480+i*24*480
+   assert.equal(s.emissionSample,sample)
+   assert.equal(s.firstExposure,Math.floor((sample+1999)/2000))
+ }
+ for(const s of shots){
+   const q=cues.filter(x=>x.name===s.name)
+   assert.equal(q.length,1)
+   const a=q[0]
+   assert.equal(a.sol,1000)
+   assert.deepEqual([a.t,a.frame,a.firstExposure,a.emissionSample,a.emitter,a.source_xyz_m],[s.t,s.nearest,s.firstExposure,s.emissionSample,s.emitter,s.xyz])
+   assert.ok((a.firstExposure-1)*2000<s.emissionSample&&a.firstExposure*2000>=s.emissionSample)
+   exact.push([s.name,s.nearest,s.emitter,s.emissionSample,s.firstExposure])
+ }
+ assert.equal(z.path.length,192)
+ for(const k of z.path){
+   assert.ok(k.sealed)
+   assert.equal(k.locked,k.f<=3390||k.f>=3417)
+   assert.equal(k.answer,k.f>=3347)
+   assert.equal(k.signals.filter(Boolean).length,shots.filter(s=>s.kind==='out'&&s.firstExposure<=k.f).length)
+   assert.equal(k.returns.filter(Boolean).length,shots.filter(s=>s.kind==='in'&&s.firstExposure<=k.f).length)
+ }
+ const contact=Math.round(finaleSpec.contact*48000)
+ assert.equal(contact,6833280)
+ for(let t=contact-1;t<=contact;t++){
+  const pos=finalePose(full.days.at(-1),t/48000)
+  const bolt=latchPose(pos.latchSeconds)
+  assert.equal(bolt.locked,t===contact)
+  assert.equal(bolt.gap===0,t===contact)
+ }
 }
 const receipt=receiptTable(load('data/state.json'))
 assert.deepEqual(load(dir+'/conform/receipt.json'),receipt)

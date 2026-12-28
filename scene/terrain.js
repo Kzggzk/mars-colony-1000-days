@@ -1,3 +1,4 @@
+import {makeApron} from './apron.js';
 import {seeded,clamp,smooth,PI,TWO} from './kit.js';
 
 // No source photographs. Elevation, grains, dunes and erosional ridges are
@@ -140,7 +141,7 @@ function buildLand(T,scene){
     surfaceMask.needsUpdate=true;
     position.needsUpdate=true;geo.computeVertexNormals();
   }
-  return {cavity,support,grade,dispose(){geo.dispose();mat.dispose();tex.dispose();height.dispose()}};
+  return {mesh,cavity,support,grade,dispose(){geo.dispose();mat.dispose();tex.dispose();height.dispose()}};
 }
 function stones(T,scene,cavity){
   const meshes=[],rnd=seeded(576294),d=new T.Object3D(),c=new T.Color(),lo=new T.Color(0x493833),hi=new T.Color(0xa7775a);
@@ -226,6 +227,7 @@ export function makeTerrain(T,scene){
   const sun=new T.DirectionalLight(0xffefd7,2.92),ambient=new T.HemisphereLight(0xffe7ca,0xc38364,1.1);
   const atlas=sun.shadow;atlas.mapSize.set(2048,2048);atlas.bias=-.00018;atlas.normalBias=.024;atlas.radius=2;
   sun.castShadow=true;scene.add(sun,ambient,sun.target);
+  const apron=makeApron(T,scene,land.mesh),initialFloor=ambient.groundColor.clone(),initialSoil=land.mesh.material.color.clone();
   const env=reflection(T);scene.environment=env;scene.environmentIntensity=.33;
   const mist=new T.Color(0xd9aa85);scene.fog=new T.FogExp2(mist,.00185);
   const uniforms={sunDir:{value:new T.Vector3()},dust:{value:0},haze:{value:mist},top:{value:new T.Color(0x875b49)}};
@@ -264,13 +266,38 @@ export function makeTerrain(T,scene){
     ambient.color.set(0xffe7ca).lerp(rose,d);
     sun.intensity=3.02*(1-.966*d);sun.color.setRGB(1,.876-.34*d,.706-.4*d);
     scene.environmentIntensity=.33*(1-.52*d);
+    // Distance detail belongs to the optical view on every sol, independent
+    // of the day or the active tool. MSL here is the scene's Y=0 datum.
+    const coverage=smooth(((options.eye?.[1]??0)-120)/60);
+    apron.show(coverage,graded);
+    // Drift towards a clearer, lower sun through sols 995–999, continuous
+    // at both ends and identical when returning to an earlier sub-day pose.
+    const blend=smooth((day.sol-995+clamp(options.phase??1))/5);
+    land.mesh.material.color.copy(initialSoil);
+    ambient.groundColor.copy(initialFloor);
+    if(blend>0){
+      const tint=new T.Color();
+      land.mesh.material.color.lerp(tint.setRGB(.92,.805,.755),blend);
+      const direction=new T.Vector3(-.941,.492,.19).normalize();
+      if(blend===1)uniforms.sunDir.value.copy(direction);
+      else uniforms.sunDir.value.lerp(direction,blend).normalize();
+      sun.color.lerp(tint.setRGB(1,.903-.34*d,.809-.4*d),blend);
+      sun.intensity=lerp(3.02,3.54,blend)*(1-.966*d);
+      ambient.color.lerp(tint.setRGB(.92,.916,1).lerp(rose,d),blend);
+      ambient.groundColor.lerp(tint.setRGB(.396,.199,.136),blend);
+      ambient.intensity=lerp(1.03,.834,blend)-.23*d;
+      scene.environmentIntensity=lerp(.33,.349,blend)*(1-.52*d);
+      mist.lerp(tint.setHex(0xb99886).lerp(hazy,d),blend);
+      scene.fog.color.copy(mist);scene.fog.density=lerp(.00139,.00056,blend)+.0086*d*d;
+    }
     scene.userData.atmosphere={dust:d,ledgerDust:day.dust,ambient:ambient.intensity,direct:sun.intensity,extinction:scene.fog.density};
-    const {cx,cz,r}=extent;
+    scene.userData.apronCoverage=coverage;
+    const {cx,cz}=extent,r=lerp(extent.r,306,coverage);
     sun.target.position.set(cx,0,cz);sun.position.copy(sun.target.position).addScaledVector(uniforms.sunDir.value,420);
     const cam=atlas.camera;
     if(cam.right!==r){cam.left=cam.bottom=-r;cam.right=cam.top=r;cam.near=50;cam.far=835;cam.updateProjectionMatrix()}
     const resolution=options.quality==='film'?4096:2048;
     if(atlas.mapSize.x!==resolution){atlas.mapSize.set(resolution,resolution);atlas.map?.dispose();atlas.map=null}
   }
-  return {update,sky:uniforms,cavity:land.cavity,support:land.support,dispose(){land.dispose();rocks.dispose();env.dispose();skyMat.dispose();sky.geometry.dispose();atlas.dispose()}};
+  return {update,sky:uniforms,cavity:land.cavity,support:land.support,dispose(){apron.dispose();land.dispose();rocks.dispose();env.dispose();skyMat.dispose();sky.geometry.dispose();atlas.dispose()}};
 }

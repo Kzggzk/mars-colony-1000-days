@@ -171,7 +171,29 @@ export function directed(clock){
   case 'newBerth':return point(lerp(add(c,[4.3,5.6,16.5]),add(c,[2.28,5.32,15.7]),s),add(c,[0,.25,-.25]),8,true)
   case 'nursery':return point(lerp(add(c,[4.7,8.34,17.9]),add(c,[-4.2,8.95,17.3]),pace((clock.frame-2443)/52)),add(c,[.4,-1.66,1.76]),8,true)
   case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
-  case 'reveal':return move([102,135,282],[-7,161,318],[14,0,11],11)
+  case 'seventh':return move(add(a.front,[6.3,3.44,6.12]),add(a.front,[3.7,2.31,4.41]),add(c,[.12,.74,.66]),8)
+  case 'weatherGrid':return move(add(a.gridEye,[.04,.23,3.44]),add(a.gridEye,[-.67,-.23,2.92]),a.grid,8.8)
+  case 'firstYield':return move(add(a.yieldEye,[.67,.21,.82]),add(a.yieldEye,[-.18,-.09,.32]),a.yieldMeter,8)
+  case 'eighteen':{
+    const {altitude}=landingPose(clock.phase)
+    return move(add(c,[-15.8,7.39,-24.1]),add(c,[-11.56,3.9,-23.74]),add(c,[0,1.96+altitude*.83,.3]),9.8)
+  }
+  case 'lastHomes':return move([-16.2,12.44,133.6],[-8.51,10.05,130.61],[-12,2.06,98.71],8)
+  case 'foodBelt':return move([108.32,31.03,-104.27],[99.91,28.95,-107.75],[37,2.4,-55],11)
+  case 'vacancy':return move([24.9,12.33,116.43],[28.9,10.91,115.45],[24,2.56,96.06],9,true)
+  case 'reveal':return move([52,200,334],[22,232,317],[33,1,2],11)
+  case 'crown':{
+    // Slow push into the actual crown, then ease back far enough to show
+    // the travelling follower. Preserve a physical view during all 8 returns.
+    const hold=pace(Math.min(1,(clock.frame-3366)/32))
+    const raw=Math.min(1,Math.max(0,(clock.frame-3398)/29))
+    const pull=raw*raw*(3-2*raw)
+    const drift=pace(Math.min(1,Math.max(0,(clock.frame-3427)/28)))
+    const start=lerp([.872,1.717,7.637],[.845,1.693,7.563],hold)
+    const depth=(Math.pow(4.4,pull)-1)/3.4
+    const pos=lerp(start,[1.263,1.826,8.466],depth)
+    return point(add(pos,[.048*drift,-.007*drift,.047*drift]),lerp([.83,1.704,7.291],[1.014,1.687,7.236],depth),11)
+  }
   default:throw Error('Unknown rig '+rig)
  }
 }
@@ -182,6 +204,7 @@ export function inspection(kind,id,day,aspect=1.6){
    return camera(eye,at,mm,11)
  }
  if(id==='L06'&&kind==='macro')return camera(a.cellsEye,a.cells,Math.min(51,54*aspect,71/aspect),9,true)
+ if(id==='P10'&&kind==='macro')return camera(a.gridEye,a.grid,Math.min(40,41*aspect,57/aspect),8)
  if(id==='I06'&&kind==='macro')return camera(a.waterEye,a.waterGrid,Math.min(46,44*aspect,68/aspect),8)
  if(id==='P07'&&kind==='macro')return camera(a.tripEye,a.trip,34*Math.min(1,aspect,1.82/aspect),8)
  if(id==='P07'&&kind==='pov')return camera([139.55,1.68,39.41],a.store,34*Math.min(1,aspect,1.82/aspect),7)

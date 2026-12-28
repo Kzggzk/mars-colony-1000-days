@@ -1,0 +1,879 @@
+{
+  "throughSol": 1000,
+  "event": "E17",
+  "sourceSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "weather.json": "e187b6ca756375d070228cd69278c4381ae558466836435db7d71709ef5f4f47"
+  },
+  "units": "电量 kWh、质量 kg。日量按火星日计，平均功率 kW 用 24.65979 h 折算。",
+  "scope": "逐日固定原有设备、实产水氧、人数及成熟温室，仅移去 d 的三项直接作用。储电满、全额供电且仍有弃电，未代入其他剧情。",
+  "physics": "d 为剧情强度。10 路基荷共 344 kW，光伏 1144(1−d) kWh/sol。居民额外热控 1456d kWh/sol，11 座成熟室干粮 22×0.637044575×(1−0.45d) kg/sol。",
+  "dustIntegralSol": 9.12,
+  "weightedMeanDust": 0.5066666666666667,
+  "peak": {
+    "sol": 936,
+    "dust": 0.96,
+    "thermalMeanKW": 56.681747898096454,
+    "miningKg": 174.8,
+    "standbyKWh": 354,
+    "chargingWaterTankKg": 0.0,
+    "otherLoadChangeVs927KWh": 0.0,
+    "waterClosingKg": 3200,
+    "observed": {
+      "generatedKWh": 8528.72776,
+      "demandKWh": 8418.5070392,
+      "spillKWh": 110.2207208,
+      "solarKWh": 45.76,
+      "residentLoadKWh": 5093.76,
+      "harvestKg": 7.9605090092
+    },
+    "withoutDust": {
+      "generatedKWh": 9626.96776,
+      "demandKWh": 7020.7470392,
+      "spillKWh": 2606.2207208,
+      "solarKWh": 1144,
+      "residentLoadKWh": 3696,
+      "harvestKg": 14.01498065
+    },
+    "effects": {
+      "solarReductionKWh": 1098.24,
+      "addedThermalDemandKWh": 1397.76,
+      "harvestReductionKg": 6.0544716408,
+      "netEnergyMarginReductionKWh": 2496.0,
+      "unusedElectricityReductionKWh": 2496.0
+    }
+  },
+  "totals": {
+    "observed": {
+      "generatedKWh": 162852.13968,
+      "demandKWh": 140223.3667056,
+      "spillKWh": 22628.7729744,
+      "solarKWh": 10158.72,
+      "residentLoadKWh": 79806.72,
+      "harvestKg": 194.7521711124
+    },
+    "withoutDust": {
+      "generatedKWh": 173285.41968,
+      "demandKWh": 126944.6467056,
+      "spillKWh": 46340.7729744,
+      "solarKWh": 20592,
+      "residentLoadKWh": 66528,
+      "harvestKg": 252.2696517
+    },
+    "effects": {
+      "solarReductionKWh": 10433.28,
+      "addedThermalDemandKWh": 13278.72,
+      "harvestReductionKg": 57.5174805876,
+      "netEnergyMarginReductionKWh": 23712.0,
+      "unusedElectricityReductionKWh": 23712.0
+    }
+  },
+  "otherLoadChangeVs927KWh": 571.2,
+  "naiveExcessDemandOver18CopiesOf927KWh": 13849.92,
+  "peakMinus946DemandKWh": 1283.52,
+  "oneDayExtraLoadAtSameGenerationToExhaustSpillKWh": 110.2207208,
+  "illustrativeMarginMinus114_24KWh": -4.0192792,
+  "allServedBoth": true,
+  "batteryAtCapThroughout": true,
+  "comparisonTo355": {
+    "peakSol": 355,
+    "units": 4,
+    "dust": 0.9,
+    "solarKWh": 45.76
+  },
+  "dailyIncludingContext": [
+    {
+      "sol": 927,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    },
+    {
+      "sol": 928,
+      "dust": 0.10666666666666667,
+      "thermalMeanKW": 6.297971988677384,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9504.941093333333,
+        "demandKWh": 7176.053705866667,
+        "spillKWh": 2328.8873874666665,
+        "solarKWh": 1021.9733333333334,
+        "residentLoadKWh": 3851.306666666667,
+        "harvestKg": 13.3422615788
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 122.02666666666667,
+        "addedThermalDemandKWh": 155.30666666666667,
+        "harvestReductionKg": 0.6727190712,
+        "netEnergyMarginReductionKWh": 277.3333333333333,
+        "unusedElectricityReductionKWh": 277.3333333333333
+      }
+    },
+    {
+      "sol": 929,
+      "dust": 0.21333333333333335,
+      "thermalMeanKW": 12.595943977354768,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9382.914426666666,
+        "demandKWh": 7331.360372533333,
+        "spillKWh": 2051.5540541333335,
+        "solarKWh": 899.9466666666667,
+        "residentLoadKWh": 4006.6133333333332,
+        "harvestKg": 12.6695425076
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 244.05333333333334,
+        "addedThermalDemandKWh": 310.61333333333334,
+        "harvestReductionKg": 1.3454381424,
+        "netEnergyMarginReductionKWh": 554.6666666666666,
+        "unusedElectricityReductionKWh": 554.6666666666666
+      }
+    },
+    {
+      "sol": 930,
+      "dust": 0.32,
+      "thermalMeanKW": 18.893915966032154,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9260.88776,
+        "demandKWh": 7486.6670392,
+        "spillKWh": 1774.2207208,
+        "solarKWh": 777.92,
+        "residentLoadKWh": 4161.92,
+        "harvestKg": 11.9968234364
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 366.08,
+        "addedThermalDemandKWh": 465.92,
+        "harvestReductionKg": 2.0181572136,
+        "netEnergyMarginReductionKWh": 832.0,
+        "unusedElectricityReductionKWh": 832.0
+      }
+    },
+    {
+      "sol": 931,
+      "dust": 0.4266666666666667,
+      "thermalMeanKW": 25.191887954709536,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9138.861093333333,
+        "demandKWh": 7641.973705866667,
+        "spillKWh": 1496.8873874666667,
+        "solarKWh": 655.8933333333333,
+        "residentLoadKWh": 4317.2266666666665,
+        "harvestKg": 11.3241043652
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 488.1066666666667,
+        "addedThermalDemandKWh": 621.2266666666667,
+        "harvestReductionKg": 2.6908762848,
+        "netEnergyMarginReductionKWh": 1109.3333333333333,
+        "unusedElectricityReductionKWh": 1109.3333333333333
+      }
+    },
+    {
+      "sol": 932,
+      "dust": 0.5333333333333333,
+      "thermalMeanKW": 31.48985994338692,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 9016.834426666666,
+        "demandKWh": 7797.280372533333,
+        "spillKWh": 1219.5540541333332,
+        "solarKWh": 533.8666666666667,
+        "residentLoadKWh": 4472.533333333334,
+        "harvestKg": 10.651385294
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 610.1333333333333,
+        "addedThermalDemandKWh": 776.5333333333333,
+        "harvestReductionKg": 3.363595356,
+        "netEnergyMarginReductionKWh": 1386.6666666666667,
+        "unusedElectricityReductionKWh": 1386.6666666666667
+      }
+    },
+    {
+      "sol": 933,
+      "dust": 0.64,
+      "thermalMeanKW": 37.78783193206431,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8894.80776,
+        "demandKWh": 7952.5870392,
+        "spillKWh": 942.2207208,
+        "solarKWh": 411.84,
+        "residentLoadKWh": 4627.84,
+        "harvestKg": 9.9786662228
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 732.16,
+        "addedThermalDemandKWh": 931.84,
+        "harvestReductionKg": 4.0363144272,
+        "netEnergyMarginReductionKWh": 1664.0,
+        "unusedElectricityReductionKWh": 1664.0
+      }
+    },
+    {
+      "sol": 934,
+      "dust": 0.7466666666666667,
+      "thermalMeanKW": 44.08580392074169,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8772.781093333333,
+        "demandKWh": 8107.893705866667,
+        "spillKWh": 664.8873874666667,
+        "solarKWh": 289.81333333333333,
+        "residentLoadKWh": 4783.1466666666665,
+        "harvestKg": 9.3059471516
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 854.1866666666666,
+        "addedThermalDemandKWh": 1087.1466666666668,
+        "harvestReductionKg": 4.7090334984,
+        "netEnergyMarginReductionKWh": 1941.3333333333333,
+        "unusedElectricityReductionKWh": 1941.3333333333333
+      }
+    },
+    {
+      "sol": 935,
+      "dust": 0.8533333333333334,
+      "thermalMeanKW": 50.38377590941907,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8650.754426666666,
+        "demandKWh": 8263.200372533332,
+        "spillKWh": 387.55405413333335,
+        "solarKWh": 167.78666666666666,
+        "residentLoadKWh": 4938.453333333333,
+        "harvestKg": 8.6332280804
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 976.2133333333334,
+        "addedThermalDemandKWh": 1242.4533333333334,
+        "harvestReductionKg": 5.3817525696,
+        "netEnergyMarginReductionKWh": 2218.6666666666665,
+        "unusedElectricityReductionKWh": 2218.6666666666665
+      }
+    },
+    {
+      "sol": 936,
+      "dust": 0.96,
+      "thermalMeanKW": 56.681747898096454,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8528.72776,
+        "demandKWh": 8418.5070392,
+        "spillKWh": 110.2207208,
+        "solarKWh": 45.76,
+        "residentLoadKWh": 5093.76,
+        "harvestKg": 7.9605090092
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 1098.24,
+        "addedThermalDemandKWh": 1397.76,
+        "harvestReductionKg": 6.0544716408,
+        "netEnergyMarginReductionKWh": 2496.0,
+        "unusedElectricityReductionKWh": 2496.0
+      }
+    },
+    {
+      "sol": 937,
+      "dust": 0.864,
+      "thermalMeanKW": 51.01357310828681,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8638.55176,
+        "demandKWh": 8278.7310392,
+        "spillKWh": 359.8207208,
+        "solarKWh": 155.584,
+        "residentLoadKWh": 4953.984,
+        "harvestKg": 8.56595617328
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 988.416,
+        "addedThermalDemandKWh": 1257.984,
+        "harvestReductionKg": 5.44902447672,
+        "netEnergyMarginReductionKWh": 2246.4,
+        "unusedElectricityReductionKWh": 2246.4
+      }
+    },
+    {
+      "sol": 938,
+      "dust": 0.768,
+      "thermalMeanKW": 45.345398318477166,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8748.37576,
+        "demandKWh": 8138.9550392,
+        "spillKWh": 609.4207208,
+        "solarKWh": 265.408,
+        "residentLoadKWh": 4814.208,
+        "harvestKg": 9.17140333736
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 878.592,
+        "addedThermalDemandKWh": 1118.208,
+        "harvestReductionKg": 4.84357731264,
+        "netEnergyMarginReductionKWh": 1996.8,
+        "unusedElectricityReductionKWh": 1996.8
+      }
+    },
+    {
+      "sol": 939,
+      "dust": 0.672,
+      "thermalMeanKW": 39.67722352866752,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8858.19976,
+        "demandKWh": 7999.1790392,
+        "spillKWh": 859.0207208,
+        "solarKWh": 375.232,
+        "residentLoadKWh": 4674.432,
+        "harvestKg": 9.77685050144
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 768.768,
+        "addedThermalDemandKWh": 978.432,
+        "harvestReductionKg": 4.23813014856,
+        "netEnergyMarginReductionKWh": 1747.2,
+        "unusedElectricityReductionKWh": 1747.2
+      }
+    },
+    {
+      "sol": 940,
+      "dust": 0.576,
+      "thermalMeanKW": 34.00904873885787,
+      "miningKg": 174.8,
+      "standbyKWh": 354,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 0.0,
+      "waterClosingKg": 3200,
+      "observed": {
+        "generatedKWh": 8968.02376,
+        "demandKWh": 7859.4030392,
+        "spillKWh": 1108.6207208,
+        "solarKWh": 485.056,
+        "residentLoadKWh": 4534.656,
+        "harvestKg": 10.38229766552
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7020.7470392,
+        "spillKWh": 2606.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 658.944,
+        "addedThermalDemandKWh": 838.656,
+        "harvestReductionKg": 3.63268298448,
+        "netEnergyMarginReductionKWh": 1497.6,
+        "unusedElectricityReductionKWh": 1497.6
+      }
+    },
+    {
+      "sol": 941,
+      "dust": 0.48,
+      "thermalMeanKW": 28.340873949048227,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3249.2000000000007,
+      "observed": {
+        "generatedKWh": 9077.84776,
+        "demandKWh": 7833.8670392,
+        "spillKWh": 1243.9807208,
+        "solarKWh": 594.88,
+        "residentLoadKWh": 4394.88,
+        "harvestKg": 10.9877448296
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 549.12,
+        "addedThermalDemandKWh": 698.88,
+        "harvestReductionKg": 3.0272358204,
+        "netEnergyMarginReductionKWh": 1248.0,
+        "unusedElectricityReductionKWh": 1248.0
+      }
+    },
+    {
+      "sol": 942,
+      "dust": 0.384,
+      "thermalMeanKW": 22.672699159238583,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3298.4000000000015,
+      "observed": {
+        "generatedKWh": 9187.67176,
+        "demandKWh": 7694.0910392,
+        "spillKWh": 1493.5807208,
+        "solarKWh": 704.704,
+        "residentLoadKWh": 4255.104,
+        "harvestKg": 11.59319199368
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 439.296,
+        "addedThermalDemandKWh": 559.104,
+        "harvestReductionKg": 2.42178865632,
+        "netEnergyMarginReductionKWh": 998.4,
+        "unusedElectricityReductionKWh": 998.4
+      }
+    },
+    {
+      "sol": 943,
+      "dust": 0.288,
+      "thermalMeanKW": 17.004524369428935,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3347.600000000002,
+      "observed": {
+        "generatedKWh": 9297.49576,
+        "demandKWh": 7554.3150392,
+        "spillKWh": 1743.1807208,
+        "solarKWh": 814.528,
+        "residentLoadKWh": 4115.328,
+        "harvestKg": 12.19863915776
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 329.472,
+        "addedThermalDemandKWh": 419.328,
+        "harvestReductionKg": 1.81634149224,
+        "netEnergyMarginReductionKWh": 748.8,
+        "unusedElectricityReductionKWh": 748.8
+      }
+    },
+    {
+      "sol": 944,
+      "dust": 0.192,
+      "thermalMeanKW": 11.336349579619291,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3396.800000000003,
+      "observed": {
+        "generatedKWh": 9407.31976,
+        "demandKWh": 7414.5390392,
+        "spillKWh": 1992.7807208,
+        "solarKWh": 924.352,
+        "residentLoadKWh": 3975.552,
+        "harvestKg": 12.80408632184
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 219.648,
+        "addedThermalDemandKWh": 279.552,
+        "harvestReductionKg": 1.21089432816,
+        "netEnergyMarginReductionKWh": 499.2,
+        "unusedElectricityReductionKWh": 499.2
+      }
+    },
+    {
+      "sol": 945,
+      "dust": 0.096,
+      "thermalMeanKW": 5.668174789809646,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3446.0000000000036,
+      "observed": {
+        "generatedKWh": 9517.14376,
+        "demandKWh": 7274.7630392,
+        "spillKWh": 2242.3807208,
+        "solarKWh": 1034.176,
+        "residentLoadKWh": 3835.776,
+        "harvestKg": 13.40953348592
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 109.824,
+        "addedThermalDemandKWh": 139.776,
+        "harvestReductionKg": 0.60544716408,
+        "netEnergyMarginReductionKWh": 249.6,
+        "unusedElectricityReductionKWh": 249.6
+      }
+    },
+    {
+      "sol": 946,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3495.2000000000044,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    },
+    {
+      "sol": 947,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3544.400000000005,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    },
+    {
+      "sol": 948,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 224,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 49.2,
+      "otherLoadChangeVs927KWh": 114.24,
+      "waterClosingKg": 3593.600000000006,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7134.9870392,
+        "spillKWh": 2491.9807208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    },
+    {
+      "sol": 949,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 181.2,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 6.4,
+      "otherLoadChangeVs927KWh": 20.08,
+      "waterClosingKg": 3600,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7040.8270392,
+        "spillKWh": 2586.1407208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7040.8270392,
+        "spillKWh": 2586.1407208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    },
+    {
+      "sol": 950,
+      "dust": 0.0,
+      "thermalMeanKW": 0.0,
+      "miningKg": 174.8,
+      "standbyKWh": 360,
+      "chargingWaterTankKg": 0.0,
+      "otherLoadChangeVs927KWh": 6.0,
+      "waterClosingKg": 3600,
+      "observed": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7026.7470392,
+        "spillKWh": 2600.2207208,
+        "solarKWh": 1144.0,
+        "residentLoadKWh": 3696.0,
+        "harvestKg": 14.01498065
+      },
+      "withoutDust": {
+        "generatedKWh": 9626.96776,
+        "demandKWh": 7026.7470392,
+        "spillKWh": 2600.2207208,
+        "solarKWh": 1144,
+        "residentLoadKWh": 3696,
+        "harvestKg": 14.01498065
+      },
+      "effects": {
+        "solarReductionKWh": 0.0,
+        "addedThermalDemandKWh": 0.0,
+        "harvestReductionKg": 0.0,
+        "netEnergyMarginReductionKWh": 0.0,
+        "unusedElectricityReductionKWh": 0.0
+      }
+    }
+  ]
+}

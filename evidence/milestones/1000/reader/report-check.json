@@ -1,0 +1,50 @@
+{
+  "sha256": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+  "bytes": 1105720,
+  "deterministic": true,
+  "sources": 51,
+  "inputFiles": 23,
+  "csvByteMatches": {
+    "ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "cargo.csv": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7"
+  },
+  "cargo": {
+    "combinations": 1024,
+    "daysPerCombination": 1000,
+    "maxKgError": 1.439275365555659e-10
+  },
+  "water": {
+    "prefixes": 1000,
+    "adjacentAnd90Verdicts": 2995
+  },
+  "rejectedInMemoryChanges": [
+    {
+      "filename": "ledger.csv",
+      "row": 936,
+      "field": "energy_close",
+      "message": "936 energy_close: 15 != 13200"
+    },
+    {
+      "filename": "events.csv",
+      "row": 18,
+      "field": "food",
+      "message": "events.csv food: 3000 != 0"
+    },
+    {
+      "filename": "crew.csv",
+      "row": 128,
+      "field": "home",
+      "message": "crew.csv home"
+    },
+    {
+      "filename": "modules.csv",
+      "row": 62,
+      "field": "sol",
+      "message": "modules.csv sol: 988 != 990"
+    }
+  ],
+  "passed": true
+}

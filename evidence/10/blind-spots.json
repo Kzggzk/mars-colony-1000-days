@@ -1,0 +1,1305 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "scene/habitat.js": "9ef592cce489e85c3e6d3da04058837b830e71d0f64962a81f1d2b6553a56d22",
+    "scene/index.js": "30279eb4b5ceac027454486c8d6da85e45a7a6f4beb5b3c0c3b5f6a266123f58",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+    "scene/finale.js": "f1882b28f640b8fb35b89886cf51b77338354de31f4ce6226d3b8a8a209fc11a",
+    "scene/layout.js": "bdb20ac7e52f42c19629512fd86dca99194baf5686112b92f4daec7075cd3bbd",
+    "scene/industry.js": "6346c1e8e6df53624f07a4b375e0054d310854dbc54014afce3a005bc7c0ddae",
+    "scene/wind-grid.js": "358582a325ce101931a9d680ac0ed62406ef39c88b6ee603e61b1066dd35fa81",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5",
+    "scene/welcome.js": "84dd1066a7412a9be30ac8014a38617ec7fd8319850a9e7efca20abdc744f23c",
+    "scene/bus.js": "00259c40a14f5d208331c150be3b3f7f4383154e088ea88383e29938170439ea",
+    "scene/cabin.js": "7558458bc813a2d888cae31ae3be81e699ce2a81050aeefe08ccbea162b9ff2e",
+    "scene/crew.js": "8d56d58e3b59347da8a478f887df88e4b3a83e0baef8c6d47fa01a5081cbcefd",
+    "scene/ice.js": "3ea331ee51a7ef7750e887e8174e3ecbdcd17fba9f6dd16fd621e34ad699bbfa",
+    "scene/power.js": "4fdecea7530630c2e03d817aac6a5f0932eb7f75a1ed2a21539c8ba06b17d2f0",
+    "scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+    "scene/distribution.js": "b606609efb75a744367844bfc8d7207c749fd21a6459d77bb82b3d296e786385",
+    "scene/permit.js": "bef04c9ccd8e67d9071ba459f5018e4f935d6b9a3a862c4f0442150c43296d93",
+    "scene/pad.js": "878906edb36223c421a5312f01020b505d0b9188a6f7be4b37345cdb2010b98b",
+    "film/reading.json": "c98eca81672b2acbd9dbd1a5b6d3a179c9fa41847651995dd05cfd40a3ae51ea",
+    "film/voice.json": "b775a501b28e61e3d5ea599342e3ca288a3fa8740ae876eadeadf6ff180df5d9"
+  },
+  "counters": {
+    "frames": 3456,
+    "people": 202488,
+    "berths": 236628,
+    "arrivalFrames": 712,
+    "stations": 11392,
+    "waybills": 165,
+    "pv": 36290,
+    "ice": 12365,
+    "grow": 20407,
+    "o2": 2215,
+    "grid": 1340,
+    "supply": 957,
+    "segments": 566405
+  },
+  "forms": {},
+  "errors": [],
+  "events": {
+    "E02": {
+      "day": 88,
+      "first": 552,
+      "passengers": 8,
+      "kg": 850,
+      "capacity": 16,
+      "waybill": 0,
+      "last": 623
+    },
+    "E04": {
+      "day": 177,
+      "first": 816,
+      "passengers": 12,
+      "kg": 1450,
+      "capacity": 16,
+      "waybill": 0,
+      "last": 863
+    },
+    "E06": {
+      "day": 264,
+      "first": 1164,
+      "passengers": 12,
+      "kg": 2500,
+      "capacity": 16,
+      "waybill": 24,
+      "last": 1223
+    },
+    "E08": {
+      "day": 377,
+      "first": 1464,
+      "passengers": 12,
+      "kg": 2700,
+      "capacity": 16,
+      "waybill": 0,
+      "last": 1525
+    },
+    "E10": {
+      "day": 466,
+      "first": 1728,
+      "passengers": 12,
+      "kg": 3850,
+      "capacity": 16,
+      "waybill": 68,
+      "last": 1795
+    },
+    "E12": {
+      "day": 573,
+      "first": 1968,
+      "passengers": 12,
+      "kg": 4300,
+      "capacity": 16,
+      "waybill": 0,
+      "last": 2053
+    },
+    "E14": {
+      "day": 670,
+      "first": 2328,
+      "passengers": 12,
+      "kg": 5450,
+      "capacity": 16,
+      "waybill": 23,
+      "last": 2383
+    },
+    "E15": {
+      "day": 780,
+      "first": 2514,
+      "passengers": 12,
+      "kg": 5600,
+      "capacity": 16,
+      "waybill": 0,
+      "last": 2589
+    },
+    "E16": {
+      "day": 872,
+      "first": 2682,
+      "passengers": 16,
+      "kg": 6100,
+      "capacity": 16,
+      "waybill": 34,
+      "last": 2769
+    },
+    "E18": {
+      "day": 967,
+      "first": 3048,
+      "passengers": 16,
+      "kg": 3000,
+      "capacity": 16,
+      "waybill": 16,
+      "last": 3143
+    }
+  },
+  "sample": {
+    "10": [
+      720,
+      {
+        "sol": 151,
+        "shot": "10",
+        "crew": 12,
+        "beds": 28,
+        "pv": 228.8,
+        "food": 887.1631188499957
+      }
+    ],
+    "11": [
+      816,
+      {
+        "sol": 177,
+        "shot": "11",
+        "crew": 24,
+        "beds": 28,
+        "pv": 228.8,
+        "food": 2177.9019750999946
+      }
+    ],
+    "31": [
+      2384,
+      {
+        "sol": 671,
+        "shot": "31",
+        "crew": 84,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 8577.775173936065,
+        "o2": "5512330 7164 7164",
+        "power": " 96000 67389 51348"
+      }
+    ],
+    "01": [
+      0,
+      {
+        "sol": 1,
+        "shot": "01",
+        "crew": 4,
+        "beds": 4,
+        "pv": 0,
+        "food": 647.4518217
+      }
+    ],
+    "02": [
+      72,
+      {
+        "sol": 2,
+        "shot": "02",
+        "crew": 4,
+        "beds": 4,
+        "pv": 0,
+        "food": 644.9036434
+      }
+    ],
+    "03": [
+      168,
+      {
+        "sol": 8,
+        "shot": "03",
+        "crew": 4,
+        "beds": 4,
+        "pv": 114.4,
+        "food": 629.6145735999999
+      }
+    ],
+    "04": [
+      216,
+      {
+        "sol": 13,
+        "shot": "04",
+        "crew": 4,
+        "beds": 4,
+        "pv": 114.4,
+        "food": 616.8736820999998
+      }
+    ],
+    "05": [
+      288,
+      {
+        "sol": 24,
+        "shot": "05",
+        "crew": 4,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 588.8437207999996
+      }
+    ],
+    "06A": [
+      384,
+      {
+        "sol": 40,
+        "shot": "06A",
+        "crew": 4,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 548.0728679999993,
+        "yield": "0000"
+      }
+    ],
+    "06B": [
+      410,
+      {
+        "sol": 41,
+        "shot": "06B",
+        "crew": 4,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 545.5246896999993,
+        "yield": "0000"
+      }
+    ],
+    "07A": [
+      447,
+      {
+        "sol": 74,
+        "shot": "07A",
+        "crew": 4,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 461.4348057999987,
+        "yield": "0000"
+      }
+    ],
+    "07B": [
+      495,
+      {
+        "sol": 76,
+        "shot": "07B",
+        "crew": 4,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 458.88662749999867,
+        "yield": "1274"
+      }
+    ],
+    "08": [
+      552,
+      {
+        "sol": 88,
+        "shot": "08",
+        "crew": 12,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 1288.5012010999985
+      }
+    ],
+    "09A": [
+      624,
+      {
+        "sol": 89,
+        "shot": "09A",
+        "crew": 12,
+        "beds": 16,
+        "pv": 114.4,
+        "food": 1282.1307553499985
+      }
+    ],
+    "09B": [
+      651,
+      {
+        "sol": 106,
+        "shot": "09B",
+        "crew": 12,
+        "beds": 28,
+        "pv": 114.4,
+        "food": 1173.8331775999977
+      }
+    ],
+    "09C": [
+      696,
+      {
+        "sol": 135,
+        "shot": "09C",
+        "crew": 12,
+        "beds": 28,
+        "pv": 228.8,
+        "food": 989.0902508499964
+      }
+    ],
+    "12A": [
+      864,
+      {
+        "sol": 178,
+        "shot": "12A",
+        "crew": 24,
+        "beds": 28,
+        "pv": 228.8,
+        "food": 2165.1610835999945
+      }
+    ],
+    "12B": [
+      912,
+      {
+        "sol": 203,
+        "shot": "12B",
+        "crew": 24,
+        "beds": 28,
+        "pv": 228.8,
+        "food": 1846.6387960999923
+      }
+    ],
+    "13A": [
+      960,
+      {
+        "sol": 228,
+        "shot": "13A",
+        "crew": 24,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 1528.11650859999
+      }
+    ],
+    "13B": [
+      984,
+      {
+        "sol": 230,
+        "shot": "13B",
+        "crew": 24,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 1502.63472559999
+      }
+    ],
+    "14A": [
+      1056,
+      {
+        "sol": 236,
+        "shot": "14A",
+        "crew": 24,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 1426.1893765999894
+      }
+    ],
+    "14B": [
+      1080,
+      {
+        "sol": 246,
+        "shot": "14B",
+        "crew": 24,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 1298.7804615999885
+      }
+    ],
+    "15A": [
+      1164,
+      {
+        "sol": 264,
+        "shot": "15A",
+        "crew": 36,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 3561.799879699987
+      }
+    ],
+    "15B": [
+      1188,
+      {
+        "sol": 264,
+        "shot": "15B",
+        "crew": 36,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 3561.799879699987
+      }
+    ],
+    "16A": [
+      1224,
+      {
+        "sol": 265,
+        "shot": "16A",
+        "crew": 36,
+        "beds": 40,
+        "pv": 343.2,
+        "food": 3541.4144532999867
+      }
+    ],
+    "16B": [
+      1283,
+      {
+        "sol": 316,
+        "shot": "16B",
+        "crew": 36,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 2560.3658077999694,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "17A": [
+      1320,
+      {
+        "sol": 348,
+        "shot": "17A",
+        "crew": 36,
+        "beds": 52,
+        "pv": 406.12,
+        "food": 1948.6095135103042,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "17B": [
+      1347,
+      {
+        "sol": 351,
+        "shot": "17B",
+        "crew": 36,
+        "beds": 52,
+        "pv": 251.68000000000004,
+        "food": 1889.5339811533981,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "17C": [
+      1383,
+      {
+        "sol": 355,
+        "shot": "17C",
+        "crew": 36,
+        "beds": 52,
+        "pv": 45.75999999999999,
+        "food": 1808.0575726223358,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "18A": [
+      1392,
+      {
+        "sol": 356,
+        "shot": "18A",
+        "crew": 36,
+        "beds": 52,
+        "pv": 83.20000000000003,
+        "food": 1787.5389459930177,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "18B": [
+      1422,
+      {
+        "sol": 366,
+        "shot": "18B",
+        "crew": 36,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 1590.0927712860864,
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "18C": [
+      1430,
+      {
+        "sol": 367,
+        "shot": "18C",
+        "crew": 36,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 1572.2555231860865,
+        "yield": "1274",
+        "o2": "33 7398 3070 3070"
+      }
+    ],
+    "19A": [
+      1464,
+      {
+        "sol": 377,
+        "shot": "19A",
+        "crew": 48,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 4086.238507286087,
+        "o2": "33 7398 4094 4094"
+      }
+    ],
+    "19B": [
+      1497,
+      {
+        "sol": 377,
+        "shot": "19B",
+        "crew": 48,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 4086.238507286087,
+        "o2": "33 7398 4094 4094"
+      }
+    ],
+    "20A": [
+      1526,
+      {
+        "sol": 378,
+        "shot": "20A",
+        "crew": 48,
+        "beds": 52,
+        "pv": 457.6,
+        "food": 4060.756724286087,
+        "o2": "33 7398 4094 4094"
+      }
+    ],
+    "20B": [
+      1580,
+      {
+        "sol": 422,
+        "shot": "20B",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2939.558272286079,
+        "o2": "33 7398 4094 4094"
+      }
+    ],
+    "21A": [
+      1608,
+      {
+        "sol": 446,
+        "shot": "21A",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2353.4772632860704,
+        "o2": "34 7398 4094 4094"
+      }
+    ],
+    "21B": [
+      1635,
+      {
+        "sol": 447,
+        "shot": "21B",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2329.26956943607,
+        "o2": "34 7398 4094 4094"
+      }
+    ],
+    "21C": [
+      1656,
+      {
+        "sol": 451,
+        "shot": "21C",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2232.4387940360684,
+        "o2": "34 7398 4094 4094"
+      }
+    ],
+    "22A": [
+      1680,
+      {
+        "sol": 455,
+        "shot": "22A",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2135.608018636067,
+        "o2": "44 9864 4094 4094"
+      }
+    ],
+    "22B": [
+      1696,
+      {
+        "sol": 456,
+        "shot": "22B",
+        "crew": 48,
+        "beds": 64,
+        "pv": 572,
+        "food": 2111.4003247860664,
+        "o2": "44 9864 4094 4094"
+      }
+    ],
+    "23A": [
+      1728,
+      {
+        "sol": 466,
+        "shot": "23A",
+        "crew": 60,
+        "beds": 64,
+        "pv": 572,
+        "food": 5711.678851386066,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "23B": [
+      1763,
+      {
+        "sol": 466,
+        "shot": "23B",
+        "crew": 60,
+        "beds": 64,
+        "pv": 572,
+        "food": 5711.678851386066,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "24A": [
+      1796,
+      {
+        "sol": 467,
+        "shot": "24A",
+        "crew": 60,
+        "beds": 64,
+        "pv": 572,
+        "food": 5681.100711786065,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "24B": [
+      1834,
+      {
+        "sol": 501,
+        "shot": "24B",
+        "crew": 60,
+        "beds": 64,
+        "pv": 572,
+        "food": 4641.443965386058,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "25A": [
+      1872,
+      {
+        "sol": 535,
+        "shot": "25A",
+        "crew": 60,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 3601.7872189860577,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "25B": [
+      1897,
+      {
+        "sol": 535,
+        "shot": "25B",
+        "crew": 60,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 3601.7872189860577,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "25C": [
+      1929,
+      {
+        "sol": 549,
+        "shot": "25C",
+        "crew": 60,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 3173.693264586061,
+        "o2": "44 9864 5117 5117"
+      }
+    ],
+    "26A": [
+      1968,
+      {
+        "sol": 573,
+        "shot": "26A",
+        "crew": 72,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 6748.736538236064,
+        "o2": "44 9864 6140 6140"
+      }
+    ],
+    "26B": [
+      1988,
+      {
+        "sol": 573,
+        "shot": "26B",
+        "crew": 72,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 6748.736538236064,
+        "o2": "44 9864 6140 6140"
+      }
+    ],
+    "26C": [
+      2020,
+      {
+        "sol": 573,
+        "shot": "26C",
+        "crew": 72,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 6748.736538236064,
+        "o2": "44 9864 6140 6140"
+      }
+    ],
+    "27A": [
+      2054,
+      {
+        "sol": 574,
+        "shot": "27A",
+        "crew": 72,
+        "beds": 76,
+        "pv": 686.4,
+        "food": 6711.787952886064,
+        "o2": "44 9864 6140 6140"
+      }
+    ],
+    "27B": [
+      2116,
+      {
+        "sol": 617,
+        "shot": "27B",
+        "crew": 72,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 5122.998782836063,
+        "o2": "44 9864 6140 6140",
+        "power": " 96000 67389 44377"
+      }
+    ],
+    "28A": [
+      2136,
+      {
+        "sol": 631,
+        "shot": "28A",
+        "crew": 72,
+        "beds": 100,
+        "pv": 457.6,
+        "food": 4605.718587936062,
+        "o2": "44 9864 6140 6140",
+        "power": " 88838 38508 45670"
+      }
+    ],
+    "28B": [
+      2156,
+      {
+        "sol": 632,
+        "shot": "28B",
+        "crew": 72,
+        "beds": 100,
+        "pv": 457.6,
+        "food": 4568.770002586062,
+        "o2": "44 9864 6140 6140",
+        "power": " 81676 38508 45670"
+      }
+    ],
+    "28C": [
+      2196,
+      {
+        "sol": 634,
+        "shot": "28C",
+        "crew": 72,
+        "beds": 100,
+        "pv": 457.6,
+        "food": 4494.872831886062,
+        "o2": "44 9864 6140 6140",
+        "power": " 67352 38508 45670"
+      }
+    ],
+    "29A": [
+      2256,
+      {
+        "sol": 637,
+        "shot": "29A",
+        "crew": 72,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 4384.027075836062,
+        "o2": "44 9864 6140 6140",
+        "power": " 74746 67389 45670"
+      }
+    ],
+    "29B": [
+      2270,
+      {
+        "sol": 637,
+        "shot": "29B",
+        "crew": 72,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 4384.027075836062,
+        "o2": "44 9864 6140 6140",
+        "power": " 74746 67389 45670"
+      }
+    ],
+    "30A": [
+      2328,
+      {
+        "sol": 670,
+        "shot": "30A",
+        "crew": 84,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 8621.094205036065,
+        "o2": "5512330 7164 7164",
+        "power": " 96000 67389 51348"
+      }
+    ],
+    "30B": [
+      2351,
+      {
+        "sol": 670,
+        "shot": "30B",
+        "crew": 84,
+        "beds": 100,
+        "pv": 800.8000000000001,
+        "food": 8621.094205036065,
+        "o2": "5512330 7164 7164",
+        "power": " 96000 67389 51348"
+      }
+    ],
+    "31B": [
+      2420,
+      {
+        "sol": 706,
+        "shot": "31B",
+        "crew": 84,
+        "beds": 112,
+        "pv": 800.8000000000001,
+        "food": 7061.60908543607,
+        "o2": "5512330 7164 7164",
+        "power": " 96000 67389 51468"
+      }
+    ],
+    "31C": [
+      2443,
+      {
+        "sol": 728,
+        "shot": "31C",
+        "crew": 84,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 6108.590401236073,
+        "yield": "0000",
+        "o2": "5512330 7164 7164",
+        "power": "108000 77016 52821"
+      }
+    ],
+    "31D": [
+      2479,
+      {
+        "sol": 763,
+        "shot": "31D",
+        "crew": 84,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 4593.6984018860785,
+        "yield": "1274",
+        "o2": "5512330 7164 7164",
+        "power": "108000 77016 52881"
+      }
+    ],
+    "32A": [
+      2514,
+      {
+        "sol": 780,
+        "shot": "32A",
+        "crew": 96,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 9471.289853836077,
+        "o2": "5512330 8187 8187",
+        "power": "108000 77016 58498",
+        "water": " 1479 1479 1920   00"
+      }
+    ],
+    "32B": [
+      2549,
+      {
+        "sol": 780,
+        "shot": "32B",
+        "crew": 96,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 9471.289853836077,
+        "o2": "5512330 8187 8187",
+        "power": "108000 77016 58498",
+        "water": " 1479 1479 1920   00"
+      }
+    ],
+    "32C": [
+      2562,
+      {
+        "sol": 780,
+        "shot": "32C",
+        "crew": 96,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 9471.289853836077,
+        "o2": "5512330 8187 8187",
+        "power": "108000 77016 58498",
+        "water": " 1479 1479 1920   00"
+      }
+    ],
+    "33A": [
+      2590,
+      {
+        "sol": 781,
+        "shot": "33A",
+        "crew": 96,
+        "beds": 112,
+        "pv": 915.2,
+        "food": 9421.600376986076,
+        "o2": "5512330 8187 8187",
+        "power": "108000 77016 58498",
+        "water": " 1479 1479 1920   00"
+      }
+    ],
+    "33B": [
+      2635,
+      {
+        "sol": 825,
+        "shot": "33B",
+        "crew": 96,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 7239.08566303605,
+        "o2": "5512330 8187 8187",
+        "power": "120000 86643 59911",
+        "water": " 1494 1494 1920   00"
+      }
+    ],
+    "34A": [
+      2682,
+      {
+        "sol": 872,
+        "shot": "34A",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 11061.014262836015,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68734",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "34B": [
+      2702,
+      {
+        "sol": 872,
+        "shot": "34B",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 11061.014262836015,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68734",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "34C": [
+      2716,
+      {
+        "sol": 872,
+        "shot": "34C",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 11061.014262836015,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68734",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "34D": [
+      2735,
+      {
+        "sol": 872,
+        "shot": "34D",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 11061.014262836015,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68734",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "35A": [
+      2770,
+      {
+        "sol": 873,
+        "shot": "35A",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 11003.680251086014,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68734",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "35B": [
+      2787,
+      {
+        "sol": 889,
+        "shot": "35B",
+        "crew": 112,
+        "beds": 124,
+        "pv": 1029.6000000000001,
+        "food": 10086.336063085997,
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68794",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "35C": [
+      2807,
+      {
+        "sol": 908,
+        "shot": "35C",
+        "crew": 112,
+        "beds": 136,
+        "pv": 1029.6000000000001,
+        "food": 8996.989839835976,
+        "yield": "1274",
+        "o2": "6614796 9552 9552",
+        "power": "120000 86643 68854",
+        "water": " 1733 1733 1920   00"
+      }
+    ],
+    "36A": [
+      2828,
+      {
+        "sol": 928,
+        "shot": "36A",
+        "crew": 112,
+        "beds": 136,
+        "pv": 1021.9733333333334,
+        "food": 7849.636885764765,
+        "o2": "6614796 9552 9552",
+        "power": "132000 95049 71761",
+        "water": " 1748 1748 1920   00"
+      }
+    ],
+    "36B": [
+      2848,
+      {
+        "sol": 932,
+        "shot": "36B",
+        "crew": 112,
+        "beds": 136,
+        "pv": 533.8666666666667,
+        "food": 7610.882771767966,
+        "o2": "6614796 9552 9552",
+        "power": "132000 90168 77973",
+        "water": " 1748 1748 1920   00"
+      }
+    ],
+    "36C": [
+      2884,
+      {
+        "sol": 936,
+        "shot": "36C",
+        "crew": 112,
+        "beds": 136,
+        "pv": 45.76000000000004,
+        "food": 7361.365152631967,
+        "o2": "6614796 9552 9552",
+        "power": "132000 85287 84185",
+        "water": " 1748 1748 1920   00"
+      }
+    ],
+    "37A": [
+      2904,
+      {
+        "sol": 937,
+        "shot": "37A",
+        "crew": 112,
+        "beds": 136,
+        "pv": 155.584,
+        "food": 7298.582116405248,
+        "yield": "0779",
+        "o2": "6614796 9552 9552",
+        "power": "132000 86386 82787",
+        "water": " 1748 1748 1920   00"
+      }
+    ],
+    "37B": [
+      2947,
+      {
+        "sol": 941,
+        "shot": "37B",
+        "crew": 112,
+        "beds": 136,
+        "pv": 594.88,
+        "food": 7053.50444313917,
+        "o2": "6614796 9552 9552",
+        "power": "132000 90778 78339",
+        "water": " 1748 2240 2240   00"
+      }
+    ],
+    "37C": [
+      2968,
+      {
+        "sol": 943,
+        "shot": "37C",
+        "crew": 112,
+        "beds": 136,
+        "pv": 814.5279999999999,
+        "food": 6934.598289490611,
+        "o2": "6614796 9552 9552",
+        "power": "132000 92975 75543",
+        "water": " 1748 2240 2240   00"
+      }
+    ],
+    "38A": [
+      3000,
+      {
+        "sol": 946,
+        "shot": "38A",
+        "crew": 112,
+        "beds": 136,
+        "pv": 1144,
+        "food": 6760.779912748373,
+        "o2": "6614796 9552 9552",
+        "power": "132000 96270 71350",
+        "water": " 1748 2240 2240   00"
+      }
+    ],
+    "38B": [
+      3013,
+      {
+        "sol": 947,
+        "shot": "38B",
+        "crew": 112,
+        "beds": 136,
+        "pv": 1144,
+        "food": 6703.445900998374,
+        "yield": "0000",
+        "o2": "6614796 9552 9552",
+        "power": "132000 96270 71350",
+        "water": " 1748 2240 2240   00"
+      }
+    ],
+    "39A": [
+      3048,
+      {
+        "sol": 967,
+        "shot": "39A",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 8558.039755148386,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "39B": [
+      3071,
+      {
+        "sol": 967,
+        "shot": "39B",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 8558.039755148386,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "39C": [
+      3087,
+      {
+        "sol": 967,
+        "shot": "39C",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 8558.039755148386,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "39D": [
+      3107,
+      {
+        "sol": 967,
+        "shot": "39D",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 8558.039755148386,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "40A": [
+      3144,
+      {
+        "sol": 968,
+        "shot": "40A",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 8491.787119348384,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "40B": [
+      3189,
+      {
+        "sol": 980,
+        "shot": "40B",
+        "crew": 128,
+        "beds": 136,
+        "pv": 1144,
+        "food": 7696.7554897483815,
+        "yield": "1274",
+        "o2": "77172621091610916",
+        "power": "132000 96270 77738",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "40C": [
+      3219,
+      {
+        "sol": 988,
+        "shot": "40C",
+        "crew": 128,
+        "beds": 148,
+        "pv": 1144,
+        "food": 7166.734403348385,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77798",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "41A": [
+      3264,
+      {
+        "sol": 1000,
+        "shot": "41A",
+        "crew": 128,
+        "beds": 148,
+        "pv": 1144,
+        "food": 6371.70277374839,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77798",
+        "water": " 1972 1972 2240   00"
+      }
+    ],
+    "41B": [
+      3366,
+      {
+        "sol": 1000,
+        "shot": "41B",
+        "crew": 128,
+        "beds": 148,
+        "pv": 1144,
+        "food": 6371.70277374839,
+        "o2": "77172621091610916",
+        "power": "132000 96270 77798",
+        "water": " 1972 1972 2240   00"
+      }
+    ]
+  },
+  "replay": {
+    "how": "Pipe this string to node --input-type=module - ROOT and compare result, counters, events and sample. Physical display reading only. Full rig sources must match first.",
+    "node": "// Read full physical scene at existing frames. Do not import any finale pose, controller status or timing data.\nimport {resolve} from 'node:path'\nimport {pathToFileURL} from 'node:url'\nimport {createRequire} from 'node:module'\nimport {readFileSync as read} from 'node:fs'\nimport {createHash} from 'node:crypto'\nconst root=process.argv[2],src=s=>resolve(root,s),mod=s=>import(pathToFileURL(src(s)))\nconst state=JSON.parse(read(src('data/state.json'))),test=(ok,why)=>{if(!ok)throw Error(why)}\ntest(state.days.length===1000,'exact prefix')\nconst files=['data/state.json','scene/habitat.js','scene/index.js','scene/kit.js','scene/latch.js','scene/finale.js','scene/layout.js','scene/industry.js','scene/wind-grid.js','scene/shelter.js','film/timeline.js','film/camera.js']\nconst sha=k=>createHash('sha256').update(read(src(k))).digest('hex'),hashes=Object.fromEntries(files.map(k=>[k,sha(k)]))\nconst T=createRequire(src('package.json'))('three'),v=(...a)=>new T.Vector3(...a)\nconst {createWorld}=await mod('scene/index.js'),{atFrame,frameOf}=await mod('film/timeline.js'),{directed,viewMatrix}=await mod('film/camera.js')\nconst w=createWorld(T,state),cam=new T.PerspectiveCamera(),ray=new T.Raycaster(),cast=(p,d,g)=>{ray.set(p,d);const hit=ray.intersectObjects(g,false)[0];return hit&&{x:hit.point.x,y:hit.point.y,z:hit.point.z,part:hit.object.parent.name,face:hit.faceIndex}}\nconst up=v(0,1,0),down=v(0,-1,0),hits={},records=[],warnings=[],eps=1e-6,mesh=o=>o.children.filter(m=>m.isMesh&&!m.material.transparent)\nfunction set(f){\n const t=atFrame(f),c=directed(t)\n w.update(state.days[t.sol-1],t.seconds,{eye:c.eye,selected:t.shot.target,quality:'film',phase:t.phase,section:!!c.section})\n viewMatrix(T,cam,c,16/9);return {t,c}\n}\nconst first=frameOf(1000),last=frameOf(1000,1)\nfor(const k of ['scene/welcome.js','scene/bus.js','scene/cabin.js','scene/crew.js','scene/ice.js','scene/power.js','scene/oxygen.js','scene/distribution.js','scene/permit.js','scene/pad.js','film/reading.json','film/voice.json'])hashes[k]=sha(k)\nconst code=[63,6,91,79,102,109,125,7,127,111],sample={},events={},forms={},errors=[]\nconst counters={frames:0,people:0,berths:0,arrivalFrames:0,stations:0,waybills:0,pv:0,ice:0,grow:0,o2:0,grid:0,supply:0,segments:0}\nconst current=new Map(),installed=new Map(state.modules.map(m=>[m.id,m.sol]))\nfunction chk(cond,k,...data){if(!cond){const n=forms[k]=(forms[k]||0)+1;if(n<=4)errors.push({k,...data})}}\nfunction decode(obj,n){\n const col=obj.children[0].geometry.attributes.color,step=col.count/(7*n);let text=''\n for(let j=0;j<n;j++){\n  let value=0\n  for(let k=0;k<7;k++){\n   const z=(j*7+k)*step,lit=i=>Math.max(col.getX(i),col.getY(i),col.getZ(i))>.17\n   if(lit(z))value|=1<<k\n   for(let m=z+1;m<z+step;m++)test(lit(m)===lit(z),'half-lit segment')\n   counters.segments++\n  }\n  text+=value?code.indexOf(value):' '\n }\n return text\n}\nconst series=['103041453616050110 0145','152620 1030','0516364544030040','063645443342413000 1333','364640 360242','4606033342413000','4616050110304142331303','06464510','103041423303020110 033344453616050403','010030414536160504132343']\nconst glyph=s=>s.split(' ').flatMap(line=>Array.from({length:line.length/2-1},(_,j)=>[Number(line[j*2])+Number(line[j*2+2])-4,Number(line[j*2+1])+Number(line[j*2+3])-6]))\nconst atlas=series.map(z=>JSON.stringify(glyph(z)))\nfunction letter(m){\n const p=m.geometry.attributes.position,arr=[]\n for(let j=0;j<p.count;j+=24){\n  let x=0,y=0;for(let i=j;i<j+24;i++){x+=p.getX(i);y+=p.getY(i)}\n  arr.push([Math.round(x*.5/.238),Math.round(y*.5/.238)])\n }\n return atlas.indexOf(JSON.stringify(arr))\n}\nconst ref=k=>w.objects.get(k),fin=frameOf(1000,1)\nfor(let f=0;f<=fin;f++){\n const {t,c}=set(f),s=t.sol,d=state.days[s-1],l=d.ledger,active=d.active,a=d.arrivals\n const visible=[...w.crewObjects].filter(([,q])=>q.visible)\n counters.frames++;counters.people+=visible.length\n test(visible.length===d.population&&visible.every(([k,g])=>g.userData.onBoard===(s>1&&a.includes(k))),'crew '+f)\n const seen={sol:s,shot:t.shot.id,crew:visible.length,beds:d.beds,pv:d.solar,food:l.food.close}\n for(const id of active){\n  const o=ref(id),get=n=>o.getObjectByName(n)\n  if(id[0]==='H'){\n   const section=get('H • berth section'),beds=section.children.filter(q=>q.name.startsWith('H • berth '))\n   chk(beds.length===12,'bed count',f,id,beds.length);counters.berths+=beds.length\n  }else if(id[0]==='P'){\n   const off=d.offline.includes(id)\n   for(const [tag,ratio]of [['PV',off?0:1-d.dust],['BASE',off?0:1]]){\n    const m=get('P • '+tag+' daily energy'),bar=get('P • '+tag+' index')\n    chk(m.visible===(ratio>0)&&Math.abs(m.scale.x-ratio)<1e-8&&Math.abs(bar.position.x-m.position.x-4*ratio)<1e-7,'PV',f,id,tag,ratio,m.scale.x);counters.pv++\n   }\n  }else if(id[0]==='G'){\n   const digits=o.children.filter(q=>q.isMesh&&Math.abs(q.position.z-5.959)<1e-7&&Math.abs(q.position.y-.746)<1e-7)\n   const word=digits.map(letter).join(''),kg=s-installed.get(id)>=35?2*.62*88775.244/86400*(1-.45*d.dust):0\n   chk(word===String(Math.round(kg*1000)).padStart(4,'0'),'yield',f,id,word,kg);counters.grow++\n   if(t.shot.target===id)seen.yield=word\n  }else if(id[0]==='I'){\n   const q=get('I • colony water reserve'),p=get('I • 95–100% pointer'),small=get('I • below 95%'),r=l.water.close/l.water.cap\n   chk(q.visible===(r>0)&&Math.abs(q.scale.y-r)<1e-8&&small.visible===(r<.95)&&p.visible===(r>=.95)&&Math.abs(p.position.y-2.426-1.361*Math.max(0,(r-.95)/.05))<1e-6,'ice',f,id,r);counters.ice++\n  }\n }\n const val=(n,k,p=1)=>String(Math.round(n*10**p)).padStart(p+1,'0').padStart(k,' ')\n if(active.includes('O03')){\n  const m=ref('O03'),all=active.filter(q=>q.startsWith('O')),on=all.filter(q=>!d.offline.includes(q))\n  const raw=decode(m.getObjectByName('O • network segments'),17)\n  const want=''+on.length+all.length+[d.oxygenCapacity,l.oxygen.demand,l.oxygen.produced].map(x=>String(Math.round(x*100)).padStart(4,'0').padStart(5,' ')).join('')\n  chk(raw===want,'oxygen',f,raw,want);seen.o2=raw;counters.o2++\n }\n if(active.includes('P07')){\n  const n=ref('P07'),e=l.energy,raw=decode(n.getObjectByName('P • battery segments'),18)\n  const want=[e.close,e.produced,e.demand].map(x=>val(x,6)).join('')\n  chk(raw===want,'grid',f,raw,want);seen.power=raw;counters.grid++\n }\n if(active.includes('I06')){\n  const n=ref('I06'),e=l.water,raw=decode(n.getObjectByName('I06 • water digits'),20)\n  const want=[e.demand-e.recycled,e.produced,d.waterCapacity,e.shortfall].map(x=>val(x,5)).join('')\n  chk(raw===want,'supply',f,raw,want);seen.water=raw;counters.supply++\n }\n for(const [id,ship] of w.vehicles){\n  const flight=state.events.find(e=>e.kind==='supply'&&e.start===s&&e.targets[0]===id)\n  test(ship.visible===!!flight,'flight '+id+' '+s)\n  if(!flight)continue\n  const loc=ship.getObjectByName('D • seat indicators').children.filter(h=>h.name.startsWith('D • station '))\n  const people=visible.filter(([,g])=>g.userData.onBoard)\n  chk(loc.length===16&&a.length===flight.people&&people.length===flight.people&&ship.userData.food===flight.food&&ship.userData.eventId===flight.id&&flight.food===l.food.delivered,'flight manifest',f,flight.id)\n  for(const [i,g] of loc.entries()){\n   const who=a[i]||null\n   chk(g.userData.occupant===who&&g.visible===!!who,'seat',f,flight.id,i)\n   if(who){const p=g.getWorldPosition(v()),q=w.crewObjects.get(who).getWorldPosition(v());chk(Math.hypot(p.x-q.x,p.z-q.z)<1e-7,'station',f,i)}\n  }\n  const info=events[flight.id]??={day:s,first:f,passengers:a.length,kg:flight.food,capacity:loc.length,waybill:0}\n  info.last=f;counters.stations+=loc.length;counters.arrivalFrames++\n  ship.traverseVisible(x=>{if(x.name.startsWith('D • waybill')){chk(x.name==='D • waybill '+flight.id,'waybill',f,x.name);info.waybill++;counters.waybills++}})\n }\n if(!sample[t.shot.id])sample[t.shot.id]=[f,seen]\n}\nfor(const k of Object.keys(hashes))test(hashes[k]===sha(k),'changed '+k)\nw.dispose()\nconsole.log(JSON.stringify({result:errors.length?'REVIEW':'PASS',hashes,counters,forms,errors,events,sample},null,2))"
+  }
+}

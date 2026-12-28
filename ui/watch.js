@@ -5,7 +5,12 @@ import {busPose} from '../scene/bus.js'
 import {terminalPose} from '../scene/terminal.js'
 import {landingPose,cargoKinematics,cabinSpec} from '../scene/motion.js'
 import {compressorPose} from '../scene/oxygen.js'
-import {permitPose,permitSpec} from '../scene/permit.js'
+import {finalePose,finaleSpec} from '../scene/finale.js'
+import {windPose} from '../scene/wind-grid.js'
+import {latchPose} from '../scene/latch.js'
+import {directed} from '../film/camera.js'
+import {atFrame} from '../film/timeline.js'
+import {permitPose,permitSpec,lastPermitSpec} from '../scene/permit.js'
 import {cabinView} from '../scene/cabin.js'
 import {FPS} from '../film/timeline.js'
 const add=(a,b)=>a.map((x,i)=>x+b[i])
@@ -24,6 +29,25 @@ export function quartet(state,d,id,c,aspect){
  const A=anchors[id]
  if(!A||c.sol!==d.sol||c.frame!==Math.round(c.seconds*FPS))throw Error('Monitor clock')
  const L=d.ledger
+ if(id==='T01'&&d.sol===1000){
+   const q=finalePose(d,c.seconds),lock=latchPose(q.latchSeconds)
+   const last=finaleSpec.reply.point
+   return [
+     stationary('T01','联调信号',q.signals.filter(Boolean).length+' / 8 站',[35,222,368],[33,1,3],32),
+     stationary('P10','最东端',q.answered?'应答':'待命',add(last,[6.1,4.18,23]),last,36),
+     {kind:'monitor',target:'T01',title:'镜面 · H01',value:q.echoes.filter(Boolean).length+' / 8 回传',preset:directed(atFrame(3384))},
+     {kind:'monitor',target:'T01',title:'外联锁',value:lock.locked?'已闭合':(1000*lock.gap).toFixed(2)+' mm',preset:directed(atFrame(3440))}
+   ]
+ }
+ if(id==='P10'&&has('P10')){
+   const q=windPose(d)
+   return [
+     stationary(id,'额外遮光',pct(d.dust),A.stormEye,A.storm,34),
+     stationary(id,'全站净电',q.display[2]+' kWh',A.gridEye,A.grid,38),
+     stationary(id,'热控增量',q.display[1]+' kWh',add(A.thermalEye,[-1.8,0,.2]),A.thermal,35),
+     stationary('G10','全站产粮',L.food.produced.toFixed(3)+' kg','eye','pov',24)
+   ]
+ }
  if(id.startsWith('P')&&has('P07')){
   const bank=busPose(d,c.phase,c.seconds),a=anchors.P07,n=order('P').length
   const tripped=['P04','P05','P06'].includes(id)?id:'P04'
@@ -40,7 +64,7 @@ export function quartet(state,d,id,c,aspect){
    const a=layout[id],o=[a.x,0,a.z],pos=v=>add(o,v)
    const s=landingPose(c.phase),q=cargoKinematics(c.phase)
    const ride=s.altitude+s.suspension
-   if(id===permitSpec.pad&&d.eventIds.includes(permitSpec.event)){
+   if(id===permitSpec.pad&&[permitSpec,lastPermitSpec].some(q=>d.eventIds.includes(q.event))){
     const slot=d.arrivals.length-1,member=d.arrivals[slot]
     const z=permitPose(c.phase),face=add(permitSpec.face,[0,ride,0])
     return [

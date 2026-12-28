@@ -1,0 +1,16 @@
+{
+  "93": {
+    "sha": "bb2c51a8b9ce5fdfb5585656af8112e7098c70f08f9b40777214739bc4da732b",
+    "state": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "cells": 59000,
+    "errors": 0,
+    "sample": []
+  },
+  "90": {
+    "sha": "7d298ba20b7de8d13c81e08ecdaf26f404e6faed2b7c2b626eebcd3ca255c73f",
+    "state": "a19c527b2749dd8f6469b033a0aa92c828fb14d09538ce80c543ed0b4a69065c",
+    "cells": 59000,
+    "errors": 0,
+    "sample": []
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "result": "REVIEW",
+  "hashes": {
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "audio-proof/sol1000-stock/frames.csv": "07cf2af47f2a385a2b3f5b6f3c5a5f937554e7c8bda55ad70fffd2ac96211455",
+    "audio-proof/sol1000-stock/mix.json": "372197b79beeccd46dfe515f7c2c2749f1292015a6240744bd55ff5d7eed7cb8",
+    "audio-proof/sol1000-stock/sound-cues.json": "585486ee7d6083d6d111662d2f6e27b214aa3f7c3254af89963573f669dea4f8",
+    "evidence/09/frames.csv": "66e9531ddede50f1e4903ebaa49f5cb4956689f03e3e4397d2456eb04a0f6750"
+  },
+  "clockRows": 3456,
+  "signedClock": "66e9531ddede50f1e4903ebaa49f5cb4956689f03e3e4397d2456eb04a0f6750",
+  "prefix": {
+    "dialogue": {
+      "prior": "7dcc2e3730a22c36a94ab1bc164e983cb2efb9f46ae00f91b1639632ef3cf62a",
+      "now": "8d94196e10eb11e18644bbee00dab8dd25935403fd51c5601f3c7917b29e0b57",
+      "changed": [],
+      "shared": "1f22663706890b0a43256443a46ac3c7235eda65ce328e87a167acfc000fd16a"
+    },
+    "foley": {
+      "prior": "3f69ab1fe5a074aafeb9f78edb8f38a4a7da37b4d476e45149e2e8542e53704e",
+      "now": "803bafeb7a2fe1b1990ef894be0ebcca0b9c3c6e8b6405502245371b9f1e3eda",
+      "changed": [
+        [
+          2794,
+          2799
+        ]
+      ],
+      "shared": "4fac86a87acefe57fac945b917399a150d2b01470f7c1f5325d72dea3bf9f303"
+    },
+    "score": {
+      "prior": "fcd16eae9e6d028bba2767191e6c5501c4c04f2126b15425fb348c7dc9f177f3",
+      "now": "56e2869999e10bc63135f94336094e3ff15ad518c7b289ddb5d72b6b62cdbccd",
+      "changed": [
+        [
+          2794,
+          2799
+        ]
+      ],
+      "shared": "a8a5655fb3442aa2021e4c3626420147a6e72c29f79b21715efad0bdaa3365cb"
+    },
+    "ambience": {
+      "prior": "c741f3b37203845ceb18ef7ccd5b551969bb5e352403cf1f0cbcf63d263342ff",
+      "now": "20e51d17bddd01e54a4a29e0dcba13d9d47821f19d3b86f6969cc8b4f62249f0",
+      "changed": [
+        [
+          2794,
+          2799
+        ]
+      ],
+      "shared": "4e40d1de0cdf10a953b17e4a725b5418c443cc61d21658ab270f733356b71b62"
+    },
+    "mix": {
+      "prior": "37fe63063a58da4ab6aeb4a994e6b3849a75a98192ccfe4f0d87b8d75d7e2f2a",
+      "now": "f69eb08084e341ec1991c4f7eb9a8372a5fb5e9295fd02f0b9069f4fb507d0bf",
+      "changed": [
+        [
+          2794,
+          2799
+        ]
+      ],
+      "shared": "3439336f09cb91c5524883e0ac079a580676bc016411df8ad0bc09e53a54918e"
+    }
+  },
+  "maxStemResidualLSB": 0.0,
+  "review": {
+    "E17": {
+      "name": "events-10-stock/E17/review.mp4",
+      "mp4": "a6f295af50e06d40c7e2c6d65d4f2585d92f18de46f12aa9d83308d8d327d488",
+      "manifest": "4d0fece87108e57b159bc66ff17e69f16007e5dddbd4cefa8c0d871e92b9a973",
+      "frames": 220,
+      "first": 2804,
+      "last": 3023,
+      "distinct": 220,
+      "repeats": [],
+      "freezeWarnings": [],
+      "jpegs": 19,
+      "monoCorr": 0.9997302362766867,
+      "offset": 0,
+      "extraSamples": 320,
+      "peakDbfs": -4.267906188964844,
+      "monoDb": -20.60146141052246,
+      "stereoDb": -20.58111000061035
+    },
+    "E18": {
+      "name": "events-10-stock/E18/review.mp4",
+      "mp4": "901bcc05e66dc6ec17938da86b4fe94e94dd29ccc60b79c698951beb4278d838",
+      "manifest": "fa4cd0bbc2514ef39d01652b93e2d096bbed2cf6b8c39e7689d4d68a44642fe3",
+      "frames": 144,
+      "first": 3024,
+      "last": 3167,
+      "distinct": 144,
+      "repeats": [],
+      "freezeWarnings": [],
+      "jpegs": 18,
+      "monoCorr": 0.9998079542212762,
+      "offset": 0,
+      "extraSamples": 768,
+      "peakDbfs": -4.22698974609375,
+      "monoDb": -19.29808235168457,
+      "stereoDb": -19.30402374267578
+    }
+  },
+  "omitted": [
+    [
+      2800,
+      2803
+    ],
+    [
+      3168,
+      3455
+    ]
+  ],
+  "warnings": [],
+  "cues": [
+    {
+      "name": "H11 commissioned",
+      "frame": 2803,
+      "emissionSample": 5606000,
+      "exposure": 2803,
+      "dist": 166.19247139710518,
+      "pan": -0.21859176615153633,
+      "ms": 692.4686308212716,
+      "prior5": -180.0,
+      "next5": -37.47245837899233,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -41.45921258970567,
+      "strokeRmsDb": -40.884259737034334,
+      "strokePeakDBFS": -27.767586386758136
+    },
+    {
+      "name": "P10 commissioned",
+      "frame": 2816,
+      "emissionSample": 5632000,
+      "exposure": 2816,
+      "dist": 153.92612246431938,
+      "pan": 0.2139541530706821,
+      "ms": 641.3588436013308,
+      "prior5": -180.0,
+      "next5": -40.900939374403144,
+      "voiceFrameDb": -13.203766699186168,
+      "foleyFrameDb": -45.24350729350652,
+      "strokeRmsDb": -44.66795505088966,
+      "strokePeakDBFS": -30.870224606990707
+    },
+    {
+      "name": "G12 commissioned",
+      "frame": 2824,
+      "emissionSample": 5648000,
+      "exposure": 2824,
+      "dist": 22.80371143940938,
+      "pan": 0.86,
+      "ms": 95.01546433087242,
+      "prior5": -96.75024475489847,
+      "next5": -34.95545416808897,
+      "voiceFrameDb": -39.109850482263454,
+      "foleyFrameDb": -38.75534788021537,
+      "strokeRmsDb": -38.197138718329136,
+      "strokePeakDBFS": -24.019770700712634
+    },
+    {
+      "name": "I07 commissioned",
+      "frame": 2952,
+      "emissionSample": 5904000,
+      "exposure": 2952,
+      "dist": 119.55869118065954,
+      "pan": 0.33316786071360394,
+      "ms": 498.1612132527481,
+      "prior5": -56.21910710711439,
+      "next5": -58.1924670101403,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -40.62072457462829,
+      "strokeRmsDb": -40.76150715415994,
+      "strokePeakDBFS": -26.00513179721669
+    },
+    {
+      "name": "O07 commissioned",
+      "frame": 3028,
+      "emissionSample": 6056000,
+      "exposure": 3028,
+      "dist": 221.22369563096288,
+      "pan": -0.86,
+      "ms": 921.7653984623454,
+      "prior5": -42.55810868582401,
+      "next5": -43.9680998734228,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -47.66438818270073,
+      "strokeRmsDb": -47.11531790514475,
+      "strokePeakDBFS": -33.11207187718138
+    },
+    {
+      "name": "E18 strut 1",
+      "frame": 3104,
+      "emissionSample": 6208000,
+      "exposure": 3104,
+      "dist": 35.951869835068344,
+      "pan": 0.05177987064431646,
+      "ms": 149.7994576461181,
+      "prior5": -25.664797830781016,
+      "next5": -12.542751252065926,
+      "voiceFrameDb": -34.85918005337205,
+      "foleyFrameDb": -18.04223619108006,
+      "strokeRmsDb": -17.38266140572595,
+      "strokePeakDBFS": -8.890673681001024
+    },
+    {
+      "name": "E18 strut 2",
+      "frame": 3104,
+      "emissionSample": 6208000,
+      "exposure": 3104,
+      "dist": 42.3523171441787,
+      "pan": 0.18139922412095005,
+      "ms": 176.46798810074458,
+      "prior5": -25.664797830781016,
+      "next5": -12.542751252065926,
+      "voiceFrameDb": -34.85918005337205,
+      "foleyFrameDb": -18.04223619108006,
+      "strokeRmsDb": -17.38266140572595,
+      "strokePeakDBFS": -8.890673681001024
+    },
+    {
+      "name": "E18 strut 3",
+      "frame": 3104,
+      "emissionSample": 6208000,
+      "exposure": 3104,
+      "dist": 45.81912453284584,
+      "pan": -0.040628955451705535,
+      "ms": 190.91301888685769,
+      "prior5": -25.664797830781016,
+      "next5": -12.542751252065926,
+      "voiceFrameDb": -34.85918005337205,
+      "foleyFrameDb": -18.04223619108006,
+      "strokeRmsDb": -17.38266140572595,
+      "strokePeakDBFS": -8.890673681001024
+    },
+    {
+      "name": "E18 strut 4",
+      "frame": 3104,
+      "emissionSample": 6208000,
+      "exposure": 3104,
+      "dist": 39.97762311735203,
+      "pan": -0.19217444336613923,
+      "ms": 166.57342965563348,
+      "prior5": -25.664797830781016,
+      "next5": -12.542751252065926,
+      "voiceFrameDb": -34.85918005337205,
+      "foleyFrameDb": -18.04223619108006,
+      "strokeRmsDb": -17.38266140572595,
+      "strokePeakDBFS": -8.890673681001024
+    },
+    {
+      "name": "E18 peak compression",
+      "frame": 3105,
+      "emissionSample": 6210000,
+      "exposure": 3105,
+      "dist": 40.486678711714504,
+      "pan": 0.0,
+      "ms": 168.69449463214377,
+      "prior5": -25.878527739895354,
+      "next5": -23.828334950961732,
+      "voiceFrameDb": -16.983044539397888,
+      "foleyFrameDb": -20.310655082120768,
+      "strokeRmsDb": -19.75783695364029,
+      "strokePeakDBFS": -11.859132233907456
+    },
+    {
+      "name": "E18 suspension settled",
+      "frame": 3119,
+      "emissionSample": 6238000,
+      "exposure": 3119,
+      "dist": 39.97751717674408,
+      "pan": 0.0,
+      "ms": 166.57298823643367,
+      "prior5": -39.709444200543345,
+      "next5": -36.56305958569842,
+      "voiceFrameDb": -14.110709460648687,
+      "foleyFrameDb": -40.20606391626474,
+      "strokeRmsDb": -39.64556469770374,
+      "strokePeakDBFS": -26.48823537731814
+    },
+    {
+      "name": "E18 ramp",
+      "frame": 3120,
+      "emissionSample": 6240000,
+      "exposure": 3120,
+      "dist": 35.58148897236527,
+      "pan": -0.0008146200178343749,
+      "ms": 148.25620405152196,
+      "prior5": -46.794644308328856,
+      "next5": -30.356245527950612,
+      "voiceFrameDb": -15.888602418243112,
+      "foleyFrameDb": -32.1201942837722,
+      "strokeRmsDb": -31.874895613669764,
+      "strokePeakDBFS": -20.49990853996734
+    },
+    {
+      "name": "E18 front wheels",
+      "frame": 3135,
+      "emissionSample": 6270000,
+      "exposure": 3135,
+      "dist": 34.96201049334827,
+      "pan": -0.12520751708040853,
+      "ms": 145.67504372228444,
+      "prior5": -42.25155364462091,
+      "next5": -28.95575094569267,
+      "voiceFrameDb": -29.830423084994724,
+      "foleyFrameDb": -33.07627524654197,
+      "strokeRmsDb": -32.80543082155661,
+      "strokePeakDBFS": -22.38103380433959
+    },
+    {
+      "name": "E18 rear wheels",
+      "frame": 3137,
+      "emissionSample": 6274000,
+      "exposure": 3137,
+      "dist": 34.99050335318248,
+      "pan": -0.1231929954017122,
+      "ms": 145.79376397159368,
+      "prior5": -35.96759826004063,
+      "next5": -27.202574743941938,
+      "voiceFrameDb": -36.015984774822456,
+      "foleyFrameDb": -31.56062052545078,
+      "strokeRmsDb": -31.52651738979764,
+      "strokePeakDBFS": -21.050900972182085
+    },
+    {
+      "name": "E18 pallet",
+      "frame": 3143,
+      "emissionSample": 6286000,
+      "exposure": 3143,
+      "dist": 33.84343035213777,
+      "pan": -0.37508811734459424,
+      "ms": 141.0142931339074,
+      "prior5": -44.15217544765926,
+      "next5": -33.32579947693722,
+      "voiceFrameDb": -19.31252972122018,
+      "foleyFrameDb": -36.64891792714684,
+      "strokeRmsDb": -36.34718965540932,
+      "strokePeakDBFS": -22.40714162148377
+    },
+    {
+      "name": "H12 commissioned",
+      "frame": 3221,
+      "emissionSample": 6442000,
+      "exposure": 3221,
+      "dist": 14.679501527582909,
+      "pan": 0.86,
+      "ms": 61.16458969826213,
+      "prior5": -36.159759859529444,
+      "next5": -37.913338694997904,
+      "voiceFrameDb": -113.89465264296601,
+      "foleyFrameDb": -41.629024288665434,
+      "strokeRmsDb": -41.048932451650664,
+      "strokePeakDBFS": -27.551684351815865
+    },
+    {
+      "name": "relay echo",
+      "frame": 3269,
+      "emissionSample": 6538000,
+      "exposure": 3269,
+      "dist": 405.07480866250904,
+      "pan": -0.3266878186086714,
+      "ms": 1687.8117027604544,
+      "prior5": -180.0,
+      "next5": -36.07197660943276,
+      "voiceFrameDb": -15.0334589749918,
+      "foleyFrameDb": -38.19773017325148,
+      "strokeRmsDb": -37.63725121887841,
+      "strokePeakDBFS": -24.272737582782415
+    },
+    {
+      "name": "relay echo",
+      "frame": 3277,
+      "emissionSample": 6554000,
+      "exposure": 3277,
+      "dist": 297.37643209309635,
+      "pan": -0.6373180871396175,
+      "ms": 1239.0684670545681,
+      "prior5": -108.04641873295273,
+      "next5": -108.97846441644212,
+      "voiceFrameDb": -75.8687408749926,
+      "foleyFrameDb": -36.69644156887327,
+      "strokeRmsDb": -36.5499443336744,
+      "strokePeakDBFS": -22.72198171055319
+    },
+    {
+      "name": "relay echo",
+      "frame": 3286,
+      "emissionSample": 6572000,
+      "exposure": 3286,
+      "dist": 273.5895914632625,
+      "pan": -0.300740259870727,
+      "ms": 1139.9566310969271,
+      "prior5": -35.83376763473505,
+      "next5": -37.11564291957797,
+      "voiceFrameDb": -106.87593313784032,
+      "foleyFrameDb": -40.86375221891992,
+      "strokeRmsDb": -40.29453303947939,
+      "strokePeakDBFS": -29.359485517387437
+    },
+    {
+      "name": "relay echo",
+      "frame": 3294,
+      "emissionSample": 6588000,
+      "exposure": 3294,
+      "dist": 322.6055559129123,
+      "pan": -0.053884326468463674,
+      "ms": 1344.1898163038013,
+      "prior5": -110.002301344227,
+      "next5": -43.12950225594122,
+      "voiceFrameDb": -109.18514150214165,
+      "foleyFrameDb": -39.06252649164874,
+      "strokeRmsDb": -38.54086654629533,
+      "strokePeakDBFS": -25.723723212923847
+    },
+    {
+      "name": "relay echo",
+      "frame": 3302,
+      "emissionSample": 6604000,
+      "exposure": 3302,
+      "dist": 358.3048614017658,
+      "pan": 0.20201076686374916,
+      "ms": 1492.9369225073574,
+      "prior5": -108.20091336613706,
+      "next5": -109.1222006546689,
+      "voiceFrameDb": -106.18229168852335,
+      "foleyFrameDb": -41.462821155573614,
+      "strokeRmsDb": -41.42555485376064,
+      "strokePeakDBFS": -25.939806706066943
+    },
+    {
+      "name": "relay echo",
+      "frame": 3311,
+      "emissionSample": 6622000,
+      "exposure": 3311,
+      "dist": 269.65227735818974,
+      "pan": 0.14090487815374908,
+      "ms": 1123.5511556591239,
+      "prior5": -37.52722275749338,
+      "next5": -37.870684989506096,
+      "voiceFrameDb": -40.74942856329791,
+      "foleyFrameDb": -41.988304483316945,
+      "strokeRmsDb": -41.41407835340295,
+      "strokePeakDBFS": -29.68742837246055
+    },
+    {
+      "name": "relay echo",
+      "frame": 3319,
+      "emissionSample": 6638000,
+      "exposure": 3319,
+      "dist": 271.60801417959846,
+      "pan": 0.44712277499173075,
+      "ms": 1131.7000590816604,
+      "prior5": -97.96886535891007,
+      "next5": -98.8482885281272,
+      "voiceFrameDb": -10.155600566285383,
+      "foleyFrameDb": -42.621210290199166,
+      "strokeRmsDb": -42.13615038745256,
+      "strokePeakDBFS": -27.516704639494275
+    },
+    {
+      "name": "relay echo",
+      "frame": 3328,
+      "emissionSample": 6656000,
+      "exposure": 3328,
+      "dist": 287.6964202044293,
+      "pan": 0.716085410615049,
+      "ms": 1198.735084185122,
+      "prior5": -40.29141018353776,
+      "next5": -41.58086705183537,
+      "voiceFrameDb": -14.847709270053342,
+      "foleyFrameDb": -45.45337050142269,
+      "strokeRmsDb": -44.88486887816154,
+      "strokePeakDBFS": -30.496568538274055
+    },
+    {
+      "name": "array answer",
+      "frame": 3346,
+      "emissionSample": 6692000,
+      "exposure": 3346,
+      "dist": 302.67900181070866,
+      "pan": 0.7635765199625033,
+      "ms": 1261.1625075446195,
+      "prior5": -54.29528513773418,
+      "next5": -29.28787959213109,
+      "voiceFrameDb": -57.18634283231147,
+      "foleyFrameDb": -26.931270776135058,
+      "strokeRmsDb": -26.959760322883767,
+      "strokePeakDBFS": -15.138194178555672
+    },
+    {
+      "name": "T01 final",
+      "frame": 3417,
+      "emissionSample": 6834000,
+      "exposure": 3417,
+      "dist": 343.9271733150328,
+      "pan": 0.03215964985765897,
+      "ms": 1433.0298888126367,
+      "prior5": -27.639786820302895,
+      "next5": -28.474912640762412,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -29.961528515764368,
+      "strokeRmsDb": -29.622803346636196,
+      "strokePeakDBFS": -20.48691045026016
+    },
+    {
+      "name": "mechanical return",
+      "frame": 3421,
+      "emissionSample": 6842000,
+      "exposure": 3421,
+      "dist": 344.75821567154213,
+      "pan": -0.2178075988057237,
+      "ms": 1436.4925652980924,
+      "prior5": -37.21030673090801,
+      "next5": -34.55459184741748,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -35.08003831114274,
+      "strokeRmsDb": -34.91033369798206,
+      "strokePeakDBFS": -25.111524022369597
+    }
+  ],
+  "voiceRanges": [
+    [
+      2807,
+      2826
+    ],
+    [
+      2829,
+      2866
+    ],
+    [
+      2879,
+      2928
+    ],
+    [
+      3042,
+      3069
+    ],
+    [
+      3081,
+      3102
+    ],
+    [
+      3104,
+      3148
+    ],
+    [
+      3224,
+      3275
+    ],
+    [
+      3311,
+      3334
+    ],
+    [
+      3337,
+      3345
+    ],
+    [
+      3347,
+      3367
+    ],
+    [
+      3369,
+      3370
+    ]
+  ]
+}

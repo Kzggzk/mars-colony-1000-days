@@ -35,8 +35,9 @@ class Plates:
         self.W,self.H=round(w/self.scale),round(h/self.scale)
         self.size=(w,h)
         self.frames=list(csv.DictReader(text(conform/'frames.csv').splitlines()))
-        self.captions=read(D/'film/voice.json')
+        self.captions=read(D/'film/reading.json')
         self.pairs={p['frame']:p for p in read(conform/'water-pair.json')}
+        self.tags={p['frame']:p for p in read(conform/'identities.json')}
         self.extra=read(D/'film/graphics.json') if (D/'film/graphics.json').exists() else []
         self.glyphs=set()
         self.v=self.vertical
@@ -76,6 +77,21 @@ class Plates:
         self.words(x,y-3,'SOL',22 if not self.v else 29,True)
         self.words(x+(54 if not self.v else 71),y-2,str(int(d['sol'])).zfill(4),38 if not self.v else 47,True)
         self.words(self.W-self.ml,y-6,'火星  /  模拟重建',23 if not self.v else 31,False,'rs')
+    def identify(self,d,q):
+        assert q['sol']==int(d['sol']) and q['shot']==d['shot']
+        if q['kind']=='visor':
+            x=self.ml
+            y=188 if self.v else 121
+            s=1.28 if self.v else 1.0
+            self.boxfill(x,y,273*s,54*s,(14,29,28,211))
+            self.boxfill(x,y,4*s,54*s,frost)
+            self.words(x+17*s,y+38*s,q['id']+'   /   头盔视角',27*s,True,col=white,shadow=False)
+        else:
+            assert q['kind']=='homes' and len(q['groups'])==2
+            for i,g in enumerate(q['groups'][::-1]):
+                x=(.245+.51*i)*self.W
+                y=self.H-(384 if self.v else 260)
+                self.words(x,y,g['home']+'   /   '+str(g['n'])+' 人',31 if self.v else 30,True,'ms',outline=1.5)
     def water(self,p):
         assert p['unit']=='kg' and p['sol']==int(self.frames[p['frame']]['sol'])
         x=self.ml
@@ -102,15 +118,11 @@ class Plates:
     def frame(self,f):
         d=self.frames[f]
         assert int(d['frame'])==f
-        t=f/24
-        line=next((v[4] for v in self.captions if v[2]-.06<=t<v[2]+v[1]-v[0]+.18),'')
-        # A pause between two sentences leaves all 16 helmet silhouettes
-        # legible. The second caption follows the J-cut to the visor.
-        if 2621<=f<=2755:
-            line='回收用过的水，就有了余量。' if f<2682 else '' if f<2702 else '回收率相差几个百分点，余量就变了。'
+        line=next((v[4] for v in self.captions if v[0]<=f<v[1]),'')
         self.rgba=self.ramp(.20 if not self.v else .16,(.294 if not self.v else .37) if line else .11).copy()
         self.draw=ImageDraw.Draw(self.rgba)
         self.dial(d)
+        if f in self.tags:self.identify(d,self.tags[f])
         if f in self.pairs:self.water(self.pairs[f])
         if line:self.caption(line,f)
         return self.rgba

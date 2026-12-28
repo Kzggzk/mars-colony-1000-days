@@ -1,0 +1,284 @@
+{
+  "htmlSha256": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+  "htmlBytes": 114187,
+  "generatorSha256": "00e19d3760cb1489494d33c79559e89e24c9a5f0399940eb9d6ea1ad5d7bcd62",
+  "templateSha256": "1ed01a6f46a80cfcdb33a8d7de3bfb09e208dbcce1a7b2618a22dd314d90df65",
+  "browser": "159.0.8154.113",
+  "offline": true,
+  "protocol": "file:",
+  "externalRequests": [],
+  "errors": [],
+  "widths": [
+    {
+      "width": 1920,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 1376,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 900,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 831,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 810,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 540,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 430,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 360,
+      "overflow": 0,
+      "cut": []
+    },
+    {
+      "width": 320,
+      "overflow": 0,
+      "cut": []
+    }
+  ],
+  "screenshots": {
+    "lab-desktop.png": "e90f0621810db9c666ff87700b30b75caa9a63233d75a2fbeeadb3f3f8aab5f4",
+    "lab-late.png": "4c179bd4be32835341325de1e4a0548f1ea5b0c393834470645a6390b64b2415",
+    "lab-censored.png": "b9078e76bd6fc4f3ff69283957a3fe6c5d3aa9bf1b3d303da31fb993526787f4",
+    "lab-inventory.png": "fbf836a0799aec6673415674adde3e0c026a5e67e500b04005756771f783ab5c",
+    "lab-mobile.png": "21e050400007c3af25d19690afd0b851abe6da354ec5c388601597f7084dded8",
+    "lab-mobile-late.png": "98083e1ddd1c7ebf1b482578c8c1d333dd7bf4595e194a73e185865f3a6c7e9e"
+  },
+  "testedCases": [
+    {
+      "batch": "E02",
+      "latest": 157,
+      "omitted": {
+        "id": "E02",
+        "day": 88,
+        "kg": "0",
+        "first": 157,
+        "gap": 109.3571334,
+        "actual": 5631.059907148525,
+        "signed": 5521.702773748525,
+        "unservedDays": 20,
+        "probe": 157
+      }
+    },
+    {
+      "batch": "E04",
+      "latest": 235,
+      "omitted": {
+        "id": "E04",
+        "day": 177,
+        "kg": "0",
+        "first": 235,
+        "gap": 367.8146939,
+        "actual": 5289.517467648525,
+        "signed": 4921.702773748525,
+        "unservedDays": 29,
+        "probe": 235
+      }
+    },
+    {
+      "batch": "E06",
+      "latest": 320,
+      "omitted": {
+        "id": "E06",
+        "day": 264,
+        "kg": "0",
+        "first": 320,
+        "gap": 1088.2797097138748,
+        "actual": 4959.9824834624,
+        "signed": 3871.702773748525,
+        "unservedDays": 57,
+        "probe": 320
+      }
+    },
+    {
+      "batch": "E08",
+      "latest": 432,
+      "omitted": {
+        "id": "E08",
+        "day": 377,
+        "kg": "0",
+        "first": 432,
+        "gap": 806.468919863875,
+        "actual": 4478.1716936124,
+        "signed": 3671.702773748525,
+        "unservedDays": 34,
+        "probe": 432
+      }
+    },
+    {
+      "batch": "E10",
+      "latest": 527,
+      "omitted": {
+        "id": "E10",
+        "day": 466,
+        "kg": "0",
+        "first": 527,
+        "gap": 1364.3148764138748,
+        "actual": 3886.0176501624,
+        "signed": 2521.702773748525,
+        "unservedDays": 46,
+        "probe": 527
+      }
+    },
+    {
+      "batch": "E12",
+      "latest": 640,
+      "omitted": {
+        "id": "E12",
+        "day": 573,
+        "kg": "0",
+        "first": 640,
+        "gap": 1085.586763863875,
+        "actual": 3157.2895376124,
+        "signed": 2071.702773748525,
+        "unservedDays": 30,
+        "probe": 640
+      }
+    },
+    {
+      "batch": "E14",
+      "latest": 744,
+      "omitted": {
+        "id": "E14",
+        "day": 670,
+        "kg": "0",
+        "first": 744,
+        "gap": 1529.0206693138748,
+        "actual": 2450.7234430624,
+        "signed": 921.7027737485251,
+        "unservedDays": 36,
+        "probe": 744
+      }
+    },
+    {
+      "batch": "E15",
+      "latest": 859,
+      "omitted": {
+        "id": "E15",
+        "day": 780,
+        "kg": "0",
+        "first": 859,
+        "gap": 581.651725413875,
+        "actual": 1353.3544991624,
+        "signed": 771.702773748525,
+        "unservedDays": 13,
+        "probe": 859
+      }
+    },
+    {
+      "batch": "E16",
+      "latest": 958,
+      "omitted": {
+        "id": "E16",
+        "day": 872,
+        "kg": "0",
+        "first": 958,
+        "gap": 475.707609051475,
+        "actual": 747.4103828,
+        "signed": 271.702773748525,
+        "unservedDays": 9,
+        "probe": 958
+      }
+    },
+    {
+      "batch": "E18",
+      "latest": 1000,
+      "omitted": {
+        "id": "E18",
+        "day": 967,
+        "kg": "0",
+        "first": null,
+        "gap": 0,
+        "actual": 3371.702773748525,
+        "signed": 3371.702773748525,
+        "unservedDays": 0,
+        "probe": 1000
+      }
+    }
+  ],
+  "copies": [
+    {
+      "key": "E16",
+      "sha256": "51b2af831cb971ff6b71bb7a36c42d3c2693d6b1b1c67abcd7433c2ae9356e2e"
+    },
+    {
+      "key": "E08-decimal",
+      "sha256": "407932384a76c0b318909d5e4f13797060af324e1ea5667379843dd810194694"
+    }
+  ],
+  "controls": [
+    "dateKeys",
+    "kgKeys",
+    "shift",
+    "graphPointer",
+    "trendPointer",
+    "trendKeys",
+    "viewOnlyScale",
+    "decimalEquality",
+    "oneTrillionthKgNeighbours",
+    "invalidInputs",
+    "original"
+  ],
+  "inputs": {
+    "state": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "ledger": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "spec": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "matrix": "bebda886c04813a07ed3f602642ebb808b0241a67a849517808fc25a707bb4cc",
+    "proof": "dbadb45d02b4826f389e09ea3c4c1bb777b001918be96dc8eca4465fd9f45e42",
+    "bands": "202fbc095f4de1cac73445d4170212abc221943b375432c36b277773505569fb"
+  },
+  "ledgerValuesChecked": 3000,
+  "replayed": {
+    "trials": 5598,
+    "updates": 3567041,
+    "dates": 4776,
+    "bandEdges": 822,
+    "fullPlans": 666
+  },
+  "download": {
+    "rows": 1000,
+    "sha256": "6d6a46d4739019c1d3975c30ae4353b7e722cedc46d46759d489b27e341dfabb"
+  },
+  "print": {
+    "pages": 2,
+    "sha256": "5b974d9116a225c8e201b9bbf77fe5a3a6407cea16910c9db4cfb764bba9f776"
+  },
+  "mobileTap": true,
+  "legacyClipboard": true,
+  "manualClipboard": true,
+  "passed": true
+}

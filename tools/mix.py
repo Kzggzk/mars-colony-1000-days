@@ -27,7 +27,7 @@ def site(id,x,y,z):
     r=sites[id]
     return [r['x']+x,r['y']+y,r['z']+z]
 def emit(row,id,anchor):
-    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','tripBank':'trip','busBank':'bus','storage':'store','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid','balance':'waterGrid'}
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','tripBank':'trip','busBank':'bus','storage':'store','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid','balance':'waterGrid','weatherGrid':'grid','firstYield':'yieldMeter','answer':'macro','crown':'macro'}
     anchor=anchor or keys.get(row['rig'],'center')
     return anchors[id][anchor] if isinstance(anchor,str) else anchor
 def location(row,source):
@@ -134,7 +134,7 @@ for cut,handle in tails.items():
 dust=interpolate('dust')
 count=interpolate('modules')
 motor=np.interp(t,np.arange(frames)/FPS,[float(days['days'][int(q['sol'])-1]['ledger']['energy']['produced']) for q in rows])
-outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut','cabin','bunks') else 1.0 for q in rows])
+outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut','cabin','bunks','crown','answer') else 1.0 for q in rows])
 # The machine oscillator uses the absolute production clock. The listener
 # receives a local retarded copy, so shot changes cannot shift the carrier
 # phase of any later shot. Use a short structure-only bridge at each cut.
@@ -200,6 +200,18 @@ def hit(sec,kind='steel',amp=.20,side=0.0,anchor=None,tag=None,mass=1.0,emitter=
     for hz,g,decay in bands:
         x+=g*osc(hz*a/(mass**.31)+.021*osc(42*a))*np.exp(-a/decay)
     x+=noise(len(a),150,11300,'contact',kind,emitter,tag,round(sec*SR),xyz)*np.exp(-a/.008)*.48
+    # This contactor sits in a ribbed body on the long feed and a
+    # smaller relay box on H01. Both transmit a muted, low mechanical knock.
+    if tag and tag.endswith((' outward',' repeat')):
+        box=tag.endswith(' repeat')
+        x*=.43*np.exp(-a/.044)
+        v=1.15 if box else .94
+        x+=(1.11*osc(v*116*a/(mass**.27))+.74*osc(v*219*a)+.35*osc(v*641*a))*np.exp(-a/(.047 if box else .072))
+        x+=.57*noise(len(a),340,6000,'solenoid',tag)*np.exp(-a/.010)
+        x+=.54*osc((v*270+6)*a)*np.exp(-np.maximum(0,a-.007)/.022)*ramp((a-.007)/.00094)
+    if tag and tag.startswith('E18 ') and (tag.endswith(' wheels') or tag.endswith(' pallet')):
+        x+=.54*noise(len(a),160,2520,'guide',tag)*np.exp(-a/.020)
+        x+=.93*osc(243*a)*np.exp(-a/.068)
     x*=ramp(a/.00055)
     x=x/np.max(np.abs(x))
     gain=amp*(1+dist/18)**(-.4)
@@ -463,8 +475,8 @@ for ev in days['events']:
             # originates between the simultaneous left/right contacts.
             servo(contact['roll']/FPS,contact['stop']/FPS,.019,.03,91)
             for axle in contact['axles']:
-                hit(axle['f']/FPS,'foot',.134,0,axle['xyz'],ev['id']+' '+axle['key']+' wheels',.865,pad)
-        hit(contact['stop']/FPS,'steel',.104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
+                hit(axle['f']/FPS,'foot',.253 if ev['id']=='E18' else .134,0,axle['xyz'],ev['id']+' '+axle['key']+' wheels',.865,pad)
+        hit(contact['stop']/FPS,'steel',.186 if ev['id']=='E18' else .104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
     if ev['id']=='E09':
         compressor(ev)
     elif ev['id']=='E13':
@@ -540,12 +552,13 @@ if receipt:
     for j,pt in enumerate(r['shoes']):
         hit(r['seat']/FPS,'foot',.088,0,pt,'E15 shoe '+str(j+1),1.33,'D02')
     hit(r['lock']/FPS,'clamp',.281,0,r['jaw'],'E15 jaw',1.09,'D02')
-permit=json.loads((args.conform/'permit.json').read_text())
-if permit:
+def release_signal(permit):
+    if not permit:return
+    event=permit['event']
     # The panel is an indicator, not 32 tiny motors. One linear actuator,
     # one contact, one mechanical transient from the verified fixed pole.
     start,end=permit['stop'],permit['exit']
-    assert start==landings['E16']['stop'] and permit['event']=='E16'
+    assert start==landings[event]['stop'] and event in ('E16','E18')
     u=[p for p in permit['path'] if start<=p['f']<=end]
     q=np.arange((end-start)*spf)/spf
     a=np.arange(len(u))
@@ -561,15 +574,38 @@ if permit:
     retarded=np.interp(q-dt*FPS,q,filt(dry,80,4900),left=0,right=0)
     for ch,s in enumerate([-1,1]):
         fx[start*spf:end*spf,ch]+=(.68*dry+.42*retarded)*np.sqrt(1+s*az)
-    hit(end/FPS,'relay',.293,0,permit['contact'],'E16 exit permit',1.22,'D02')
+    hit(end/FPS,'relay',.293,0,permit['contact'],event+' exit permit',1.22,'D02')
+release_signal(json.loads((args.conform/'permit.json').read_text()))
+release_signal(json.loads((args.conform/'last-permit.json').read_text()))
 if frames==3456:
-    for j in range(8):
-        node=['I07','B04','H08','T01','G08','P03','P06','P10'][j]
-        hit(136.21+.348*j,'relay',.255-.011*j,0,'macro','relay echo',emitter=node)
-    hit(139.42,'foot',.56,.06,'center','array answer',2.75,emitter='P10')
-    hit(142.36,'clamp',.45,.09,'macro','T01 final')
-    hit(142.54,'steel',.171,-.16,'macro','mechanical return')
-fx*=(1-.32*duck)[:,None]
+    # The return is a physical repeater on H01, visible in the T01 crown.
+    # Stage one voice per contact. Do not manufacture eight more on T01.
+    proof=json.loads((args.conform/'finale.json').read_text())
+    assert proof['start']==3264 and len(proof['path'])==192
+    for s in proof['cues']:
+        hit(s['t'],s['shape'],s['gain'],0,s['xyz'],s['name'],s['mass'],s['emitter'])
+        cue[-1].update(emissionSample=s['emissionSample'],firstExposure=s['firstExposure'])
+    # Follow the inspection bolt velocity in both directions. Keep the final
+    # free ring-down exposed, as in the first shot.
+    start,stop=141.25,142.36
+    h=[x for x in proof['path'] if start*FPS-1<=x['f']<=stop*FPS+1]
+    tick=np.arange(round(start*SR),round(stop*SR))
+    disp=np.interp(tick/SR,[x['f']/FPS for x in h],[x['gap'] for x in h])
+    speed=np.abs(np.gradient(disp))*SR
+    rate=np.minimum(1,speed/.40)
+    note=osc(np.cumsum(89+277*rate)/SR)
+    body=(.54*note+.32*noise(len(tick),112,1440,'inspection','T01'))*rate
+    body*=ramp((tick-tick[0])/1200)*ramp((tick[-1]-tick)/1200)
+    for i,sign in enumerate([-1,1]):
+        fx[tick,i]+=.029*body*np.sqrt(1+sign*.13)
+    # Lower the harmonic wash under the last four long-range relays.
+    music*=(1-.42*envelope(137.24,139.70,.50,.24))[:,None]
+    # The score recedes before the last landing and leaves the brass and
+    # steel responses alone. No new musical source is required.
+    music*=(1-ramp((t-123.6)/1.4)*(1-ramp((t-128.8)/1.4)))[:,None]
+    music*=ramp((140.33-t)/1.08)[:,None]
+    air*=ramp((142.20-t)/1.35)[:,None]
+fx*=(1-(.32-.24*envelope(136.06,139.67,.24,.21))*duck)[:,None]
 # Whole-program trim and common gain control keep all stems exactly additive.
 tracks={'dialogue':speech,'foley':fx,'ambience':air,'score':music}
 master=sum(tracks.values())

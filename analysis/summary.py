@@ -102,18 +102,40 @@ def totals(days, resource):
             resource+' baseline stock, capacity or service violation')
     return result
 
-def food_dependency(food, last):
+def food_dependency(food, days):
     use, produced = food['used'], food['produced']
     imported = food['open'] + food['delivered']
     require(use > 0 and food['spill'] == 0 and food['loss'] == 0 and food['shortfall'] == 0,
             'External dry-food attribution requires a positive, fully supplied lossless baseline')
     need = use - produced
     require(abs(need - (imported - food['close']))<=EPS,'Dry-food attribution mismatch')
+    # A later delivery cannot supply an earlier meal. At each prefix the
+    # cumulative amount used beyond either source forces use of the other.
+    # These bounds are attainable by consuming the preferred source first.
+    from decimal import Decimal
+    consumed = local = unavoidable_import = unavoidable_local = Decimal(0)
+    external = Decimal(str(food['open']))
+    import_day = local_day = None
+    for d in days:
+        item = d['ledger']['food']
+        consumed += Decimal(str(item['used']))
+        local += Decimal(str(item['produced']))
+        external += Decimal(str(item['delivered']))
+        if consumed-local > unavoidable_import:
+            unavoidable_import, import_day = consumed-local, d['sol']
+        if consumed-external > unavoidable_local:
+            unavoidable_local, local_day = consumed-external, d['sol']
+    low, high = float(unavoidable_import), float(consumed-unavoidable_local)
+    require(0 <= low <= high <= min(use,imported)+EPS and low >= need-EPS,
+            'Inconsistent chronological dry-food attribution')
+    last = days[-1]['ledger']['food']
     return {
-        'basis':'累计实供减累计自产，假定先吃当地产出的干粮。初存与接驳干粮均为外来。未追踪批次，故只估计外来依赖下限。',
+        'basis':'初存与接驳干粮均为外来。以逐日累计实供超过累计自产或累计外来量的最大正差，分别界定必吃的外来粮和自产粮。按先吃自产或先吃外来分别可达两端。未标记实际批次。',
         'usedKg':use, 'localProducedKg':produced, 'initialPlusDeliveredKg':imported,
-        'netExternalDrawKg':need, 'minimumExternalConsumedKg':max(0,need),
-        'minimumExternalShareOfUse':max(0,need)/use, 'maximumExternalShareOfUse':min(imported,use)/use,
+        'netExternalDrawKg':need, 'minimumExternalConsumedKg':low, 'maximumExternalConsumedKg':high,
+        'minimumLocalConsumedKg':float(unavoidable_local), 'minimumLocalBindingSol':local_day,
+        'minimumExternalBindingSol':import_day,
+        'minimumExternalShareOfUse':low/use, 'maximumExternalShareOfUse':high/use,
         'localOutputOverUse':produced/use, 'externalShareOfAllInflows':imported/(imported+produced),
         'lastSolLocalOutputOverDemand':last['produced']/last['demand'],
         'lastStockInLastSolRations':last['close']/last['demand'],
@@ -270,7 +292,7 @@ def summarize(state, digest):
                       'personSols':sum(d['population'] for d in days),
                       'finalBeds':days[-1]['beds'],'modules':days[-1]['moduleCount']},
         'baseline':base,
-        'foodDependency':food_dependency(base['food'],days[-1]['ledger']['food']),
+        'foodDependency':food_dependency(base['food'],days),
         'outagesAndStorms':[event_record(e,independent,trial90,days) for e in state['events']
                              if e['kind'] in ('fault','storm')],
         'scan':{

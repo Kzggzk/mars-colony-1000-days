@@ -1,0 +1,113 @@
+{
+  "result": "PASS",
+  "sol": 1000,
+  "hashes": {
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+    "ui/render.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "ui/polish.js": "0d6a9513ba71681083e0343da637b46361cacf1ad50a1b4fc04383e07f2eca10",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5",
+    "tools/polish-proof.mjs": "1792f9cb28f54ea325f312dd767adc586b096cad40da7db3d9f483bc97fa158e"
+  },
+  "pose": {
+    "eye": [
+      0.9309999999999999,
+      1.74,
+      7.907
+    ],
+    "at": [
+      0.851,
+      1.702,
+      7.295
+    ],
+    "mm": 58,
+    "aperture": 7.1,
+    "section": false,
+    "focus": 0.6183752905800813,
+    "shiftX": 0
+  },
+  "test": "temporary emissive override on an active building BEHIND the viewer, then restore and compare pixels",
+  "checks": [
+    {
+      "id": "H02",
+      "changedMaterials": 13,
+      "pixels": 11447,
+      "bounds": [
+        481,
+        500,
+        680,
+        638
+      ],
+      "centroid": [
+        595.1743688302612,
+        567.1420459509042
+      ],
+      "expected": [
+        607.2813380254345,
+        550.0910920151507
+      ],
+      "nearestPx": 0.46370119602433846,
+      "restored": "19b0b44ce95b041d5c6132bb866d475bf01180e612310b13d01cb400c77a34e9",
+      "directReverseX": 4.752878852587727
+    },
+    {
+      "id": "H01",
+      "changedMaterials": 31,
+      "pixels": 52325,
+      "bounds": [
+        711,
+        447,
+        1048,
+        758
+      ],
+      "centroid": [
+        874.487491638796,
+        597.0025226946966
+      ],
+      "expected": [
+        883.4414489493194,
+        550.678815288811
+      ],
+      "nearestPx": 0.1881572030202078,
+      "restored": "19b0b44ce95b041d5c6132bb866d475bf01180e612310b13d01cb400c77a34e9",
+      "directReverseX": 0.15887593425887284
+    },
+    {
+      "id": "H03",
+      "changedMaterials": 13,
+      "pixels": 8399,
+      "bounds": [
+        1109,
+        505,
+        1308,
+        602
+      ],
+      "centroid": [
+        1198.5148231932374,
+        564.5966186450768
+      ],
+      "expected": [
+        1193.863192832741,
+        555.3074341565182
+      ],
+      "nearestPx": 0.4110847088257751,
+      "restored": "19b0b44ce95b041d5c6132bb866d475bf01180e612310b13d01cb400c77a34e9",
+      "directReverseX": -4.435126984069981
+    }
+  ],
+  "first": "962d28e8d52ca6481d7b71d32bb4cc4ab19c99e1e14f0e499d97810d640f08ac",
+  "clean": "19b0b44ce95b041d5c6132bb866d475bf01180e612310b13d01cb400c77a34e9",
+  "probe": {
+    "frame": 3455,
+    "site": "T01",
+    "at": [
+      0.83,
+      1.69,
+      7.307459684909246
+    ],
+    "width": 768,
+    "faces": 6,
+    "diameterPx": 912.7260681971956,
+    "weight": 1
+  }
+}

@@ -1,4 +1,6 @@
 import {cropSeries} from './crops.js'
+import {relayRead} from './return.js'
+import {finalePose,finaleSpec} from '../scene/finale.js'
 import {latchPose,latchSpec} from '../scene/latch.js'
 import {tc,atFrame} from '../film/timeline.js'
 import state from '../data/state.json'
@@ -44,14 +46,15 @@ export function foodPanel(d){
  <p>用今天同一笔期初库存，对照今天完全没有温室补水的调度。进度条只记录 35 日试种期。</p>`
 }
 export function lockCard(d,frame){
- const {seconds}=atFrame(frame),s=latchPose(seconds)
+ const {seconds}=atFrame(frame),pose=finalePose(d,seconds)
+ const s=latchPose(d.sol===1000?pose.latchSeconds:seconds)
  const line1=s.locked?'触面已合':n(s.gap*1000,s.gap<.001?5:2)+' mm'
- const lamp=seconds<latchSpec.guide?'待命':!s.locked?'滑动':seconds<latchSpec.settle?'手柄回弹':'保持锁止'
+ const lamp=d.sol===1000?(pose.cycle&&seconds<finaleSpec.guide?'外锁退回':!s.locked?'外锁归位':pose.cycle&&seconds<finaleSpec.settle?'手柄回弹':'保持锁止'):seconds<latchSpec.guide?'待命':!s.locked?'滑动':seconds<latchSpec.settle?'手柄回弹':'保持锁止'
  return `<div class="instruments" id="lockRead"><div class="group"><b>首舱锁扣 · ${lamp}</b><small>${tc(frame)}</small></div>
  ${line('锁舌至挡块',line1)}
  <div class="gridlink"><button data-scope="21">接触前 · 21</button><button data-scope="22">锁止 · 22</button><button data-scope="26">回稳 · 26</button></div>
  <p>发力在第 1 日的 0.880 秒。声音从第 42,240 号采样点开始，首张闭合画面为第 22 帧。帧号和采样号从 0 算起。</p>
  <h3>留在同一机位，看镜面倒影</h3>
  <div class="gridlink"><button data-mirror="1">首日</button>${d.sol!==1&&d.sol!==limit?`<button data-mirror="${d.sol}">今天</button>`:''}<button data-mirror="${limit}">第 ${limit} 日</button></div>
- <p>正面金属球冠会反射当时的场地。站在同一高度，辨认身后由西向东的 H02、H01、H03。</p></div>`
+ <p>正面金属球冠会反射当时的场地。站在同一高度，辨认身后由西向东的 H02、H01、H03。</p></div>${relayRead(d,frame)}`
 }

@@ -1,0 +1,229 @@
+{
+  "auditVersion": "1.0",
+  "scope": "ledger, registry and CSV only",
+  "result": "PASS",
+  "inputSha256": {
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba"
+  },
+  "checkerSha256": "455d219540c10f3d36b654b16217a4e52f9ee9239c7fd292796bcca0f267a5da",
+  "csvRows": {
+    "ledger.csv": 1000,
+    "modules.csv": 62,
+    "events.csv": 18,
+    "crew.csv": 128
+  },
+  "housing": {
+    "T01": 4,
+    "H01": 12,
+    "H02": 12,
+    "H03": 12,
+    "H04": 12,
+    "H05": 12,
+    "H06": 12,
+    "H07": 12,
+    "H08": 12,
+    "H09": 12,
+    "H10": 12,
+    "H11": 4
+  },
+  "base": {
+    "days": 1000,
+    "resourceRows": 4000,
+    "resourceFields": 44000,
+    "rate": 0.93,
+    "maxAbsError": "1.640000000000000000000E-10",
+    "firstShortfall": {},
+    "checks": {
+      "1": [
+        4,
+        1
+      ],
+      "100": [
+        12,
+        8
+      ],
+      "200": [
+        24,
+        14
+      ],
+      "250": [
+        24,
+        18
+      ],
+      "300": [
+        36,
+        20
+      ],
+      "400": [
+        48,
+        26
+      ],
+      "500": [
+        60,
+        32
+      ],
+      "600": [
+        72,
+        38
+      ],
+      "700": [
+        84,
+        44
+      ],
+      "750": [
+        84,
+        48
+      ],
+      "800": [
+        96,
+        50
+      ],
+      "900": [
+        112,
+        56
+      ],
+      "1000": [
+        128,
+        62
+      ]
+    },
+    "eventDurations": {
+      "E01": 1,
+      "E02": 1,
+      "E03": 1,
+      "E04": 1,
+      "E05": 8,
+      "E06": 1,
+      "E07": 18,
+      "E08": 1,
+      "E09": 9,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E13": 6,
+      "E14": 1,
+      "E15": 1,
+      "E16": 1,
+      "E17": 18,
+      "E18": 1
+    },
+    "snapshots": [
+      {
+        "sol": 250,
+        "population": 24,
+        "modules": 18,
+        "beds": 40,
+        "offline": [],
+        "close": {
+          "oxygen": 620.0,
+          "water": 1600.0,
+          "food": 1247.8168956,
+          "energy": 4800.0
+        }
+      },
+      {
+        "sol": 500,
+        "population": 60,
+        "modules": 32,
+        "beds": 64,
+        "offline": [],
+        "close": {
+          "oxygen": 980.0,
+          "water": 2400.0,
+          "food": 4672.022105,
+          "energy": 7200.0
+        }
+      },
+      {
+        "sol": 750,
+        "population": 84,
+        "modules": 48,
+        "beds": 112,
+        "offline": [],
+        "close": {
+          "oxygen": 1160.0,
+          "water": 2800.0,
+          "food": 5155.571717,
+          "energy": 10800.0
+        }
+      },
+      {
+        "sol": 1000,
+        "population": 128,
+        "modules": 62,
+        "beds": 148,
+        "offline": [],
+        "close": {
+          "oxygen": 1520.0,
+          "water": 3600.0,
+          "food": 6371.7027737,
+          "energy": 13200.0
+        }
+      }
+    ],
+    "minimumClose": {
+      "oxygen": {
+        "value": 139.0647486,
+        "sol": 12
+      },
+      "water": {
+        "value": 410.8,
+        "sol": 7
+      },
+      "food": {
+        "value": 444.8716468,
+        "sol": 87
+      },
+      "energy": {
+        "value": 786.0,
+        "sol": 3
+      }
+    },
+    "totals": {
+      "oxygen": {
+        "produced": 51069.5079091,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 49729.5079091,
+        "used": 49729.5079091,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "water": {
+        "produced": 93824.3,
+        "delivered": 0.0,
+        "recycled": 1084603.2,
+        "demand": 1175277.5,
+        "used": 1175277.5,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "food": {
+        "produced": 7069.0460311,
+        "delivered": 35800.0,
+        "recycled": 0.0,
+        "demand": 37147.3432574,
+        "used": 37147.3432574,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "energy": {
+        "produced": 5119716.146408,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 3679933.6749092,
+        "used": 3679933.6749092,
+        "spill": 1427782.4714988,
+        "loss": 0.0,
+        "shortfall": 0.0
+      }
+    }
+  }
+}

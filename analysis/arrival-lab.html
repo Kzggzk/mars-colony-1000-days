@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="sol-arrival-lab" content="赤昼 · 干粮接驳实验">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>赤昼 · 干粮最迟哪天到？</title>
+<style>
+:root{--paper:#f8f7f2;--white:#fffefa;--ink:#202720;--grey:#59635c;--rust:#a83721;--safe:#1b6256;--line:#cccfc5;--soft:#ebece5;--green:#d5e8dc;--red:#f2dbd3;--gold:#f5e6c1;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--s:clamp(16px,3.2vw,40px)}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1180px,100% - 2*var(--s));margin:auto}
+h1,h2,h3,p,figure,ol,dl,dt,dd{margin:0}
+h1,h2,h3{line-height:1.28;text-wrap:balance}h1{font:700 clamp(35px,3.3vw,54px)/1.25 var(--serif);letter-spacing:-.04em}
+h2{font-size:21px;font-weight:610}h3{font-size:17px}
+a{color:var(--rust);text-underline-offset:.2em}
+small,.note,.legend,figcaption{font-size:14px;line-height:1.67;color:var(--grey)}
+code,.num,output,big,.values dd,.status strong,svg .axis,.unit{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit;border-radius:4px}
+button{background:transparent;cursor:pointer;min-height:38px;border:1px solid var(--line);padding:6px 12px;font-size:14px;line-height:1.5;white-space:nowrap;touch-action:manipulation}
+button:hover:not(:disabled){border-color:var(--rust);color:var(--rust);background:var(--white)}
+button:disabled{opacity:.52;cursor:default}
+button.solid{background:var(--rust);color:white;border-color:var(--rust)}
+button.solid:hover:not(:disabled){color:white;background:#902b17}
+button.text{border:0;text-decoration:underline;text-underline-offset:.25em;color:var(--rust);padding-inline:4px}
+:focus-visible{outline:3px solid #af5937;outline-offset:3px}
+[hidden]{display:none!important}
+.row,.tools,.line,.legend,header>div,.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.line,header>div{justify-content:space-between}
+.tools{gap:8px}
+header{border-bottom:1px solid var(--line)}
+header>div{min-height:62px}
+.brand strong{font:700 24px/1 var(--serif);letter-spacing:.12em}
+.brand svg{width:25px;height:25px;color:var(--rust)}
+.brand span{font-size:15px;color:var(--grey);font-weight:480;border-left:1px solid var(--line);padding-left:14px;margin-left:1px}
+.title{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px;padding:36px 0 26px}
+.title p{margin-top:9px;color:var(--grey)}
+.values{display:flex;align-items:center}
+.values div{padding:1px 28px}
+.values div+div{border-left:1px solid var(--line)}
+.values div:last-child{padding-right:0}
+.values dt{font-size:14px;color:var(--grey)}
+.values dd{margin-top:3px;font-size:clamp(23px,2.3vw,34px);font-weight:580;letter-spacing:-.045em;line-height:1.3}
+.values span{font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:0;padding-left:5px}
+.brand span,.values,.num{font-variant-numeric:tabular-nums}
+.red,.values .red{color:var(--rust)}
+.green{color:var(--safe)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));border-block:1px solid var(--line);margin-bottom:22px}
+.tabs a{text-align:center;display:block;color:var(--ink);padding:11px 0 8px;line-height:1.3;text-decoration:none;position:relative;border-bottom:3px solid transparent}
+.tabs a:hover{background:var(--soft)}
+.tabs b{display:block;font:600 17px var(--mono)}
+.tabs span{display:block;font:13px/1.4 var(--mono);color:var(--grey);margin-top:3px}
+.tabs [aria-current="page"]{background:#f3e6de;color:var(--rust);border-color:var(--rust)}
+.tabs [aria-current="page"] span{color:var(--rust)}
+.experiment{background:var(--white);border:1px solid var(--line);border-radius:7px}
+.scenario{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(340px,1fr)}
+.control,.figure{padding:clamp(19px,2.1vw,29px)}
+.figure{border-right:1px solid var(--line)}
+.heading{display:flex;align-items:center;gap:12px}
+.label{color:var(--rust);font:600 14px var(--mono)}
+.segment{display:inline-flex;gap:0;padding:2px;border:1px solid var(--line);background:var(--paper);border-radius:5px}
+.segment button{min-height:27px;font-size:13px;padding:3px 10px;border:0;border-radius:3px;color:var(--grey)}
+.segment button[aria-pressed=true]{background:var(--ink);color:white}
+.segment button:disabled{display:none}
+.legend{gap:8px 20px;font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:15px;height:12px;border-radius:2px}
+.swatch.good{background:var(--green);border:1px solid #90b6a1}
+.swatch.small{background:repeating-linear-gradient(-45deg,#efdcae,#efdcae 3px,#f8eacb 3px,#f8eacb 6px);border:1px solid #c59b47}
+.swatch.late{background:var(--red);border:1px solid #cf8876}
+.legend .dash{display:block;border-top:2px dashed #555e5a;width:22px}
+.legend .trace{display:block;border-top:3px solid var(--rust);width:22px}
+.legend .miss{display:block;background:var(--red);height:11px;width:16px}
+.plot{position:relative;cursor:crosshair;margin:9px 0 4px;touch-action:pan-y;user-select:none;-webkit-user-select:none;max-width:100%}
+#map{height:clamp(252px,20vw,303px)}
+#trend{height:246px}
+.plot svg{width:100%;height:100%;display:block;overflow:visible}
+.plot text{font-size:13px;pointer-events:none}
+.plot text.area{font-weight:600;font-size:15px;letter-spacing:.08em}
+.plot text.axis{fill:var(--grey);font-size:12px}
+.plot text.hot{fill:var(--rust);font-weight:650}
+.figHint{margin-top:6px}#mapReading{display:none;font-size:14px;margin-top:7px;font-weight:590}
+.inputLabel{font-size:15px;font-weight:560}
+.control .note{font-size:13px}
+.ctrl{margin-top:17px}
+.stepper{display:grid;grid-template-columns:38px minmax(68px,1fr) 38px;align-items:center;gap:6px;min-width:0}
+.stepper button{font:20px/1 var(--mono);height:39px;padding:4px}
+.stepper input{width:100%;min-width:0;text-align:center;height:39px;background:var(--paper);border:1px solid var(--line);font:550 21px/1.2 var(--mono);padding:3px 6px}
+.stepper input.long{font-size:clamp(11px,2.6vw,15px);letter-spacing:-.045em}
+.rangeBox{display:flex;align-items:center;gap:12px;margin:1px 0}
+.rangeBox small{font:12px/1.4 var(--mono);white-space:nowrap}
+input[type=range]{min-width:30px;width:100%;height:29px;display:block;accent-color:var(--rust);margin:0;cursor:pointer}
+.presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:14px}
+.presets button{white-space:normal;min-width:0;font-size:13px;padding:6px 3px}
+.presets button[aria-pressed=true]{border-color:var(--rust);color:var(--rust);background:#f9ede7;font-weight:560}
+.error{font-size:14px;color:var(--rust);margin-top:7px}
+#dateNote{min-height:24px;font-size:14px;color:var(--grey);margin-top:9px}
+.status{border-top:1px solid var(--line);background:#ecf3ec;display:grid;grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));gap:12px;padding:20px 26px;border-radius:0 0 7px 7px}
+.status[data-outcome=short]{background:#f7e8e0}
+.status>div{min-width:0}
+.status small{display:block;font-size:14px}
+.status strong{display:block;font-size:clamp(20px,2vw,29px);letter-spacing:-.035em;line-height:1.35;font-weight:550;overflow-wrap:anywhere;margin-top:3px}
+.status .verdict{color:var(--safe)}
+.status[data-outcome=short] .verdict{color:var(--rust)}
+.status strong b{font:560 15px/1.3 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:0}
+.status .verdict strong{font-family:inherit;font-weight:610}
+#why{padding:15px 1px 0;font-size:16px}
+.chartSection{padding:34px 0 30px;border-bottom:1px solid var(--line)}
+.chartSection .legend{margin-top:14px}
+.chartSection .read{border-top:1px solid var(--line);padding-top:12px}
+#probeDay{font:560 18px var(--mono)}
+#probeNote{font-size:14px;color:var(--grey)}
+#timeline{margin:4px 0 10px}
+.read .values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 0}
+.read .values dd{font-size:21px}
+.read .values div{padding-inline:17px}
+.read .values div:first-child{padding-left:0}
+.read .values div:last-child{padding-right:0}
+.read .values span{font-size:13px}
+#math{font-size:15px;padding:10px 13px;background:var(--soft)}
+#timelineJumps{gap:7px}
+#timelineJumps button{font-size:13px;padding:5px 9px;min-height:34px}
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin:30px 0}
+.explain h3{margin-bottom:7px}
+.explain p{color:var(--grey);font-size:15px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-size:16px;font-weight:560;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary::after{content:"+";font:18px var(--mono);color:var(--rust)}details[open]>summary::after{content:"−"}
+summary::-webkit-details-marker{display:none}
+.inside{padding-top:14px;font-size:15px}
+.inside p{margin-top:10px}
+.tablewrap{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:right}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{font-weight:500;color:var(--grey)}
+.fingers{padding-top:14px}.fingers p{display:grid;gap:2px}.fingers code{font-size:12px;overflow-wrap:anywhere}
+footer{padding:22px 0 40px;border-top:1px solid var(--line)}
+dialog{padding:21px;border:1px solid var(--line);background:var(--white);border-radius:6px;width:min(95%,530px);color:var(--ink)}
+dialog::backdrop{background:#29262380}
+textarea{width:100%;height:170px;margin:14px 0;padding:10px;font:inherit;line-height:1.6;color:var(--ink);background:var(--paper);border-color:var(--line)}
+#feedback{position:fixed;z-index:15;max-width:calc(100% - 28px);bottom:24px;left:50%;transform:translateX(-50%);padding:10px 17px;border-radius:4px;background:var(--ink);color:white;box-shadow:0 5px 20px #2612001a}
+@media(max-width:1020px){
+ .values div{padding-inline:17px}.scenario{grid-template-columns:minmax(0,1.38fr) minmax(330px,1fr)}
+ .read .values dd{font-size:19px}.read .values div{padding-inline:11px}
+ .figure,.control{padding:18px}
+ .figure h2{font-size:19px}.figure .heading{gap:8px}
+}
+@media(max-width:830px){
+ .title{grid-template-columns:1fr;padding:28px 0 20px;gap:18px}
+ .title .values{justify-content:space-between}
+ .title .values div{min-width:29%;padding-inline:14px}.title .values div:first-child{padding-left:0}.title .values div:last-child{padding-right:0}
+ .title .values dd{font-size:26px}
+ .tabs{grid-template-columns:repeat(5,1fr)}
+ .tabs a{padding:8px 0 6px}.tabs span{font-size:12px}
+ .scenario{grid-template-columns:1fr}
+ .figure{border-right:none;border-bottom:1px solid var(--line)}
+ #mapReading{display:block}
+ .control{display:grid;grid-template-columns:1fr 1fr;gap:13px 25px}
+ .control .line,.control p,.presets{grid-column:1/-1}
+ .ctrl,.presets,#dateNote{margin:0}
+ .stepper{margin-top:4px}
+ #map{height:264px}
+ .read .values{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .read .values div,.read .values div+div{padding:0;border:0}
+ .status{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 26px;padding:18px}
+ .explain{gap:22px}
+ .status strong{font-size:23px}
+}
+@media(max-width:540px){
+ :root{--s:15px}
+ body{font-size:15px}button{font-size:14px}
+ header>div{min-height:56px;gap:6px}
+ .brand{gap:6px}.brand strong{font-size:20px}.brand svg{width:21px;height:21px}
+ .brand span{font-size:13px;padding-left:8px}
+ header .tools{gap:5px}header button{font-size:13px;min-height:35px;padding:6px 9px}
+ header .csv{display:none}
+ .title{gap:15px;padding:23px 0 16px}.title p{margin-top:8px;font-size:14px}
+ .title .values dt{font-size:12px}.title .values dd{font-size:22px}
+ .title .values span{font-size:12px;padding-left:3px}
+ .title .values div{padding-inline:9px}
+ .tabs{margin-bottom:16px}.tabs a{padding:6px 0 4px}
+ .tabs b{font-size:15px}.tabs span{font-size:11px}
+ .figure,.control{padding:14px}
+ .figure h2,h2{font-size:18px}.heading{gap:7px}.label{font-size:12px}
+ .legend{gap:6px 12px}.legend,small,.note,figcaption{font-size:13px}
+ .segment button{font-size:12px;min-height:31px;padding:4px 8px}
+ #map{height:225px}
+ .figHint{font-size:12px}
+ .plot text.axis{font-size:11px}
+ .plot text.area{font-size:13px}
+ .control{grid-template-columns:minmax(0,1fr);gap:10px}
+ .stepper{margin-top:0;grid-template-columns:38px minmax(70px,1fr) 38px}
+ .ctrl{display:grid;grid-template-columns:1fr minmax(145px,67%);gap:3px 5px;align-items:center}
+ .inputLabel{font-size:14px}.rangeBox{grid-column:1/-1}
+ .status{gap:12px;padding:14px}
+ .status small{font-size:13px}.status strong{font-size:20px}
+ #why{font-size:15px}
+ .chartSection{padding:25px 0}
+ #trend{height:218px}
+ .chartSection .legend{margin-top:12px}
+ .read .values{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:9px}
+ .read .values dt{font-size:13px}.read .values dd{font-size:18px}
+ #math{font-size:14px}
+ .explain{grid-template-columns:1fr;margin:23px 0;gap:18px}
+ .explain p,.inside{font-size:14px}
+ th,td{padding:7px 6px;font-size:13px}
+ .headerNotes{display:none}
+}
+@media(max-width:360px){
+ h1{font-size:31px}.title .values dd{font-size:20px}.title .values div{padding-inline:5px}
+ .figure h2{font-size:16px}.segment button{padding-inline:6px}
+ .control .note{font-size:12px}.presets button{font-size:12px}
+ .status strong{font-size:18px}.status small{font-size:12px}
+ .figure,.control{padding:11px}.legend{gap:6px 9px}.legend span{font-size:12px}
+ #map{height:215px}.brand span{font-size:12px}
+}
+@media print{
+ @page{size:A4;margin:14mm}
+ body{background:white;font-size:10pt}
+ main,header>div,footer{width:100%}
+ header>div{min-height:34px}.tabs,.tools,.segment,button,.control,.rangeBox,#timeline,.figHint,details:not([open]),dialog,#feedback{display:none!important}
+ .title{gap:14px;grid-template-columns:1fr;align-items:start;padding:16px 0}
+ h1{font-size:24pt}.values dd,.title .values dd,.status strong{font-size:15pt}
+ .title .values{justify-content:flex-start}
+ .scenario{display:block}.figure{border:0;padding:16px}#mapReading{display:block!important;font-size:11pt}#feedback{display:none!important}
+ .status{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}
+ .plot svg{height:100%;width:100%}#map{height:260px}#trend{height:215px}
+ .chartSection{break-before:page;padding:14px 0}.explain{gap:16px;margin-block:16px}
+ .read .values{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .status,#math,.plot{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .explain p,small,.note{font-size:9pt}
+ .explain,figure,table{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header><div><div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="currentColor"/><path d="M1 18L9 13L15 17L22 11L27 13" fill="none" stroke="#faf9f5" stroke-width="2"/></svg><strong>赤昼</strong><span>千日补给实验</span></div>
+<div class="tools"><button class="csv" data-save>下载逐日 CSV</button><button class="solid" data-copy>复制本次结果</button></div></div></header>
+<noscript>本页包含完整计算数据。请在浏览器中启用本地 JavaScript 后打开。</noscript>
+<main>
+<section class="title">
+<div><h1>干粮最迟哪天到？</h1><p id="shipment">一次只改变一批干粮，人员按时入住。</p></div>
+<dl class="values" id="limits" aria-label="原重到货边界">
+<div><dt id="lastLabel">原量最晚到货</dt><dd class="red" id="last"></dd></div>
+<div><dt id="delayLabel">最多可延</dt><dd id="delay"></dd></div>
+<div><dt>整公斤至少</dt><dd id="whole"></dd></div>
+</dl></section>
+<nav id="tabs" class="tabs" aria-label="选择接驳批次，第二行是原定到货日"></nav>
+<div class="experiment">
+<div class="scenario">
+<section class="figure">
+<div class="line"><div class="heading"><span class="label">01</span><h2>日期与货量</h2></div><div class="segment" id="scaleChoice" aria-label="到货日范围"><button id="zoom" aria-pressed="true">边界附近</button><button id="all" aria-pressed="false">全时段</button></div></div>
+<div id="map" class="plot" tabindex="0" role="group" aria-roledescription="二维选择图" aria-label="选择到货日和重量。左右键改日期，上下键改公斤数。" aria-describedby="keyHelp"></div>
+<div class="legend" id="mapLegend"><span><i class="swatch good"></i>千日供满</span><span><i class="swatch small"></i>货量不足</span><span><i class="swatch late"></i>到得太晚</span></div>
+<p id="mapReading"></p>
+<p id="keyHelp" class="note figHint">点击图上任一点。左右键调日期，上下键调公斤数。按住 Shift 加快。</p>
+</section>
+<section class="control">
+<div class="line"><div class="heading"><span class="label">02</span><h2>试送方案</h2></div><button id="original" class="text">恢复原计划</button></div>
+<div class="ctrl">
+<label class="inputLabel" for="date">到货日 <span class="unit">Sol</span></label>
+<div class="stepper"><button id="dateLess" aria-label="提前一日">−</button><input id="date" inputmode="numeric" autocomplete="off" maxlength="5" aria-label="到货火星日"><button id="dateMore" aria-label="推迟一日">+</button></div>
+<div class="rangeBox"><small id="dateMin"></small><input type="range" id="dateRange" aria-label="滑动选择到货日"><small>1000</small></div>
+</div>
+<div class="ctrl">
+<label class="inputLabel" for="mass">干粮量 <span class="unit">kg</span></label>
+<div class="stepper"><button id="massLess" aria-label="减载一公斤">−</button><input id="mass" inputmode="decimal" autocomplete="off" maxlength="20" aria-label="干粮公斤数"><button id="massMore" aria-label="增载一公斤">+</button></div>
+<div class="rangeBox"><small>0</small><input id="massRange" type="range" min="0" step="1" aria-label="滑动选择整公斤"><small id="massMax"></small></div>
+</div>
+<p id="invalid" class="error" role="alert" hidden></p>
+<div class="presets" aria-label="核对边界">
+<button id="fullLast">原量最晚</button><button id="late">再晚 1 日</button><button id="skip">整批不送</button>
+<button id="wholeCase">整公斤最低</button><button id="less">少 1 kg</button><button id="exact">精确下限</button>
+</div>
+<p id="dateNote" class="note"></p>
+</section>
+</div>
+<div id="status" class="status" aria-live="polite" aria-atomic="true">
+<div class="verdict"><small id="verdictLabel">首次不足</small><strong id="verdict"></strong></div>
+<div><small>累计未供 · kg</small><strong id="gap"></strong></div>
+<div><small>末日实仓 · kg</small><strong id="closing"></strong></div>
+<div><small>末日账面差 · kg</small><strong id="signed"></strong></div>
+</div>
+</div>
+<p id="why"></p>
+<section class="chartSection"><div class="line"><div class="heading"><span class="label">03</span><h2>逐日库存怎么变？</h2></div>
+<div class="segment"><button id="localLine" aria-pressed="true">本批前后</button><button id="fullLine" aria-pressed="false">完整千日</button></div></div>
+<div class="legend"><span><i class="dash"></i>原计划日末库存</span><span><i class="trace"></i>试送日末实仓</span><span id="missLegend"><i class="miss"></i>发生欠供</span><span>单位 kg</span></div>
+<figure><div id="trend" tabindex="0" class="plot" role="slider" aria-label="逐日库存查读，左右键选择日期"></div>
+<figcaption id="traceNote"></figcaption></figure>
+<div class="read">
+<div class="line"><div class="row"><span id="probeDay"></span><span id="probeNote"></span></div><div class="tools" id="timelineJumps"></div></div>
+<input type="range" id="timeline" min="1" max="1000" aria-label="逐日查读">
+<dl id="probeValues" class="values"></dl>
+<p id="math"></p>
+</div>
+<div class="tools" style="margin-top:15px"><button data-save>下载逐日 CSV</button><button data-copy>复制本次结果</button><button id="print">打印</button></div>
+</section>
+<section class="explain">
+<div><h3>为什么末仓还有粮，途中却有人少吃？</h3><p>晚到的货不能补回旧餐。账面差按每餐照供计算，可以为负。实仓按实际发放扣库，最低为零。任一日的实仓等于账面差加累计未供。</p><button class="text" id="example16">看 E16 漏送反例 →</button></div>
+<div><h3>最晚到货日可以直接当承诺吗？</h3><p>这里允许当天先收货再用餐，不留应急储备。若第 1,000 日前一直够用，只能说明观察期内未见不足。末批 E18 的极限未知，称为右删失。</p><button class="text" id="example18">看 E18 为什么没有上限日期 →</button></div>
+</section>
+<details id="overview"><summary>十批货的时限、最低重量和首缺日</summary><div class="inside"><div class="tablewrap" id="summaryTable"></div>
+<p>按时间看，E08 最紧。按需保留比例看，E06 最高。按最低公斤数看，E14 最大。各行只改这一批，无法把各行最低量一起套用。</p></div></details>
+<details id="basis"><summary>怎么算，哪些条件一变就要重算？</summary><div class="inside">
+<p>原定日到第 1,000 日逐日查账，人员、其他九批货、温室收成、设备和风尘保持原样。干粮没有仓容上限、损耗或腐败。0 kg 表示本批不送，改动该日期不改变库存。</p>
+<p>每日可用量等于开仓、当日货物和收成之和。先满足当天需求，供不够就记差额，按实际发放扣库。需求按每人每地球日 0.62 kg 乘一个火星日的 88,775.244 秒与 86,400 秒之比换算。口粮以干粮质量记账，没有推断具体少了哪一餐。</p>
+<p>原定日以后，若没有这批货，第一天原日末库存低于原货量的日期，就是原量必须送达的最后一天。最低必需量取原货量减此后最低库存的正差。库存刚好为零也算当天供满。超过那个到货日，再多货也不能避免已经发生的不足。</p>
+<p>图上取整日和整公斤。输入框可填最多 12 位小数，或点“精确下限”。计算先用整数计量，再按显示精度舍入。纵向图区边界按连续质量画出，横向日期格包含最晚日。图示模拟重建，不代表地火发射窗口、载具调度、营养或任务安全评估。</p>
+<p id="evidence"></p><div id="fingerprints" class="fingers"></div></div></details>
+</main>
+<footer class="line"><p class="note">赤昼　/　火星基地第 1–1,000 日　·　仅改一批干粮</p><p class="note">模拟重建　·　离线可用</p></footer>
+<dialog id="manual"><h3>复制本次结果</h3><p>浏览器未允许自动复制。已选中全部文本，请用系统复制命令。</p><textarea readonly id="copyText" aria-label="结果全文"></textarea><button id="closeManual">关闭</button></dialog>
+<div role="status" id="feedback" hidden></div>
+<script id="evidenceData" type="application/json">@@EVIDENCE@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const lab=JSON.parse($('evidenceData').textContent), END=lab.through,U=BigInt(lab.unit);
+const BASE=lab.baselineTicks.map(BigInt),DEMAND=[0n,...lab.demandTicks.map(BigInt)],HARVEST=[0n,...lab.harvestTicks.map(BigInt)];
+const batches=lab.cases.map(d=>({...d,weight:BigInt(d.nominal)*U,min:BigInt(d.requiredTicks)}));
+const batchById=new Map(batches.map(d=>[d.id,d]));
+const original=[0n,...Array(END).fill(0n)];
+for(const b of batches)original[b.start]=b.weight;
+const set=(id,t)=>{$(id).textContent=t;};
+const put=(id,t)=>{$(id).innerHTML=t;};
+const display=(id,show)=>{$(id).hidden=!show;};
+const on=(id,active)=>$(id).setAttribute('aria-pressed',String(active));
+const clip=(v,lo,hi)=>v<lo?lo:v>hi?hi:v;
+const kg=v=>Number(v)/Number(U);
+const fmt=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:3});
+const dayLabel=t=>'第 '+t+' 日';
+function decimal(ticks,p=12){
+  const negative=ticks<0n,v=negative?-ticks:ticks,s=10n**BigInt(p);
+  const n=(v*s+U/2n)/U;
+  const tail=p?(n%s).toString().padStart(p,'0').replace(/0+$/,''):'';
+  return (negative&&n!==0n?'-':'')+(n/s).toString()+(tail?'.'+tail:'');
+}
+function human(v,p=3){
+  const s=decimal(v,p);
+  if(s==='0'&&v!==0n)return (v<0n?'−':'')+'<'+decimal(U/(10n**BigInt(p)),p);
+  const [a,b]=s.split('.');
+  const signed=a==='-0'?'−0':fmt(+a).replace('-','−');
+  return signed+(b?'.'+b:'');
+}
+function readable(v){
+  const s=decimal(v,12);
+  if(v!==0n&&s==='0')return (v<0n?'−':'')+'<0.000000000001';
+  return s;
+}
+function parseMass(raw){
+  const s=String(raw).normalize('NFKC').trim();
+  const m=s.match(/^(\d{1,5})(?:\.(\d{1,12}))?$/);
+  if(!m)return null;
+  return BigInt(m[1])*U+BigInt(m[2]||'0')*(U/(10n**BigInt((m[2]||'').length)));
+}
+function evaluate(b,u,q){
+  if(!Number.isInteger(u)||u<b.start||u>END||typeof q!=='bigint'||q<0n||q>b.weight)throw RangeError('选择超出本批已核范围');
+  const bal=[BASE[0]],daily=[0n],cumulative=[0n],signed=[BASE[0]],deliver=[0n];
+  let first=0,missDays=0,firstFull=0;
+  for(let t=1;t<=END;t++){
+    const incoming=original[t]-(t===b.start?b.weight:0n)+(t===u?q:0n);
+    const offer=bal[t-1]+incoming+HARVEST[t];
+    const used=offer<DEMAND[t]?offer:DEMAND[t];
+    daily.push(DEMAND[t]-used);
+    cumulative.push(cumulative[t-1]+daily[t]);
+    signed.push(BASE[t]-(t>=b.start?b.weight:0n)+(t>=u?q:0n));
+    bal.push(offer-used);deliver.push(incoming);
+    if(bal[t]!==signed[t]+cumulative[t]||bal[t]<0n||incoming<0n)throw Error('逐日平衡核对失败');
+    if(daily[t]>0n){if(!first)first=t;missDays++;}
+    else if(first&&!firstFull)firstFull=t;
+  }
+  const band=b.steps.find(([upper])=>q<BigInt(upper));
+  const predicted=u>b.last?b.last:band?band[1]:0;
+  if(predicted!==first)throw Error('日期与货量分段不符');
+  return {bal,daily,cumulative,signed,deliver,first,firstFull,missDays,
+    closing:bal[END],gap:cumulative[END],account:signed[END]};
+}
+let batch=null,arrival=0,mass=0n,run,probe=1,fullMap=false,fullTrace=false;
+let mapLayout,traceLayout,toast;
+const defaultMass=b=>BigInt(b.whole)*U;
+function anchor(b,t,q){return '#'+b.id+(t===b.last&&q===defaultMass(b)?'':'/'+t+'/'+decimal(q));}
+function replaceAnchor(){
+  const h=anchor(batch,arrival,mass);
+  if(h===location.hash)return;
+  try{history.replaceState(null,'',h);}catch{location.replace(h);}
+}
+function updateInput(){
+  $('date').value=arrival;
+  $('mass').value=decimal(mass);
+  $('mass').classList.toggle('long',$('mass').value.length>9);
+  $('dateRange').min=batch.start;$('dateRange').max=END;$('dateRange').value=arrival;
+  $('massRange').max=batch.nominal;$('massRange').value=Number((mass+U/2n)/U);
+  $('dateLess').disabled=arrival===batch.start;$('dateMore').disabled=arrival===END;
+  $('massLess').disabled=mass===0n;$('massMore').disabled=mass===batch.weight;
+  set('dateMin',batch.start);set('massMax',fmt(batch.nominal));
+  const presets={fullLast:arrival===batch.last&&mass===batch.weight,
+    late:!batch.censored&&arrival===batch.last+1&&mass===batch.weight,
+    skip:mass===0n&&arrival===batch.start,
+    wholeCase:mass===defaultMass(batch)&&arrival===batch.last,
+    less:mass===defaultMass(batch)-U&&arrival===batch.last,
+    exact:mass===batch.min&&arrival===batch.last};
+  for(const [id,value] of Object.entries(presets))on(id,value);
+  for(const id of ['late','less','exact'])display(id,!batch.censored);
+  set('fullLast',batch.censored?'原量至截点':'原量最晚');
+  set('wholeCase',batch.censored?'末日零载':'整公斤最低');
+  set('dateNote',mass===0n?'本批干粮不送，选择的日期不影响结果。':
+    `比原定晚 ${arrival-batch.start} 日，减载 ${human(batch.weight-mass)} kg。${batch.censored?'观察到第 1,000 日为止。':''}`);
+}
+function choose(b,t,q,write=true){
+  const changed=batch!==b;
+  batch=b;arrival=t;mass=q;run=evaluate(b,t,q);
+  display('invalid',false);
+  if(changed){
+    fullTrace=false;fullMap=false;
+    for(const a of $('tabs').querySelectorAll('a')){
+      if(a.dataset.key===b.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    }
+    set('shipment',`${b.id} 原定第 ${b.start} 日在 ${b.pad} 收货 ${fmt(b.nominal)} kg。${b.people} 名成员仍按原日入住。`);
+    set('lastLabel',b.censored?'已验证至':'原量最晚到货');
+    set('delayLabel',b.censored?'已验证可延':'最多可延');
+    put('last',b.last+'<span>日</span>');
+    put('delay',(b.censored?'≥ ':'')+(b.last-b.start)+'<span>日</span>');
+    put('whole',fmt(b.whole)+'<span>kg</span>');
+    display('scaleChoice',!b.censored);
+  }
+  if(t>localMapEnd())fullMap=true;
+  probe=run.first||(mass===0n?END:(t>b.start?t-1:t));
+  updateInput();
+  const f=run.first;
+  $('status').dataset.outcome=f?'short':'full';
+  set('verdictLabel',f?'首次不足 · 共 '+run.missDays+' 日未供满':'首次不足');
+  set('verdict',f?dayLabel(f):'千日内无');
+  for(const [id,v] of [['closing',run.closing],['gap',run.gap],['signed',run.account]]){
+    set(id,human(v));$(id).title=readable(v)+' kg';
+  }
+  let why;
+  if(b.censored){
+    why=`第 ${b.start} 日至第 1,000 日即使不送这批干粮，仍可按量供餐。能确认延 ${END-b.start} 日仍然足够，真正的极限没有观测到。`;
+  }else if(f){
+    const amount=human(run.daily[f],6);
+    const detail=mass===0n?'这一批完全撤去。':arrival>f?
+      `货在${dayLabel(arrival)}才到，赶不上${dayLabel(f)}的用餐。`:
+      `货到得及时，但比必需量少 ${human(b.min-mass,6)} kg。`;
+    why=detail+`${dayLabel(f)}首次少供 ${amount} kg。`+
+      (run.firstFull?`${dayLabel(run.firstFull)}恢复当日供给，之前的缺口仍计入累计未供。`:'截至第 1,000 日尚未恢复。');
+  }else{
+    const delta=mass-b.min;
+    const m=readable(b.min);
+    why=`第 ${b.last} 日餐前到货，至少需要 ${m} kg。`+
+      (delta===0n?`恰好达到下限，第 ${b.minimumAt} 日收仓为零，当天仍供满。`:
+       `当前比下限多 ${human(delta,6)} kg。`)+
+      (t===b.last?'若再晚一天，即使装足原重也会先缺餐。':`按当前货量还可推迟 ${b.last-t} 日。`);
+  }
+  set('why',why);
+  set('mapReading','试送　'+dayLabel(arrival)+' · '+decimal(mass)+' kg · '+(f?dayLabel(f)+'首缺':'期内供满'));
+  $('mapReading').className=f?'red':'green';
+  if(write)replaceAnchor();
+  drawMap();drawTrend();
+}
+function readHash(){
+  const parts=location.hash.replace(/^#/,'').split('/');
+  const found=batchById.get((parts[0]||'E08').toUpperCase());
+  const b=found||batchById.get('E08');
+  let t=b.last,q=defaultMass(b);
+  let invalid=!found;
+  if(found&&parts.length>1){
+    const v=parseMass(parts[2]);
+    if(parts.length===3&&/^\d{1,4}$/.test(parts[1])&&+parts[1]>=b.start&&+parts[1]<=END&&v!==null&&v<=b.weight){
+      t=+parts[1];q=v;
+    }else invalid=true;
+  }
+  if(!batch||batch.id!==b.id||arrival!==t||q!==mass)choose(b,t,q,false);
+  if(invalid){replaceAnchor();flash('链接超出范围，已显示本批默认边界');}
+}
+const textSvg=(x,y,text,anchor='middle',cls='axis',color='')=>
+  `<text class="${cls}" x="${x}" y="${y}" text-anchor="${anchor}"${color?' fill="'+color+'"':''}>${text}</text>`;
+const line=(x1,y1,x2,y2,color='#c7cdc4',width=1,dash='')=>
+  `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}" stroke-dasharray="${dash}"/>`;
+const rect=(x,y,w,h,fill)=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${fill}"/>`;
+const dot=(x,y,r,fill)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#fffefa" stroke-width="2"/>`;
+function geometry(id,first,end,cap,cells=false){
+  const box=$(id),w=box.clientWidth,h=box.clientHeight,
+    L=w<440?46:60,R=w-16,T=30,B=h-31,W=R-L,H=B-T;
+  const width=end-first+(cells?1:0),edge=first-(cells ? .5 : 0);
+  const x=t=>L+(t-edge)/width*W,y=v=>B-v/cap*H;
+  const getT=distance=>clip(Math.round(edge+(distance-L)*width/W),first,end);
+  const getKg=distance=>clip(Math.round((B-distance)*cap/H),0,cap);
+  return {w,h,L,R,T,B,W,H,x,y,getT,getKg,first,end};
+}
+function renderSvg(id,g,content){
+  put(id,`<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 ${g.w} ${g.h}" preserveAspectRatio="none">${content}</svg>`);
+}
+const localMapEnd=()=>Math.min(END,batch.start+2*(batch.last-batch.start));
+function drawMap(){
+  const b=batch,max=fullMap?END:Math.max(localMapEnd(),arrival),cap=b.nominal;
+  on('zoom',!fullMap);on('all',fullMap);
+  mapLayout=geometry('map',b.start,max,cap,true);
+  const g=mapLayout,{L,R,T,B,W,H,x,y}=g;
+  const split=b.censored?R:x(b.last+.5),limit=y(kg(b.min));
+  const parts=['<defs><pattern id="stripes" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#d7af60" stroke-opacity=".52" stroke-width="1"/></pattern></defs>'];
+  parts.push(rect(L,T,W,H,'#f2dbd3'),rect(L,T,split-L,limit-T,'#d5e8dc'),
+    rect(L,limit,split-L,B-limit,'#f5e6c1'),rect(L,limit,split-L,B-limit,'url(#stripes)'));
+  for(let i=1;i<4;i++)parts.push(line(L,T+H*i/4,R,T+H*i/4,'#fffefa',.8));
+  if(!b.censored)parts.push(line(split,T,split,B,'#93604c',1.4),line(L,limit,split,limit,'#93604c',1.4));
+  parts.push(line(L,T,L,B,'#929b92'),line(L,B,R,B,'#929b92'));
+  const plotMarker=[x(arrival),y(kg(mass))];
+  const label=(a,b0,c,d,t,color)=>{
+    if(b0-a<65||d-c<23)return;
+    const cx=(a+b0)/2,cy=(c+d)/2;
+    if(Math.abs(plotMarker[0]-cx)<34&&Math.abs(plotMarker[1]-cy)<17)return;
+    parts.push(textSvg(cx,cy+5,t,'middle','area',color));
+  };
+  label(L,split,T,limit,b.censored?'期内全部供满':'供满','#245a48');
+  label(L,split,limit,B,'量不足','#77531e');
+  if(!b.censored)label(split,R,T,B,'到得晚','#914832');
+  parts.push(textSvg(L,16,'干粮 kg','start'),textSvg(R,16,'到货日 Sol','end'));
+  for(const mark of [0,cap])parts.push(textSvg(L-7,y(mark)+4,fmt(mark),'end'));
+  if(!b.censored&&B-limit>15)parts.push(textSvg(L-7,limit+4,fmt(b.whole),'end','axis hot'));
+  parts.push(textSvg(x(b.start),B+20,b.start),textSvg(x(max),B+20,max));
+  if(!b.censored&&x(b.last)>L+38&&x(b.last)<R-40)parts.push(textSvg(x(b.last),B+20,b.last,'middle','axis hot'));
+  else if(b.censored)parts.push(textSvg(x(Math.round((b.start+max)/2)),B+20,Math.round((b.start+max)/2)));
+  const [px,py]=plotMarker;
+  parts.push(line(L,py,R,py,'#233b35',1,'4 4'),line(px,T,px,B,'#233b35',1,'4 4'),
+    dot(px,py,6.5,'#242e29'));
+  $('map').setAttribute('aria-label',`当前第 ${arrival} 日，${decimal(mass)} kg。图示第 ${b.start}–${max} 日。左右键改日期，上下键改公斤数。`);
+  renderSvg('map',g,parts.join(''));
+}
+function domain(){
+  if(fullTrace)return [1,END];
+  const s=Math.max(1,batch.start-7);
+  const e=Math.min(END,Math.max(batch.last+20,batch.minimumAt||END,arrival+6,(run.firstFull||0)+8));
+  return [s,e];
+}
+function drawTrend(){
+  on('localLine',!fullTrace);on('fullLine',fullTrace);
+  const [first,end]=domain();
+  probe=clip(probe,first,end);
+  let max=0;
+  for(let t=first;t<=end;t++)max=Math.max(max,kg(BASE[t]),kg(run.bal[t]));
+  const cap=Math.ceil(max/2000)*2000;
+  traceLayout=geometry('trend',first,end,cap);
+  const g=traceLayout,{L,R,T,B,W,H,x,y}=g,parts=[];
+  const point=(t,v)=>x(t).toFixed(2)+' '+y(kg(v[t])).toFixed(2);
+  const path=v=>{
+    const p=[];
+    for(let t=first;t<=end;t++)p.push(point(t,v));
+    return 'M'+p.join('L');
+  };
+  for(let t=first;t<=end;t++)if(run.daily[t]>0n){
+    const left=t;
+    while(t<end&&run.daily[t+1]>0n)t++;
+    const a=Math.max(L,x(left-.5)),b=Math.min(R,x(t+.5));
+    parts.push(rect(a,T,Math.max(2,b-a),H,'#f2dbd3'));
+  }
+  for(const v of [0,cap/2,cap]){
+    parts.push(line(L,y(v),R,y(v)),textSvg(L-7,y(v)+4,fmt(v),'end'));
+  }
+  const marks=[first,end];
+  for(const t of [batch.start,arrival,run.first,batch.last,Math.round((first+end)/2)]){
+    if(t>first&&t<end&&!marks.some(s=>Math.abs(x(s)-x(t))<44))marks.push(t);
+  }
+  for(const t of marks)parts.push(textSvg(x(t),B+20,t));
+  if(arrival>=first&&arrival<=end&&mass>0n){
+    const pos=x(arrival);
+    parts.push(line(pos,T,pos,B,'#a83721',1,'4 4'),
+      textSvg(clip(pos,L+34,R-34),16,'收货 '+arrival,'middle','axis hot'));
+  }else if(mass===0n)parts.push(textSvg(L,16,'本批零到货','start','axis hot'));
+  parts.push(`<path d="${path(run.bal)}" stroke="#ad3924" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="${path(BASE)}" stroke="#354d45" fill="none" stroke-width="1.8" stroke-dasharray="5 4" stroke-linejoin="round"/>`,
+    line(x(probe),T,x(probe),B,'#283732',1.25),
+    dot(x(probe),y(kg(BASE[probe])),5.5,'#354d45'),dot(x(probe),y(kg(run.bal[probe])),4.7,'#ad3924'));
+  renderSvg('trend',g,parts.join(''));
+  for(const [key,value] of Object.entries({'aria-valuenow':probe,'aria-valuemin':first,'aria-valuemax':end,
+    'aria-valuetext':`第 ${probe} 日，试送日末实仓 ${human(run.bal[probe])} kg`}))$('trend').setAttribute(key,value);
+  const overlap=mass===batch.weight&&arrival===batch.start?'原量按时到达，两条线完全重合。':'';
+  set('traceNote',`${overlap}图示第 ${first}–${end} 日。点选或用左右键逐日查读。`);
+  display('missLegend',run.missDays>0);
+  $('timeline').value=probe;
+  set('probeDay','Sol '+probe);
+  const notes=[];
+  if(probe===batch.start)notes.push('原定到货日');
+  if(probe===arrival&&mass>0n)notes.push('本次收货');
+  if(probe===run.first)notes.push('首次未供满');
+  if(probe===run.firstFull)notes.push('恢复当天供给');
+  if(probe===END)notes.push('观察截点');
+  set('probeNote',notes.join(' · ')||'逐日查读');
+  let jumps=[[batch.start,'原定日'],[arrival,'收货日'],[run.first,'首次不足'],[run.firstFull,'恢复日'],[END,'末日']];
+  if(mass===0n)jumps.splice(1,1);
+  const seen=new Set();
+  put('timelineJumps',jumps.filter(([t])=>t&&!seen.has(t)&&seen.add(t)).map(([t,label])=>
+    `<button data-probe="${t}" aria-pressed="${probe===t}">${label} ${t}</button>`).join(''));
+  const stats=[['原计划日末',BASE[probe]],['试送日末实仓',run.bal[probe]],['账面差额',run.signed[probe]],['当天未供',run.daily[probe]],['累计未供',run.cumulative[probe]]];
+  put('probeValues',stats.map(([label,v],i)=>`<div><dt>${label}</dt><dd class="${i===1||v<0n||(i>2&&v>0n)?'red':''}" title="${readable(v)} kg">${human(v).replace('<','&lt;')}<span>kg</span></dd></div>`).join(''));
+  const served=DEMAND[probe]-run.daily[probe];
+  set('math',`试送实仓　开仓 ${human(run.bal[probe-1])} + 全部到货 ${human(run.deliver[probe])} + 收成 ${human(HARVEST[probe])} − 实供 ${human(served)} = ${human(run.bal[probe])} kg。当天总需求 ${human(DEMAND[probe])} kg。各项独立舍入。`);
+}
+function jumpToDay(t){
+  probe=clip(t,1,END);
+  const [lo,hi]=domain();
+  if(probe<lo||probe>hi)fullTrace=true;
+  drawTrend();
+}
+function select(t,q){choose(batch,clip(t,batch.start,END),clip(q,0n,batch.weight));}
+function focusInput(){
+  const raw=$('date').value.trim().normalize('NFKC');
+  const target=+raw,q=parseMass($('mass').value);
+  let error='';
+  if(!/^\d{1,4}$/.test(raw)||target<batch.start||target>END)error=`请输入 ${batch.start}–1,000 范围内的整数日。`;
+  else if(q===null||q>batch.weight)error=`请输入 0–${fmt(batch.nominal)} kg，最多 12 位小数。`;
+  if(error){
+    set('invalid',error+' 结果保持原方案。');display('invalid',true);
+    updateInput();return;
+  }
+  select(target,q);
+}
+function changeByKey(e,axis){
+  const step=e.shiftKey?10:1;
+  const amount=e.shiftKey?100n:1n;
+  const key=e.key;
+  if(axis==='map'){
+    if(key==='ArrowRight')select(arrival+step,mass);
+    else if(key==='ArrowLeft')select(arrival-step,mass);
+    else if(key==='ArrowUp')select(arrival,mass+amount*U);
+    else if(key==='ArrowDown')select(arrival,mass-amount*U);
+    else if(key==='Home')select(batch.start,mass);
+    else if(key==='End')select(END,mass);
+    else return;
+  }else{
+    if(key==='ArrowRight'||key==='ArrowUp')jumpToDay(probe+step);
+    else if(key==='ArrowLeft'||key==='ArrowDown')jumpToDay(probe-step);
+    else if(key==='Home')jumpToDay(1);
+    else if(key==='End')jumpToDay(END);
+    else return;
+  }
+  e.preventDefault();
+}
+function bindGraph(id){
+  const node=$(id);
+  const point=e=>{
+    const box=node.getBoundingClientRect(),x=e.clientX-box.x,y=e.clientY-box.y;
+    if(id==='map')select(mapLayout.getT(x),BigInt(mapLayout.getKg(y))*U);
+    else jumpToDay(traceLayout.getT(x));
+  };
+  node.addEventListener('keydown',e=>changeByKey(e,id));
+  node.addEventListener('pointerdown',e=>{
+    if(e.button!==0||e.pointerType==='touch')return;
+    node.focus({preventScroll:true});point(e);
+    if(node.setPointerCapture)node.setPointerCapture(e.pointerId);
+  });
+  node.addEventListener('pointermove',e=>{
+    if(e.pointerType!=='touch'&&e.buttons===1&&node.hasPointerCapture(e.pointerId))point(e);
+  });
+  node.addEventListener('pointerup',e=>{
+    if(e.pointerType==='touch')point(e);
+  });
+}
+function citation(){
+  const b=batch;
+  const outcome=run.first?`第 ${run.first} 日首次不足 ${readable(run.daily[run.first])} kg。共 ${run.missDays} 日未供满，累计未供 ${readable(run.gap)} kg。`:
+      '第 1–1,000 日均供满，观察期以外未知。';
+  const bound=b.censored?'已验至第 1,000 日，原量延迟 33 个火星日仍可供满。最迟日期右删失。':
+      `原量最晚在第 ${b.last} 日餐前到，最多延 ${b.last-b.start} 个火星日。此日前含当天，最低量 ${decimal(b.min)} kg。`;
+  const plan=mass===0n?'本批不送，所选到货日不影响结果。':`改为第 ${arrival} 日收 ${decimal(mass)} kg。`;
+  return `《赤昼 · 千日补给实验》${anchor(b,arrival,mass)}
+${b.id} 原定第 ${b.start} 日送 ${b.nominal} kg。${plan}${outcome}
+第 1,000 日实际余粮 ${readable(run.closing)} kg，若每餐照供则账面差额 ${readable(run.account)} kg。${bound}
+单批干粮算术复算，固定人员、收成与其他物资。当天到货先于用餐，无仓容限制及损耗。模拟重建，非航程或生存预测。
+依据　data/state.json SHA-256 ${lab.source.state}
+整公斤矩阵　arrival-matrix.csv SHA-256 ${lab.source.matrix}`;
+}
+function flash(message){
+  if(toast)clearTimeout(toast);
+  set('feedback',message);display('feedback',true);
+  toast=setTimeout(()=>display('feedback',false),2700);
+}
+async function copy(){
+  const value=citation();
+  let ok=false;
+  if(navigator.clipboard?.writeText){
+    try{await navigator.clipboard.writeText(value);ok=true;}catch{}
+  }
+  if(!ok){
+    const old=document.activeElement,field=document.createElement('textarea');
+    field.readOnly=true;field.value=value;
+    field.style.cssText='position:fixed;top:0;left:-300vw;width:20px;height:20px;opacity:0';
+    document.body.append(field);field.select();field.setSelectionRange(0,value.length);
+    try{ok=document.execCommand('copy')===true;}catch{}
+    field.remove();old?.focus({preventScroll:true});
+  }
+  if(ok){flash('已复制结果、适用条件和数据指纹');return;}
+  $('copyText').value=value;$('manual').showModal();$('copyText').focus();$('copyText').select();
+}
+function csvData(){
+  const lines=['batch,originalSol,plannedKg,selectedSol,selectedKg,sol,baselineClosingKg,openingKg,deliveryKg,harvestKg,demandKg,servedKg,unservedKg,cumulativeUnservedKg,signedClosingKg,actualClosingKg,actualClosingTicks,unservedTicks,cumulativeUnservedTicks,ticksPerKg'];
+  for(let t=1;t<=END;t++){
+    const vals=[BASE[t],run.bal[t-1],run.deliver[t],HARVEST[t],DEMAND[t],DEMAND[t]-run.daily[t],
+      run.daily[t],run.cumulative[t],run.signed[t],run.bal[t]];
+    lines.push([batch.id,batch.start,batch.nominal,arrival,decimal(mass),t,...vals.map(n=>decimal(n,15)),
+      run.bal[t],run.daily[t],run.cumulative[t],U].join(','));
+  }
+  return lines.join('\r\n')+'\r\n';
+}
+function save(){
+  const link=document.createElement('a'),url=URL.createObjectURL(new Blob([csvData()],{type:'text/csv;charset=utf-8'}));
+  link.href=url;link.download='sol-'+batch.id+'-'+arrival+'-'+decimal(mass)+'kg.csv';
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),12000);
+}
+function start(){
+  put('tabs',batches.map(b=>`<a href="#${b.id}" data-key="${b.id}" aria-label="${b.id}，原定第 ${b.start} 日"><b>${b.id}</b><span>Sol ${b.start}</span></a>`).join(''));
+  put('summaryTable',`<table aria-label="10 批时限与最低量"><thead><tr><th>批次</th><th>原定日</th><th>原量 kg</th><th>最晚日</th><th>可延 sol</th><th>整公斤至少</th><th>不送首缺日</th></tr></thead><tbody>${batches.map(b=>`<tr><th scope="row"><a href="#${b.id}" data-key="${b.id}">${b.id}</a></th><td>${b.start}</td><td>${fmt(b.nominal)}</td><td>${b.censored?'未知':b.last}</td><td>${b.censored?'≥ ':''}${b.last-b.start}</td><td>${fmt(b.whole)}</td><td>${b.censored?'期内无':b.last}</td></tr>`).join('')}</tbody></table>`);
+  set('evidence',`数据取自封存的 1,000 日账本。生成页面时核对 ${fmt(lab.rows)} 个到货日期选项、${fmt(lab.valid)} 个整公斤与日期组合、${lab.bands} 个连续货量区间。可行组合 ${fmt(lab.safe)} 个，组合数不能当成概率。下载表中的整数列除以 ticksPerKg 即为准确质量。`);
+  const files={state:'data/state.json',ledger:'data/ledger.csv',spec:'SPEC.md',matrix:'arrival-matrix.csv',proof:'arrival-proof.json',bands:'arrival-bands.csv'};
+  put('fingerprints',Object.entries(lab.source).map(([k,h])=>`<p><b>${files[k]} · SHA-256</b><code>${h}</code></p>`).join(''));
+  $('dateRange').oninput=e=>select(+e.target.value,mass);
+  $('massRange').oninput=e=>select(arrival,BigInt(e.target.value)*U);
+  $('timeline').oninput=e=>jumpToDay(+e.target.value);
+  for(const id of ['mass','date']){
+    $(id).addEventListener('change',focusInput);
+    $(id).addEventListener('keydown',e=>{
+      if(e.key==='Enter'){e.preventDefault();focusInput();return;}
+      if(e.key==='Escape'){e.preventDefault();updateInput();display('invalid',false);return;}
+      if(!['ArrowUp','ArrowDown'].includes(e.key))return;
+      e.preventDefault();const step=(e.key==='ArrowUp'?1:-1)*(e.shiftKey?10:1);
+      if(id==='mass')select(arrival,mass+BigInt(step)*U);else select(arrival+step,mass);
+    });
+  }
+  $('dateLess').onclick=()=>select(arrival-1,mass);$('dateMore').onclick=()=>select(arrival+1,mass);
+  $('massLess').onclick=()=>select(arrival,mass-U);$('massMore').onclick=()=>select(arrival,mass+U);
+  $('original').onclick=()=>select(batch.start,batch.weight);
+  $('wholeCase').onclick=()=>select(batch.last,defaultMass(batch));
+  $('fullLast').onclick=()=>select(batch.last,batch.weight);
+  $('late').onclick=()=>{if(!batch.censored)select(batch.last+1,batch.weight);};
+  $('skip').onclick=()=>select(batch.start,0n);
+  $('less').onclick=()=>{if(!batch.censored)select(batch.last,defaultMass(batch)-U);};
+  $('exact').onclick=()=>select(batch.last,batch.min);
+  $('zoom').onclick=()=>{fullMap=false;drawMap();};
+  $('all').onclick=()=>{fullMap=true;drawMap();};
+  $('localLine').onclick=()=>{fullTrace=false;drawTrend();};
+  $('fullLine').onclick=()=>{fullTrace=true;drawTrend();};
+  $('closeManual').onclick=()=>$('manual').close();
+  $('print').onclick=()=>window.print();
+  $('example16').onclick=()=>{choose(batchById.get('E16'),872,0n);$('tabs').scrollIntoView();};
+  $('example18').onclick=()=>{choose(batchById.get('E18'),1000,0n);$('tabs').scrollIntoView();};
+  bindGraph('map');bindGraph('trend');
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[data-key]');
+    if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
+      const b=batchById.get(a.dataset.key);
+      if(location.hash===a.hash){e.preventDefault();choose(b,b.last,defaultMass(b));}
+      if(a.closest('table'))$('tabs').scrollIntoView();
+    }
+    const btn=e.target.closest('button');if(!btn)return;
+    if(btn.hasAttribute('data-copy'))copy();
+    if(btn.hasAttribute('data-save'))save();
+    if(btn.dataset.probe)jumpToDay(+btn.dataset.probe);
+  });
+  readHash();
+  window.addEventListener('hashchange',readHash);
+  const paint=()=>{drawMap();drawTrend();};
+  const observer=new ResizeObserver(paint);
+  observer.observe($('map'));observer.observe($('trend'));
+  window.addEventListener('beforeprint',paint);
+  window.addEventListener('afterprint',paint);
+}
+start();
+</script>
+</body>
+</html>

@@ -1,8 +1,10 @@
 import fs from 'node:fs'
+import {cameraLabel} from '../film/identity.js'
 import {waterPair} from '../film/water.js'
 import {landingPose} from '../scene/motion.js'
+import {finaleTable} from '../film/finale.js'
 import {lockTable} from '../film/lock.js'
-import {permitTable} from '../film/permit.js'
+import {permitTable,lastPermitTable} from '../film/permit.js'
 import {receiptTable} from '../film/receipt.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
@@ -24,7 +26,7 @@ const frames=[],round=x=>+x.toFixed(6)
 for(let i=0;i<=last;i++){
  const clock=atFrame(i),d=data.days[clock.sol-1],s=clock.shot,cam=directed(clock)
  if(!d.active.includes(s.target))throw Error('No '+s.target+' for '+d.sol)
- const source=anchors[s.target],near=source[({machine:'macro',latch:'macro',clutch:'drive',reserve:'waterColumn',cut:'collar',switch:'macro',connect:'macro',tripBank:'trip',busBank:'bus',storage:'store',rotor:'axis',oxygenGrid:'oxygenGrid',oxygenLine:'axis',balance:'waterGrid'})[s.rig]]||source.center
+ const source=anchors[s.target],near=source[({machine:'macro',latch:'macro',clutch:'drive',reserve:'waterColumn',cut:'collar',switch:'macro',connect:'macro',tripBank:'trip',busBank:'bus',storage:'store',rotor:'axis',oxygenGrid:'oxygenGrid',oxygenLine:'axis',balance:'waterGrid',weatherGrid:'grid',firstYield:'yieldMeter',answer:'macro',crown:'macro'})[s.rig]]||source.center
  const delta=near.map((q,k)=>q-cam.eye[k]),fwd=cam.at.map((q,k)=>q-cam.eye[k]),distance=Math.hypot(...delta)
  const pan=(-fwd[2]*delta[0]+fwd[0]*delta[2])/(Math.hypot(fwd[0],fwd[2])*distance)
  frames.push([i,tc(i),clock.sol,round(clock.phase),s.id,s.target,s.rig,...cam.eye.map(round),...cam.at.map(round),cam.mm,cam.aperture,round(cam.focus),round(distance),round(pan),d.population,d.moduleCount,d.eventIds.join('|'),round(d.dust),...Object.values(d.ledger).map(x=>round(x.close))])
@@ -32,8 +34,11 @@ for(let i=0;i<=last;i++){
 csv('frames.csv',[['frame','tc','sol','phase','shot','id','rig','x','y','z','tx','ty','tz','lens_mm','fstop','focus_m','source_m','pan','people','modules','event','dust','oxygen_kg','water_kg','food_kg','energy_kWh'],...frames])
 csv('shots.csv',[['shot','in','out_exclusive','first_sol','last_sol','subject','camera','lens_mm','title','cut'],...shots.filter(s=>s.lo<=through).map(s=>[s.id,tc(s.first),tc(Math.min(s.last,last)+1),s.lo,Math.min(s.hi,through),s.target,s.rig,s.mm,s.title,s.why])])
 csv('events.csv',[['id','start_sol','peak_sol','end_sol','start_tc','peak_tc','out_exclusive','targets','title'],...data.events.map(e=>[e.id,e.start,e.peak,e.end,tc(frameOf(e.start)),tc(frameOf(e.peak,.58)),tc(frameOf(e.end,1)+1),e.targets.join('|'),e.title])])
+write('finale.json',JSON.stringify(finaleTable(data),null,1)+'\n')
 write('lock.json',JSON.stringify(lockTable(),null,2)+'\n')
+write('identities.json',JSON.stringify(frames.map(([f])=>cameraLabel(data,atFrame(f))).filter(Boolean),null,1)+'\n')
 write('water-pair.json',JSON.stringify(frames.map(([f])=>waterPair(data,atFrame(f))).filter(Boolean),null,1)+'\n')
+write('last-permit.json',JSON.stringify(lastPermitTable(data),null,2)+'\n')
 write('permit.json',JSON.stringify(permitTable(data),null,2)+'\n')
 write('receipt.json',JSON.stringify(receiptTable(data),null,2)+'\n')
 write('bus.json',JSON.stringify(busTable(data),null,2)+'\n')
@@ -70,6 +75,22 @@ for(const [code,k] of [['zh-Hans',4],['en',3]]){
  let words=voice.filter(v=>v[2]<(last+1)/FPS).map((v,i)=>[i+1,stamp(v[2]-.06)+' --> '+stamp(Math.min((last+1)/FPS,v[2]+v[1]-v[0]+.18)),v[k]].join('\n')).join('\n\n')+'\n'
  write(code+'.srt',words)
  write(code+'.vtt','WEBVTT\n\n'+words.replace(/(\d\d:\d\d:\d\d),/g,'$1.'))
+}
+// Retain the original recorded sentence regions, and export an additional
+// display cut with frame-exclusive out points. The words must match the take.
+const edit=JSON.parse(fs.readFileSync('film/reading.json'))
+for(let i=0;i<edit.length;i++){
+ const [start,end,id,english,chinese]=edit[i],v=voice[id-1]
+ if(!Number.isInteger(start)||!Number.isInteger(end)||end-start<24||!v||!english||!chinese||
+   start<(edit[i-1]?.[1]??0)||start/FPS<v[2]-.21||end/FPS>v[2]+v[1]-v[0]+.51)throw Error('Caption clock #'+(i+1))
+}
+for(const [i,v] of voice.entries()){
+ if(edit.filter(e=>e[2]===i+1).map(e=>e[3]).join(' ')!==v[3])throw Error('Caption text #'+(i+1))
+}
+for(const [code,k] of [['zh-Hans',4],['en',3]]){
+ const words=edit.filter(v=>v[0]<=last).map((v,i)=>[i+1,stamp(v[0]/FPS)+' --> '+stamp(Math.min(last+1,v[1])/FPS),v[k]].join('\n')).join('\n\n')+'\n'
+ write('read-'+code+'.srt',words)
+ write('read-'+code+'.vtt','WEBVTT\n\n'+words.replace(/(\d\d:\d\d:\d\d),/g,'$1.'))
 }
 const p=chapterList.filter(([s])=>s*FPS<=last)
 write('chapters.ffmeta',';FFMETADATA1\n'+p.map(([s,title],i)=>'[CHAPTER]\nTIMEBASE=1/24\nSTART='+s*24+'\nEND='+(p[i+1]?.[0]*24||last+1)+'\ntitle='+title).join('\n')+'\n')

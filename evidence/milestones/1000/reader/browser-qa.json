@@ -1,0 +1,135 @@
+{
+  "sha256": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+  "browser": "159.0.8154.113",
+  "offline": true,
+  "protocol": "file:",
+  "errors": [],
+  "externalRequests": [],
+  "downloads": {
+    "ledger.csv": {
+      "bytes": 674903,
+      "sha256": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642"
+    },
+    "events.csv": {
+      "bytes": 2685,
+      "sha256": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1"
+    },
+    "modules.csv": {
+      "bytes": 1399,
+      "sha256": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9"
+    },
+    "crew.csv": {
+      "bytes": 2323,
+      "sha256": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba"
+    },
+    "cargo.csv": {
+      "bytes": 9271,
+      "sha256": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7"
+    },
+    "whole-batches.csv": {
+      "bytes": 146835,
+      "sha256": "778a10863e27e5dc5fcfc777c768132fff54bb5464879d0f377050a5cef22d4f"
+    },
+    "water-bounds.csv": {
+      "bytes": 134123,
+      "sha256": "263f0d7d0eed1df92ba72cf429d66ab2b34b193b4e049a74f1117546c31e813b"
+    },
+    "sol-0936.csv": {
+      "bytes": 1871,
+      "sha256": "3d71f3d87986587a741a8f779273843a668681b59af22f928e889375dc9fd08c"
+    }
+  },
+  "clipboard": [
+    {
+      "key": "source-D6",
+      "characters": 449,
+      "sha256": "23b01c37af28875d0631f85a918642cd9bd24fe9c170d3cef6f7c34e075a2d80"
+    },
+    {
+      "key": "water",
+      "characters": 838,
+      "sha256": "48faf3e08f0b1020ddcdb16c0241f655e0f54db7d830737ce933b768b523db49"
+    },
+    {
+      "key": "cargo",
+      "characters": 674,
+      "sha256": "cb4d616fdcac627982cd3293a7410d82d367c3ab3ac1bfd9d41fb803970c52f1"
+    },
+    {
+      "key": "balance",
+      "characters": 530,
+      "sha256": "d31d3886b4273e95b5d85ee109baac4d467d39deb8fcc3113926ee919ab7b559"
+    },
+    {
+      "key": "grid",
+      "characters": 593,
+      "sha256": "75ea462d40eaef11ab28d844ffa32532371c8d1d2177405acd0e9a71d09cc333"
+    },
+    {
+      "key": "storm",
+      "characters": 1277,
+      "sha256": "2de77716f3b76b2aa06cc92c89e625a2e3dc4e9c44946041d24f9f365bd7b21a"
+    },
+    {
+      "key": "day",
+      "characters": 569,
+      "sha256": "c27de2f34eef427cde1cf833639eafb88b3079cb4152da213c9e5f89a25525be"
+    }
+  ],
+  "viewports": [
+    {
+      "width": 1380,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 990,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 820,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 768,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 430,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 390,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 360,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    },
+    {
+      "width": 320,
+      "pageOverflow": 0,
+      "clippedAxisLabels": [],
+      "wideTables": []
+    }
+  ],
+  "checkedDays": 1000,
+  "events": 18,
+  "printPages": 5,
+  "legacyCopy": true,
+  "manualFallback": true,
+  "passed": true
+}

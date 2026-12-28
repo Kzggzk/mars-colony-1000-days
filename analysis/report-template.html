@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="sol-reader" content="赤昼 · 千日查证手册">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>赤昼 · 火星基地的 1,000 日查证手册</title>
+<style>
+:root{--paper:#faf9f5;--ink:#21211e;--sub:#5f605b;--red:#ad3823;--line:#cbc9c0;--dim:#eeece4;--faint:#f6e6dd;--white:#fffefa;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--max:1112px;--gap:clamp(18px,3.5vw,52px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:86px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+h1,h2,h3,h4,p,figure,ul,ol,dl{margin:0}
+h1,h2,h3,h4{line-height:1.34;font-weight:650;text-wrap:balance}
+h1,h2,.serif{font-family:var(--serif)}
+h1{font-size:clamp(39px,4vw,61px);letter-spacing:-.04em;line-height:1.21}
+h2{font-size:clamp(27px,2.65vw,37px);letter-spacing:-.025em}
+h3{font-size:clamp(21px,1.86vw,26px);letter-spacing:-.014em}
+h4{font-size:18px}
+a{color:var(--red);text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);background:var(--white);border-radius:4px}
+button,.button,.pill{cursor:pointer;text-decoration:none;min-height:38px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:7px 13px;font-size:14px;line-height:1.45;font-weight:520;background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:4px}
+button:disabled{opacity:.45;cursor:default}
+button:not(:disabled):hover,.button:hover,.pill:hover{color:var(--red);border-color:var(--red)}
+button.primary,.primary{background:var(--red);color:white;border-color:var(--red)}
+button.primary:hover,.primary:hover{color:white!important;filter:brightness(.9)}
+input,select{min-width:0;max-width:100%;padding:7px 10px;font-size:15px;line-height:1.4}
+:focus-visible{outline:3px solid #b9492d;outline-offset:3px}
+[hidden]{display:none!important}
+a:hover{color:#782414}
+small,.fine,.muted,figcaption{font-size:14px;color:var(--sub);line-height:1.68}
+.mono,.kicker,.num,.mark,.chapter,.date,.file{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.kicker,.eyebrow{font-size:13px;font-weight:600;color:var(--red);letter-spacing:.045em}
+.accent,.negative{color:var(--red)}
+.wrap{width:min(calc(100% - 2*var(--gap)),var(--max));margin:auto}
+.line,.actions,.meta,.nav,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.line{justify-content:space-between}
+.mast{position:sticky;top:0;background:var(--paper);z-index:8;border-bottom:1px solid var(--line)}
+.mast .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;min-height:72px}
+.wordmark{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);white-space:nowrap;font-weight:680}
+.wordmark strong{font:700 25px/1 var(--serif);letter-spacing:.12em}
+.wordmark svg{flex:none;width:26px;height:26px;display:block;color:var(--red)}
+.nav{justify-content:center;gap:clamp(14px,2.4vw,36px);font-size:15px}
+.nav a{color:var(--ink);text-decoration:none;padding:9px 0}
+.nav a:hover{color:var(--red)}
+.search{position:relative;display:flex;gap:5px;align-items:stretch;width:305px}
+.search input{width:100%;flex:1;min-height:40px;background:var(--white)}
+.search button{padding-inline:12px}
+.search .results{position:absolute;top:calc(100% + 8px);right:0;background:var(--white);box-shadow:0 8px 28px #462e1f20;border:1px solid var(--line);border-radius:4px;max-height:55vh;overflow:auto;width:min(420px,90vw);z-index:30}
+.results a,.results p{display:block;padding:12px 16px;font-size:15px;text-decoration:none;border-bottom:1px solid var(--dim);color:inherit}
+.results a:hover,.results a:focus{background:var(--dim)}
+.results b{color:var(--red);font-weight:600}
+.hero{padding:clamp(40px,5vw,72px) 0 42px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero h1{margin:16px 0 20px}
+.hero .lead{max-width:31em;font-size:17px;line-height:1.83}
+.hero .actions{margin-top:20px}
+.hero figcaption{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.hero .chartHead{border-top:2px solid var(--ink);padding-top:11px;font-size:15px;font-weight:600}
+.chartHead .date{font-size:13px}
+.chart{width:100%;display:block}
+.chart text{font-family:var(--mono);fill:var(--sub);font-size:13px}
+.chart text.special{font-family:inherit;font-weight:600;fill:var(--red);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:18px 0}
+.stats div{display:flex;align-items:baseline;justify-content:center;gap:12px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats strong{font:550 clamp(22px,2.2vw,32px)/1.15 var(--mono);letter-spacing:-.05em}
+.stats span{color:var(--sub);font-size:14px}
+.section{padding:50px 0 44px;border-bottom:1px solid var(--line)}
+.secHead{display:flex;align-items:baseline;gap:15px;margin-bottom:12px}
+.chapter{font-size:15px;color:var(--red);letter-spacing:.03em}
+.intro{color:var(--sub);max-width:53em;margin-bottom:20px}
+.tableWrap{width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+table{width:100%;border-collapse:collapse;line-height:1.52;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+thead th{color:var(--sub);font-size:14px;font-weight:500;border-top:1px solid var(--line);border-bottom:1px solid var(--ink)}
+tbody th{font-weight:560}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom-color:var(--line)}
+tr.focus td,tr.focus th{background:var(--dim);font-weight:600}
+td small{display:block}
+.compact th,.compact td{padding-block:7px;font-size:14px}
+.nowrap{white-space:nowrap}
+.axis{width:22%}
+.spark{width:100%;height:38px;display:block}
+.ledger td,.balance td{font-family:var(--mono)}
+.balance td a,.ledger td a{font-family:inherit}
+.balance .label span{display:block}
+.balance .label span{font:12px var(--mono);color:var(--sub);margin-top:2px}
+.balance .num,.balance .negative{white-space:nowrap}
+.balance td small{font:13px/1.6 var(--mono)}
+.footnote{margin-top:12px}
+.details{border-block:1px solid var(--line);margin-top:15px}
+.details+.details{border-top:none;margin-top:0}
+summary{cursor:pointer;list-style:none;padding:13px 0;display:flex;gap:12px;align-items:baseline;font-weight:580;line-height:1.55}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:19px var(--mono);margin-left:auto;color:var(--red)}
+details[open]>summary::after{content:"−"}
+.details .inside{padding:0 0 19px;max-width:100%}
+.inside p+p,.body p+p{margin-top:10px}
+.explain{font-size:15px;line-height:1.8}
+.proof{display:grid;grid-template-columns:minmax(185px,27%) minmax(0,1fr);gap:var(--gap);padding-block:30px;border-top:1px solid var(--line)}
+.proof:last-child{padding-bottom:0}
+.proof h3{margin:7px 0 14px}
+.proof .actions{margin-top:16px;gap:8px}
+.proof .body p{max-width:51em}
+.body .tableWrap{margin-top:15px}
+.body .tableWrap+p{margin-top:12px}
+.formula{margin-top:13px;background:var(--dim);padding:11px 16px;font:15px/1.7 var(--mono);overflow-wrap:anywhere}
+.strong{font-weight:650}
+.highlight{color:var(--red);font-weight:620}
+.sourcelinks{display:flex;align-items:center;flex-wrap:wrap;gap:9px;color:var(--sub);font-size:14px;margin-top:12px}
+.sourcelinks a{font:14px var(--mono);padding:2px 0}
+.sourcelinks a:not(:last-child){margin-right:3px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0;flex-wrap:wrap}
+.toolbar form{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.toolbar input{width:98px}
+.toolbar select{max-width:100%}
+.toolbar button{min-height:40px}
+.toolbar .hint{font-size:14px;color:var(--red);width:100%}
+.tape{display:flex;align-items:center;flex-wrap:wrap;gap:9px 23px;font-size:15px;margin-top:15px}
+.tape strong{font-family:var(--mono);font-size:17px;font-weight:600}
+.info{border-left:3px solid var(--red);background:var(--dim);padding:15px 18px;margin:10px 0 17px}
+.info h3{font-size:19px;margin-bottom:4px}
+.info .actions{margin-top:10px}
+.info:empty{display:none}
+.panelHead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:13px;flex-wrap:wrap}
+.panelHead h3{font-family:var(--mono);font-weight:600}
+.pill{font:14px var(--mono);padding:5px 9px;min-height:35px}
+.tiny{font-size:13px;margin:0;padding:5px 9px;min-height:34px}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
+[data-selected=true],.tabs [aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.panelTools{margin-top:16px}
+.matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px var(--gap);margin-top:17px}
+.matrix p{border-top:1px solid var(--line);padding-top:10px}
+.listing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.facility{padding:14px 0 18px;border-top:1px solid var(--line)}
+.facility h4{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.facility p{margin:6px 0 10px}
+.facility .count{font:15px var(--mono);color:var(--sub)}
+.facility .pill{font-size:13px;gap:6px}
+.facility .pill small{font-size:12px;color:var(--sub)}
+.facility [data-selected=true] small{color:white}
+.sourcesFilter{display:flex;gap:10px;margin:17px 0;align-items:center;flex-wrap:wrap}
+.sourcesFilter input{flex:1;min-width:195px;max-width:100%}
+.source{border-top:1px solid var(--line);font-size:15px}
+.source[open]{padding:0 14px 18px;background:var(--white)}
+.source>summary{font-weight:530;overflow-wrap:anywhere}
+.source>summary span{font:14px var(--mono);min-width:3em;color:var(--red)}
+.source .note{white-space:pre-line;line-height:1.85;max-width:56em;overflow-wrap:anywhere}
+.source .links{display:grid;gap:6px;margin:11px 0;overflow-wrap:anywhere}
+.entry,.item{overflow-wrap:anywhere}
+.downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.download{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:14px 0;border-top:1px solid var(--line);align-items:center}
+.download .file{font-size:13px;color:var(--sub);display:block;overflow-wrap:anywhere}
+.finger{margin-top:10px;display:grid;gap:8px}
+.finger code{display:block;overflow-wrap:anywhere;font:12px/1.6 var(--mono)}
+.assume{padding-left:1.3em}
+.assume li{margin-block:10px}
+footer{padding:20px 0 48px}
+#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);padding:11px 18px;background:var(--ink);color:white;font-size:14px;box-shadow:0 4px 24px #17142015;border-radius:4px;z-index:30;width:max-content;max-width:calc(100% - 28px)}
+dialog{width:min(580px,92%);padding:25px;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:5px}
+dialog::backdrop{background:#231b1190}
+dialog textarea{width:100%;margin:10px 0;min-height:180px;padding:12px}
+.printRefs{display:none}
+.skip{position:absolute;top:-100px;left:0;background:#fff;padding:10px;z-index:100}
+.skip:focus{top:10px}
+@media(max-width:970px){
+ .mast .wrap{gap:16px}.nav{gap:16px}.search{width:275px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+ .stats div{gap:8px}.hero .lead{font-size:16px}
+ .wordmark strong{font-size:22px}
+}
+@media(max-width:805px){
+ html{scroll-padding-top:120px}
+ .mast .wrap{grid-template-columns:auto minmax(0,1fr);gap:0 24px;padding:10px 0 4px}
+ .search{grid-column:2;grid-row:1;width:100%;justify-self:end;max-width:350px}
+ .nav{grid-column:1/-1;grid-row:2;justify-content:space-between;font-size:14px;gap:8px}
+ .hero{grid-template-columns:1fr;gap:28px;padding:32px 0 28px}
+ .hero h1{font-size:clamp(37px,7.3vw,50px);margin-block:12px 16px}
+ .hero .lead{max-width:100%}.hero figure{max-width:610px;margin:auto;width:100%}
+ .proof{grid-template-columns:1fr;gap:14px;padding-block:25px}
+ .proof h3{margin:4px 0 6px}.proof .actions{margin-top:9px}
+ .stats{grid-template-columns:repeat(2,1fr);gap:18px 0}
+ .stats div:nth-child(3){border:0}
+ .listing,.downloads{grid-template-columns:1fr}
+ .section{padding:34px 0 30px}
+ .axis{width:17%}
+ .sumTable,.sumTable tbody,.sumTable tr{display:block}
+ .sumTable thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .sumTable tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .sumTable td,.sumTable th{display:flex;justify-content:space-between;padding-inline:0;gap:4px;overflow-wrap:anywhere}
+ .sumTable td::before{content:attr(data-title);color:var(--sub);flex:none}
+ .sumTable th{border-top:1px solid var(--ink)}
+ .sourcesFilter input{min-width:158px;font-size:16px}
+ .toolbar select{width:100%}
+}
+@media(max-width:560px){
+ body{font-size:15px}.mast .wrap{gap:1px 12px}.wordmark strong{font-size:20px}.wordmark svg{width:21px;height:21px}
+ .wordmark{gap:4px}.search input,.toolbar input,.toolbar select{font-size:16px}.search input{padding:7px}
+ .search input::placeholder{font-size:12px}.search button{font-size:13px;padding-inline:9px}
+ .hero h1{font-size:clamp(34px,9.5vw,46px)}
+ .hero .chartHead{font-size:14px}
+ .hero .actions{gap:7px}.hero .actions a{font-size:13px}
+ .balance .axis{display:none}
+ table{font-size:13px}th,td,.compact th,.compact td{font-size:13px;padding-inline:4px;padding-block:9px}
+ thead th{font-size:12px}.balance .num{font-size:12px}td small{font-size:12px}
+ .ledger td{font-size:clamp(10px,3vw,13px);padding-inline:2px;letter-spacing:-.4px}
+ .ledger th{padding-inline:3px;white-space:nowrap;font-size:12px}
+ .ledger th:first-child{padding-left:0}
+ .matrix{grid-template-columns:1fr}
+ .actions{gap:7px}.fine,.muted,figcaption,small{font-size:13px}
+ .secHead{gap:10px}.chapter{font-size:13px}
+ .proof .body p{line-height:1.8}
+ .tape{gap:7px 13px;font-size:14px}.tape strong{font-size:15px}
+ .stats div{gap:6px}.stats span{font-size:13px}
+ .tabs{gap:7px}.tabs button{font-size:13px;padding-inline:9px}
+ .sourcesFilter input{width:100%}.sourcesFilter select{font-size:14px;max-width:46%}
+ .info{padding:12px}
+ .toolbar input{width:72px}.toolbar button{padding-inline:10px}.toolbar form{gap:5px}
+ .chart text{font-size:16px}.chart text.special{font-size:16px}
+}
+@media(max-width:380px){
+ .toolbar form>label{font-size:13px}.toolbar input{width:61px}
+ .nav{font-size:13px}.mast .wrap{gap:0 8px}
+ .search input::placeholder{font-size:11px}
+ .search button{padding-inline:7px}
+ .stats div{flex-direction:column;align-items:center;gap:3px}
+}
+@page{size:A4;margin:16mm 15mm 16mm}
+@media print{
+ html{scroll-padding:0}body{font-size:10pt;background:white;line-height:1.55}
+ .wrap{width:100%;max-width:none}
+ .mast{position:static}.mast .wrap{display:block;min-height:0;padding:0 0 8pt}
+ .mast .wordmark{font-size:16pt}.wordmark svg{width:20pt;height:20pt}
+ nav,.nav,button,.button,.pill,.search,.toolbar,.skip,.actions,.downloads,.sourcesFilter,.noPrint,#toast,.tabs,dialog{display:none!important}
+ a{color:inherit;text-decoration:none}
+ .hero{padding:16pt 0;grid-template-columns:.95fr 1.05fr;gap:20pt}.hero .lead{font-size:10pt}
+ .hero h1{font-size:24pt;margin:8pt 0}.hero figcaption,.fine,.muted,small,figcaption{font-size:9pt}
+ .stats{grid-template-columns:repeat(4,1fr);padding:10pt 0}
+ .stats div{flex-direction:row;gap:6pt}
+ .stats div:nth-child(3){border-left:1px solid var(--line)}
+ .sumTable{display:table}.sumTable tbody{display:table-row-group}.sumTable tr{display:table-row}.sumTable td,.sumTable th{display:table-cell}
+ .sumTable thead{position:static;clip-path:none;width:auto;height:auto;overflow:visible}
+ .sumTable td::before{content:none}
+ #downloads:not(:has(details[open])){display:none}
+ #downloads .secHead,#downloads>.intro,#ledger>.intro,#inventory>.intro,footer a{display:none}
+ .listing{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facility .pill{display:inline!important}.facility .pills{display:flex!important;gap:1pt 4pt}
+ .facility .pill small::before{content:"·"}
+ #inventory .secHead::after{content:"编号 · 投运日";font-size:9pt;color:var(--sub)}
+ #inventory::after{content:"另计 T01 · 1，合计 62 个模块。";font-size:9pt;color:var(--sub)}.stats strong{font-size:15pt}.stats span{font-size:9pt}
+ .section{padding:17pt 0 11pt}.secHead{margin-bottom:5pt}h2{font-size:17pt}h3{font-size:13pt}
+ .proof{display:block;padding:12pt 0;break-inside:avoid}.proof h3{margin:4pt 0 6pt}
+ .proof .kicker,.kicker{font-size:9pt}.intro{margin-bottom:10pt}
+ .tableWrap{overflow:visible}
+ th,td,thead th,.compact th,.compact td,td small,.balance td small{font-size:9pt;padding:4pt 3pt}
+ h1,h2,h3,h4,summary,.secHead{break-after:avoid}
+ tr,table,figure,.info,.facility,details[open].source,.panelHead{break-inside:avoid}
+ .printRefs{display:grid;grid-template-columns:1fr 1fr;gap:5pt 15pt;font-size:9pt;margin-top:9pt}.printRefs a{color:var(--red);text-decoration:underline}.details:not([open]),.source:not([open]),.source>summary::after,summary::after{display:none}
+ .source .links a::after{content:"  " attr(href);font:8pt/1.4 var(--mono);overflow-wrap:anywhere}
+ .source{font-size:10pt}.source .links{gap:3pt}.sourcelinks,.sourcelinks a{font-size:9pt}
+ .matrix{font-size:9pt}.listing{gap:0 20pt}.listing p{font-size:9pt}
+ .facility{padding:8pt 0}.facility h4{font-size:11pt}.facility .count{font-size:9pt}
+ .facility .pill{display:inline;font-size:8pt;padding:0;min-height:0;border:0}.facility .pills{gap:1pt 6pt}
+ .facility .pill small{font-size:7pt;margin-left:2pt}
+ .formula{font-size:9pt;padding:6pt 9pt}.footnote,.info{margin-block:6pt}
+ #ledger,#inventory{break-before:page}
+ footer{padding:6pt 0}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast"><div class="wrap">
+<a class="wordmark" href="#main" aria-label="赤昼 · 返回开头"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="currentColor"/><path d="M1 18L9 13L15 17L22 11L27 13" fill="none" stroke="#faf9f5" stroke-width="2"/></svg><strong>赤昼</strong></a>
+<nav class="nav" aria-label="章节"><a href="#balance">四环</a><a href="#proof">反证</a><a href="#ledger">日账</a><a href="#inventory">设施</a><a href="#sources">出处</a><a href="#downloads">下载</a></nav>
+<form class="search" id="search"><input id="query" type="search" autocomplete="off" aria-label="查火星日、事件、设施、成员或出处" placeholder="查 936、E17、温室…" maxlength="100"><button type="submit" class="primary">查找</button><div id="results" class="results" aria-live="polite" hidden></div></form>
+</div></header>
+<noscript><p>请在浏览器中启用本地 JavaScript 后重新打开本页。全部数据已内嵌，查账无需网络。</p></noscript>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="title">
+<div><div class="kicker">火星基地　/　1,000 日查证手册</div>
+<h1 id="title">仓里有余粮，<br>途中够吃吗？</h1>
+<p class="lead" id="lead"></p>
+<div class="actions"><a class="button primary" href="#cargo">查这笔干粮</a><a class="button" href="#water">查回收率下限</a></div>
+</div>
+<figure><div class="chartHead line"><span>干粮库存的起落</span><span class="date">kg · 93% 基准</span></div>
+<div id="heroChart"></div>
+<figcaption>每次陡升都对应一笔到货。<a href="#event-E16">第 872 日</a>与<a href="#event-E18">第 967 日</a>的两批货，分量和到达时机同样重要。</figcaption></figure>
+</section>
+<div class="stats" id="stats" aria-label="期末规模"></div>
+<p class="fine footnote">模拟重建，非任务预测。1 个火星日（Sol）为 24 小时 39 分 35.244 秒。基准按居民用水回收 93% 计算，轨道补给已预置。日账能核收支，无法回答夜间峰值、健康或工程安全问题。</p>
+<section id="balance" class="section"><div class="secHead"><span class="chapter">01</span><h2>哪一天，余量最小？</h2></div>
+<p class="intro">日末库存是仓里还剩多少。生产余量比较当天能提供的量和需求。余量为负时可以动用库存，实际未供才算欠供。点日号可查原账。</p>
+<div id="balances"></div>
+<div class="actions panelTools"><button data-copy="balance">复制四环引用</button><a class="button" href="#sol-1000">看末日日账</a><button data-download="ledger.csv">下载千日日账</button></div>
+<details class="details" id="totals"><summary>千日总量怎样对平？</summary><div class="inside" id="totalBody"></div></details>
+</section>
+<section id="proof" class="section"><div class="secHead"><span class="chapter">02</span><h2>四个能推翻直觉的检验</h2></div>
+<p class="intro">只有回收率试验重算了整套收支。其余检验固定原有日期、人口和负载或收成，只问指定条件改变时，账面能否成立。</p>
+<div id="proofs"></div>
+</section>
+<section id="ledger" class="section"><div class="secHead"><span class="chapter">03</span><h2>把结论对到当天</h2></div>
+<p class="intro">任选第 1–1,000 日，或从 18 个事件中挑一笔查账。到货和新成员当日入账，生产和消耗都在日末结算。</p>
+<div class="toolbar">
+<form id="goDay"><button type="button" id="previous" aria-label="前一日">前一天</button><label for="dayNumber">Sol</label><input id="dayNumber" inputmode="numeric" aria-label="火星日" maxlength="4"><button class="primary">定位</button><button id="next" type="button" aria-label="后一日">后一天</button></form>
+<select id="eventSelect" aria-label="按事件定位"></select><p id="dayError" class="hint" role="alert" hidden></p>
+</div>
+<div id="dayInfo" aria-live="polite"></div>
+<div class="actions panelTools"><button data-copy="day">复制当天引用</button><button id="dayFile">下载当日 CSV</button><button data-download="events.csv">下载事件表</button></div>
+</section>
+<section id="inventory" class="section"><div class="secHead"><span class="chapter">04</span><h2>8 类设施和第一顶帐篷</h2></div>
+<p class="intro">共 61 个后续模块，另有 <a href="#module-T01">T01 始发帐篷</a>。编号后的数字为投运日。点击编号可查当日账目、在役状态、相关事件与入住名单。</p>
+<div id="facilityList" class="listing"></div>
+<div class="actions panelTools"><button data-download="modules.csv">下载设施表</button><button data-download="crew.csv">下载成员表</button></div>
+</section>
+<section id="sources" class="section"><div class="secHead"><span class="chapter">05</span><h2>模型用了什么依据？</h2></div>
+<p class="intro" id="sourceIntro"></p>
+<details class="details" id="assumptions"><summary>查看模型假设与量纲</summary><div class="inside explain"><ol class="assume" id="specList"></ol></div></details>
+<div class="sourcesFilter"><input type="search" id="sourceQuery" aria-label="筛选原始出处" placeholder="编号、机构或关键词"><select id="sourceKind" aria-label="依据分类"><option value="">全部类别</option><option value="S">环境与生命保障</option><option value="D">风尘与收获</option><option value="W">地貌与设施</option><option value="A">时间与制作</option></select><button id="clearSources">重置</button><span class="fine" id="sourceCount" aria-live="polite"></span></div>
+<div class="printRefs" id="printRefs"></div>
+<div id="sourceList"></div>
+<div class="actions panelTools"><button id="moreSources" aria-expanded="false" aria-controls="sourceList">展开全部出处</button></div>
+</section>
+<section id="downloads" class="section"><div class="secHead"><span class="chapter">06</span><h2>带走可复核的数据</h2></div>
+<p class="intro">每份 CSV 都已装入本页，下载无需联网。表头保留英文字段，质量用 kg，电量用 kWh，逐日量按火星日计。可用下面的文件指纹核对内容。</p>
+<div class="downloads" id="fileList"></div>
+<details class="details" id="dictionary"><summary>CSV 字段与核对方法</summary><div class="inside explain">
+<p>ledger.csv 每日一行。oxygen / water / food / energy 分别为氧气、水、干粮、电力。每环 open 开仓、delivered 到货、produced 生产、recycled 回收、demand 需求、used 实供、loss 损失、spill 弃置、close 收仓、shortfall 未供、cap 仓容。干粮仓容留空表示本情景未设置上限。margins 是生产余量，cumulativeShortfall 是累计未供。</p>
+<p>water-bounds.csv 每行只考虑从第 1 日到该日。criticalFraction 为最低可行回收率，bindingStart 和 bindingEnd 给出最紧区间。gridBelow 为下方一档，门槛为零时无更低档，留空。gridAtOrAbove 为等于或高于门槛的第一档，档距 0.001 个百分点。grossGapKg 是累计居民毛缺口，netGapKg 是对应净补水缺口。首缺日留空表示截至当日没有欠供。</p>
+<p>whole-batches.csv 每行是一组撤货清单。none 表示不撤，竖线分隔事件。firstMissSol 为空表示全供。actualClosingKg 按每天实际发放扣库，signedClosingKg 假定每餐照供。末尾整数列除以 ticksPerKg 可避开显示舍入。cargo.csv 则单独改变一批量或到货日，delayCensored 为 true 表示只看到截点，无法断定更晚的极限。</p>
+<p>modules.csv 的 sol 是投运日。crew.csv 的 sol 是到达日，home 记录住处。events.csv 中 start、peak、end 含首尾，故障日和尘暴观测点由 targets 标示。全部 CSV 为 UTF-8，保留了未舍入的原始账目或明列的分数及整数单位。</p>
+</div></details>
+<details class="details" id="verification"><summary>交叉复算与文件指纹</summary><div class="inside explain" id="verified"></div></details>
+<div class="actions panelTools"><button id="print">打印或存为 PDF</button><span class="fine">打印当前选中的日账和展开的出处。</span></div>
+</section>
+</main>
+<footer class="wrap line fine"><span>赤昼　/　模拟重建　·　已封存第 1–1,000 日</span><a href="#main">回到开头 ↑</a></footer>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="copyDialog"><h3>复制这段引用</h3><p>浏览器未放行自动复制。文本已选中，可用系统复制命令。</p><textarea aria-label="完整引用" id="copyText" readonly></textarea><button id="closeCopy">关闭</button></dialog>
+<script id="dataset" type="application/json">@@PAYLOAD@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('dataset').textContent);
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const number=(x,n=3)=>Number(x).toLocaleString('en-US',{maximumFractionDigits:n}).replace(/^-/, '−');
+const exact=x=>number(x,9);
+const text=(id,s)=>{$(id).textContent=s;};
+const put=(id,s)=>{$(id).innerHTML=s;};
+const fields=(name)=>{
+  const [head,...rows]=D.files[name].trimEnd().split(/\r?\n/);
+  const cols=head.split(',');
+  return rows.map(line=>Object.fromEntries(line.split(',').map((value,i)=>[cols[i],value])));
+};
+const rows=fields('ledger.csv'), bounds=fields('water-bounds.csv');
+const day=n=>rows[n-1], range=(a,b)=>a===b?''+a:a+'–'+b;
+const list=(s)=>s?s.split('|'):[];
+const sol=(n,title='第 '+n+' 日')=>`<a class="daylink" href="#sol-${n}">${escape(title)}</a>`;
+const link=(address,label)=>`<a href="#${address}">${escape(label)}</a>`;
+const ctl=(address,label)=>`<a class="button" href="#${address}">${escape(label)}</a>`;
+const modLink=id=>link('module-'+id,id);
+const pill=(id,title)=>`<a class="pill" href="#${id}">${escape(title)}</a>`;
+const copyButton=(key,title='复制引用')=>`<button data-copy="${key}">${title}</button>`;
+const downloadButton=(key,title)=>`<button data-download="${key}">${escape(title)}</button>`;
+const refLinks=ids=>`<div class="sourcelinks"><span>查依据</span>${ids.map(k=>link('source-'+k,k)).join('')}${link('assumptions','模型假设')}</div>`;
+const cited=new Map();
+const refs=new Map(D.sources.map(s=>[s.id,s]));
+const dataHash=D.fingerprints['data/state.json'];
+const evMap=new Map(D.events.map(e=>[e.id,e]));
+const moMap=new Map(D.modules.map(m=>[m.id,m]));
+const peMap=new Map(D.crew.map(c=>[c.id,c]));
+const asText=(node)=>node?.textContent||'';
+function reference(s) {
+  return `[${s.id}] ${s.note}\n${s.links.map(([name,url])=>name+' — '+url).join('\n')}\n${s.id.startsWith('D')?'docs/DUST.md':'SOURCES.md'} · 核对日期 2026-12-28 UTC`;
+}
+function cite(key,body,record,ids=[]) {
+  const external=ids.map(id=>refs.get(id)).map(s=>`[${s.id}] ${s.links[0][0]} — ${s.links[0][1]}`).join('\n');
+  cited.set(key,`《赤昼 · 火星基地的 1,000 日查证手册》\n${body}\n依据　${record}\n模拟重建，非任务预测。原始日账 data/state.json · SHA-256 ${dataHash}${external?'\n外部依据（核对日 2026-12-28 UTC）\n'+external:''}`);
+}
+function table(title,heads,body,cls='') {
+  return `<div class="tableWrap"><table class="${cls}" aria-label="${escape(title)}"><thead><tr>${heads.map(h=>'<th scope="col">'+h+'</th>').join('')}</tr></thead><tbody>${body.map(r=>`<tr${r.focus?' class="focus"':''}><th scope="row">${r[0]}</th>${r.slice(1).map((v,i)=>'<td data-title="'+escape(heads[i+1])+'">'+v+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function lineChart(k,hero=false){
+  const vals=rows.map(x=>+x[k+'_close']),max=Math.max(...vals);
+  const w=hero?552:188,h=hero?246:38,pad=hero?72:2,right=hero?12:2;
+  const b=hero?216:34,top=hero?25:4,cap=hero?Math.ceil(max/3000)*3000:max;
+  const x=t=>pad+(t-1)*(w-pad-right)/999,y=v=>b-(b-top)*v/cap;
+  const path=vals.map((v,i)=>(i?'L':'M')+x(i+1).toFixed(2)+' '+y(v).toFixed(2)).join('');
+  const marker=hero?[872,967]:[vals.indexOf(Math.min(...vals))+1];
+  const axes=hero?[0,cap/3,2*cap/3,cap].map(a=>`<path d="M${pad} ${y(a)}H${w-right}" stroke="#d8d5ca"/><text x="${pad-7}" text-anchor="end" y="${y(a)+4}">${number(a)}</text>`).join('')+
+    [1,250,500,750,1000].map(t=>`<text y="239" x="${x(t)}" text-anchor="${t===1?'start':t===1000?'end':'middle'}">${t}</text>`).join(''):'';
+  const label=D.minimum.find(a=>a.key===k).label+'库存，第 1 至 1,000 日';
+  return `<svg class="${hero?'chart':'spark'}" role="img" aria-label="${label}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="${hero?'xMidYMid meet':'none'}">
+    <title>${label}，日末 ${number(vals.at(-1))}</title>${axes}
+    <path d="${path}V${b}H${pad}Z" fill="${hero?'#d8b4a2':'#d5d1c5'}" fill-opacity=".35"/>
+    <path d="${path}" fill="none" stroke="#34352e" stroke-width="${hero?2.2:1.4}" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    ${marker.map(t=>`<circle cx="${x(t)}" cy="${y(vals[t-1])}" r="${hero?4:2.8}" fill="#ad3823"/>`).join('')}
+    ${hero?`<text class="special" x="${x(872)-9}" y="${y(vals[871])-8}" text-anchor="end">E16</text>
+    <text class="special" x="${x(967)-3}" y="${y(vals[966])-13}" text-anchor="middle">E18</text>
+    <text y="13" x="${pad}" font-size="12">Sol 1 — 1000</text>`:''}</svg>`;
+}
+function overview(){
+  const last=rows.at(-1), f=D.cargoFirst, p=D.population;
+  put('lead',`${p.end} 人的基地在第 1,000 日还剩 <b>${number(last.food_close,1)} kg</b> 干粮，千日间没有断供。若只撤去倒数第二批 6,100 kg 干粮，期末差额仍为正，途中却有 <b class="accent">${f.daysWithUnservedDemand} 天</b>吃不够。`);
+  put('heroChart',lineChart('food',true));
+  put('stats',[[p.end,'名居民'],[p.finalBeds,'张床位'],[p.modules,'个模块'],[D.events.length,'个事件']].map(([n,s])=>`<div><strong>${n}</strong><span>${s}</span></div>`).join(''));
+  const m=D.minimum;
+  const body=m.map(r=>`<tr><th scope="row" class="label">${r.label}<span>${r.unit}</span></th><td class="axis">${lineChart(r.key)}</td>
+    <td><span class="num">${number(r.stock)}</span><small>${sol(r.stockDay,'Sol '+r.stockDay)}</small></td>
+    <td><span class="negative">${number(r.margin,4)}</span><small>${sol(r.first,'Sol '+range(r.first,r.last))}</small></td>
+    <td><span class="num">${number(r.terminal)}</span></td></tr>`).join('');
+  put('balances',`<div class="tableWrap"><table class="balance" aria-label="四环最低库存与最低生产余量"><thead><tr><th>资源</th><th class="axis">千日库存趋势</th><th>最低日末库存</th><th>最小日余量</th><th>末日库存</th></tr></thead><tbody>${body}</tbody></table></div>
+    <p class="fine footnote">氧气按产能减耗氧，水按采水能力减净补水，干粮按自产减需求，电力按发电减用电。日余量单位为 kg/sol 或 kWh/sol。库存曲线各自从零起算，红点为首次最低值。</p>`);
+  const sums=['open','delivered','produced','recycled','used','spill','close'];
+  const item=m.map(r=>[r.label+' '+r.unit,...sums.map(k=>number(D.opening[r.key][k]))]);
+  put('totalBody',table('四环累计收支',['单位','开仓','到货','生产','回收','实供','弃置','收仓'],item,'compact sumTable')+
+    '<p class="fine footnote">开仓 + 到货 + 生产 + 回收 − 实供 − 损失 − 弃置 = 收仓。千日基准各环未供与损失均为零，电力弃置表示未消纳电量。逐日浮点计算可能产生远小于 0.00001 的尾差。</p>');
+  cite('balance','93% 基准四环均供满。\n'+m.map(r=>`${r.label}最低日末库存 ${exact(r.stock)} ${r.unit}（Sol ${r.stockDay}），最小日生产余量 ${exact(r.margin)} ${r.unit}/sol（Sol ${range(r.first,r.last)}），末仓 ${exact(r.terminal)} ${r.unit}。`).join('\n'),
+       'data/ledger.csv · *_close 与 margins_*。氧水按生产上限，干粮和电按当天实产。');
+}
+function proof(id,n,kicker,title,body,sources,copy,ref){
+  cite(id,copy,'evidence/milestones/1000/'+ref,sources);
+  return `<article class="proof" id="${id}"><div><div class="kicker">${n}　/　${kicker}</div><h3>${title}</h3>
+    <div class="actions">${copyButton(id)}</div></div><div class="body">${body}${refLinks(sources)}</div></article>`;
+}
+function proofs(){
+  const w=D.water, low=w.gridBelow, high=w.gridAtOrAbove, exactRate=D.interval, b=exactRate.binding, alt=w.comparison90;
+  const water=proof('water','A','居民回收率','相差 0.001 个百分点，够不够？',
+    `<p>只改变居民用水回收率。按千日的设备与人口，最低可行值是 <strong class="highlight">${number(exactRate.requiredPercent,8)}%</strong>。在这个值上，最后一天刚好用空水箱。</p>`+
+    table('水回收边界',['回收率','首次欠供','累计净缺 kg','末仓 kg'],[alt,low,high].map(x=>[x.percent+'%',x.firstWaterShortSol?sol(x.firstWaterShortSol,'Sol '+x.firstWaterShortSol):'无',number(x.netGapKg,4),number(x.waterKg,4)]),'compact')+
+    `<p class="fine">${low.percent}% 时，居民毛循环水少供 ${number(low.grossGapKg,4)} kg，折合缺 ${low.netGapKg} kg 净补水。毛缺口和净缺口不能相加。</p>
+    <details class="details"><summary>查最紧的 ${b.end-b.start+1} 日与精确分数</summary><div class="inside explain">
+    <p>遍查 ${number(exactRate.numberOfIntervals)} 个连续区间，${sol(b.start)}至${sol(b.end)}最紧。期初至多 ${number(b.openingLimitKg)} kg，期间最多采 ${number(b.availableMiningKg)} kg，温室净用 ${number(b.greenhouseKg)} kg，剩 ${number(b.openingLimitKg+b.availableMiningKg-b.greenhouseKg)} kg 抵居民循环损耗。</p>
+    <div class="formula">1 − 71,988 / 800,960 = ${escape(exactRate.exactRate)}</div>
+    <p>80% 至 99% 按 0.5 个百分点抽查 ${D.scan.ratesChecked} 档，最低通过档 ${D.scan.lowestFullySuppliedPercent}%。缩小步长和精确求界，回答的问题不同。回收率取恒定值，前提包括采水能力与电力保障。临界值没有维护余地。</p>
+    <p>${sol(497)}的 90% 试验水箱刚空，次日才首次欠供。千日累计未供毛循环水 ${number(alt.grossGapKg)} kg，折净补水 ${number(alt.netGapKg)} kg。优先满足温室后，居民按实际用量回收。失供后继续记账仅供比较。</p>
+    <div class="actions panelTools">${downloadButton('water-bounds.csv','下载逐日门槛')}${ctl('sol-573','看区间首日')}</div></div></details>`,
+    ['S13','S14','S17','S18'],
+    `居民水回收率的千日下界为 ${exactRate.exactRate}，约 ${number(exactRate.requiredPercent,10)}%，约束区间为 Sol ${b.start}–${b.end}。${low.percent}% 在 Sol ${low.firstWaterShortSol} 少供净水 ${low.netGapKg} kg，${high.percent}% 仍余 ${high.waterKg} kg。只改恒定居民回收率，温室优先。`,
+    'interval.json · primaryWaterBound 与 frontier.json · rows[999]。');
+  const c=D.cargoFirst, food=D.food, cov=D.coverage;
+  const cargo=proof('cargo','B','货物与餐次','只撤倒数第二批，缺口藏在哪里？',
+    `<p>只撤去${sol(872)}的干粮，16 人照常入住。${sol(c.firstMissSol)}首次少供 <strong class="highlight">${number(c.firstUnservedKg)} kg</strong>。${sol(967)}新货恢复当日供餐，前 9 日的旧缺仍然存在。</p>`+
+    table('取消整批干粮',['撤去批次','首缺日','累计未供 kg','末日实仓 kg'],D.cargo.slice(0,4).map(x=>[x[0]==='none'?'保留全部':x[0].split('|').map(id=>link('event-'+id,id)).join('、'),x[3]?sol(x[3],x[3]):'无',number(x[5]),number(x[6])]),'compact')+
+    `<p>只看末仓会算出 ${number(c.signedClosingIfAllDemandWereMetKg)} kg 的正差。按实际发放扣库，末日还剩 ${number(c.physicalClosingAfterRationingKg)} kg，两者相差的 ${number(c.cumulativeUnservedKg)} kg 就是此前没吃到的量。</p>
+    <details class="details"><summary>查全部 1,024 种组合及外来粮比例</summary><div class="inside explain">
+    <p>10 批干粮逐批保留或取消，只有 <strong>保留全部、只撤 E18</strong> 两种全程供满。每一天都按「开仓 + 实收 + 保留的到货」供餐。另算此前累计撤货量超出原日末库存的最大正差，两种算法给出同一累计未供。</p>
+    <p>外来粮含初存。累计实供 ${number(food.usedKg)} kg，地产 ${number(food.localProducedKg)} kg。${sol(food.minimumLocalBindingSol)}以前含当日，外来量不及累计耗粮，强制已吃掉至少 ${number(food.minimumLocalConsumedKg)} kg 自产粮。按优先吃自产或优先吃外来两种顺序，外来食用占比界于 ${number(100*food.minimumExternalShareOfUse,5)}%–${number(100*food.maximumExternalShareOfUse,5)}%。没有每餐批次记录。</p>
+    <p>末日余粮除以当日净消耗 ${number(cov.observed.netKgPerSol)} kg，折 ${cov.observed.wholeSols} 个整日。若零收成则为 ${cov.zeroHarvest.wholeSols} 日。两者只作静态比值。仓容、腐损、保质期和营养若有限制，需重新核算。</p>
+    <div class="actions panelTools">${downloadButton('whole-batches.csv','下载全部去留组合')}${downloadButton('cargo.csv','查单批最低量')}</div></div></details>`,
+    ['S17','S19','A03'],
+    `固定原有人员、收成与货期，10 批整批去留共有 1,024 种组合，其中只有全部保留和只撤 E18 能全程供满。只撤 E16 的 6,100 kg，Sol 958 首缺，9 日共缺 ${exact(c.cumulativeUnservedKg)} kg。末日账面正差 ${exact(c.signedClosingIfAllDemandWereMetKg)} kg，实际余 ${exact(c.physicalClosingAfterRationingKg)} kg。无损且仓容无限。`,
+    'last-batch.json · singleOmissions 与 omissionCounts。');
+  const p=D.storm.peak, a=p.observed, e=p.effects, sums=D.storm.totals.effects;
+  const storm=proof('storm','C','尘暴与热控','光伏只剩 4%，为何电池没掉电？',
+    `<p>${sol(p.sol)}，光伏发电仅 <strong class="highlight">${a.solarKWh} kWh</strong>。10 路独立基荷仍供 ${number(day(p.sol).basePower)} kWh。总发电 ${number(a.generatedKWh)} kWh，用电 ${number(a.demandKWh)} kWh，余 ${number(a.spillKWh)} kWh 未消纳。</p>`+
+    table('风暴的同日直接变化',['风尘直接影响','峰值日','18 日累计'],[
+      ['少发光伏 kWh',number(e.solarReductionKWh),number(sums.solarReductionKWh)],
+      ['额外热控 kWh',number(e.addedThermalDemandKWh),number(sums.addedThermalDemandKWh)],
+      ['少收干粮 kg',number(e.harvestReductionKg),number(sums.harvestReductionKg)]],'compact')+
+    `<p class="fine">峰日热控增量折 24.65979 h 的平均功率是 ${number(p.thermalMeanKW)} kW，无法推断瞬时峰值。</p>
+    <details class="details"><summary>区分遮光、实产和采水扩容</summary><div class="inside explain">
+    <p>第一次风暴在${sol(355)}同样发 ${number(day(355).solar)} kWh 光伏。4 路保留 10%，恰与第二次 10 路保留 4% 相同。两次的基荷、人口和作物都不同。${modLink('P10')} 是观测点，风尘扰动作用于全场。</p>
+    <p>本表只移除当日风尘，固定人数、设备、成熟室数和实产水氧。第二次风暴的 18 天里，两种条件下均有余电且电池满。${sol(941)} I07 投运并补水，末 5 日另增 ${number(D.storm.other)} kWh，这部分已从热控差额中剔除。</p>
+    <p>强度 d = 0.96 是剧情输入。11 座成熟室按 1 − 0.45d 收 ${number(a.harvestKg,5)} kg，另 1 座耗能待收。大气光学厚度、板面积尘、光伏发电与一季干重不能互换。详见下方实测反例。</p></div></details>`,
+    ['D1','D3','D5','D6','D7','S06','S07'],
+    `第二次尘暴峰日 Sol ${p.sol}，光伏 ${a.solarKWh} kWh，基荷 ${number(day(p.sol).basePower,5)} kWh，余电 ${exact(a.spillKWh)} kWh。以同日设备与实产量为对照，Sol 928–945 少发光伏 ${sums.solarReductionKWh} kWh，新增热控 ${sums.addedThermalDemandKWh} kWh，少收干粮 ${exact(sums.harvestReductionKg)} kg。排除 I07 补库和待机另增的 ${D.storm.other} kWh。`,
+    'storm-load.json · peak、totals 及 weather.json。');
+  const g=D.grid, three=g.durationLimits[2].firstFailureOneSolLonger, four=g.durationLimits[3].firstFailureOneSolLonger;
+  const grid=proof('grid','D','连续断电','累计弃电很多，为什么还得储电？',
+    `<p>${link('event-E13','E13')} 三路掉线，${sol(g.start)}至${sol(g.through)}累计发电低于需求 <strong class="highlight">${number(g.peakDrawdownKWh)} kWh</strong>。电池从 ${number(g.openingKWh)} 降至 ${number(g.minimumKWh)} kWh。${sol(g.restoredSol)}恢复发电，${sol(g.firstFullSol)}才充满。</p>
+    <p>保持原有用电和储能，三路若持续停发到${sol(three.firstShortfallSol)}会少供 ${number(three.firstUnservedKWh)} kWh。若同时断四路，${sol(four.firstShortfallSol)}就会少供 ${number(four.firstUnservedKWh)} kWh。</p>
+    <p class="fine">条件包括离线电源的独立电池仍可用。相同天数的不同起点并不等价。未模拟日内功率限制、额外转换损耗或储能老化。</p>`,
+    ['S09','S12'],
+    `Sol 631–636 三路停发，累计发电缺口 ${exact(g.peakDrawdownKWh)} kWh，由储电填补。Sol 637 复机，638 回满。同负载下若四路停发，Sol 636 少供 ${exact(four.firstUnservedKWh)} kWh。`,
+    'power.json · scenarios.base93.faults[0]。');
+  put('proofs',water+cargo+storm+grid);
+}
+const roles={
+  H:'居住舱 · 每舱 12 张床。初始帐篷另供 4 床。',
+  G:'温室 · 投运后先耗电补水，满 35 日才首收。',
+  I:'水冰矿 · 每台采水上限 32 kg/sol，按需生产。',
+  O:'制氧站 · 额定 1 kg/h，按机组总量调度。',
+  P:'混合能源站 · 包含基荷、光伏和独立储能。',
+  B:'熔岩管庇护所 · 应急使用，不重复计入床位。',
+  D:'发射及着陆坪 · 当日成员和干粮可一次入账。',
+  L:'实验室 · 计入模块待机，未折算资源产出。'
+};
+function inventory(){
+  put('facilityList',Object.entries(roles).map(([key,name])=>{
+    const group=D.modules.filter(m=>m.type===key);
+    const [title,note]=name.split(' · ');
+    return `<div class="facility" data-type="${key}"><h4><span>${key}　${title}</span><span class="count">${group.length} 个</span></h4><p class="fine">${note}</p><div class="pills">${group.map(m=>`<a class="pill" href="#module-${m.id}" aria-label="${m.id}，第 ${m.sol} 日投运">${m.id}<small>${m.sol}</small></a>`).join('')}</div></div>`;
+  }).join(''));
+  put('eventSelect','<option value="">按事件定位 · 全部 18 项</option>'+D.events.map(e=>`<option value="${e.id}">${e.id}　${escape(e.title)}　${range(e.start,e.end)} 日</option>`).join(''));
+}
+let current=1000;
+const rowFields=[['open','开仓'],['delivered','到货'],['produced','生产'],['recycled','回收'],['demand','需求'],['used','实供'],['loss','损失'],['spill','弃置'],['close','收仓'],['shortfall','欠供'],['cap','仓容'],['margin','生产余量']];
+function ledgerTable(d){
+  const pieces=rowFields.map(([k,title])=>{
+    const r=[title,...D.minimum.map(({key})=>{
+      const value=k==='margin'?d['margins_'+key]:d[key+'_'+k];
+      return value===''?'—':`<span class="${+value<0?'negative':''}" title="${escape(value)}">${number(value)}</span>`;
+    })];
+    r.focus=k==='close';
+    return r;
+  });
+  return table('第 '+d.sol+' 日资源收支',['账目','氧 kg','水 kg','干粮 kg','电 kWh'],pieces,'ledger compact');
+}
+function eventNote(e,t){
+  const dates=[...new Set([e.start,e.peak,e.end,...(e.start!==e.end?[e.end+1]:[])])].filter(i=>i<=rows.length);
+  return `<h3>${e.id}　${escape(e.title)}</h3><p>${escape(e.description)}</p>
+    <div class="sourcelinks">${e.targets.map(modLink).join('')}<span>${range(e.start,e.end)} 日</span></div>
+    ${dates.length>1?'<div class="actions">'+dates.map(i=>`<a class="button tiny" href="#sol-${i}" data-selected="${t===i}">${i===e.start?'开始':i===e.end?'结束':i===e.peak?'峰日':'解除后'} · ${i}</a>`).join('')+'</div>':''}`;
+}
+function moduleNote(m,t){
+  const assigned=D.crew.filter(c=>c.home===m.id);
+  const seen=assigned.filter(c=>c.sol<=t);
+  const relevant=D.events.filter(e=>e.targets.includes(m.id));
+  const status=t<m.sol?'尚未投运':list(day(t).offline).includes(m.id)?'停机':'在役';
+  return `<h3>${m.id}　${escape(m.name)}</h3><p>第 ${m.sol} 日投运，当前选日${status}。${m.type==='T'?'初始 4 名成员住在这里。':escape(roles[m.type].split(' · ')[1])}${m.type==='G'?' 首收在 '+sol(m.sol+35)+'。':''}</p>
+    ${assigned.length?`<p>截至本日入住 ${seen.length} 人。千日内分配 ${assigned.length} 人。</p><div class="pills">${assigned.map(c=>pill('crew-'+c.id,c.id+' · '+c.sol+' 日')).join('')}</div>`:''}
+    ${relevant.length?'<div class="sourcelinks"><span>千日内相关事件</span>'+relevant.map(e=>link('event-'+e.id,e.id+' '+e.title)).join('')+'</div>':''}`;
+}
+function crewNote(c){
+  return `<h3>成员 ${c.id}</h3><p>第 ${c.sol} 日抵达，入住 ${modLink(c.home)}。${c.event==='INITIAL'?'首批成员。':'随 '+link('event-'+c.event,c.event)+' 接驳。'}</p>`;
+}
+function renderDay(t,focus=null){
+  if(!Number.isSafeInteger(t)||t<1||t>rows.length)throw RangeError('Day outside ledger');
+  current=t;
+  const d=day(t),b=bounds[t-1],es=list(d.eventIds).map(id=>evMap.get(id));
+  const newMods=list(d.commissioned),arrive=list(d.arrivals);
+  const detail=focus?.home?crewNote(focus):focus?.type?moduleNote(focus,t):'';
+  const eventText=es.map(e=>eventNote(e,t)).join('');
+  const currentEvents=es.map(e=>e.id+' '+e.title).join('、')||'常规日';
+  const additions=`<div class="tape"><span><strong>${d.population}</strong> 人</span><span><strong>${d.beds}</strong> 床</span><span><strong>${d.moduleCount}</strong> 模块</span><span><strong>${d.mature}</strong> 座成熟温室</span><span>遮光 <strong>${number(+d.dust*100,2)}%</strong></span></div>`;
+  const breakdown=`<div class="matrix fine">
+    <p>发电中，基荷 ${number(d.basePower)} kWh，光伏 ${number(d.solar)} kWh。居民与热控耗电 ${number(d.powerLoads_residents)}，待机 ${number(d.powerLoads_standby)}，温室 ${number(d.powerLoads_greenhouse)}，制氧 ${number(d.powerLoads_oxygen)}，采水 ${number(d.powerLoads_water)} kWh。</p>
+    <p>居民实用水 ${number(d.waterResidentUsed)} kg，温室净补水 ${number(d.waterGreenhouseUsed)} kg。采水上限 ${number(d.waterCapacity)} kg/sol，制氧上限 ${number(d.oxygenCapacity)} kg/sol。电量按日结账，无法推断小时功率。</p></div>`;
+  const installed=list(d.active),offline=list(d.offline);
+  const moduleString=(mods)=>mods.length?mods.map(modLink).join('、'):'无';
+  const timeline=`<details class="details"><summary>投运、到人和停机清单</summary><div class="inside explain">
+    <p>当天新增模块　${moduleString(newMods)}<br>当天停机　${moduleString(offline)}</p>
+    <p>当天抵达 ${arrive.length} 人。${arrive.map(id=>link('crew-'+id,id)).join('、')}</p>
+    <p>截至本日投运 ${installed.length} 个，含 ${offline.length} 个停机。</p>
+    <div class="pills">${installed.map(id=>pill('module-'+id,id+(offline.includes(id)?' 停机':''))).join('')}</div></div></details>`;
+  const rates=`<details class="details"><summary>截至本日的水回收率下限　${number(b.criticalPercent,6)}%</summary>
+    <div class="inside explain"><p>精确分数 ${escape(b.criticalFraction)}。${+b.criticalPercent===0?'即使回收率为零，这段时间仍能由初存与采水供满。':'最紧区间为 '+sol(+b.bindingStart)+'至'+sol(+b.bindingEnd)+'。'}用同一个比例从头算到所选日，不能把逐日门槛拼成变动计划。</p>
+    <p>固定 90% 的试验累计少供毛循环水 ${number(b.comparison90_grossGapKg)} kg，折净补水 ${number(b.comparison90_netGapKg)} kg。${b.comparison90_firstWaterShortSol?'首次欠供在 '+sol(+b.comparison90_firstWaterShortSol)+'。':'截至本日未欠供。'}</p></div></details>`;
+  $('dayNumber').value=t;
+  $('previous').disabled=t===1;$('next').disabled=t===rows.length;
+  $('eventSelect').value=es[0]?.id||'';
+  $('dayError').hidden=true;
+  put('dayInfo',`<div class="info">${detail}</div><div class="info">${eventText}</div><div class="panelHead"><h3>Sol ${t}</h3><span class="fine">${escape(currentEvents)}　·　93% 基准</span></div>${ledgerTable(d)}${additions}
+    <p class="fine footnote">库存和流量显示至 3 位小数。横线表示未设仓容上限。负余量可以由库存覆盖。用当日 CSV 核对未舍入值。</p>${breakdown}${timeline}${rates}`);
+  const summary=D.minimum.map(({key,label,unit})=>`${label}（${unit}）　开仓 ${exact(d[key+'_open'])}，到货 ${exact(d[key+'_delivered'])}，产出 ${exact(d[key+'_produced'])}，回收 ${exact(d[key+'_recycled'])}，实供 ${exact(d[key+'_used'])}，弃置 ${exact(d[key+'_spill'])}，未供 ${exact(d[key+'_shortfall'])}，收仓 ${exact(d[key+'_close'])}。`);
+  cite('day',`Sol ${t} · ${currentEvents} · 居民回收 93% 基准。${d.population} 人，${d.moduleCount} 个模块，${d.beds} 床。\n${summary.join('\n')}`,'data/ledger.csv · sol='+t+'，含表头第 '+(t+1)+' 行。');
+}
+const coreIds=['S01','S12','S13','S15','S17','S18','S19','D5','D6','W01'];
+let allSources=false;
+function sources(){
+  put('printRefs',coreIds.map(id=>{
+    const source=refs.get(id);
+    return '<a href="'+escape(source.links[0][1])+'">'+id+'　'+escape(source.title)+'</a>';
+  }).join(''));
+  const count=D.sources.reduce((n,s)=>n+s.links.length,0);
+  text('sourceIntro',`共 ${D.sources.length} 组记录，含 ${count} 处原文链接。摘记、原文位置与使用边界已内嵌，可离线查阅。打开发布机构的原文需要联网。外部资料核对日为 2026-12-28 UTC。`);
+  put('specList',D.assumptions.map(t=>'<li>'+escape(t)+'</li>').join(''));
+  put('sourceList',D.sources.map(s=>{
+    cited.set('source-'+s.id,reference(s));
+    return `<details class="source" id="source-${s.id}" data-source="${s.id}"><summary><span>${s.id}</span>${escape(s.title)}</summary>
+      <div class="note">${escape(s.note)}</div><div class="links">${s.links.map(([title,url])=>`<a target="_blank" rel="noopener noreferrer" href="${escape(url)}">${escape(title)} ↗</a>`).join('')}</div>
+      ${copyButton('source-'+s.id,'复制出处与链接')}</details>`;
+  }).join(''));
+  filterSources();
+}
+function filterSources(){
+  const q=$('sourceQuery').value.trim().normalize('NFKC').toLowerCase(), k=$('sourceKind').value;
+  let found=0;
+  const filtered=!!(q||k);
+  D.sources.forEach(s=>{
+    const show=(allSources||filtered||coreIds.includes(s.id))&&s.id.startsWith(k)&&(s.id+' '+s.title+' '+s.note+' '+s.links.flat().join(' ')).normalize('NFKC').toLowerCase().includes(q);
+    $('source-'+s.id).hidden=!show;
+    if(show)found++;
+  });
+  text('sourceCount',found?((filtered||allSources?'':'常用 ')+found+' 组'):'没有匹配的出处');
+  $('moreSources').hidden=filtered;
+  $('moreSources').setAttribute('aria-expanded',String(allSources));
+  text('moreSources',allSources?'收起非常用出处':'展开全部 '+D.sources.length+' 组出处');
+}
+function resetSources(full=false){allSources=full===true;$('sourceQuery').value='';$('sourceKind').value='';filterSources();}
+const fileNames={'ledger.csv':'千日四环总账','events.csv':'事件与日期','modules.csv':'投运设施','crew.csv':'居民与住处',
+  'water-bounds.csv':'每日水回收门槛','cargo.csv':'单批最低量与最晚到货','whole-batches.csv':'整批去留反证'};
+function downloads(){
+  put('fileList',Object.entries(fileNames).map(([file,label])=>{
+    const n=D.files[file].trimEnd().split(/\r?\n/).length-1;
+    return `<div class="download"><div><strong>${label}</strong><span class="file">${file} · ${number(n)} 行</span></div>${downloadButton(file,'下载 CSV')}</div>`;
+  }).join(''));
+  const finger=Object.entries(D.fingerprints).concat(Object.entries(D.fileHashes).filter(([k])=>['whole-batches.csv','water-bounds.csv'].includes(k)));
+  put('verified',`<p>原始日账和独立 Python 复算逐日核对 ${number(D.verification.checked)} 个值，最大绝对差 ${D.verification.maximumAbsoluteError.toExponential(3)}。清缓存的电子表格重新计算 ${number(D.sheet.formulas)} 条公式，最大差 ${D.sheet.maxAbsError.toExponential(3)}。水回收率相邻档与引擎比较 ${number(D.assay)} 次。</p>
+    <p>报告按封存事件与温室日龄独立重算 1,024 种去留组合。下载的前 4 份表抄自 data，cargo.csv 来自里程碑复算，另两份由本页生成器导出。以下列出 SHA-256，可用于复核文件内容。只有 CSV 和页面读到的摘录打包在本页。</p>
+    <div class="finger">${finger.map(([k,v])=>`<div><b class="file">${escape(k)}</b><code>${v}</code></div>`).join('')}</div>`);
+}
+function saveCsv(name,data){
+  const url=URL.createObjectURL(new Blob([data],{type:'text/csv;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),12000);
+}
+let toastTimer;
+function notify(message){
+  clearTimeout(toastTimer);text('toast',message);$('toast').hidden=false;
+  toastTimer=setTimeout(()=>{$('toast').hidden=true;},2800);
+}
+async function copyCitation(key){
+  const content=cited.get(key);
+  if(!content)throw Error('Missing evidence citation');
+  let written=false;
+  if(navigator.clipboard?.writeText){
+    try{await navigator.clipboard.writeText(content);written=true;}catch{}
+  }
+  if(!written){
+    const selected=document.activeElement;
+    const field=document.createElement('textarea');
+    field.value=content;field.setAttribute('readonly','');
+    field.style.cssText='position:fixed;top:0;left:-200vw;width:20px;height:20px;opacity:0';
+    document.body.append(field);field.select();field.setSelectionRange(0,content.length);
+    try{written=document.execCommand('copy')===true;}catch{}
+    field.remove();selected?.focus({preventScroll:true});
+  }
+  if(written){notify('已复制，含依据与查证位置');return;}
+  $('copyText').value=content;$('copyDialog').showModal();$('copyText').focus();$('copyText').select();
+}
+function route(shouldScroll=true){
+  const key=location.hash.slice(1);
+  let target=$('main');
+  if(key.startsWith('sol-')&&/^\d+$/.test(key.slice(4))&&+key.slice(4)>=1&&+key.slice(4)<=1000){
+    renderDay(+key.slice(4));target=$('ledger');
+  }else if(key.startsWith('event-')&&evMap.has(key.slice(6))){
+    const e=evMap.get(key.slice(6));renderDay(e.kind==='storm'?e.peak:e.start);target=$('ledger');
+  }else if(key.startsWith('module-')&&moMap.has(key.slice(7))){
+    const m=moMap.get(key.slice(7));renderDay(m.sol,m);target=$('ledger');
+  }else if(key.startsWith('crew-')&&peMap.has(key.slice(5))){
+    const c=peMap.get(key.slice(5));renderDay(c.sol,c);target=$('ledger');
+  }else if(key.startsWith('source-')&&refs.has(key.slice(7))){
+    resetSources(!coreIds.includes(key.slice(7)));target=$(key);target.open=true;
+  }else if(key&&$(key)){
+    target=$(key);
+    if(target.tagName==='DETAILS')target.open=true;
+  }else if(key){
+    notify('未找到该记录。可查 1–1000 日、事件、设施、成员或出处。');
+  }
+  if(shouldScroll)target.scrollIntoView({block:'start',behavior:'instant'});
+}
+function go(key){
+  if(location.hash==='#'+key)route();else location.hash=key;
+}
+function look(raw){
+  const query=raw.trim().normalize('NFKC'),q=query.toUpperCase().replace(/\s+/g,'');
+  const result=[];
+  const item=(key,label,title)=>({key,label,title});
+  const n=q.match(/^(?:SOL|第)?(\d{1,5})(?:火星日|日|天)?$/);
+  if(n&&+n[1]>=1&&+n[1]<=1000){
+    const i=+n[1],r=day(i);
+    return [item('sol-'+i,'Sol '+i,`${r.population} 人 · ${r.moduleCount} 个模块 · ${r.eventIds||'常规日'}`)];
+  }
+  if(!q||n)return [];
+  const ev=q.match(/^E(\d{1,2})$/),id=ev?'E'+ev[1].padStart(2,'0'):q;
+  if(evMap.has(id))return [item('event-'+id,id,evMap.get(id).title)];
+  if(moMap.has(id))return [item('module-'+id,id,moMap.get(id).name)];
+  if(refs.has(id))return [item('source-'+id,id,refs.get(id).title)];
+  if(peMap.has(id))return [item('crew-'+id,id,'成员 · '+peMap.get(id).home)];
+  const matches=value=>String(value).normalize('NFKC').toUpperCase().replace(/\s+/g,'').includes(q);
+  const kind={supply:'补给 接驳 载人 干粮',fault:'事故 故障 停机 离线',storm:'尘暴 风暴 风尘',expansion:'设施 扩建'};
+  for(const e of D.events)if(matches([e.id,e.title,e.description,kind[e.kind],...e.targets].join(' ')))
+    result.push(item('event-'+e.id,e.id,e.title+' · '+range(e.start,e.end)+' 日'));
+  for(const [k,title] of [['water','回收率 缺水 净补水 水量 门槛'],['cargo','干粮 断粮 货物 补给'],['storm','尘暴 热控 光伏'],['grid','断电 储电 电池'],['balance','四环 库存 余量'],['inventory','温室 设施 模块'],['downloads','下载 CSV 数据']])
+    if(matches(title))result.push(item(k,'查证',title));
+  for(const m of D.modules)if(matches(m.name)||matches(m.id))
+    result.push(item('module-'+m.id,m.id,m.name+' · 第 '+m.sol+' 日'));
+  for(const r of D.sources)if(matches(r.id+' '+r.title+' '+r.note))
+    result.push(item('source-'+r.id,r.id,r.title));
+  return result;
+}
+function results(submit=false){
+  const q=$('query').value;
+  if(!q.trim()&&!submit){$('results').hidden=true;return;}
+  const matches=look(q);
+  if(submit&&matches.length===1){$('results').hidden=true;$('query').blur();go(matches[0].key);return;}
+  put('results',matches.length?matches.map(r=>`<a href="#${r.key}"><b>${escape(r.label)}</b>　${escape(r.title)}</a>`).join(''):'<p>查不到这条记录。可输入 1–1000、E17、I07、C128 或 S18。</p>');
+  $('results').hidden=false;
+}
+function dayAt(n){
+  if(!(Number.isSafeInteger(n)&&n>=1&&n<=1000)){
+    text('dayError','请输入 1–1,000 范围内的整数。');$('dayError').hidden=false;return;
+  }
+  go('sol-'+n);
+}
+$('goDay').onsubmit=event=>{
+  event.preventDefault();
+  const raw=$('dayNumber').value.trim().normalize('NFKC');
+  dayAt(/^\d+$/.test(raw)?+raw:NaN);
+};
+$('previous').onclick=()=>dayAt(current-1);
+$('next').onclick=()=>dayAt(current+1);
+$('eventSelect').onchange=()=>{if($('eventSelect').value)go('event-'+$('eventSelect').value);};
+$('dayFile').onclick=()=>{
+  const lines=D.files['ledger.csv'].split(/\r?\n/);
+  saveCsv('sol-'+String(current).padStart(4,'0')+'.csv',lines[0]+'\r\n'+lines[current]+'\r\n');
+};
+$('search').onsubmit=e=>{e.preventDefault();results(true);};
+$('query').oninput=()=>results();
+$('query').onfocus=()=>{if($('query').value)results();};
+$('query').onkeydown=e=>{
+  if(e.key==='ArrowDown'&&!$('results').hidden){e.preventDefault();$('results').querySelector('a')?.focus();}
+};
+$('sourceQuery').oninput=filterSources;
+$('sourceKind').onchange=filterSources;
+$('clearSources').onclick=()=>resetSources();
+$('moreSources').onclick=()=>{allSources=!allSources;filterSources();if(!allSources)$('sources').scrollIntoView();};
+$('closeCopy').onclick=()=>$('copyDialog').close();
+$('print').onclick=()=>window.print();
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')$('results').hidden=true;
+});
+document.addEventListener('click',e=>{
+  if(!e.target.closest('#search')||e.target.closest('#results a'))$('results').hidden=true;
+  const a=e.target.closest('a[href^="#"]');
+  if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();go(a.hash.slice(1));return;}
+  const button=e.target.closest('button');
+  if(button?.dataset.copy)copyCitation(button.dataset.copy);
+  if(button?.dataset.download)saveCsv(button.dataset.download,D.files[button.dataset.download]);
+});
+window.addEventListener('hashchange',()=>route());
+overview();proofs();inventory();sources();downloads();renderDay(1000);
+if(location.hash)route();
+</script>
+</body>
+</html>

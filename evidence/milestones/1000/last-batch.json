@@ -1,0 +1,713 @@
+{
+  "throughSol": 1000,
+  "sourceSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "variant.json": "a19c527b2749dd8f6469b033a0aa92c828fb14d09538ce80c543ed0b4a69065c",
+    "cargo.json": "6829e9706b1f3d266e339e8229513402d351b739715ea98c3387a1a3c1afead3",
+    "interval.json": "9c9acbb842e133c6235b99ea7f0bb4a719ba47862ac77f5de4e20dcbc7dea312"
+  },
+  "event": {
+    "id": "E18",
+    "peak": 967,
+    "end": 967,
+    "people": 16,
+    "food": 3000,
+    "kind": "supply",
+    "start": 967,
+    "targets": [
+      "D02"
+    ],
+    "title": "D02 · 16 人抵达",
+    "description": "近火轨道接驳船在 D02 降落。16 人当天入住，3000 kg 预置干粮一次入库。"
+  },
+  "manifest": [
+    {
+      "id": "C113",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C114",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C115",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C116",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C117",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C118",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C119",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C120",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C121",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C122",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C123",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C124",
+      "sol": 967,
+      "home": "H10",
+      "event": "E18"
+    },
+    {
+      "id": "C125",
+      "sol": 967,
+      "home": "H11",
+      "event": "E18"
+    },
+    {
+      "id": "C126",
+      "sol": 967,
+      "home": "H11",
+      "event": "E18"
+    },
+    {
+      "id": "C127",
+      "sol": 967,
+      "home": "H11",
+      "event": "E18"
+    },
+    {
+      "id": "C128",
+      "sol": 967,
+      "home": "H11",
+      "event": "E18"
+    }
+  ],
+  "readings": [
+    {
+      "sol": 966,
+      "people": 112,
+      "modules": 61,
+      "beds": 136,
+      "deliveredKg": 0,
+      "foodOpeningKg": 5680.352313548525,
+      "foodClosingKg": 5624.292390948525,
+      "foodUseKg": 71.3489924,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 95.5155866,
+      "residentGrossWaterKg": 2240,
+      "recycledKg": 2083.2,
+      "miningKg": 174.8,
+      "totalDemandKWh": 7032.7470392,
+      "trial90GrossMissingKg": 180,
+      "trial90NetMissingKg": 18.0
+    },
+    {
+      "sol": 967,
+      "people": 128,
+      "modules": 61,
+      "beds": 136,
+      "deliveredKg": 3000,
+      "foodOpeningKg": 5624.292390948525,
+      "foodClosingKg": 8558.039755148526,
+      "foodUseKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 109.1606704,
+      "residentGrossWaterKg": 2560,
+      "recycledKg": 2380.8,
+      "miningKg": 197.2,
+      "totalDemandKWh": 7773.7680448,
+      "trial90GrossMissingKg": 500,
+      "trial90NetMissingKg": 50.0
+    },
+    {
+      "sol": 968,
+      "people": 128,
+      "modules": 61,
+      "beds": 136,
+      "deliveredKg": 0,
+      "foodOpeningKg": 8558.039755148526,
+      "foodClosingKg": 8491.787119348524,
+      "foodUseKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 109.1606704,
+      "residentGrossWaterKg": 2560,
+      "recycledKg": 2380.8,
+      "miningKg": 197.2,
+      "totalDemandKWh": 7773.7680448,
+      "trial90GrossMissingKg": 500,
+      "trial90NetMissingKg": 50.0
+    },
+    {
+      "sol": 987,
+      "people": 128,
+      "modules": 61,
+      "beds": 136,
+      "deliveredKg": 0,
+      "foodOpeningKg": 7299.239674948525,
+      "foodClosingKg": 7232.987039148525,
+      "foodUseKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 109.1606704,
+      "residentGrossWaterKg": 2560,
+      "recycledKg": 2380.8,
+      "miningKg": 197.2,
+      "totalDemandKWh": 7773.7680448,
+      "trial90GrossMissingKg": 500,
+      "trial90NetMissingKg": 50.0
+    },
+    {
+      "sol": 988,
+      "people": 128,
+      "modules": 62,
+      "beds": 148,
+      "deliveredKg": 0,
+      "foodOpeningKg": 7232.987039148525,
+      "foodClosingKg": 7166.734403348525,
+      "foodUseKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 109.1606704,
+      "residentGrossWaterKg": 2560,
+      "recycledKg": 2380.8,
+      "miningKg": 197.2,
+      "totalDemandKWh": 7779.7680448,
+      "trial90GrossMissingKg": 500,
+      "trial90NetMissingKg": 50.0
+    },
+    {
+      "sol": 1000,
+      "people": 128,
+      "modules": 62,
+      "beds": 148,
+      "deliveredKg": 0,
+      "foodOpeningKg": 6437.955409548525,
+      "foodClosingKg": 6371.702773748525,
+      "foodUseKg": 81.5417056,
+      "harvestKg": 15.2890698,
+      "oxygenKg": 109.1606704,
+      "residentGrossWaterKg": 2560,
+      "recycledKg": 2380.8,
+      "miningKg": 197.2,
+      "totalDemandKWh": 7779.7680448,
+      "trial90GrossMissingKg": 500,
+      "trial90NetMissingKg": 50.0
+    }
+  ],
+  "incrementPerSol": {
+    "oxygenKg": 13.6450838,
+    "residentGrossWaterKg": 320,
+    "recycledKg": 297.6,
+    "miningKg": 22.4,
+    "foodUseKg": 10.1927132,
+    "occupantKWh": 528,
+    "oxygenKWh": 163.7410056,
+    "miningKWh": 49.28,
+    "totalDemandKWh": 741.0210056
+  },
+  "sol967to1000": {
+    "inclusiveCount": 34,
+    "additionalCrewExposurePersonSols": 544,
+    "incrementFor16Residents": {
+      "oxygenKg": 463.9328492,
+      "residentGrossWaterKg": 10880,
+      "recycledKg": 10118.4,
+      "miningKg": 761.6,
+      "foodUseKg": 346.5522488,
+      "occupantKWh": 17952,
+      "oxygenKWh": 5567.1941904,
+      "miningKWh": 1675.52,
+      "totalDemandKWh": 25194.7141904
+    },
+    "separateH12StandbyKWh": 78,
+    "demandAllKg": 2772.4179904,
+    "productionAllKg": 519.8283732,
+    "netUsedAllKg": 2252.5896172,
+    "changeInFoodStoresKg": 747.4103828
+  },
+  "method": "仅逐笔删除干粮。原有人员、设施、天气、实收及需求均不变。允许当天入库先于进餐，仓容无限，无损。累计未供等于各日前缀中被撤粮量超出原日末库存的最大正差。与逐日先吃现有、欠供不递延的实仓复算逐日相等。缺粮后只做算术记账。",
+  "exactTickKg": "1/8800000000000",
+  "checks": {
+    "subsets": 1024,
+    "daysPerSubset": 1000,
+    "comparedPrefixAndPhysicalCount": 1024000,
+    "singlesMatchingIndependentCargo": 10
+  },
+  "omissionCounts": [
+    {
+      "omittedBatchCount": 0,
+      "combinations": 1,
+      "fullySupplied": 1,
+      "anyMiss": 0,
+      "earliestFirstMissSol": null,
+      "latestFirstMissSol": null
+    },
+    {
+      "omittedBatchCount": 1,
+      "combinations": 10,
+      "fullySupplied": 1,
+      "anyMiss": 9,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 958
+    },
+    {
+      "omittedBatchCount": 2,
+      "combinations": 45,
+      "fullySupplied": 0,
+      "anyMiss": 45,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 958
+    },
+    {
+      "omittedBatchCount": 3,
+      "combinations": 120,
+      "fullySupplied": 0,
+      "anyMiss": 120,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 859
+    },
+    {
+      "omittedBatchCount": 4,
+      "combinations": 210,
+      "fullySupplied": 0,
+      "anyMiss": 210,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 744
+    },
+    {
+      "omittedBatchCount": 5,
+      "combinations": 252,
+      "fullySupplied": 0,
+      "anyMiss": 252,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 640
+    },
+    {
+      "omittedBatchCount": 6,
+      "combinations": 210,
+      "fullySupplied": 0,
+      "anyMiss": 210,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 527
+    },
+    {
+      "omittedBatchCount": 7,
+      "combinations": 120,
+      "fullySupplied": 0,
+      "anyMiss": 120,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 432
+    },
+    {
+      "omittedBatchCount": 8,
+      "combinations": 45,
+      "fullySupplied": 0,
+      "anyMiss": 45,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 320
+    },
+    {
+      "omittedBatchCount": 9,
+      "combinations": 10,
+      "fullySupplied": 0,
+      "anyMiss": 10,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 235
+    },
+    {
+      "omittedBatchCount": 10,
+      "combinations": 1,
+      "fullySupplied": 0,
+      "anyMiss": 1,
+      "earliestFirstMissSol": 157,
+      "latestFirstMissSol": 157
+    }
+  ],
+  "fullySuppliedSubsets": [
+    [],
+    [
+      "E18"
+    ]
+  ],
+  "minimumOmittedSuffixCausingAnyMiss": {
+    "removedIds": [
+      "E16",
+      "E18"
+    ],
+    "removedKg": 9100.0,
+    "firstMissSol": 958,
+    "firstUnservedKg": 27.228228251475,
+    "daysWithUnservedDemand": 43,
+    "peakCumulativeUnservedFirstSol": 1000,
+    "cumulativeUnservedKg": 2728.297226251475,
+    "signedClosingIfAllDemandWereMetKg": -2728.297226251475,
+    "physicalClosingAfterRationingKg": 0.0
+  },
+  "minimumSingleOmissionNearEnd": {
+    "removedIds": [
+      "E16"
+    ],
+    "removedKg": 6100.0,
+    "firstMissSol": 958,
+    "firstUnservedKg": 27.228228251475,
+    "daysWithUnservedDemand": 9,
+    "peakCumulativeUnservedFirstSol": 966,
+    "cumulativeUnservedKg": 475.707609051475,
+    "signedClosingIfAllDemandWereMetKg": 271.702773748525,
+    "physicalClosingAfterRationingKg": 747.4103828
+  },
+  "trailingOmissions": [
+    {
+      "removedIds": [
+        "E18"
+      ],
+      "removedKg": 3000.0,
+      "firstMissSol": null,
+      "firstUnservedKg": 0.0,
+      "daysWithUnservedDemand": 0,
+      "peakCumulativeUnservedFirstSol": null,
+      "cumulativeUnservedKg": 0.0,
+      "signedClosingIfAllDemandWereMetKg": 3371.702773748525,
+      "physicalClosingAfterRationingKg": 3371.702773748525
+    },
+    {
+      "removedIds": [
+        "E16",
+        "E18"
+      ],
+      "removedKg": 9100.0,
+      "firstMissSol": 958,
+      "firstUnservedKg": 27.228228251475,
+      "daysWithUnservedDemand": 43,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 2728.297226251475,
+      "signedClosingIfAllDemandWereMetKg": -2728.297226251475,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 14700.0,
+      "firstMissSol": 859,
+      "firstUnservedKg": 7.037518763875,
+      "daysWithUnservedDemand": 142,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 8328.297226251476,
+      "signedClosingIfAllDemandWereMetKg": -8328.297226251476,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 20150.0,
+      "firstMissSol": 744,
+      "firstUnservedKg": 34.514096363875,
+      "daysWithUnservedDemand": 257,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 13778.297226251476,
+      "signedClosingIfAllDemandWereMetKg": -13778.297226251476,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 24450.0,
+      "firstMissSol": 640,
+      "firstUnservedKg": 26.818680213875,
+      "daysWithUnservedDemand": 361,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 18078.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -18078.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E10",
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 28300.0,
+      "firstMissSol": 527,
+      "firstUnservedKg": 3.587664213875,
+      "daysWithUnservedDemand": 474,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 21928.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -21928.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E08",
+        "E10",
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 31000.0,
+      "firstMissSol": 432,
+      "firstUnservedKg": 7.615022813875,
+      "daysWithUnservedDemand": 569,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 24628.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -24628.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E06",
+        "E08",
+        "E10",
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 33500.0,
+      "firstMissSol": 320,
+      "firstUnservedKg": 16.0795412,
+      "daysWithUnservedDemand": 681,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 27128.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -27128.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E04",
+        "E06",
+        "E08",
+        "E10",
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 34950.0,
+      "firstMissSol": 235,
+      "firstUnservedKg": 11.0697319,
+      "daysWithUnservedDemand": 766,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 28578.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -28578.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    },
+    {
+      "removedIds": [
+        "E02",
+        "E04",
+        "E06",
+        "E08",
+        "E10",
+        "E12",
+        "E14",
+        "E15",
+        "E16",
+        "E18"
+      ],
+      "removedKg": 35800.0,
+      "firstMissSol": 157,
+      "firstUnservedKg": 1.05955565,
+      "daysWithUnservedDemand": 844,
+      "peakCumulativeUnservedFirstSol": 1000,
+      "cumulativeUnservedKg": 29428.297226251474,
+      "signedClosingIfAllDemandWereMetKg": -29428.297226251474,
+      "physicalClosingAfterRationingKg": 0.0
+    }
+  ],
+  "singleOmissions": [
+    {
+      "removedIds": [
+        "E02"
+      ],
+      "removedKg": 850.0,
+      "firstMissSol": 157,
+      "firstUnservedKg": 1.05955565,
+      "daysWithUnservedDemand": 20,
+      "peakCumulativeUnservedFirstSol": 176,
+      "cumulativeUnservedKg": 109.3571334,
+      "signedClosingIfAllDemandWereMetKg": 5521.702773748525,
+      "physicalClosingAfterRationingKg": 5631.059907148525
+    },
+    {
+      "removedIds": [
+        "E04"
+      ],
+      "removedKg": 1450.0,
+      "firstMissSol": 235,
+      "firstUnservedKg": 11.0697319,
+      "daysWithUnservedDemand": 29,
+      "peakCumulativeUnservedFirstSol": 263,
+      "cumulativeUnservedKg": 367.8146939,
+      "signedClosingIfAllDemandWereMetKg": 4921.702773748525,
+      "physicalClosingAfterRationingKg": 5289.517467648525
+    },
+    {
+      "removedIds": [
+        "E06"
+      ],
+      "removedKg": 2500.0,
+      "firstMissSol": 320,
+      "firstUnservedKg": 16.0795412,
+      "daysWithUnservedDemand": 57,
+      "peakCumulativeUnservedFirstSol": 376,
+      "cumulativeUnservedKg": 1088.279709713875,
+      "signedClosingIfAllDemandWereMetKg": 3871.702773748525,
+      "physicalClosingAfterRationingKg": 4959.9824834624
+    },
+    {
+      "removedIds": [
+        "E08"
+      ],
+      "removedKg": 2700.0,
+      "firstMissSol": 432,
+      "firstUnservedKg": 7.615022813875,
+      "daysWithUnservedDemand": 34,
+      "peakCumulativeUnservedFirstSol": 465,
+      "cumulativeUnservedKg": 806.468919863875,
+      "signedClosingIfAllDemandWereMetKg": 3671.702773748525,
+      "physicalClosingAfterRationingKg": 4478.1716936124
+    },
+    {
+      "removedIds": [
+        "E10"
+      ],
+      "removedKg": 3850.0,
+      "firstMissSol": 527,
+      "firstUnservedKg": 3.587664213875,
+      "daysWithUnservedDemand": 46,
+      "peakCumulativeUnservedFirstSol": 572,
+      "cumulativeUnservedKg": 1364.314876413875,
+      "signedClosingIfAllDemandWereMetKg": 2521.702773748525,
+      "physicalClosingAfterRationingKg": 3886.0176501624
+    },
+    {
+      "removedIds": [
+        "E12"
+      ],
+      "removedKg": 4300.0,
+      "firstMissSol": 640,
+      "firstUnservedKg": 26.818680213875,
+      "daysWithUnservedDemand": 30,
+      "peakCumulativeUnservedFirstSol": 669,
+      "cumulativeUnservedKg": 1085.586763863875,
+      "signedClosingIfAllDemandWereMetKg": 2071.702773748525,
+      "physicalClosingAfterRationingKg": 3157.2895376124
+    },
+    {
+      "removedIds": [
+        "E14"
+      ],
+      "removedKg": 5450.0,
+      "firstMissSol": 744,
+      "firstUnservedKg": 34.514096363875,
+      "daysWithUnservedDemand": 36,
+      "peakCumulativeUnservedFirstSol": 779,
+      "cumulativeUnservedKg": 1529.020669313875,
+      "signedClosingIfAllDemandWereMetKg": 921.702773748525,
+      "physicalClosingAfterRationingKg": 2450.7234430624
+    },
+    {
+      "removedIds": [
+        "E15"
+      ],
+      "removedKg": 5600.0,
+      "firstMissSol": 859,
+      "firstUnservedKg": 7.037518763875,
+      "daysWithUnservedDemand": 13,
+      "peakCumulativeUnservedFirstSol": 871,
+      "cumulativeUnservedKg": 581.651725413875,
+      "signedClosingIfAllDemandWereMetKg": 771.702773748525,
+      "physicalClosingAfterRationingKg": 1353.3544991624
+    },
+    {
+      "removedIds": [
+        "E16"
+      ],
+      "removedKg": 6100.0,
+      "firstMissSol": 958,
+      "firstUnservedKg": 27.228228251475,
+      "daysWithUnservedDemand": 9,
+      "peakCumulativeUnservedFirstSol": 966,
+      "cumulativeUnservedKg": 475.707609051475,
+      "signedClosingIfAllDemandWereMetKg": 271.702773748525,
+      "physicalClosingAfterRationingKg": 747.4103828
+    },
+    {
+      "removedIds": [
+        "E18"
+      ],
+      "removedKg": 3000.0,
+      "firstMissSol": null,
+      "firstUnservedKg": 0.0,
+      "daysWithUnservedDemand": 0,
+      "peakCumulativeUnservedFirstSol": null,
+      "cumulativeUnservedKg": 0.0,
+      "signedClosingIfAllDemandWereMetKg": 3371.702773748525,
+      "physicalClosingAfterRationingKg": 3371.702773748525
+    }
+  ],
+  "chronology": {
+    "forcedLocalConsumptionKg": 924.925267,
+    "firstBindingSol": 966,
+    "grossUsedThrough966Kg": 34374.925267,
+    "initialPlusDeliveredThrough966Kg": 33450,
+    "minExternalKg": 30078.297226251474,
+    "maxExternalKg": 36222.4179904,
+    "minExternalShare": 0.8097025140622857,
+    "maxExternalShare": 0.9751011731689385
+  }
+}

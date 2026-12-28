@@ -1,0 +1,262 @@
+{
+  "result": "PASS",
+  "samples": [
+    {
+      "f": 2816,
+      "sol": 916,
+      "phase": 0.8,
+      "dust": 0,
+      "ledgerDust": 0,
+      "ambient": 1.03,
+      "direct": 3.02,
+      "extinction": 0.00139,
+      "readings": [
+        1144,
+        0,
+        2735.52
+      ],
+      "flow": 0,
+      "wheel": 286.2933333333333
+    },
+    {
+      "f": 2827,
+      "sol": 927,
+      "phase": 0.8,
+      "dust": 0,
+      "ledgerDust": 0,
+      "ambient": 1.03,
+      "direct": 3.02,
+      "extinction": 0.00139,
+      "readings": [
+        1144,
+        0,
+        2606.22
+      ],
+      "flow": 0,
+      "wheel": 287.4116666666667
+    },
+    {
+      "f": 2832,
+      "sol": 928,
+      "phase": 1,
+      "dust": 0.10666666666666666,
+      "ledgerDust": 0.10666666666666666,
+      "ambient": 1.0054666666666667,
+      "direct": 2.7088191999999998,
+      "extinction": 0.0014878488888888889,
+      "readings": [
+        1021.97,
+        155.31,
+        2328.89
+      ],
+      "flow": 0.18410666666666634,
+      "wheel": 287.92
+    },
+    {
+      "f": 2842,
+      "sol": 930,
+      "phase": 1,
+      "dust": 0.31999999999999995,
+      "ledgerDust": 0.31999999999999995,
+      "ambient": 0.9564,
+      "direct": 2.0864576,
+      "extinction": 0.00227064,
+      "readings": [
+        777.92,
+        465.92,
+        1774.22
+      ],
+      "flow": 0.5523200000000001,
+      "wheel": 288.93666666666667
+    },
+    {
+      "f": 2852,
+      "sol": 932,
+      "phase": 1,
+      "dust": 0.5333333333333333,
+      "ledgerDust": 0.5333333333333333,
+      "ambient": 0.9073333333333333,
+      "direct": 1.464096,
+      "extinction": 0.0038362222222222226,
+      "readings": [
+        533.87,
+        776.53,
+        1219.55
+      ],
+      "flow": 0.9205333333333339,
+      "wheel": 289.9533333333333
+    },
+    {
+      "f": 2867,
+      "sol": 935,
+      "phase": 1,
+      "dust": 0.8533333333333333,
+      "ledgerDust": 0.8533333333333333,
+      "ambient": 0.8337333333333333,
+      "direct": 0.5305536000000002,
+      "extinction": 0.007652328888888888,
+      "readings": [
+        167.79,
+        1242.45,
+        387.55
+      ],
+      "flow": 1.472853333333333,
+      "wheel": 291.4783333333333
+    },
+    {
+      "f": 2903,
+      "sol": 936,
+      "phase": 1,
+      "dust": 0.96,
+      "ledgerDust": 0.96,
+      "ambient": 0.8092,
+      "direct": 0.21937280000000012,
+      "extinction": 0.00931576,
+      "readings": [
+        45.76,
+        1397.76,
+        110.22
+      ],
+      "flow": 1.6569600000000002,
+      "wheel": 295.1383333333333
+    },
+    {
+      "f": 2914,
+      "sol": 937,
+      "phase": 1,
+      "dust": 0.864,
+      "ledgerDust": 0.864,
+      "ambient": 0.83128,
+      "direct": 0.49943552000000024,
+      "extinction": 0.0078098656,
+      "readings": [
+        155.58,
+        1257.98,
+        359.82
+      ],
+      "flow": 1.4912640000000004,
+      "wheel": 296.25666666666666
+    },
+    {
+      "f": 2946,
+      "sol": 940,
+      "phase": 1,
+      "dust": 0.576,
+      "ledgerDust": 0.576,
+      "ambient": 0.8975200000000001,
+      "direct": 1.3396236800000003,
+      "extinction": 0.0042432736,
+      "readings": [
+        485.06,
+        838.66,
+        1108.62
+      ],
+      "flow": 0.994176,
+      "wheel": 299.51
+    },
+    {
+      "f": 2957,
+      "sol": 941,
+      "phase": 1,
+      "dust": 0.48,
+      "ledgerDust": 0.48,
+      "ambient": 0.9196,
+      "direct": 1.6196864,
+      "extinction": 0.00337144,
+      "readings": [
+        594.88,
+        698.88,
+        1243.98
+      ],
+      "flow": 0.8284800000000001,
+      "wheel": 300.62833333333333
+    },
+    {
+      "f": 2999,
+      "sol": 945,
+      "phase": 1,
+      "dust": 0.096,
+      "ledgerDust": 0.096,
+      "ambient": 1.00792,
+      "direct": 2.73993728,
+      "extinction": 0.0014692576,
+      "readings": [
+        1034.18,
+        139.78,
+        2242.38
+      ],
+      "flow": 0.16569599999999982,
+      "wheel": 304.8983333333333
+    },
+    {
+      "f": 3012,
+      "sol": 946,
+      "phase": 1,
+      "dust": 0,
+      "ledgerDust": 0,
+      "ambient": 1.03,
+      "direct": 3.02,
+      "extinction": 0.00139,
+      "readings": [
+        1144,
+        0,
+        2491.98
+      ],
+      "flow": 0,
+      "wheel": 306.21999999999997
+    },
+    {
+      "f": 3143,
+      "sol": 967,
+      "phase": 1,
+      "dust": 0,
+      "ledgerDust": 0,
+      "ambient": 1.03,
+      "direct": 3.02,
+      "extinction": 0.00139,
+      "readings": [
+        1144,
+        0,
+        1853.2
+      ],
+      "flow": 0,
+      "wheel": 319.53833333333336
+    },
+    {
+      "f": 3455,
+      "sol": 1000,
+      "phase": 1,
+      "dust": 0,
+      "ledgerDust": 0,
+      "ambient": 0.834,
+      "direct": 3.54,
+      "extinction": 0.00056,
+      "readings": [
+        1144,
+        0,
+        1847.2
+      ],
+      "flow": 0,
+      "wheel": 351.2583333333333
+    }
+  ],
+  "checks": 1300,
+  "segments": 163800,
+  "vertices": 3931200,
+  "viewRays": 4536,
+  "screenClear": 4536,
+  "minDigitHeight": 119.43604403872482,
+  "physicalRays": 144,
+  "maxMountError": 4.768371569818797e-8,
+  "maxColumnError": 8.881784197001252e-16,
+  "maxLedgerError": 0.004599999998617932,
+  "maxDustError": 1.1102230246251565e-16,
+  "reversed": 640,
+  "inspection": 20,
+  "hashes": {
+    "scene/wind-grid.js": "358582a325ce101931a9d680ac0ed62406ef39c88b6ee603e61b1066dd35fa81",
+    "scene/industry.js": "6346c1e8e6df53624f07a4b375e0054d310854dbc54014afce3a005bc7c0ddae",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5"
+  }
+}

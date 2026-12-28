@@ -17,6 +17,7 @@ export const permitSpec=Object.freeze({
   event:'E16',pad:'D02',start,end,stroke,contact:[X+stop,py+row,Z+pz+plane],
   face:[X,py,Z+pz+bridge+.018],lights:points.map(([x,y,z])=>[X+x,py+y,Z+pz+z]),sides
 });
+export const lastPermitSpec=Object.freeze({...permitSpec,event:'E18'});
 export function permitPose(phase){
   const {altitude,suspension,gate}=landingPose(phase);
   const parked=phase>=start&&altitude===0&&suspension===0&&gate===Q+rampSpec.angle&&cargoKinematics(phase).progress===1;
@@ -27,15 +28,22 @@ export function permitPose(phase){
 function plate(k,base,flight,arrivals){
   const g=k.group(base),b=k.batch(g);
   const ids=arrivals[0]+'-'+arrivals.at(-1).slice(1);
-  g.name='E16 • manifest';
+  g.name=flight.id+' • manifest';
   g.userData={ids,flight:flight.id,seats:flight.people,capacity:cabinSpec.capacity};
-  b.text(ids,.310,.304,bridge+.008,.130,C.bright,'light');
-  b.text(flight.people+'/'+cabinSpec.capacity,.307,.036,bridge+.009,.193,C.cool,'light');
+  if(flight.id==='E18'){
+    g.userData.flightTotalKg=flight.food;
+    b.text(flight.id+' '+ids,.310,.386,bridge+.008,.099,C.bright,'light');
+    b.text(flight.people+'/'+cabinSpec.capacity,.310,.186,bridge+.009,.141,C.cool,'light');
+    b.text('TOTAL '+flight.food+' KG',.310,-.026,bridge+.008,.096,C.hot,'light');
+  }else{
+    b.text(ids,.310,.304,bridge+.008,.130,C.bright,'light');
+    b.text(flight.people+'/'+cabinSpec.capacity,.307,.036,bridge+.009,.193,C.cool,'light');
+  }
   b.flush();
 }
-function display(k,base,proceed){
+function display(k,base,proceed,id){
   const g=k.group(base),b=k.batch(g),color=proceed?C.ok:C.warn;
-  g.name=proceed?'E16 • EXIT':'E16 • HOLD';
+  g.name=id+(proceed?' • EXIT':' • HOLD');
   if(proceed){
     b.text('E',.331,row,.009,.128,color,'light');
     b.text('IT',.651,row,.009,.128,color,'light');
@@ -45,9 +53,10 @@ function display(k,base,proceed){
   b.flush();return g;
 }
 export function fitPermit(k,cover,pips,event){
+  const id=event.id;
   const bank=k.group(cover),panel=k.group(bank,0,py,pz),b=k.batch(panel);
-  bank.name='D02 • E16 permit';bank.visible=false;
-  panel.name='E16 • door panel';
+  bank.name='D02 • '+id+' permit';bank.visible=false;
+  panel.name=id+' • door panel';
   // Two sill feet and two back brackets carry the instrument on the
   // forward hatch. The front stops short of the closed ramp's back face.
   for(const s of [-1,1]){
@@ -75,38 +84,38 @@ export function fitPermit(k,cover,pips,event){
   // The middle 138 mm of the sliding member is present in both positions.
   // A four-face shoe stays within this overlap even with the edge chamfers.
   const ways=k.group(panel),guides=k.batch(ways);
-  ways.name='E16 • crosshead guides';
+  ways.name=id+' • crosshead guides';
   for(const s of [-1,1])guides.cube(-.210,row+s*.040,.032,.110,.024,.064,C.rim,null,'metal');
   guides.cube(-.210,row,.012,.110,.056,.024,C.steel,null,'metal');
   guides.cube(-.228,row,.070,.036,.104,.012,C.dark,null,'metal');
   guides.cube(-.228,row,.077,.016,.059,.002,C.ochre);
   guides.flush();
   const fixedDrive=k.group(panel),pack=k.batch(fixedDrive);
-  fixedDrive.name='E16 • linear drive';
+  fixedDrive.name=id+' • linear drive';
   pack.cube(-.736,row,.044,.292,.140,.088,C.steel,null,'metal');
   pack.drum(-.570,row,.044,.041,.040,C.deep,[0,0,Q],'metal',32);
   pack.cube(-.742,row,.090,.211,.068,.004,C.ink);
   for(let j=0;j<5;j++)pack.cube(-.817+.038*j,row,.094,.015,.046,.004,C.ochre,[0,0,-.34]);
   pack.flush();
   const ram=k.group(panel,-.550,row,.044),rod=k.batch(ram);
-  ram.name='E16 • pushrod';
+  ram.name=id+' • pushrod';
   rod.drum(.5,0,0,.011,1,C.rim,[0,0,-Q],'chrome',32);rod.flush();
   const fixed=k.group(panel),seat=k.batch(fixed);
-  fixed.name='E16 • fixed pole';
+  fixed.name=id+' • fixed pole';
   seat.cube(stop+.052,row,plane,.104,.128,.088,0xc58a60,null,'metal');
   seat.cube(stop+.052,row,.092,.031,.092,.008,C.ochre);seat.flush();
   const slider=k.group(panel),shoe=k.batch(slider);
-  slider.name='E16 • bolt';
+  slider.name=id+' • bolt';
   shoe.cube(stop-.159,row,plane,.318,.056,.040,C.rim,null,'chrome');
   shoe.cube(stop-.025,row,.066,.023,.038,.004,C.orange);shoe.flush();
   const amber=k.group(bank),lights=k.batch(amber);
-  amber.name='E16 • side hold';
+  amber.name=id+' • side hold';
   for(const [i,lamp] of pips.entries()){
     const {x,y,z}=lamp.position,angle=Math.atan2(x,z);
     lights.drum(x,y,z,.098,.037,C.warn,[Q,angle,0,'YXZ'],'light',12);
   }
   lights.flush();
-  const hold=display(k,panel,false),exit=display(k,panel,true);
+  const hold=display(k,panel,false,id),exit=display(k,panel,true,id);
   let printed=false;
   return (flight,arrivals,phase)=>{
     bank.visible=flight===event;

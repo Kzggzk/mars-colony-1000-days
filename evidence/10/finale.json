@@ -1,0 +1,6105 @@
+{
+ "sol": 1000,
+ "start": 3264,
+ "last": 3455,
+ "relays": [
+  {
+   "id": "I07",
+   "at": 136.21,
+   "point": [
+    -98.3,
+    12.13,
+    -48
+   ],
+   "foot": [
+    -98.3,
+    10.518,
+    -48
+   ],
+   "echo": [
+    -4.864999999999999,
+    8.08,
+    24
+   ],
+   "echoAt": 142.22
+  },
+  {
+   "id": "B04",
+   "at": 136.55800000000002,
+   "point": [
+    -95.07,
+    7.52,
+    91.63
+   ],
+   "foot": [
+    -95.07,
+    4.438,
+    91.63
+   ],
+   "echo": [
+    -3.4749999999999996,
+    8.08,
+    24
+   ],
+   "echoAt": 141.98
+  },
+  {
+   "id": "H08",
+   "at": 136.906,
+   "point": [
+    -24,
+    8.93,
+    72
+   ],
+   "foot": [
+    -24,
+    6.46,
+    72
+   ],
+   "echo": [
+    -2.085,
+    8.08,
+    24
+   ],
+   "echoAt": 141.73999999999998
+  },
+  {
+   "id": "T01",
+   "at": 137.25400000000002,
+   "point": [
+    0.597,
+    8.93,
+    0
+   ],
+   "foot": [
+    0.597,
+    6.087,
+    0
+   ],
+   "echo": [
+    -0.695,
+    8.08,
+    24
+   ],
+   "echoAt": 141.5
+  },
+  {
+   "id": "G08",
+   "at": 137.602,
+   "point": [
+    48.65,
+    8.32,
+    -48
+   ],
+   "foot": [
+    48.65,
+    5.571,
+    -48
+   ],
+   "echo": [
+    0.695,
+    8.08,
+    24
+   ],
+   "echoAt": 141.26
+  },
+  {
+   "id": "P03",
+   "at": 137.95000000000002,
+   "point": [
+    60.91,
+    7.54,
+    56.224000000000004
+   ],
+   "foot": [
+    60.91,
+    3.77,
+    56.224000000000004
+   ],
+   "echo": [
+    2.085,
+    8.08,
+    24
+   ],
+   "echoAt": 141.01999999999998
+  },
+  {
+   "id": "P06",
+   "at": 138.298,
+   "point": [
+    116.91,
+    7.54,
+    56.224000000000004
+   ],
+   "foot": [
+    116.91,
+    3.77,
+    56.224000000000004
+   ],
+   "echo": [
+    3.4749999999999996,
+    8.08,
+    24
+   ],
+   "echoAt": 140.78
+  },
+  {
+   "id": "P10",
+   "at": 138.64600000000002,
+   "point": [
+    172.91,
+    8.93,
+    56.224000000000004
+   ],
+   "foot": [
+    172.91,
+    3.77,
+    56.224000000000004
+   ],
+   "echo": [
+    4.864999999999999,
+    8.08,
+    24
+   ],
+   "echoAt": 140.54
+  }
+ ],
+ "reply": {
+  "id": "P10",
+  "at": 139.42,
+  "point": [
+   164,
+   6.8,
+   56.224000000000004
+  ]
+ },
+ "cues": [
+  {
+   "name": "I07 outward",
+   "emitter": "I07",
+   "t": 136.21,
+   "emissionSample": 6538080,
+   "nearest": 3269,
+   "firstExposure": 3270,
+   "xyz": [
+    -98.3,
+    12.13,
+    -48
+   ],
+   "shape": "relay",
+   "gain": 0.485,
+   "mass": 1.23,
+   "kind": "out"
+  },
+  {
+   "name": "B04 outward",
+   "emitter": "B04",
+   "t": 136.558,
+   "emissionSample": 6554784,
+   "nearest": 3277,
+   "firstExposure": 3278,
+   "xyz": [
+    -95.07,
+    7.52,
+    91.63
+   ],
+   "shape": "relay",
+   "gain": 0.503,
+   "mass": 1.183,
+   "kind": "out"
+  },
+  {
+   "name": "H08 outward",
+   "emitter": "H08",
+   "t": 136.906,
+   "emissionSample": 6571488,
+   "nearest": 3286,
+   "firstExposure": 3286,
+   "xyz": [
+    -24,
+    8.93,
+    72
+   ],
+   "shape": "relay",
+   "gain": 0.521,
+   "mass": 1.136,
+   "kind": "out"
+  },
+  {
+   "name": "T01 outward",
+   "emitter": "T01",
+   "t": 137.254,
+   "emissionSample": 6588192,
+   "nearest": 3294,
+   "firstExposure": 3295,
+   "xyz": [
+    0.597,
+    8.93,
+    0
+   ],
+   "shape": "relay",
+   "gain": 0.5389999999999999,
+   "mass": 1.089,
+   "kind": "out"
+  },
+  {
+   "name": "G08 outward",
+   "emitter": "G08",
+   "t": 137.602,
+   "emissionSample": 6604896,
+   "nearest": 3302,
+   "firstExposure": 3303,
+   "xyz": [
+    48.65,
+    8.32,
+    -48
+   ],
+   "shape": "relay",
+   "gain": 0.5569999999999999,
+   "mass": 1.042,
+   "kind": "out"
+  },
+  {
+   "name": "P03 outward",
+   "emitter": "P03",
+   "t": 137.95,
+   "emissionSample": 6621600,
+   "nearest": 3311,
+   "firstExposure": 3311,
+   "xyz": [
+    60.91,
+    7.54,
+    56.224000000000004
+   ],
+   "shape": "relay",
+   "gain": 0.575,
+   "mass": 0.995,
+   "kind": "out"
+  },
+  {
+   "name": "P06 outward",
+   "emitter": "P06",
+   "t": 138.298,
+   "emissionSample": 6638304,
+   "nearest": 3319,
+   "firstExposure": 3320,
+   "xyz": [
+    116.91,
+    7.54,
+    56.224000000000004
+   ],
+   "shape": "relay",
+   "gain": 0.593,
+   "mass": 0.948,
+   "kind": "out"
+  },
+  {
+   "name": "P10 outward",
+   "emitter": "P10",
+   "t": 138.646,
+   "emissionSample": 6655008,
+   "nearest": 3328,
+   "firstExposure": 3328,
+   "xyz": [
+    172.91,
+    8.93,
+    56.224000000000004
+   ],
+   "shape": "relay",
+   "gain": 0.611,
+   "mass": 0.901,
+   "kind": "out"
+  },
+  {
+   "name": "P10 array answer",
+   "emitter": "P10",
+   "t": 139.42,
+   "emissionSample": 6692160,
+   "nearest": 3346,
+   "firstExposure": 3347,
+   "xyz": [
+    164,
+    6.8,
+    56.224000000000004
+   ],
+   "shape": "foot",
+   "gain": 0.94,
+   "mass": 2.75,
+   "kind": "answer"
+  },
+  {
+   "name": "P10 repeat",
+   "emitter": "H01",
+   "t": 140.54,
+   "emissionSample": 6745920,
+   "nearest": 3373,
+   "firstExposure": 3373,
+   "xyz": [
+    4.864999999999999,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.093,
+   "mass": 1.126,
+   "kind": "in"
+  },
+  {
+   "name": "P06 repeat",
+   "emitter": "H01",
+   "t": 140.78,
+   "emissionSample": 6757440,
+   "nearest": 3379,
+   "firstExposure": 3379,
+   "xyz": [
+    3.4749999999999996,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.099,
+   "mass": 1.088,
+   "kind": "in"
+  },
+  {
+   "name": "P03 repeat",
+   "emitter": "H01",
+   "t": 141.02,
+   "emissionSample": 6768960,
+   "nearest": 3384,
+   "firstExposure": 3385,
+   "xyz": [
+    2.085,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.10500000000000001,
+   "mass": 1.05,
+   "kind": "in"
+  },
+  {
+   "name": "T01 withdraw",
+   "emitter": "T01",
+   "t": 141.25,
+   "emissionSample": 6780000,
+   "nearest": 3390,
+   "firstExposure": 3390,
+   "xyz": [
+    1.185,
+    1.69,
+    7.144
+   ],
+   "shape": "steel",
+   "gain": 0.074,
+   "mass": 0.96,
+   "kind": "bolt"
+  },
+  {
+   "name": "G08 repeat",
+   "emitter": "H01",
+   "t": 141.26,
+   "emissionSample": 6780480,
+   "nearest": 3390,
+   "firstExposure": 3391,
+   "xyz": [
+    0.695,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.11100000000000002,
+   "mass": 1.012,
+   "kind": "in"
+  },
+  {
+   "name": "T01 repeat",
+   "emitter": "H01",
+   "t": 141.5,
+   "emissionSample": 6792000,
+   "nearest": 3396,
+   "firstExposure": 3396,
+   "xyz": [
+    -0.695,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.117,
+   "mass": 0.974,
+   "kind": "in"
+  },
+  {
+   "name": "H08 repeat",
+   "emitter": "H01",
+   "t": 141.74,
+   "emissionSample": 6803520,
+   "nearest": 3402,
+   "firstExposure": 3402,
+   "xyz": [
+    -2.085,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.12300000000000001,
+   "mass": 0.9359999999999999,
+   "kind": "in"
+  },
+  {
+   "name": "T01 final guide",
+   "emitter": "T01",
+   "t": 141.9,
+   "emissionSample": 6811200,
+   "nearest": 3406,
+   "firstExposure": 3406,
+   "xyz": [
+    0.7819963136823187,
+    1.7749444384776856,
+    7.144
+   ],
+   "shape": "relay",
+   "gain": 0.087,
+   "mass": 1,
+   "kind": "bolt"
+  },
+  {
+   "name": "B04 repeat",
+   "emitter": "H01",
+   "t": 141.98,
+   "emissionSample": 6815040,
+   "nearest": 3408,
+   "firstExposure": 3408,
+   "xyz": [
+    -3.4749999999999996,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.129,
+   "mass": 0.898,
+   "kind": "in"
+  },
+  {
+   "name": "I07 repeat",
+   "emitter": "H01",
+   "t": 142.22,
+   "emissionSample": 6826560,
+   "nearest": 3413,
+   "firstExposure": 3414,
+   "xyz": [
+    -4.864999999999999,
+    8.08,
+    24
+   ],
+   "shape": "relay",
+   "gain": 0.135,
+   "mass": 0.86,
+   "kind": "in"
+  },
+  {
+   "name": "T01 final contact",
+   "emitter": "T01",
+   "t": 142.36,
+   "emissionSample": 6833280,
+   "nearest": 3417,
+   "firstExposure": 3417,
+   "xyz": [
+    1.185,
+    1.69,
+    7.144
+   ],
+   "shape": "clamp",
+   "gain": 0.438,
+   "mass": 1,
+   "kind": "bolt"
+  },
+  {
+   "name": "T01 final settle",
+   "emitter": "T01",
+   "t": 142.527,
+   "emissionSample": 6841296,
+   "nearest": 3421,
+   "firstExposure": 3421,
+   "xyz": [
+    0.975,
+    1.69,
+    7.242
+   ],
+   "shape": "steel",
+   "gain": 0.108,
+   "mass": 1,
+   "kind": "bolt"
+  }
+ ],
+ "path": [
+  {
+   "f": 3264,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3265,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3266,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3267,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3268,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3269,
+   "signals": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3270,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3271,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3272,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3273,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3274,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3275,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3276,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3277,
+   "signals": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3278,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3279,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3280,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3281,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3282,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3283,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3284,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3285,
+   "signals": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3286,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3287,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3288,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3289,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3290,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3291,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3292,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3293,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3294,
+   "signals": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3295,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3296,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3297,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3298,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3299,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3300,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3301,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3302,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3303,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3304,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3305,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3306,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3307,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3308,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3309,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3310,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3311,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3312,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3313,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3314,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3315,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3316,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3317,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3318,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3319,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3320,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3321,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3322,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3323,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3324,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3325,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3326,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3327,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3328,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3329,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3330,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3331,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3332,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3333,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3334,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3335,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3336,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3337,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3338,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3339,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3340,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3341,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3342,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3343,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3344,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3345,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3346,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": false,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3347,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3348,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3349,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3350,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3351,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3352,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3353,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3354,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3355,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3356,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3357,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3358,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3359,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3360,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3361,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3362,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3363,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3364,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3365,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3366,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3367,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3368,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3369,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3370,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3371,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3372,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3373,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3374,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3375,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3376,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3377,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3378,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3379,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3380,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3381,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3382,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3383,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3384,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3385,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3386,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3387,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3388,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3389,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3390,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.88,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3391,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.8505128205128275,
+   "gap": 0.0012392239542183825,
+   "angle": 0.01451474232538653,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3392,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.8210256410256348,
+   "gap": 0.004801481740359791,
+   "angle": 0.055467051029192437,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3393,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7915384615384623,
+   "gap": 0.01050607154879496,
+   "angle": 0.11896904870277454,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3394,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7620512820512898,
+   "gap": 0.01817977690732487,
+   "angle": 0.20113285793756774,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3395,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7325641025640972,
+   "gap": 0.027592049012355208,
+   "angle": 0.2980706013250579,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3396,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7030769230769246,
+   "gap": 0.03841483962955423,
+   "angle": 0.4058944014565257,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3397,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6735897435897521,
+   "gap": 0.050212710975991476,
+   "angle": 0.5207163809234479,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3398,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6441025641025595,
+   "gap": 0.062462917959059984,
+   "angle": 0.6386486623173198,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3399,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6146153846153869,
+   "gap": 0.07459889838804648,
+   "angle": 0.7558033682293948,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3400,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.5851282051282144,
+   "gap": 0.08606534521622754,
+   "angle": 0.8682926212511669,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3401,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.5556410256410218,
+   "gap": 0.09637031134500634,
+   "angle": 0.9722285439741188,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3402,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.5261538461538493,
+   "gap": 0.10512050270322151,
+   "angle": 1.0637232589895222,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3403,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.4966666666666767,
+   "gap": 0.11202981365888512,
+   "angle": 1.1388888888888664,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3404,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.4671794871794841,
+   "gap": 0.11689701381930233,
+   "angle": 1.1938375562635963,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3405,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.4376923076923115,
+   "gap": 0.11955473921019022,
+   "angle": 1.22468138370505,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3406,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.4366666666666512,
+   "gap": 0.11960516803269838,
+   "angle": 1.225272960558167,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3407,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.4783333333333361,
+   "gap": 0.11530669823495213,
+   "angle": 1.1756770733450175,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3408,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.5199999999999926,
+   "gap": 0.10672215267179147,
+   "angle": 1.0808876469138033,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3409,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.561666666666649,
+   "gap": 0.09437968034370964,
+   "angle": 0.9518739868999626,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3410,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6033333333333339,
+   "gap": 0.0790937860767387,
+   "angle": 0.7996053989388395,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3411,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6449999999999905,
+   "gap": 0.06208887020764654,
+   "angle": 0.6350511886661022,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3412,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.6866666666666469,
+   "gap": 0.04489216171395617,
+   "angle": 0.4691806617171078,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3413,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7283333333333317,
+   "gap": 0.029067274889003042,
+   "angle": 0.31296312372720947,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3414,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.7699999999999882,
+   "gap": 0.01592890966955792,
+   "angle": 0.1773678803320801,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3415,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.8116666666666448,
+   "gap": 0.006387701956202661,
+   "angle": 0.07336423716706278,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3416,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.8533333333333296,
+   "gap": 0.0010169050014359193,
+   "angle": 0.011921499867586862,
+   "locked": false,
+   "sealed": true
+  },
+  {
+   "f": 3417,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.8949999999999864,
+   "gap": 0,
+   "angle": -0.03323276954364173,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3418,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.9366666666666436,
+   "gap": 0,
+   "angle": -0.02771549521791549,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3419,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 0.9783333333333292,
+   "gap": 0,
+   "angle": 0.006714895807157908,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3420,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.0199999999999863,
+   "gap": 0,
+   "angle": 0.001666237210094619,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3421,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3422,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3423,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3424,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3425,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3426,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3427,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3428,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3429,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3430,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3431,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3432,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3433,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3434,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3435,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3436,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3437,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3438,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3439,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3440,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3441,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3442,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3443,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3444,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3445,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3446,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3447,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3448,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3449,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3450,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3451,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3452,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3453,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3454,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  },
+  {
+   "f": 3455,
+   "signals": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answer": true,
+   "returns": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "elapsed": 1.047,
+   "gap": 0,
+   "angle": 0,
+   "locked": true,
+   "sealed": true
+  }
+ ]
+}

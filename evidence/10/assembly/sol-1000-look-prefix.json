@@ -1,0 +1,101 @@
+{
+  "scope": "Forward f0–3143 with the same cinema camera, optics and phase. Every visible scene node and world matrix, material colour, light and fog are compared to the study base. Static mesh buffers and pixels are outside this probe.",
+  "source": {
+    "scene/index.js": [
+      "66437adeee29076b2998f5943c94d621d741a4c2143c854ef1651ed125bef185",
+      "30279eb4b5ceac027454486c8d6da85e45a7a6f4beb5b3c0c3b5f6a266123f58"
+    ],
+    "scene/crew.js": [
+      "b9e8eec6187386d0b4c73664cca95ae2f29c180652bc2117b08b6f31ad174856",
+      "8d56d58e3b59347da8a478f887df88e4b3a83e0baef8c6d47fa01a5081cbcefd"
+    ],
+    "scene/terrain.js": [
+      "79b18b3956234771232a08a8a8f492a97173bbfdc1f9b17097da7c82c615de1b",
+      "d55a6b8efcf671a86a119ea1e16336ae16fdf0c1cb141835eec9123769293fbd"
+    ],
+    "scene/finale.js": [
+      "7308daecd8c579361b36507707cdd709801b4f9aed38b113c2b02d9a2716e371",
+      "f1882b28f640b8fb35b89886cf51b77338354de31f4ce6226d3b8a8a209fc11a"
+    ]
+  },
+  "prefixFrames": 2800,
+  "E17ToE18Frames": 344,
+  "nodes": 5053334,
+  "materials": 3083452,
+  "people": 162552,
+  "reverse": [
+    {
+      "f": 3143,
+      "visibleNodes": 3779
+    },
+    {
+      "f": 3123,
+      "visibleNodes": 3747
+    },
+    {
+      "f": 3048,
+      "visibleNodes": 3751
+    },
+    {
+      "f": 3012,
+      "visibleNodes": 3352
+    },
+    {
+      "f": 2967,
+      "visibleNodes": 3348
+    },
+    {
+      "f": 2957,
+      "visibleNodes": 3348
+    },
+    {
+      "f": 2947,
+      "visibleNodes": 3344
+    },
+    {
+      "f": 2799,
+      "visibleNodes": 3360
+    },
+    {
+      "f": 2787,
+      "visibleNodes": 3362
+    },
+    {
+      "f": 2650,
+      "visibleNodes": 2944
+    },
+    {
+      "f": 2116,
+      "visibleNodes": 2206
+    },
+    {
+      "f": 1800,
+      "visibleNodes": 1700
+    },
+    {
+      "f": 950,
+      "visibleNodes": 792
+    },
+    {
+      "f": 215,
+      "visibleNodes": 165
+    },
+    {
+      "f": 16,
+      "visibleNodes": 103
+    },
+    {
+      "f": 0,
+      "visibleNodes": 103
+    },
+    {
+      "f": 2799,
+      "visibleNodes": 3360
+    },
+    {
+      "f": 3143,
+      "visibleNodes": 3779
+    }
+  ],
+  "failures": []
+}

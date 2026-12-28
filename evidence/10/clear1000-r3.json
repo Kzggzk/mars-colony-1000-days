@@ -1,0 +1,67 @@
+{
+  "E17": {
+    "mp4": "00eb560e6bb6d85ebc6425678e22d4a3d17326e7edcd7b419cdfea5739134492",
+    "plain": "5a30a2f3dfdd6080e413ca73af6b9998053f92b4ccc5fb50eed2e594ab5d7a54",
+    "frames": 242,
+    "unique": 242,
+    "audioSame": true,
+    "pcmShaClear": "9e0907955130f46b97a15f1eb22ae9b95d5400d8a845f03bbf34d322c1dc2757",
+    "pcmShaPlain": "9e0907955130f46b97a15f1eb22ae9b95d5400d8a845f03bbf34d322c1dc2757",
+    "changedFromR2": 0,
+    "changedFirst": null,
+    "changedLast": null
+  },
+  "E18": {
+    "mp4": "a67e6d8a4469ed836a92766ada9cf7792f3edef7a25cf6a358ae8c9c693693cb",
+    "plain": "aaf5ac59aadef53ee984591a2f3d1298898506bc8ac5d317caf7cfe12f77b77e",
+    "frames": 443,
+    "unique": 443,
+    "audioSame": true,
+    "pcmShaClear": "015835f40453ad1bf42db7d88f1ffed386b000af00ece3cd416338b12698dcdc",
+    "pcmShaPlain": "015835f40453ad1bf42db7d88f1ffed386b000af00ece3cd416338b12698dcdc",
+    "changedFromR2": 127,
+    "changedFirst": 3247,
+    "changedLast": 3455
+  },
+  "ui": {
+    "entry": "81b4ea4f31f309aa8766ea73045bc587134da8283fadb38b515e0aa64ebf831e",
+    "observed": "81b4ea4f31f309aa8766ea73045bc587134da8283fadb38b515e0aa64ebf831e",
+    "count": 23,
+    "views": {
+      "03-latest.jpg": "9556465173c3cb86b75f50a75006fb16b16b5915b15b7e4e0bba617f568e1124",
+      "03-garden.jpg": "1f6acbd46a23ed7336b1ae4f4952a6e3406bf5bc893e48c0adaf6ddcc0183ed0",
+      "03-mirror.jpg": "25f96f7d60ac885a26eb36eb8ce2553780af4455825f6b7e7754993e38dc434c",
+      "02-bill.jpg": "87a4f3ccf0a76193055a32bc28c7e7595651fc56040fd5a9594f6967177c1fa8",
+      "06-section.jpg": "6ba3310f764241c800c6dcb6606cba0a050f9e99ecdbc891fd4ef03012960336",
+      "04-handoff.jpg": "f5c69eddf1fb464fb75593dd86eb978baad07071283ed9dffdee09c70dc12a95",
+      "05-water.jpg": "37fcab913e8ffc63fa267a3ba0043a397f72e642a0f185bf3c3f4c9ea907a667",
+      "02-interlock.jpg": "e4b56b3f28ac488ca4577de89845bc3b96528e1e2f44cdba4e566489fe29424a",
+      "06-dust.jpg": "b0277d7e952e7edc6d6c5da109282e49100c33e99c644ba8fe39cb4f6d546752",
+      "05-stores.jpg": "9d09f33b8633d7af8526ff884f8fd4feb76940f5b308b493bc5910317b335fbe",
+      "06-move.jpg": "4945cbcd389a07c87a2b0b4c58bd8365f9045e7f804db874172c379324e24e37",
+      "06-interlock-3396.jpg": "d259267af2a1302e6474bd939f8b364284f92f7fc720521529e61432d05d07b4",
+      "05-return.jpg": "49bb520e17a16869ec735382663ebba9778adf096f8d1e365e7b0d58e506dc2e",
+      "04-quads.jpg": "3f0a77f66e744122ff6f5d4d8f6ba909c8cdaeed81444e7c6a1724fb590dedef",
+      "02-cabin.jpg": "5c865fe677b8296154f4ac3261cc05483fadd0ac2d53538f894269a1c64a95ae",
+      "05-margin.jpg": "f9beba1b23a56e0ea48db5de0caa40c2fd91375d7f3e2bd93d4080266fed37f6",
+      "02-passenger.jpg": "132d896488be3cfb14fa2d721ecd2a4b474069fa501bccea6c7a93bf7140ab1d",
+      "03-power.jpg": "611d9517ca21c4ba3ccd4e62e520b4fef25c85dfc9c4f070ebc8acd1ce8c7b36",
+      "04-mines.jpg": "1a7d1692b2c99d6b62679c8e377491dbf3515259fa200f1066b4fb94727f1b9c",
+      "06-interlock-3417.jpg": "3945a8948839c155984ed5e5d514c64195e872423d0185af7f11a32bbfbd0a66",
+      "06-omission.jpg": "f65af3e91790a18759cc5a4d196e17e9c67dec8c12ef0658507c32685fec4f2e",
+      "01-first.jpg": "7f73ca69a011da22f22f261e2d0f1b5c01c1bcdeec2474fca4f3f9ab61a0ddd1",
+      "07-phone.jpg": "7fd9178a0afe5314d2d5cd036c0823be4f475e307aaf1f1aa66c45795c0ec60d",
+      "05-permit.jpg": "d9e98f9f05fbd8ed3174452e9f43a384600ecc830395eddb220c85c00aa633b7",
+      "05-compare.jpg": "2598340cb4025270eb9fedcafab5f6196ed30417008a46012b9665f510b5e435",
+      "06-landing.jpg": "53795758b36e270cb0bacf44443754477d699b34eaf0946972c5e1180c083865",
+      "02-surface.jpg": "b71ca78df07778f8e9c0cfb3c4c2aaad4069d83e5d05b512ab7e9533e9233c1b"
+    }
+  },
+  "mixSame": {
+    "ambience": true,
+    "mix": true,
+    "foley": true,
+    "score": true,
+    "dialogue": true
+  }
+}

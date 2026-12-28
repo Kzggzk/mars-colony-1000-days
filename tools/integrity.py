@@ -32,7 +32,9 @@ INPUTS = ('state.json','ledger.csv','modules.csv','crew.csv','events.csv')
 BASE = '''package.json package-lock.json requirements.txt SPEC.md PLAN.md SOURCES.md docs/INTERFACE.md
 docs/FOUNDATION.json engine/index.js engine/format.js engine/calendar.js engine/export.js
 analysis/README.md analysis/model.py analysis/build.py analysis/verify.py analysis/ods.py analysis/SOL-1000.ods
-film/timeline.js film/camera.js film/voice.json scene/index.js scene/layout.js scene/kit.js
+film/timeline.js film/camera.js film/voice.json film/reading.json film/identity.js film/finale.js
+film/type/SolSans-Bold.otf film/type/SolSans-Regular.otf film/type/OFL.txt film/type/type.json film/sources/viewer.mp3
+scene/index.js scene/layout.js scene/kit.js
 scene/crew.js scene/service.js scene/motion.js scene/pad.js scene/industry.js scene/habitat.js
 scene/shelter.js scene/terrain.js scene/surface.js ui/app.js ui/studio.js ui/template.html ui/style.css
 ui/navigate.js ui/panels.js ui/take.js ui/edits.js ui/render.js tools/build.mjs tools/browser.mjs
@@ -41,7 +43,7 @@ tools/world-audit.mjs tools/audit.py tools/challenge.py tools/challenge-all.py t
 tests/clock.test.mjs tests/motion.test.mjs tests/engine.test.mjs'''.split()
 SOUND_POINTS = dict(machine='macro',latch='macro',switch='macro',clutch='drive',
                     cut='collar',reserve='waterColumn',rotor='axis',oxygenGrid='oxygenGrid',
-                    oxygenLine='axis',balance='waterGrid',connect='macro',tripBank='trip',busBank='bus',storage='store')
+                    oxygenLine='axis',balance='waterGrid',weatherGrid='grid',firstYield='yieldMeter',answer='macro',crown='macro',connect='macro',tripBank='trip',busBank='bus',storage='store')
 # esbuild resolves the actual browser-side dependency graph in memory. The
 # timeline returns data only through the last frame of the supplied prefix.
 NODE = r"""
@@ -197,7 +199,7 @@ def runtime(root, graph):
     files=[k for k in graph['inputs'] if not k.startswith('node_modules/')]
     for key,meta in graph['inputs'].items():
         need(not any(r.get('external') for r in meta['imports']),'external module '+key)
-    for k in ('data/state.json','film/camera.js','film/timeline.js','film/voice.json',
+    for k in ('data/state.json','film/camera.js','film/timeline.js','film/voice.json','film/reading.json','film/identity.js',
               'scene/index.js','engine/index.js','ui/app.js','ui/studio.js','ui/take.js'):
         need(k in files,'missing browser bundle input '+k)
     template=(root/'ui/template.html').read_text(encoding='utf-8')

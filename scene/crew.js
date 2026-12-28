@@ -1,3 +1,4 @@
+import {welcome} from './welcome.js';
 import {C,Q,PI,TWO} from './kit.js';
 import {landingPose,cabinSpec,cabinStation,crewScale} from './motion.js';
 import {helmetPose} from './helmet.js';
@@ -148,10 +149,21 @@ export function makeCrew(k,scene,state,support){
         const angles=helmetPose(i,t,opt.phase);
         head.rotation.x=angles.x;head.rotation.y=angles.y;head.rotation.z=angles.z;
       }
+      // C113–128 retain their flight restraints and all original footing
+      // transforms. Only neck and elbows are articulated once on the surface.
+      // Restore the lateral elbow axis on every seek back into the cabin.
+      const cohort=rec.event==='E18'&&i>=112&&i<128;
+      const response=cohort&&!landing&&day.sol>967?welcome(i+1,t):null;
+      if(response)head.rotation.set(...response.head);
       // An eye inside its own helmet must see through the visor. Only this
       // child is masked. The same condition serves surface and flight shots.
       head.visible=!opt.eye||head.localToWorld(point.set(0,.213,0)).distanceToSquared(eye)>=.18**2;
       // Keep forearms tucked into the restraint footprint while aboard.
+      if(response){
+        left.rotation.set(...response.left);right.rotation.set(...response.right);
+        continue;
+      }
+      if(cohort){left.rotation.z=0;right.rotation.z=0}
       left.rotation.x=landing?-.591-.097*Math.sin(t*.687+2.34*i):-.446-.29*Math.sin(t*.687+2.34*i);
       right.rotation.x=landing?-.696-.106*Math.sin(t*.768+2.53*i):-(i%4===0?1.584:.719)-.246*Math.sin(t*.768+2.53*i);
     }

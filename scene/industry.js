@@ -1,5 +1,6 @@
 import {ice} from './ice.js';
 import {fitOxygen} from './oxygen.js';
+import {fitWindGrid} from './wind-grid.js';
 import {powerMeters} from './power.js';
 import {installBus,busPose,busSpec} from './bus.js';
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
@@ -49,6 +50,7 @@ function power(k,rec,root){
   b.cube(0,1.28,5.3,1.571,2.36,2.21,C.ivory);
   const lever=latch(k,root,b,0,1.5,6.65);plaque(b,rec.id,0,2.164,6.424,1.045,C.ochre);
   const readMeters=powerMeters(k,b,root);
+  const wind=rec.id==='P10'?fitWindGrid(k,root):null;
   const bus=rec.id==='P07'?installBus(k,root):null;
   const linked=busSpec.feeders.some(f=>f.linked&&f.id===rec.id);
   for(const s of [-1,1]){
@@ -65,10 +67,10 @@ function power(k,rec,root){
     const pose=linked&&(day.sol===631||day.sol===637)?busPose(day,opt.phase,t):null;
     // The first P07 frame already shows this feeder closed at the new bank.
     lever(pose?1-pose.gap/busSpec.stroke:opt.offline?0:bus?1:opt.activation,pose?.closed);
-    bus?.(day,t,opt);
+    bus?.(day,t,opt);wind?.(day,t);
     readMeters(day,opt.offline,pose?.closed);
   };
-  update.reset=()=>{delete root.userData.power;bus?.reset();lid.visible=true};
+  update.reset=()=>{delete root.userData.power;delete root.userData.windGrid;bus?.reset();lid.visible=true};
   return update;
 }
 function oxygen(k,rec,root,events){

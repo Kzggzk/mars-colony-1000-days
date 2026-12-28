@@ -8,6 +8,7 @@ import {industry} from './industry.js';
 import {shelter} from './shelter.js';
 import {pad} from './pad.js';
 import {makeCrew} from './crew.js';
+import {fitFinale,finalePose} from './finale.js';
 import {service,makeHighlight} from './service.js';
 
 export {layout,anchors};
@@ -35,7 +36,10 @@ export function createWorld(THREE,state){
     builders.set(id,apply);
   }
   for(const rec of state?.modules||[])install(rec);
+  let finale;
   function update(day,seconds=0,options={}){
+    const closeout=finalePose(day,seconds);
+    if(day.sol===1000)options={...options,latchSeconds:options.latchSeconds??closeout.latchSeconds};
     const active=new Set(day.active),offline=new Set(day.offline||[]);
     const phase=clamp(options.phase??1);
     let x0=0,x1=0,z0=0,z1=0;
@@ -55,6 +59,9 @@ export function createWorld(THREE,state){
       const activation=day.sol===g.userData.commissioned?smooth((phase-.09)/.36):1;
       builders.get(id)(day,seconds,{...options,cut,phase,offline:offline.has(id),activation});
     }
+    if(closeout.eligible&&!finale)finale=fitFinale(kit,objects);
+    finale?.(closeout,options.section&&options.selected,seconds);
+    if(closeout.eligible)scene.userData.closeout=closeout;else delete scene.userData.closeout;
     const selected=layout[options.selected];marker.visible=!!selected&&active.has(options.selected)&&options.quality!=='film'&&!options.section;
     if(marker.visible){marker.position.set(selected.x,0,selected.z);marker.scale.set(selected.radius,1,selected.radius)}
     updateCrew(day,seconds,{...options,phase});
