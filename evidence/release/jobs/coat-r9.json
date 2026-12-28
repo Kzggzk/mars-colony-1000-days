@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:25:41.293+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/finish-check/accept.mjs",
+    "."
+  ],
+  "diskFreeStart": 298410708992,
+  "exit": 1,
+  "utcStop": "2026-12-28T21:26:31.991+00:00",
+  "elapsedSeconds": 50.697181,
+  "userCpuSeconds": 35.422325,
+  "systemCpuSeconds": 4.955562,
+  "wait4PeakRssBytes": 1119993856,
+  "sampledTreeRssBytes": 3494510592,
+  "samples": 25,
+  "diskFreeStop": 298066092032
+}

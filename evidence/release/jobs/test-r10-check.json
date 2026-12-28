@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:38:47.593+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/browser.mjs",
+    ".cache/r10-check.html",
+    "../../work/qa/r10-check"
+  ],
+  "diskFreeStart": 291942973440,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:39:09.839+00:00",
+  "elapsedSeconds": 22.228364,
+  "userCpuSeconds": 13.146883,
+  "systemCpuSeconds": 3.204691,
+  "wait4PeakRssBytes": 1069121536,
+  "sampledTreeRssBytes": 2290270208,
+  "samples": 11,
+  "diskFreeStop": 291855118336
+}

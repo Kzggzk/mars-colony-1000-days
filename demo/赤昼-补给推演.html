@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="sol-arrival-lab" content="赤昼 · 干粮接驳实验">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>赤昼 · 干粮最迟哪天到？</title>
+<style>
+:root{--paper:#f8f7f2;--white:#fffefa;--ink:#202720;--grey:#59635c;--rust:#a83721;--safe:#1b6256;--line:#cccfc5;--soft:#ebece5;--green:#d5e8dc;--red:#f2dbd3;--gold:#f5e6c1;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--s:clamp(16px,3.2vw,40px)}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+main,header>div,footer{width:min(1180px,100% - 2*var(--s));margin:auto}
+h1,h2,h3,p,figure,ol,dl,dt,dd{margin:0}
+h1,h2,h3{line-height:1.28;text-wrap:balance}h1{font:700 clamp(35px,3.3vw,54px)/1.25 var(--serif);letter-spacing:-.04em}
+h2{font-size:21px;font-weight:610}h3{font-size:17px}
+a{color:var(--rust);text-underline-offset:.2em}
+small,.note,.legend,figcaption{font-size:14px;line-height:1.67;color:var(--grey)}
+code,.num,output,big,.values dd,.status strong,svg .axis,.unit{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit;border-radius:4px}
+button{background:transparent;cursor:pointer;min-height:38px;border:1px solid var(--line);padding:6px 12px;font-size:14px;line-height:1.5;white-space:nowrap;touch-action:manipulation}
+button:hover:not(:disabled){border-color:var(--rust);color:var(--rust);background:var(--white)}
+button:disabled{opacity:.52;cursor:default}
+button.solid{background:var(--rust);color:white;border-color:var(--rust)}
+button.solid:hover:not(:disabled){color:white;background:#902b17}
+button.text{border:0;text-decoration:underline;text-underline-offset:.25em;color:var(--rust);padding-inline:4px}
+:focus-visible{outline:3px solid #af5937;outline-offset:3px}
+[hidden]{display:none!important}
+.row,.tools,.line,.legend,header>div,.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.line,header>div{justify-content:space-between}
+.tools{gap:8px}
+header{border-bottom:1px solid var(--line)}
+header>div{min-height:62px}
+.brand strong{font:700 24px/1 var(--serif);letter-spacing:.12em}
+.brand svg{width:25px;height:25px;color:var(--rust)}
+.brand span{font-size:15px;color:var(--grey);font-weight:480;border-left:1px solid var(--line);padding-left:14px;margin-left:1px}
+.title{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px;padding:36px 0 26px}
+.title p{margin-top:9px;color:var(--grey)}
+.values{display:flex;align-items:center}
+.values div{padding:1px 28px}
+.values div+div{border-left:1px solid var(--line)}
+.values div:last-child{padding-right:0}
+.values dt{font-size:14px;color:var(--grey)}
+.values dd{margin-top:3px;font-size:clamp(23px,2.3vw,34px);font-weight:580;letter-spacing:-.045em;line-height:1.3}
+.values span{font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:0;padding-left:5px}
+.brand span,.values,.num{font-variant-numeric:tabular-nums}
+.red,.values .red{color:var(--rust)}
+.green{color:var(--safe)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));border-block:1px solid var(--line);margin-bottom:22px}
+.tabs a{text-align:center;display:block;color:var(--ink);padding:11px 0 8px;line-height:1.3;text-decoration:none;position:relative;border-bottom:3px solid transparent}
+.tabs a:hover{background:var(--soft)}
+.tabs b{display:block;font:600 17px var(--mono)}
+.tabs span{display:block;font:13px/1.4 var(--mono);color:var(--grey);margin-top:3px}
+.tabs [aria-current="page"]{background:#f3e6de;color:var(--rust);border-color:var(--rust)}
+.tabs [aria-current="page"] span{color:var(--rust)}
+.experiment{background:var(--white);border:1px solid var(--line);border-radius:7px}
+.scenario{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(340px,1fr)}
+.control,.figure{padding:clamp(19px,2.1vw,29px)}
+.figure{border-right:1px solid var(--line)}
+.heading{display:flex;align-items:center;gap:12px}
+.label{color:var(--rust);font:600 14px var(--mono)}
+.segment{display:inline-flex;gap:0;padding:2px;border:1px solid var(--line);background:var(--paper);border-radius:5px}
+.segment button{min-height:27px;font-size:13px;padding:3px 10px;border:0;border-radius:3px;color:var(--grey)}
+.segment button[aria-pressed=true]{background:var(--ink);color:white}
+.segment button:disabled{display:none}
+.legend{gap:8px 20px;font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.swatch{display:inline-block;width:15px;height:12px;border-radius:2px}
+.swatch.good{background:var(--green);border:1px solid #90b6a1}
+.swatch.small{background:repeating-linear-gradient(-45deg,#efdcae,#efdcae 3px,#f8eacb 3px,#f8eacb 6px);border:1px solid #c59b47}
+.swatch.late{background:var(--red);border:1px solid #cf8876}
+.legend .dash{display:block;border-top:2px dashed #555e5a;width:22px}
+.legend .trace{display:block;border-top:3px solid var(--rust);width:22px}
+.legend .miss{display:block;background:var(--red);height:11px;width:16px}
+.plot{position:relative;cursor:crosshair;margin:9px 0 4px;touch-action:pan-y;user-select:none;-webkit-user-select:none;max-width:100%}
+#map{height:clamp(252px,20vw,303px)}
+#trend{height:246px}
+.plot svg{width:100%;height:100%;display:block;overflow:visible}
+.plot text{font-size:13px;pointer-events:none}
+.plot text.area{font-weight:600;font-size:15px;letter-spacing:.08em}
+.plot text.axis{fill:var(--grey);font-size:12px}
+.plot text.hot{fill:var(--rust);font-weight:650}
+.figHint{margin-top:6px}#mapReading{display:none;font-size:14px;margin-top:7px;font-weight:590}
+.inputLabel{font-size:15px;font-weight:560}
+.control .note{font-size:13px}
+.ctrl{margin-top:17px}
+.stepper{display:grid;grid-template-columns:38px minmax(68px,1fr) 38px;align-items:center;gap:6px;min-width:0}
+.stepper button{font:20px/1 var(--mono);height:39px;padding:4px}
+.stepper input{width:100%;min-width:0;text-align:center;height:39px;background:var(--paper);border:1px solid var(--line);font:550 21px/1.2 var(--mono);padding:3px 6px}
+.stepper input.long{font-size:clamp(11px,2.6vw,15px);letter-spacing:-.045em}
+.rangeBox{display:flex;align-items:center;gap:12px;margin:1px 0}
+.rangeBox small{font:12px/1.4 var(--mono);white-space:nowrap}
+input[type=range]{min-width:30px;width:100%;height:29px;display:block;accent-color:var(--rust);margin:0;cursor:pointer}
+.presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:14px}
+.presets button{white-space:normal;min-width:0;font-size:13px;padding:6px 3px}
+.presets button[aria-pressed=true]{border-color:var(--rust);color:var(--rust);background:#f9ede7;font-weight:560}
+.error{font-size:14px;color:var(--rust);margin-top:7px}
+#dateNote{min-height:24px;font-size:14px;color:var(--grey);margin-top:9px}
+.status{border-top:1px solid var(--line);background:#ecf3ec;display:grid;grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,1fr));gap:12px;padding:20px 26px;border-radius:0 0 7px 7px}
+.status[data-outcome=short]{background:#f7e8e0}
+.status>div{min-width:0}
+.status small{display:block;font-size:14px}
+.status strong{display:block;font-size:clamp(20px,2vw,29px);letter-spacing:-.035em;line-height:1.35;font-weight:550;overflow-wrap:anywhere;margin-top:3px}
+.status .verdict{color:var(--safe)}
+.status[data-outcome=short] .verdict{color:var(--rust)}
+.status strong b{font:560 15px/1.3 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:0}
+.status .verdict strong{font-family:inherit;font-weight:610}
+#why{padding:15px 1px 0;font-size:16px}
+.chartSection{padding:34px 0 30px;border-bottom:1px solid var(--line)}
+.chartSection .legend{margin-top:14px}
+.chartSection .read{border-top:1px solid var(--line);padding-top:12px}
+#probeDay{font:560 18px var(--mono)}
+#probeNote{font-size:14px;color:var(--grey)}
+#timeline{margin:4px 0 10px}
+.read .values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 0}
+.read .values dd{font-size:21px}
+.read .values div{padding-inline:17px}
+.read .values div:first-child{padding-left:0}
+.read .values div:last-child{padding-right:0}
+.read .values span{font-size:13px}
+#math{font-size:15px;padding:10px 13px;background:var(--soft)}
+#timelineJumps{gap:7px}
+#timelineJumps button{font-size:13px;padding:5px 9px;min-height:34px}
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin:30px 0}
+.explain h3{margin-bottom:7px}
+.explain p{color:var(--grey);font-size:15px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-size:16px;font-weight:560;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary::after{content:"+";font:18px var(--mono);color:var(--rust)}details[open]>summary::after{content:"−"}
+summary::-webkit-details-marker{display:none}
+.inside{padding-top:14px;font-size:15px}
+.inside p{margin-top:10px}
+.tablewrap{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:right}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{font-weight:500;color:var(--grey)}
+.fingers{padding-top:14px}.fingers p{display:grid;gap:2px}.fingers code{font-size:12px;overflow-wrap:anywhere}
+footer{padding:22px 0 40px;border-top:1px solid var(--line)}
+dialog{padding:21px;border:1px solid var(--line);background:var(--white);border-radius:6px;width:min(95%,530px);color:var(--ink)}
+dialog::backdrop{background:#29262380}
+textarea{width:100%;height:170px;margin:14px 0;padding:10px;font:inherit;line-height:1.6;color:var(--ink);background:var(--paper);border-color:var(--line)}
+#feedback{position:fixed;z-index:15;max-width:calc(100% - 28px);bottom:24px;left:50%;transform:translateX(-50%);padding:10px 17px;border-radius:4px;background:var(--ink);color:white;box-shadow:0 5px 20px #2612001a}
+@media(max-width:1020px){
+ .values div{padding-inline:17px}.scenario{grid-template-columns:minmax(0,1.38fr) minmax(330px,1fr)}
+ .read .values dd{font-size:19px}.read .values div{padding-inline:11px}
+ .figure,.control{padding:18px}
+ .figure h2{font-size:19px}.figure .heading{gap:8px}
+}
+@media(max-width:830px){
+ .title{grid-template-columns:1fr;padding:28px 0 20px;gap:18px}
+ .title .values{justify-content:space-between}
+ .title .values div{min-width:29%;padding-inline:14px}.title .values div:first-child{padding-left:0}.title .values div:last-child{padding-right:0}
+ .title .values dd{font-size:26px}
+ .tabs{grid-template-columns:repeat(5,1fr)}
+ .tabs a{padding:8px 0 6px}.tabs span{font-size:12px}
+ .scenario{grid-template-columns:1fr}
+ .figure{border-right:none;border-bottom:1px solid var(--line)}
+ #mapReading{display:block}
+ .control{display:grid;grid-template-columns:1fr 1fr;gap:13px 25px}
+ .control .line,.control p,.presets{grid-column:1/-1}
+ .ctrl,.presets,#dateNote{margin:0}
+ .stepper{margin-top:4px}
+ #map{height:264px}
+ .read .values{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .read .values div,.read .values div+div{padding:0;border:0}
+ .status{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 26px;padding:18px}
+ .explain{gap:22px}
+ .status strong{font-size:23px}
+}
+@media(max-width:540px){
+ :root{--s:15px}
+ body{font-size:15px}button{font-size:14px}
+ header>div{min-height:56px;gap:6px}
+ .brand{gap:6px}.brand strong{font-size:20px}.brand svg{width:21px;height:21px}
+ .brand span{font-size:13px;padding-left:8px}
+ header .tools{gap:5px}header button{font-size:13px;min-height:35px;padding:6px 9px}
+ header .csv{display:none}
+ .title{gap:15px;padding:23px 0 16px}.title p{margin-top:8px;font-size:14px}
+ .title .values dt{font-size:12px}.title .values dd{font-size:22px}
+ .title .values span{font-size:12px;padding-left:3px}
+ .title .values div{padding-inline:9px}
+ .tabs{margin-bottom:16px}.tabs a{padding:6px 0 4px}
+ .tabs b{font-size:15px}.tabs span{font-size:11px}
+ .figure,.control{padding:14px}
+ .figure h2,h2{font-size:18px}.heading{gap:7px}.label{font-size:12px}
+ .legend{gap:6px 12px}.legend,small,.note,figcaption{font-size:13px}
+ .segment button{font-size:12px;min-height:31px;padding:4px 8px}
+ #map{height:225px}
+ .figHint{font-size:12px}
+ .plot text.axis{font-size:11px}
+ .plot text.area{font-size:13px}
+ .control{grid-template-columns:minmax(0,1fr);gap:10px}
+ .stepper{margin-top:0;grid-template-columns:38px minmax(70px,1fr) 38px}
+ .ctrl{display:grid;grid-template-columns:1fr minmax(145px,67%);gap:3px 5px;align-items:center}
+ .inputLabel{font-size:14px}.rangeBox{grid-column:1/-1}
+ .status{gap:12px;padding:14px}
+ .status small{font-size:13px}.status strong{font-size:20px}
+ #why{font-size:15px}
+ .chartSection{padding:25px 0}
+ #trend{height:218px}
+ .chartSection .legend{margin-top:12px}
+ .read .values{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:9px}
+ .read .values dt{font-size:13px}.read .values dd{font-size:18px}
+ #math{font-size:14px}
+ .explain{grid-template-columns:1fr;margin:23px 0;gap:18px}
+ .explain p,.inside{font-size:14px}
+ th,td{padding:7px 6px;font-size:13px}
+ .headerNotes{display:none}
+}
+@media(max-width:360px){
+ h1{font-size:31px}.title .values dd{font-size:20px}.title .values div{padding-inline:5px}
+ .figure h2{font-size:16px}.segment button{padding-inline:6px}
+ .control .note{font-size:12px}.presets button{font-size:12px}
+ .status strong{font-size:18px}.status small{font-size:12px}
+ .figure,.control{padding:11px}.legend{gap:6px 9px}.legend span{font-size:12px}
+ #map{height:215px}.brand span{font-size:12px}
+}
+@media print{
+ @page{size:A4;margin:14mm}
+ body{background:white;font-size:10pt}
+ main,header>div,footer{width:100%}
+ header>div{min-height:34px}.tabs,.tools,.segment,button,.control,.rangeBox,#timeline,.figHint,details:not([open]),dialog,#feedback{display:none!important}
+ .title{gap:14px;grid-template-columns:1fr;align-items:start;padding:16px 0}
+ h1{font-size:24pt}.values dd,.title .values dd,.status strong{font-size:15pt}
+ .title .values{justify-content:flex-start}
+ .scenario{display:block}.figure{border:0;padding:16px}#mapReading{display:block!important;font-size:11pt}#feedback{display:none!important}
+ .status{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}
+ .plot svg{height:100%;width:100%}#map{height:260px}#trend{height:215px}
+ .chartSection{break-before:page;padding:14px 0}.explain{gap:16px;margin-block:16px}
+ .read .values{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .status,#math,.plot{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .explain p,small,.note{font-size:9pt}
+ .explain,figure,table{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header><div><div class="brand"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="currentColor"/><path d="M1 18L9 13L15 17L22 11L27 13" fill="none" stroke="#faf9f5" stroke-width="2"/></svg><strong>赤昼</strong><span>千日补给实验</span></div>
+<div class="tools"><button class="csv" data-save>下载逐日 CSV</button><button class="solid" data-copy>复制本次结果</button></div></div></header>
+<noscript>本页包含完整计算数据。请在浏览器中启用本地 JavaScript 后打开。</noscript>
+<main>
+<section class="title">
+<div><h1>干粮最迟哪天到？</h1><p id="shipment">一次只改变一批干粮，人员按时入住。</p></div>
+<dl class="values" id="limits" aria-label="原重到货边界">
+<div><dt id="lastLabel">原量最晚到货</dt><dd class="red" id="last"></dd></div>
+<div><dt id="delayLabel">最多可延</dt><dd id="delay"></dd></div>
+<div><dt>整公斤至少</dt><dd id="whole"></dd></div>
+</dl></section>
+<nav id="tabs" class="tabs" aria-label="选择接驳批次，第二行是原定到货日"></nav>
+<div class="experiment">
+<div class="scenario">
+<section class="figure">
+<div class="line"><div class="heading"><span class="label">01</span><h2>日期与货量</h2></div><div class="segment" id="scaleChoice" aria-label="到货日范围"><button id="zoom" aria-pressed="true">边界附近</button><button id="all" aria-pressed="false">全时段</button></div></div>
+<div id="map" class="plot" tabindex="0" role="group" aria-roledescription="二维选择图" aria-label="选择到货日和重量。左右键改日期，上下键改公斤数。" aria-describedby="keyHelp"></div>
+<div class="legend" id="mapLegend"><span><i class="swatch good"></i>千日供满</span><span><i class="swatch small"></i>货量不足</span><span><i class="swatch late"></i>到得太晚</span></div>
+<p id="mapReading"></p>
+<p id="keyHelp" class="note figHint">点击图上任一点。左右键调日期，上下键调公斤数。按住 Shift 加快。</p>
+</section>
+<section class="control">
+<div class="line"><div class="heading"><span class="label">02</span><h2>试送方案</h2></div><button id="original" class="text">恢复原计划</button></div>
+<div class="ctrl">
+<label class="inputLabel" for="date">到货日 <span class="unit">Sol</span></label>
+<div class="stepper"><button id="dateLess" aria-label="提前一日">−</button><input id="date" inputmode="numeric" autocomplete="off" maxlength="5" aria-label="到货火星日"><button id="dateMore" aria-label="推迟一日">+</button></div>
+<div class="rangeBox"><small id="dateMin"></small><input type="range" id="dateRange" aria-label="滑动选择到货日"><small>1000</small></div>
+</div>
+<div class="ctrl">
+<label class="inputLabel" for="mass">干粮量 <span class="unit">kg</span></label>
+<div class="stepper"><button id="massLess" aria-label="减载一公斤">−</button><input id="mass" inputmode="decimal" autocomplete="off" maxlength="20" aria-label="干粮公斤数"><button id="massMore" aria-label="增载一公斤">+</button></div>
+<div class="rangeBox"><small>0</small><input id="massRange" type="range" min="0" step="1" aria-label="滑动选择整公斤"><small id="massMax"></small></div>
+</div>
+<p id="invalid" class="error" role="alert" hidden></p>
+<div class="presets" aria-label="核对边界">
+<button id="fullLast">原量最晚</button><button id="late">再晚 1 日</button><button id="skip">整批不送</button>
+<button id="wholeCase">整公斤最低</button><button id="less">少 1 kg</button><button id="exact">精确下限</button>
+</div>
+<p id="dateNote" class="note"></p>
+</section>
+</div>
+<div id="status" class="status" aria-live="polite" aria-atomic="true">
+<div class="verdict"><small id="verdictLabel">首次不足</small><strong id="verdict"></strong></div>
+<div><small>累计未供 · kg</small><strong id="gap"></strong></div>
+<div><small>末日实仓 · kg</small><strong id="closing"></strong></div>
+<div><small>末日账面差 · kg</small><strong id="signed"></strong></div>
+</div>
+</div>
+<p id="why"></p>
+<section class="chartSection"><div class="line"><div class="heading"><span class="label">03</span><h2>逐日库存怎么变？</h2></div>
+<div class="segment"><button id="localLine" aria-pressed="true">本批前后</button><button id="fullLine" aria-pressed="false">完整千日</button></div></div>
+<div class="legend"><span><i class="dash"></i>原计划日末库存</span><span><i class="trace"></i>试送日末实仓</span><span id="missLegend"><i class="miss"></i>发生欠供</span><span>单位 kg</span></div>
+<figure><div id="trend" tabindex="0" class="plot" role="slider" aria-label="逐日库存查读，左右键选择日期"></div>
+<figcaption id="traceNote"></figcaption></figure>
+<div class="read">
+<div class="line"><div class="row"><span id="probeDay"></span><span id="probeNote"></span></div><div class="tools" id="timelineJumps"></div></div>
+<input type="range" id="timeline" min="1" max="1000" aria-label="逐日查读">
+<dl id="probeValues" class="values"></dl>
+<p id="math"></p>
+</div>
+<div class="tools" style="margin-top:15px"><button data-save>下载逐日 CSV</button><button data-copy>复制本次结果</button><button id="print">打印</button></div>
+</section>
+<section class="explain">
+<div><h3>为什么末仓还有粮，途中却有人少吃？</h3><p>晚到的货不能补回旧餐。账面差按每餐照供计算，可以为负。实仓按实际发放扣库，最低为零。任一日的实仓等于账面差加累计未供。</p><button class="text" id="example16">看 E16 漏送反例 →</button></div>
+<div><h3>最晚到货日可以直接当承诺吗？</h3><p>这里允许当天先收货再用餐，不留应急储备。若第 1,000 日前一直够用，只能说明观察期内未见不足。末批 E18 的极限未知，称为右删失。</p><button class="text" id="example18">看 E18 为什么没有上限日期 →</button></div>
+</section>
+<details id="overview"><summary>十批货的时限、最低重量和首缺日</summary><div class="inside"><div class="tablewrap" id="summaryTable"></div>
+<p>按时间看，E08 最紧。按需保留比例看，E06 最高。按最低公斤数看，E14 最大。各行只改这一批，无法把各行最低量一起套用。</p></div></details>
+<details id="basis"><summary>怎么算，哪些条件一变就要重算？</summary><div class="inside">
+<p>原定日到第 1,000 日逐日查账，人员、其他九批货、温室收成、设备和风尘保持原样。干粮没有仓容上限、损耗或腐败。0 kg 表示本批不送，改动该日期不改变库存。</p>
+<p>每日可用量等于开仓、当日货物和收成之和。先满足当天需求，供不够就记差额，按实际发放扣库。需求按每人每地球日 0.62 kg 乘一个火星日的 88,775.244 秒与 86,400 秒之比换算。口粮以干粮质量记账，没有推断具体少了哪一餐。</p>
+<p>原定日以后，若没有这批货，第一天原日末库存低于原货量的日期，就是原量必须送达的最后一天。最低必需量取原货量减此后最低库存的正差。库存刚好为零也算当天供满。超过那个到货日，再多货也不能避免已经发生的不足。</p>
+<p>图上取整日和整公斤。输入框可填最多 12 位小数，或点“精确下限”。计算先用整数计量，再按显示精度舍入。纵向图区边界按连续质量画出，横向日期格包含最晚日。图示模拟重建，不代表地火发射窗口、载具调度、营养或任务安全评估。</p>
+<p id="evidence"></p><div id="fingerprints" class="fingers"></div></div></details>
+</main>
+<footer class="line"><p class="note">赤昼　/　火星基地第 1–1,000 日　·　仅改一批干粮</p><p class="note">模拟重建　·　离线可用</p></footer>
+<dialog id="manual"><h3>复制本次结果</h3><p>浏览器未允许自动复制。已选中全部文本，请用系统复制命令。</p><textarea readonly id="copyText" aria-label="结果全文"></textarea><button id="closeManual">关闭</button></dialog>
+<div role="status" id="feedback" hidden></div>
+<script id="evidenceData" type="application/json">{"schema":"arrival-lab-1","through":1000,"unit":"44000000000000","rows":4776,"valid":13333526,"safe":1962071,"bands":293,"cases":[{"id":"E02","start":88,"people":8,"pad":"D01","nominal":850,"last":157,"censored":false,"requiredTicks":"4811713869600000","whole":110,"minimumAt":176,"steps":[["46620448600000",157],["326920061600000",158],["607219674600000",159],["887519287600000",160],["1167818900600000",161],["1448118513600000",162],["1728418126600000",163],["2008717739600000",164],["2289017352600000",165],["2569316965600000",166],["2793556656000000",167],["3017796346400000",168],["3242036036800000",169],["3466275727200000",170],["3690515417600000",171],["3914755108000000",172],["4138994798400000",173],["4363234488800000",174],["4587474179200000",175],["4811713869600000",176]]},{"id":"E04","start":177,"people":12,"pad":"D01","nominal":1450,"last":235,"censored":false,"requiredTicks":"16183846531600000","whole":368,"minimumAt":263,"steps":[["487068203600000",235],["1047667429600000",236],["1608266655600000",237],["2168865881600000",238],["2729465107600000",239],["3290064333600000",240],["3850663559600000",241],["4411262785600000",242],["4971862011600000",243],["5532461237600000",244],["6093060463600000",245],["6653659689600000",246],["7214258915600000",247],["7774858141600000",248],["8335457367600000",249],["8896056593600000",250],["9456655819600000",251],["10017255045600000",252],["10577854271600000",253],["11138453497600000",254],["11699052723600000",255],["12259651949600000",256],["12820251175600000",257],["13380850401600000",258],["13941449627600000",259],["14502048853600000",260],["15062648079600000",261],["15623247305600000",262],["16183846531600000",263]]},{"id":"E06","start":264,"people":12,"pad":"D01","nominal":2500,"last":320,"censored":false,"requiredTicks":"47884307227410500","whole":1089,"minimumAt":376,"steps":[["707499812800000",320],["1548398651800000",321],["2389297490800000",322],["3230196329800000",323],["4071095168800000",324],["4911994007800000",325],["5752892846800000",326],["6593791685800000",327],["7434690524800000",328],["8275589363800000",329],["9116488202800000",330],["9957387041800000",331],["10798285880800000",332],["11639184719800000",333],["12480083558800000",334],["13320982397800000",335],["14161881236800000",336],["15002780075800000",337],["15843678914800000",338],["16684577753800000",339],["17525476592800000",340],["18366375431800000",341],["19207274270800000",342],["20048173109800000",343],["20889071948800000",344],["21729970787800000",345],["22570869626800000",346],["23411768465800000",347],["24261181405544875",348],["25119108446034625",349],["25985549587269250",350],["26860504829248750",351],["27743974171973125",352],["28635957615442375",353],["29536455159656500",354],["30445466804615500",355],["31348286376305500",356],["32244913874726500",357],["33135349299878500",358],["34019592651761500",359],["34897643930375500",360],["35769503135720500",361],["36635170267796500",362],["37494645326603500",363],["38347928312141500",364],["39195019224410500",365],["40035918063410500",366],["40820756979810500",367],["41605595896210500",368],["42390434812610500",369],["43175273729010500",370],["43960112645410500",371],["44744951561810500",372],["45529790478210500",373],["46314629394610500",374],["47099468311010500",375],["47884307227410500",376]]},{"id":"E08","start":377,"people":12,"pad":"D01","nominal":2700,"last":432,"censored":false,"requiredTicks":"35484632474010500","whole":807,"minimumAt":465,"steps":[["335061003810500",432],["1400199533210500",433],["2465338062610500",434],["3530476592010500",435],["4595615121410500",436],["5660753650810500",437],["6725892180210500",438],["7791030709610500",439],["8856169239010500",440],["9921307768410500",441],["10986446297810500",442],["12051584827210500",443],["13116723356610500",444],["14181861886010500",445],["15247000415410500",446],["16312138944810500",447],["17377277474210500",448],["18442416003610500",449],["19507554533010500",450],["20572693062410500",451],["21637831591810500",452],["22702970121210500",453],["23768108650610500",454],["24833247180010500",455],["25898385709410500",456],["26963524238810500",457],["28028662768210500",458],["29093801297610500",459],["30158939827010500",460],["31224078356410500",461],["32289216885810500",462],["33354355415210500",463],["34419493944610500",464],["35484632474010500",465]]},{"id":"E10","start":466,"people":12,"pad":"D01","nominal":3850,"last":527,"censored":false,"requiredTicks":"60029854562210500","whole":1365,"minimumAt":572,"steps":[["157857225410500",527],["1503295367810500",528],["2848733510210500",529],["4194171652610500",530],["5539609795010500",531],["6885047937410500",532],["8230486079810500",533],["9575924222210500",534],["10921362364610500",535],["12266800507010500",536],["13612238649410500",537],["14957676791810500",538],["16303114934210500",539],["17648553076610500",540],["18993991219010500",541],["20339429361410500",542],["21684867503810500",543],["23030305646210500",544],["24375743788610500",545],["25721181931010500",546],["27066620073410500",547],["28412058215810500",548],["29757496358210500",549],["31102934500610500",550],["32448372643010500",551],["33793810785410500",552],["35139248927810500",553],["36484687070210500",554],["37830125212610500",555],["39175563355010500",556],["40521001497410500",557],["41866439639810500",558],["43211877782210500",559],["44557315924610500",560],["45846694144410500",561],["47136072364210500",562],["48425450584010500",563],["49714828803810500",564],["51004207023610500",565],["52293585243410500",566],["53582963463210500",567],["54872341683010500",568],["56161719902810500",569],["57451098122610500",570],["58740476342410500",571],["60029854562210500",572]]},{"id":"E12","start":573,"people":12,"pad":"D02","nominal":4300,"last":640,"censored":false,"requiredTicks":"47765817610010500","whole":1086,"minimumAt":669,"steps":[["1180021929410500",640],["2805759684810500",641],["4431497440210500",642],["6057235195610500",643],["7682972951010500",644],["9308710706410500",645],["10934448461810500",646],["12560186217210500",647],["14185923972610500",648],["15811661728010500",649],["17437399483410500",650],["19063137238810500",651],["20688874994210500",652],["22314612749610500",653],["23940350505010500",654],["25566088260410500",655],["27191826015810500",656],["28817563771210500",657],["30443301526610500",658],["32069039282010500",659],["33638717114810500",660],["35208394947610500",661],["36778072780410500",662],["38347750613210500",663],["39917428446010500",664],["41487106278810500",665],["43056784111610500",666],["44626461944410500",667],["46196139777210500",668],["47765817610010500",669]]},{"id":"E14","start":670,"people":12,"pad":"D02","nominal":5450,"last":744,"censored":false,"requiredTicks":"67276909449810500","whole":1530,"minimumAt":779,"steps":[["1518620240010500",744],["3424657608410500",745],["5330694976810500",746],["7236732345210500",747],["9142769713610500",748],["11048807082010500",749],["12954844450410500",750],["14860881818810500",751],["16766919187210500",752],["18672956555610500",753],["20578993924010500",754],["22485031292410500",755],["24391068660810500",756],["26297106029210500",757],["28203143397610500",758],["30109180766010500",759],["32015218134410500",760],["33921255502810500",761],["35827292871210500",762],["37677270317010500",763],["39527247762810500",764],["41377225208610500",765],["43227202654410500",766],["45077180100210500",767],["46927157546010500",768],["48777134991810500",769],["50627112437610500",770],["52477089883410500",771],["54327067329210500",772],["56177044775010500",773],["58027022220810500",774],["59876999666610500",775],["61726977112410500",776],["63576954558210500",777],["65426932004010500",778],["67276909449810500",779]]},{"id":"E15","start":780,"people":12,"pad":"D02","nominal":5600,"last":859,"censored":false,"requiredTicks":"25592675918210500","whole":582,"minimumAt":871,"steps":[["309650825610500",859],["2439927884410500",860],["4570204943210500",861],["6700482002010500",862],["8830759060810500",863],["10961036119610500",864],["13091313178410500",865],["15221590237210500",866],["17295807373410500",867],["19370024509610500",868],["21444241645810500",869],["23518458782010500",870],["25592675918210500",871]]},{"id":"E16","start":872,"people":16,"pad":"D02","nominal":6100,"last":958,"censored":false,"requiredTicks":"20931134798264900","whole":476,"minimumAt":966,"steps":[["1198042043064900",958],["3664678637464900",959],["6131315231864900",960],["8597951826264900",961],["11064588420664900",962],["13531225015064900",963],["15997861609464900",964],["18464498203864900",965],["20931134798264900",966]]},{"id":"E18","start":967,"people":16,"pad":"D02","nominal":3000,"last":1000,"censored":true,"requiredTicks":"0","whole":0,"minimumAt":null,"steps":[]}],"baselineTicks":["28600000000000000","28487880154800000","28375760309600000","28263640464400000","28151520619200000","28039400774000000","27927280928800000","27815161083600000","27703041238400000","27590921393200000","27478801548000000","27366681702800000","27254561857600000","27142442012400000","27030322167200000","26918202322000000","26806082476800000","26693962631600000","26581842786400000","26469722941200000","26357603096000000","26245483250800000","26133363405600000","26021243560400000","25909123715200000","25797003870000000","25684884024800000","25572764179600000","25460644334400000","25348524489200000","25236404644000000","25124284798800000","25012164953600000","24900045108400000","24787925263200000","24675805418000000","24563685572800000","24451565727600000","24339445882400000","24227326037200000","24115206192000000","24003086346800000","23890966501600000","23778846656400000","23666726811200000","23554606966000000","23442487120800000","23330367275600000","23218247430400000","23106127585200000","22994007740000000","22881887894800000","22769768049600000","22657648204400000","22545528359200000","22433408514000000","22321288668800000","22209168823600000","22097048978400000","21984929133200000","21872809288000000","21760689442800000","21648569597600000","21536449752400000","21424329907200000","21312210062000000","21200090216800000","21087970371600000","20975850526400000","20863730681200000","20751610836000000","20639490990800000","20527371145600000","20415251300400000","20303131455200000","20247071532600000","20191011610000000","20134951687400000","20078891764800000","20022831842200000","19966771919600000","19910711997000000","19854652074400000","19798592151800000","19742532229200000","19686472306600000","19630412384000000","19574352461400000","56694052848400000","56413753235400000","56133453622400000","55853154009400000","55572854396400000","55292554783400000","55012255170400000","54731955557400000","54451655944400000","54171356331400000","53891056718400000","53610757105400000","53330457492400000","53050157879400000","52769858266400000","52489558653400000","52209259040400000","51928959427400000","51648659814400000","51368360201400000","51088060588400000","50807760975400000","50527461362400000","50247161749400000","49966862136400000","49686562523400000","49406262910400000","49125963297400000","48845663684400000","48565364071400000","48285064458400000","48004764845400000","47724465232400000","47444165619400000","47163866006400000","46883566393400000","46603266780400000","46322967167400000","46042667554400000","45762367941400000","45482068328400000","45201768715400000","44921469102400000","44641169489400000","44360869876400000","44080570263400000","43800270650400000","43519971037400000","43239671424400000","42959371811400000","42679072198400000","42398772585400000","42118472972400000","41838173359400000","41557873746400000","41277574133400000","40997274520400000","40716974907400000","40436675294400000","40156375681400000","39876076068400000","39595776455400000","39315476842400000","39035177229400000","38754877616400000","38474578003400000","38194278390400000","37913978777400000","37633679164400000","37353379551400000","37073079938400000","36792780325400000","36512480712400000","36232181099400000","35951881486400000","35671581873400000","35391282260400000","35110982647400000","34830683034400000","34606443344000000","34382203653600000","34157963963200000","33933724272800000","33709484582400000","33485244892000000","33261005201600000","33036765511200000","32812525820800000","32588286130400000","95827686904400000","95267087678400000","94706488452400000","94145889226400000","93585290000400000","93024690774400000","92464091548400000","91903492322400000","91342893096400000","90782293870400000","90221694644400000","89661095418400000","89100496192400000","88539896966400000","87979297740400000","87418698514400000","86858099288400000","86297500062400000","85736900836400000","85176301610400000","84615702384400000","84055103158400000","83494503932400000","82933904706400000","82373305480400000","81812706254400000","81252107028400000","80691507802400000","80130908576400000","79570309350400000","79009710124400000","78449110898400000","77888511672400000","77327912446400000","76767313220400000","76206713994400000","75646114768400000","75085515542400000","74524916316400000","73964317090400000","73403717864400000","72843118638400000","72282519412400000","71721920186400000","71161320960400000","70600721734400000","70040122508400000","69479523282400000","68918924056400000","68358324830400000","67797725604400000","67237126378400000","66676527152400000","66115927926400000","65555328700400000","64994729474400000","64434130248400000","63873531022400000","63312931796400000","62752332570400000","62191733344400000","61631134118400000","61070534892400000","60509935666400000","59949336440400000","59388737214400000","58828137988400000","58267538762400000","57706939536400000","57146340310400000","56585741084400000","56025141858400000","55464542632400000","54903943406400000","54343344180400000","53782744954400000","53222145728400000","52661546502400000","52100947276400000","51540348050400000","50979748824400000","50419149598400000","49858550372400000","49297951146400000","48737351920400000","48176752694400000","47616153468400000","156719194706800000","155822235945200000","154925277183600000","154028318422000000","153131359660400000","152234400898800000","151337442137200000","150496543298200000","149655644459200000","148814745620200000","147973846781200000","147132947942200000","146292049103200000","145451150264200000","144610251425200000","143769352586200000","142928453747200000","142087554908200000","141246656069200000","140405757230200000","139564858391200000","138723959552200000","137883060713200000","137042161874200000","136201263035200000","135360364196200000","134519465357200000","133678566518200000","132837667679200000","131996768840200000","131155870001200000","130314971162200000","129474072323200000","128633173484200000","127792274645200000","126951375806200000","126110476967200000","125269578128200000","124428679289200000","123587780450200000","122746881611200000","121905982772200000","121065083933200000","120224185094200000","119383286255200000","118542387416200000","117701488577200000","116860589738200000","116019690899200000","115178792060200000","114337893221200000","113496994382200000","112656095543200000","111815196704200000","110974297865200000","110133399026200000","109292500187200000","108451601348200000","107610702509200000","106769803670200000","105928904831200000","105088005992200000","104247107153200000","103406208314200000","102565309475200000","101724410636200000","100883511797200000","100042612958200000","99201714119200000","98360815280200000","97519916441200000","96679017602200000","95838118763200000","94997219924200000","94156321085200000","93315422246200000","92474523407200000","91633624568200000","90792725729200000","89951826890200000","89110928051200000","88270029212200000","87429130373200000","86588231534200000","85738818594455125","84880891553965375","84014450412730750","83139495170751250","82256025828026875","81364042384557625","80463544840343500","79554533195384500","78651713623694500","77755086125273500","76864650700121500","75980407348238500","75102356069624500","74230496864279500","73364829732203500","72505354673396500","71652071687858500","70804980775589500","69964081936589500","69179243020189500","68394404103789500","67609565187389500","66824726270989500","66039887354589500","65255048438189500","64470209521789500","63685370605389500","62900531688989500","62115692772589500","179794494320589500","178673295868589500","177552097416589500","176430898964589500","175309700512589500","174188502060589500","173067303608589500","171946105156589500","170824906704589500","169703708252589500","168582509800589500","167461311348589500","166340112896589500","165218914444589500","164097715992589500","162976517540589500","161855319088589500","160734120636589500","159612922184589500","158491723732589500","157370525280589500","156249326828589500","155128128376589500","154006929924589500","152885731472589500","151764533020589500","150643334568589500","149522136116589500","148400937664589500","147279739212589500","146158540760589500","145037342308589500","143916143856589500","142794945404589500","141673746952589500","140552548500589500","139431350048589500","138310151596589500","137188953144589500","136067754692589500","134946556240589500","133825357788589500","132704159336589500","131582960884589500","130461762432589500","129340563980589500","128219365528589500","127098167076589500","125976968624589500","124855770172589500","123790631643189500","122725493113789500","121660354584389500","120595216054989500","119530077525589500","118464938996189500","117399800466789500","116334661937389500","115269523407989500","114204384878589500","113139246349189500","112074107819789500","111008969290389500","109943830760989500","108878692231589500","107813553702189500","106748415172789500","105683276643389500","104618138113989500","103552999584589500","102487861055189500","101422722525789500","100357583996389500","99292445466989500","98227306937589500","97162168408189500","96097029878789500","95031891349389500","93966752819989500","92901614290589500","91836475761189500","90771337231789500","89706198702389500","88641060172989500","87575921643589500","86510783114189500","85445644584789500","84380506055389500","83315367525989500","251313869460989500","249968431318589500","248622993176189500","247277555033789500","245932116891389500","244586678748989500","243241240606589500","241895802464189500","240550364321789500","239204926179389500","237859488036989500","236514049894589500","235168611752189500","233823173609789500","232477735467389500","231132297324989500","229786859182589500","228441421040189500","227095982897789500","225750544755389500","224405106612989500","223059668470589500","221714230328189500","220368792185789500","219023354043389500","217677915900989500","216332477758589500","214987039616189500","213641601473789500","212296163331389500","210950725188989500","209605287046589500","208259848904189500","206914410761789500","205568972619389500","204223534476989500","202878096334589500","201532658192189500","200187220049789500","198841781907389500","197496343764989500","196150905622589500","194805467480189500","193460029337789500","192114591195389500","190769153052989500","189423714910589500","188078276768189500","186732838625789500","185387400483389500","184041962340989500","182696524198589500","181351086056189500","180005647913789500","178660209771389500","177314771628989500","175969333486589500","174623895344189500","173278457201789500","171933019059389500","170587580916989500","169242142774589500","167896704632189500","166551266489789500","165205828347389500","163860390204989500","162514952062589500","161169513920189500","159824075777789500","158478637635389500","157133199492989500","155787761350589500","154442323208189500","153096885065789500","151751446923389500","150406008780989500","149060570638589500","147715132496189500","146369694353789500","145024256211389500","143678818068989500","142333379926589500","140987941784189500","139642503641789500","138297065499389500","136951627356989500","135606189214589500","134260751072189500","132915312929789500","131569874787389500","130224436644989500","128878998502589500","127533560360189500","126188122217789500","124842684075389500","123553305855589500","122263927635789500","120974549415989500","119685171196189500","118395792976389500","117106414756589500","115817036536789500","114527658316989500","113238280097189500","111948901877389500","110659523657589500","109370145437789500","296944407682389500","295318669926989500","293692932171589500","292067194416189500","290441456660789500","288815718905389500","287189981149989500","285564243394589500","283938505639189500","282312767883789500","280687030128389500","279061292372989500","277435554617589500","275809816862189500","274184079106789500","272558341351389500","270932603595989500","269306865840589500","267681128085189500","266055390329789500","264429652574389500","262803914818989500","261178177063589500","259552439308189500","257926701552789500","256300963797389500","254675226041989500","253049488286589500","251423750531189500","249798012775789500","248172275020389500","246546537264989500","244920799509589500","243295061754189500","241669323998789500","240043586243389500","238417848487989500","236792110732589500","235166372977189500","233540635221789500","231914897466389500","230289159710989500","228663421955589500","227037684200189500","225411946444789500","223786208689389500","222160470933989500","220534733178589500","218908995423189500","217283257667789500","215657519912389500","214031782156989500","212406044401589500","210780306646189500","209154568890789500","207528831135389500","205903093379989500","204277355624589500","202651617869189500","201025880113789500","199400142358389500","197774404602989500","196148666847589500","194522929092189500","192897191336789500","191271453581389500","189645715825989500","188019978070589500","186394240315189500","184768502559789500","183142764804389500","181517027048989500","179891289293589500","178265551538189500","176639813782789500","175014076027389500","173388338271989500","171762600516589500","170136862761189500","168511125005789500","166885387250389500","165259649494989500","163633911739589500","162008173984189500","160382436228789500","158756698473389500","157130960717989500","155561282885189500","153991605052389500","152421927219589500","150852249386789500","149282571553989500","147712893721189500","146143215888389500","144573538055589500","143003860222789500","141434182389989500","379328145021589500","377422107653189500","375516070284789500","373610032916389500","371703995547989500","369797958179589500","367891920811189500","365985883442789500","364079846074389500","362173808705989500","360267771337589500","358361733969189500","356455696600789500","354549659232389500","352643621863989500","350737584495589500","348831547127189500","346925509758789500","345019472390389500","343113435021989500","341207397653589500","339301360285189500","337395322916789500","335489285548389500","333583248179989500","331677210811589500","329771173443189500","327865136074789500","325959098706389500","324053061337989500","322147023969589500","320240986601189500","318334949232789500","316428911864389500","314522874495989500","312616837127589500","310710799759189500","308804762390789500","306898725022389500","304992687653989500","303086650285589500","301180612917189500","299274575548789500","297368538180389500","295462500811989500","293556463443589500","291650426075189500","289744388706789500","287838351338389500","285932313969989500","284026276601589500","282120239233189500","280214201864789500","278308164496389500","276402127127989500","274496089759589500","272590052391189500","270684015022789500","268777977654389500","266871940285989500","264965902917589500","263059865549189500","261153828180789500","259247790812389500","257341753443989500","255435716075589500","253529678707189500","251623641338789500","249717603970389500","247811566601989500","245905529233589500","243999491865189500","242093454496789500","240187417128389500","238281379759989500","236375342391589500","234469305023189500","232563267654789500","230657230286389500","228751192917989500","226845155549589500","224939118181189500","223033080812789500","221127043444389500","219221006075989500","217314968707589500","215408931339189500","213502893970789500","211596856602389500","209690819233989500","207784781865589500","205878744497189500","203972707128789500","202122729682989500","200272752237189500","198422774791389500","196572797345589500","194722819899789500","192872842453989500","191022865008189500","189172887562389500","187322910116589500","185472932670789500","183622955224989500","181772977779189500","179923000333389500","178073022887589500","176223045441789500","174373067995989500","172523090550189500","416736753568789500","414550416587389500","412364079605989500","410177742624589500","407991405643189500","405805068661789500","403618731680389500","401432394698989500","399246057717589500","397059720736189500","394873383754789500","392687046773389500","390500709791989500","388314372810589500","386128035829189500","383941698847789500","381755361866389500","379569024884989500","377382687903589500","375196350922189500","373010013940789500","370823676959389500","368637339977989500","366451002996589500","364264666015189500","362078329033789500","359891992052389500","357705655070989500","355519318089589500","353332981108189500","351146644126789500","348960307145389500","346773970163989500","344587633182589500","342401296201189500","340214959219789500","338028622238389500","335842285256989500","333655948275589500","331469611294189500","329283274312789500","327096937331389500","324910600349989500","322780323291189500","320650046232389500","318519769173589500","316389492114789500","314259215055989500","312128937997189500","309998660938389500","307868383879589500","305738106820789500","303607829761989500","301477552703189500","299347275644389500","297216998585589500","295086721526789500","292956444467989500","290826167409189500","288695890350389500","286565613291589500","284435336232789500","282305059173989500","280174782115189500","278044505056389500","275914227997589500","273783950938789500","271653673879989500","269523396821189500","267393119762389500","265262842703589500","263132565644789500","261002288585989500","258872011527189500","256741734468389500","254611457409589500","252481180350789500","250350903291989500","248220626233189500","246090349174389500","243960072115589500","241829795056789500","239699517997989500","237569240939189500","235438963880389500","233308686821589500","231178409762789500","229104192626589500","227029975490389500","224955758354189500","222881541217989500","220807324081789500","486684627564789500","484161931047789500","481639234530789500","479116538013789500","476593841496789500","474071144979789500","471548448462789500","469025751945789500","466503055428789500","463980358911789500","461457662394789500","458934965877789500","456412269360789500","453889572843789500","451366876326789500","448844179809789500","446321483292789500","443798786775789500","441276090258789500","438753393741789500","436230697224789500","433708000707789500","431185304190789500","428662607673789500","426139911156789500","423617214639789500","421094518122789500","418571821605789500","416049125088789500","413526428571789500","411003732054789500","408481035537789500","405958339020789500","403435642503789500","400912945986789500","398390249469789500","395867552952789500","393344856435789500","390822159918789500","388299463401789500","385776766884789500","383254070367789500","380731373850789500","378208677333789500","375685980816789500","373163284299789500","370640587782789500","368117891265789500","365595194748789500","363072498231789500","360549801714789500","358027105197789500","355504408680789500","352981712163789500","350459015646789500","347936319129789500","345384022973656700","342802127178391100","340190631743992700","337549536670461500","334878841957797500","332178547606000700","329448653615071100","326689159985008700","323900066715813500","321137613121837820","318401799203081660","315692624959545020","313010090391227900","310354195498130300","307724940280252220","305122324737593660","302546348870154620","299997012677935100","297474316160935100","294951619643935100","292428923126935100","289906226609935100","287383530092935100","284860833575935100","282338137058935100","279815440541935100","277292744024935100","274770047507935100","272247350990935100","269724654473935100","267201957956935100","264735321362535100","262268684768135100","259802048173735100","257335411579335100","254868774984935100","252402138390535100","249935501796135100","247468865201735100","376553749226535100","373638633251335100","370723517276135100","367808401300935100","364893285325735100","361978169350535100","359063053375335100","356147937400135100","353232821424935100","350317705449735100","347402589474535100","344487473499335100","341572357524135100","338657241548935100","335742125573735100","332827009598535100","329911893623335100","326996777648135100","324081661672935100","321166545697735100","318251429722535100","315336313747335100","312421197772135100","309506081796935100","306590965821735100","303675849846535100","300760733871335100","297845617896135100","294930501920935100","292015385945735100","289100269970535100","286185153995335100","283270038020135100","280354922044935100"],"harvestTicks":["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","56059922600000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","168179767800000","159665667055125","151151566310250","142637465565375","134123364820500","125609264075625","117095163330750","108581062585875","100066961841000","106259035110000","112451108379000","118643181648000","124835254917000","131027328186000","137219401455000","143411474724000","149603547993000","155795621262000","161987694531000","168179767800000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","224239690400000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","280299613000000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","392419458200000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","448479380800000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","504539303400000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","560599226000000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","587059509467200","557459870334400","527860231201600","498260592068800","468660952936000","439061313803200","409461674670400","379862035537600","350262396404800","376902071624320","403541746843840","430181422063360","456821097282880","483460772502400","510100447721920","536740122941440","563379798160960","590019473380480","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","616659148600000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000"],"demandTicks":["112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","112119845200000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","336359535600000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","672719071200000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1009078606800000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1345438142400000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","1681797678000000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2018157213600000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2354516749200000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","2690876284800000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3139355665600000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000","3587835046400000"],"source":{"state":"f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330","ledger":"43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642","spec":"8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67","matrix":"bebda886c04813a07ed3f602642ebb808b0241a67a849517808fc25a707bb4cc","proof":"dbadb45d02b4826f389e09ea3c4c1bb777b001918be96dc8eca4465fd9f45e42","bands":"202fbc095f4de1cac73445d4170212abc221943b375432c36b277773505569fb"},"baselineError":1.64e-10}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const lab=JSON.parse($('evidenceData').textContent), END=lab.through,U=BigInt(lab.unit);
+const BASE=lab.baselineTicks.map(BigInt),DEMAND=[0n,...lab.demandTicks.map(BigInt)],HARVEST=[0n,...lab.harvestTicks.map(BigInt)];
+const batches=lab.cases.map(d=>({...d,weight:BigInt(d.nominal)*U,min:BigInt(d.requiredTicks)}));
+const batchById=new Map(batches.map(d=>[d.id,d]));
+const original=[0n,...Array(END).fill(0n)];
+for(const b of batches)original[b.start]=b.weight;
+const set=(id,t)=>{$(id).textContent=t;};
+const put=(id,t)=>{$(id).innerHTML=t;};
+const display=(id,show)=>{$(id).hidden=!show;};
+const on=(id,active)=>$(id).setAttribute('aria-pressed',String(active));
+const clip=(v,lo,hi)=>v<lo?lo:v>hi?hi:v;
+const kg=v=>Number(v)/Number(U);
+const fmt=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:3});
+const dayLabel=t=>'第 '+t+' 日';
+function decimal(ticks,p=12){
+  const negative=ticks<0n,v=negative?-ticks:ticks,s=10n**BigInt(p);
+  const n=(v*s+U/2n)/U;
+  const tail=p?(n%s).toString().padStart(p,'0').replace(/0+$/,''):'';
+  return (negative&&n!==0n?'-':'')+(n/s).toString()+(tail?'.'+tail:'');
+}
+function human(v,p=3){
+  const s=decimal(v,p);
+  if(s==='0'&&v!==0n)return (v<0n?'−':'')+'<'+decimal(U/(10n**BigInt(p)),p);
+  const [a,b]=s.split('.');
+  const signed=a==='-0'?'−0':fmt(+a).replace('-','−');
+  return signed+(b?'.'+b:'');
+}
+function readable(v){
+  const s=decimal(v,12);
+  if(v!==0n&&s==='0')return (v<0n?'−':'')+'<0.000000000001';
+  return s;
+}
+function parseMass(raw){
+  const s=String(raw).normalize('NFKC').trim();
+  const m=s.match(/^(\d{1,5})(?:\.(\d{1,12}))?$/);
+  if(!m)return null;
+  return BigInt(m[1])*U+BigInt(m[2]||'0')*(U/(10n**BigInt((m[2]||'').length)));
+}
+function evaluate(b,u,q){
+  if(!Number.isInteger(u)||u<b.start||u>END||typeof q!=='bigint'||q<0n||q>b.weight)throw RangeError('选择超出本批已核范围');
+  const bal=[BASE[0]],daily=[0n],cumulative=[0n],signed=[BASE[0]],deliver=[0n];
+  let first=0,missDays=0,firstFull=0;
+  for(let t=1;t<=END;t++){
+    const incoming=original[t]-(t===b.start?b.weight:0n)+(t===u?q:0n);
+    const offer=bal[t-1]+incoming+HARVEST[t];
+    const used=offer<DEMAND[t]?offer:DEMAND[t];
+    daily.push(DEMAND[t]-used);
+    cumulative.push(cumulative[t-1]+daily[t]);
+    signed.push(BASE[t]-(t>=b.start?b.weight:0n)+(t>=u?q:0n));
+    bal.push(offer-used);deliver.push(incoming);
+    if(bal[t]!==signed[t]+cumulative[t]||bal[t]<0n||incoming<0n)throw Error('逐日平衡核对失败');
+    if(daily[t]>0n){if(!first)first=t;missDays++;}
+    else if(first&&!firstFull)firstFull=t;
+  }
+  const band=b.steps.find(([upper])=>q<BigInt(upper));
+  const predicted=u>b.last?b.last:band?band[1]:0;
+  if(predicted!==first)throw Error('日期与货量分段不符');
+  return {bal,daily,cumulative,signed,deliver,first,firstFull,missDays,
+    closing:bal[END],gap:cumulative[END],account:signed[END]};
+}
+let batch=null,arrival=0,mass=0n,run,probe=1,fullMap=false,fullTrace=false;
+let mapLayout,traceLayout,toast;
+const defaultMass=b=>BigInt(b.whole)*U;
+function anchor(b,t,q){return '#'+b.id+(t===b.last&&q===defaultMass(b)?'':'/'+t+'/'+decimal(q));}
+function replaceAnchor(){
+  const h=anchor(batch,arrival,mass);
+  if(h===location.hash)return;
+  try{history.replaceState(null,'',h);}catch{location.replace(h);}
+}
+function updateInput(){
+  $('date').value=arrival;
+  $('mass').value=decimal(mass);
+  $('mass').classList.toggle('long',$('mass').value.length>9);
+  $('dateRange').min=batch.start;$('dateRange').max=END;$('dateRange').value=arrival;
+  $('massRange').max=batch.nominal;$('massRange').value=Number((mass+U/2n)/U);
+  $('dateLess').disabled=arrival===batch.start;$('dateMore').disabled=arrival===END;
+  $('massLess').disabled=mass===0n;$('massMore').disabled=mass===batch.weight;
+  set('dateMin',batch.start);set('massMax',fmt(batch.nominal));
+  const presets={fullLast:arrival===batch.last&&mass===batch.weight,
+    late:!batch.censored&&arrival===batch.last+1&&mass===batch.weight,
+    skip:mass===0n&&arrival===batch.start,
+    wholeCase:mass===defaultMass(batch)&&arrival===batch.last,
+    less:mass===defaultMass(batch)-U&&arrival===batch.last,
+    exact:mass===batch.min&&arrival===batch.last};
+  for(const [id,value] of Object.entries(presets))on(id,value);
+  for(const id of ['late','less','exact'])display(id,!batch.censored);
+  set('fullLast',batch.censored?'原量至截点':'原量最晚');
+  set('wholeCase',batch.censored?'末日零载':'整公斤最低');
+  set('dateNote',mass===0n?'本批干粮不送，选择的日期不影响结果。':
+    `比原定晚 ${arrival-batch.start} 日，减载 ${human(batch.weight-mass)} kg。${batch.censored?'观察到第 1,000 日为止。':''}`);
+}
+function choose(b,t,q,write=true){
+  const changed=batch!==b;
+  batch=b;arrival=t;mass=q;run=evaluate(b,t,q);
+  display('invalid',false);
+  if(changed){
+    fullTrace=false;fullMap=false;
+    for(const a of $('tabs').querySelectorAll('a')){
+      if(a.dataset.key===b.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+    }
+    set('shipment',`${b.id} 原定第 ${b.start} 日在 ${b.pad} 收货 ${fmt(b.nominal)} kg。${b.people} 名成员仍按原日入住。`);
+    set('lastLabel',b.censored?'已验证至':'原量最晚到货');
+    set('delayLabel',b.censored?'已验证可延':'最多可延');
+    put('last',b.last+'<span>日</span>');
+    put('delay',(b.censored?'≥ ':'')+(b.last-b.start)+'<span>日</span>');
+    put('whole',fmt(b.whole)+'<span>kg</span>');
+    display('scaleChoice',!b.censored);
+  }
+  if(t>localMapEnd())fullMap=true;
+  probe=run.first||(mass===0n?END:(t>b.start?t-1:t));
+  updateInput();
+  const f=run.first;
+  $('status').dataset.outcome=f?'short':'full';
+  set('verdictLabel',f?'首次不足 · 共 '+run.missDays+' 日未供满':'首次不足');
+  set('verdict',f?dayLabel(f):'千日内无');
+  for(const [id,v] of [['closing',run.closing],['gap',run.gap],['signed',run.account]]){
+    set(id,human(v));$(id).title=readable(v)+' kg';
+  }
+  let why;
+  if(b.censored){
+    why=`第 ${b.start} 日至第 1,000 日即使不送这批干粮，仍可按量供餐。能确认延 ${END-b.start} 日仍然足够，真正的极限没有观测到。`;
+  }else if(f){
+    const amount=human(run.daily[f],6);
+    const detail=mass===0n?'这一批完全撤去。':arrival>f?
+      `货在${dayLabel(arrival)}才到，赶不上${dayLabel(f)}的用餐。`:
+      `货到得及时，但比必需量少 ${human(b.min-mass,6)} kg。`;
+    why=detail+`${dayLabel(f)}首次少供 ${amount} kg。`+
+      (run.firstFull?`${dayLabel(run.firstFull)}恢复当日供给，之前的缺口仍计入累计未供。`:'截至第 1,000 日尚未恢复。');
+  }else{
+    const delta=mass-b.min;
+    const m=readable(b.min);
+    why=`第 ${b.last} 日餐前到货，至少需要 ${m} kg。`+
+      (delta===0n?`恰好达到下限，第 ${b.minimumAt} 日收仓为零，当天仍供满。`:
+       `当前比下限多 ${human(delta,6)} kg。`)+
+      (t===b.last?'若再晚一天，即使装足原重也会先缺餐。':`按当前货量还可推迟 ${b.last-t} 日。`);
+  }
+  set('why',why);
+  set('mapReading','试送　'+dayLabel(arrival)+' · '+decimal(mass)+' kg · '+(f?dayLabel(f)+'首缺':'期内供满'));
+  $('mapReading').className=f?'red':'green';
+  if(write)replaceAnchor();
+  drawMap();drawTrend();
+}
+function readHash(){
+  const parts=location.hash.replace(/^#/,'').split('/');
+  const found=batchById.get((parts[0]||'E08').toUpperCase());
+  const b=found||batchById.get('E08');
+  let t=b.last,q=defaultMass(b);
+  let invalid=!found;
+  if(found&&parts.length>1){
+    const v=parseMass(parts[2]);
+    if(parts.length===3&&/^\d{1,4}$/.test(parts[1])&&+parts[1]>=b.start&&+parts[1]<=END&&v!==null&&v<=b.weight){
+      t=+parts[1];q=v;
+    }else invalid=true;
+  }
+  if(!batch||batch.id!==b.id||arrival!==t||q!==mass)choose(b,t,q,false);
+  if(invalid){replaceAnchor();flash('链接超出范围，已显示本批默认边界');}
+}
+const textSvg=(x,y,text,anchor='middle',cls='axis',color='')=>
+  `<text class="${cls}" x="${x}" y="${y}" text-anchor="${anchor}"${color?' fill="'+color+'"':''}>${text}</text>`;
+const line=(x1,y1,x2,y2,color='#c7cdc4',width=1,dash='')=>
+  `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}" stroke-dasharray="${dash}"/>`;
+const rect=(x,y,w,h,fill)=>`<rect x="${x}" y="${y}" width="${Math.max(0,w)}" height="${Math.max(0,h)}" fill="${fill}"/>`;
+const dot=(x,y,r,fill)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#fffefa" stroke-width="2"/>`;
+function geometry(id,first,end,cap,cells=false){
+  const box=$(id),w=box.clientWidth,h=box.clientHeight,
+    L=w<440?46:60,R=w-16,T=30,B=h-31,W=R-L,H=B-T;
+  const width=end-first+(cells?1:0),edge=first-(cells ? .5 : 0);
+  const x=t=>L+(t-edge)/width*W,y=v=>B-v/cap*H;
+  const getT=distance=>clip(Math.round(edge+(distance-L)*width/W),first,end);
+  const getKg=distance=>clip(Math.round((B-distance)*cap/H),0,cap);
+  return {w,h,L,R,T,B,W,H,x,y,getT,getKg,first,end};
+}
+function renderSvg(id,g,content){
+  put(id,`<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 ${g.w} ${g.h}" preserveAspectRatio="none">${content}</svg>`);
+}
+const localMapEnd=()=>Math.min(END,batch.start+2*(batch.last-batch.start));
+function drawMap(){
+  const b=batch,max=fullMap?END:Math.max(localMapEnd(),arrival),cap=b.nominal;
+  on('zoom',!fullMap);on('all',fullMap);
+  mapLayout=geometry('map',b.start,max,cap,true);
+  const g=mapLayout,{L,R,T,B,W,H,x,y}=g;
+  const split=b.censored?R:x(b.last+.5),limit=y(kg(b.min));
+  const parts=['<defs><pattern id="stripes" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#d7af60" stroke-opacity=".52" stroke-width="1"/></pattern></defs>'];
+  parts.push(rect(L,T,W,H,'#f2dbd3'),rect(L,T,split-L,limit-T,'#d5e8dc'),
+    rect(L,limit,split-L,B-limit,'#f5e6c1'),rect(L,limit,split-L,B-limit,'url(#stripes)'));
+  for(let i=1;i<4;i++)parts.push(line(L,T+H*i/4,R,T+H*i/4,'#fffefa',.8));
+  if(!b.censored)parts.push(line(split,T,split,B,'#93604c',1.4),line(L,limit,split,limit,'#93604c',1.4));
+  parts.push(line(L,T,L,B,'#929b92'),line(L,B,R,B,'#929b92'));
+  const plotMarker=[x(arrival),y(kg(mass))];
+  const label=(a,b0,c,d,t,color)=>{
+    if(b0-a<65||d-c<23)return;
+    const cx=(a+b0)/2,cy=(c+d)/2;
+    if(Math.abs(plotMarker[0]-cx)<34&&Math.abs(plotMarker[1]-cy)<17)return;
+    parts.push(textSvg(cx,cy+5,t,'middle','area',color));
+  };
+  label(L,split,T,limit,b.censored?'期内全部供满':'供满','#245a48');
+  label(L,split,limit,B,'量不足','#77531e');
+  if(!b.censored)label(split,R,T,B,'到得晚','#914832');
+  parts.push(textSvg(L,16,'干粮 kg','start'),textSvg(R,16,'到货日 Sol','end'));
+  for(const mark of [0,cap])parts.push(textSvg(L-7,y(mark)+4,fmt(mark),'end'));
+  if(!b.censored&&B-limit>15)parts.push(textSvg(L-7,limit+4,fmt(b.whole),'end','axis hot'));
+  parts.push(textSvg(x(b.start),B+20,b.start),textSvg(x(max),B+20,max));
+  if(!b.censored&&x(b.last)>L+38&&x(b.last)<R-40)parts.push(textSvg(x(b.last),B+20,b.last,'middle','axis hot'));
+  else if(b.censored)parts.push(textSvg(x(Math.round((b.start+max)/2)),B+20,Math.round((b.start+max)/2)));
+  const [px,py]=plotMarker;
+  parts.push(line(L,py,R,py,'#233b35',1,'4 4'),line(px,T,px,B,'#233b35',1,'4 4'),
+    dot(px,py,6.5,'#242e29'));
+  $('map').setAttribute('aria-label',`当前第 ${arrival} 日，${decimal(mass)} kg。图示第 ${b.start}–${max} 日。左右键改日期，上下键改公斤数。`);
+  renderSvg('map',g,parts.join(''));
+}
+function domain(){
+  if(fullTrace)return [1,END];
+  const s=Math.max(1,batch.start-7);
+  const e=Math.min(END,Math.max(batch.last+20,batch.minimumAt||END,arrival+6,(run.firstFull||0)+8));
+  return [s,e];
+}
+function drawTrend(){
+  on('localLine',!fullTrace);on('fullLine',fullTrace);
+  const [first,end]=domain();
+  probe=clip(probe,first,end);
+  let max=0;
+  for(let t=first;t<=end;t++)max=Math.max(max,kg(BASE[t]),kg(run.bal[t]));
+  const cap=Math.ceil(max/2000)*2000;
+  traceLayout=geometry('trend',first,end,cap);
+  const g=traceLayout,{L,R,T,B,W,H,x,y}=g,parts=[];
+  const point=(t,v)=>x(t).toFixed(2)+' '+y(kg(v[t])).toFixed(2);
+  const path=v=>{
+    const p=[];
+    for(let t=first;t<=end;t++)p.push(point(t,v));
+    return 'M'+p.join('L');
+  };
+  for(let t=first;t<=end;t++)if(run.daily[t]>0n){
+    const left=t;
+    while(t<end&&run.daily[t+1]>0n)t++;
+    const a=Math.max(L,x(left-.5)),b=Math.min(R,x(t+.5));
+    parts.push(rect(a,T,Math.max(2,b-a),H,'#f2dbd3'));
+  }
+  for(const v of [0,cap/2,cap]){
+    parts.push(line(L,y(v),R,y(v)),textSvg(L-7,y(v)+4,fmt(v),'end'));
+  }
+  const marks=[first,end];
+  for(const t of [batch.start,arrival,run.first,batch.last,Math.round((first+end)/2)]){
+    if(t>first&&t<end&&!marks.some(s=>Math.abs(x(s)-x(t))<44))marks.push(t);
+  }
+  for(const t of marks)parts.push(textSvg(x(t),B+20,t));
+  if(arrival>=first&&arrival<=end&&mass>0n){
+    const pos=x(arrival);
+    parts.push(line(pos,T,pos,B,'#a83721',1,'4 4'),
+      textSvg(clip(pos,L+34,R-34),16,'收货 '+arrival,'middle','axis hot'));
+  }else if(mass===0n)parts.push(textSvg(L,16,'本批零到货','start','axis hot'));
+  parts.push(`<path d="${path(run.bal)}" stroke="#ad3924" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="${path(BASE)}" stroke="#354d45" fill="none" stroke-width="1.8" stroke-dasharray="5 4" stroke-linejoin="round"/>`,
+    line(x(probe),T,x(probe),B,'#283732',1.25),
+    dot(x(probe),y(kg(BASE[probe])),5.5,'#354d45'),dot(x(probe),y(kg(run.bal[probe])),4.7,'#ad3924'));
+  renderSvg('trend',g,parts.join(''));
+  for(const [key,value] of Object.entries({'aria-valuenow':probe,'aria-valuemin':first,'aria-valuemax':end,
+    'aria-valuetext':`第 ${probe} 日，试送日末实仓 ${human(run.bal[probe])} kg`}))$('trend').setAttribute(key,value);
+  const overlap=mass===batch.weight&&arrival===batch.start?'原量按时到达，两条线完全重合。':'';
+  set('traceNote',`${overlap}图示第 ${first}–${end} 日。点选或用左右键逐日查读。`);
+  display('missLegend',run.missDays>0);
+  $('timeline').value=probe;
+  set('probeDay','Sol '+probe);
+  const notes=[];
+  if(probe===batch.start)notes.push('原定到货日');
+  if(probe===arrival&&mass>0n)notes.push('本次收货');
+  if(probe===run.first)notes.push('首次未供满');
+  if(probe===run.firstFull)notes.push('恢复当天供给');
+  if(probe===END)notes.push('观察截点');
+  set('probeNote',notes.join(' · ')||'逐日查读');
+  let jumps=[[batch.start,'原定日'],[arrival,'收货日'],[run.first,'首次不足'],[run.firstFull,'恢复日'],[END,'末日']];
+  if(mass===0n)jumps.splice(1,1);
+  const seen=new Set();
+  put('timelineJumps',jumps.filter(([t])=>t&&!seen.has(t)&&seen.add(t)).map(([t,label])=>
+    `<button data-probe="${t}" aria-pressed="${probe===t}">${label} ${t}</button>`).join(''));
+  const stats=[['原计划日末',BASE[probe]],['试送日末实仓',run.bal[probe]],['账面差额',run.signed[probe]],['当天未供',run.daily[probe]],['累计未供',run.cumulative[probe]]];
+  put('probeValues',stats.map(([label,v],i)=>`<div><dt>${label}</dt><dd class="${i===1||v<0n||(i>2&&v>0n)?'red':''}" title="${readable(v)} kg">${human(v).replace('<','&lt;')}<span>kg</span></dd></div>`).join(''));
+  const served=DEMAND[probe]-run.daily[probe];
+  set('math',`试送实仓　开仓 ${human(run.bal[probe-1])} + 全部到货 ${human(run.deliver[probe])} + 收成 ${human(HARVEST[probe])} − 实供 ${human(served)} = ${human(run.bal[probe])} kg。当天总需求 ${human(DEMAND[probe])} kg。各项独立舍入。`);
+}
+function jumpToDay(t){
+  probe=clip(t,1,END);
+  const [lo,hi]=domain();
+  if(probe<lo||probe>hi)fullTrace=true;
+  drawTrend();
+}
+function select(t,q){choose(batch,clip(t,batch.start,END),clip(q,0n,batch.weight));}
+function focusInput(){
+  const raw=$('date').value.trim().normalize('NFKC');
+  const target=+raw,q=parseMass($('mass').value);
+  let error='';
+  if(!/^\d{1,4}$/.test(raw)||target<batch.start||target>END)error=`请输入 ${batch.start}–1,000 范围内的整数日。`;
+  else if(q===null||q>batch.weight)error=`请输入 0–${fmt(batch.nominal)} kg，最多 12 位小数。`;
+  if(error){
+    set('invalid',error+' 结果保持原方案。');display('invalid',true);
+    updateInput();return;
+  }
+  select(target,q);
+}
+function changeByKey(e,axis){
+  const step=e.shiftKey?10:1;
+  const amount=e.shiftKey?100n:1n;
+  const key=e.key;
+  if(axis==='map'){
+    if(key==='ArrowRight')select(arrival+step,mass);
+    else if(key==='ArrowLeft')select(arrival-step,mass);
+    else if(key==='ArrowUp')select(arrival,mass+amount*U);
+    else if(key==='ArrowDown')select(arrival,mass-amount*U);
+    else if(key==='Home')select(batch.start,mass);
+    else if(key==='End')select(END,mass);
+    else return;
+  }else{
+    if(key==='ArrowRight'||key==='ArrowUp')jumpToDay(probe+step);
+    else if(key==='ArrowLeft'||key==='ArrowDown')jumpToDay(probe-step);
+    else if(key==='Home')jumpToDay(1);
+    else if(key==='End')jumpToDay(END);
+    else return;
+  }
+  e.preventDefault();
+}
+function bindGraph(id){
+  const node=$(id);
+  const point=e=>{
+    const box=node.getBoundingClientRect(),x=e.clientX-box.x,y=e.clientY-box.y;
+    if(id==='map')select(mapLayout.getT(x),BigInt(mapLayout.getKg(y))*U);
+    else jumpToDay(traceLayout.getT(x));
+  };
+  node.addEventListener('keydown',e=>changeByKey(e,id));
+  node.addEventListener('pointerdown',e=>{
+    if(e.button!==0||e.pointerType==='touch')return;
+    node.focus({preventScroll:true});point(e);
+    if(node.setPointerCapture)node.setPointerCapture(e.pointerId);
+  });
+  node.addEventListener('pointermove',e=>{
+    if(e.pointerType!=='touch'&&e.buttons===1&&node.hasPointerCapture(e.pointerId))point(e);
+  });
+  node.addEventListener('pointerup',e=>{
+    if(e.pointerType==='touch')point(e);
+  });
+}
+function citation(){
+  const b=batch;
+  const outcome=run.first?`第 ${run.first} 日首次不足 ${readable(run.daily[run.first])} kg。共 ${run.missDays} 日未供满，累计未供 ${readable(run.gap)} kg。`:
+      '第 1–1,000 日均供满，观察期以外未知。';
+  const bound=b.censored?'已验至第 1,000 日，原量延迟 33 个火星日仍可供满。最迟日期右删失。':
+      `原量最晚在第 ${b.last} 日餐前到，最多延 ${b.last-b.start} 个火星日。此日前含当天，最低量 ${decimal(b.min)} kg。`;
+  const plan=mass===0n?'本批不送，所选到货日不影响结果。':`改为第 ${arrival} 日收 ${decimal(mass)} kg。`;
+  return `《赤昼 · 千日补给实验》${anchor(b,arrival,mass)}
+${b.id} 原定第 ${b.start} 日送 ${b.nominal} kg。${plan}${outcome}
+第 1,000 日实际余粮 ${readable(run.closing)} kg，若每餐照供则账面差额 ${readable(run.account)} kg。${bound}
+单批干粮算术复算，固定人员、收成与其他物资。当天到货先于用餐，无仓容限制及损耗。模拟重建，非航程或生存预测。
+依据　data/state.json SHA-256 ${lab.source.state}
+整公斤矩阵　arrival-matrix.csv SHA-256 ${lab.source.matrix}`;
+}
+function flash(message){
+  if(toast)clearTimeout(toast);
+  set('feedback',message);display('feedback',true);
+  toast=setTimeout(()=>display('feedback',false),2700);
+}
+async function copy(){
+  const value=citation();
+  let ok=false;
+  if(navigator.clipboard?.writeText){
+    try{await navigator.clipboard.writeText(value);ok=true;}catch{}
+  }
+  if(!ok){
+    const old=document.activeElement,field=document.createElement('textarea');
+    field.readOnly=true;field.value=value;
+    field.style.cssText='position:fixed;top:0;left:-300vw;width:20px;height:20px;opacity:0';
+    document.body.append(field);field.select();field.setSelectionRange(0,value.length);
+    try{ok=document.execCommand('copy')===true;}catch{}
+    field.remove();old?.focus({preventScroll:true});
+  }
+  if(ok){flash('已复制结果、适用条件和数据指纹');return;}
+  $('copyText').value=value;$('manual').showModal();$('copyText').focus();$('copyText').select();
+}
+function csvData(){
+  const lines=['batch,originalSol,plannedKg,selectedSol,selectedKg,sol,baselineClosingKg,openingKg,deliveryKg,harvestKg,demandKg,servedKg,unservedKg,cumulativeUnservedKg,signedClosingKg,actualClosingKg,actualClosingTicks,unservedTicks,cumulativeUnservedTicks,ticksPerKg'];
+  for(let t=1;t<=END;t++){
+    const vals=[BASE[t],run.bal[t-1],run.deliver[t],HARVEST[t],DEMAND[t],DEMAND[t]-run.daily[t],
+      run.daily[t],run.cumulative[t],run.signed[t],run.bal[t]];
+    lines.push([batch.id,batch.start,batch.nominal,arrival,decimal(mass),t,...vals.map(n=>decimal(n,15)),
+      run.bal[t],run.daily[t],run.cumulative[t],U].join(','));
+  }
+  return lines.join('\r\n')+'\r\n';
+}
+function save(){
+  const link=document.createElement('a'),url=URL.createObjectURL(new Blob([csvData()],{type:'text/csv;charset=utf-8'}));
+  link.href=url;link.download='sol-'+batch.id+'-'+arrival+'-'+decimal(mass)+'kg.csv';
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),12000);
+}
+function start(){
+  put('tabs',batches.map(b=>`<a href="#${b.id}" data-key="${b.id}" aria-label="${b.id}，原定第 ${b.start} 日"><b>${b.id}</b><span>Sol ${b.start}</span></a>`).join(''));
+  put('summaryTable',`<table aria-label="10 批时限与最低量"><thead><tr><th>批次</th><th>原定日</th><th>原量 kg</th><th>最晚日</th><th>可延 sol</th><th>整公斤至少</th><th>不送首缺日</th></tr></thead><tbody>${batches.map(b=>`<tr><th scope="row"><a href="#${b.id}" data-key="${b.id}">${b.id}</a></th><td>${b.start}</td><td>${fmt(b.nominal)}</td><td>${b.censored?'未知':b.last}</td><td>${b.censored?'≥ ':''}${b.last-b.start}</td><td>${fmt(b.whole)}</td><td>${b.censored?'期内无':b.last}</td></tr>`).join('')}</tbody></table>`);
+  set('evidence',`数据取自封存的 1,000 日账本。生成页面时核对 ${fmt(lab.rows)} 个到货日期选项、${fmt(lab.valid)} 个整公斤与日期组合、${lab.bands} 个连续货量区间。可行组合 ${fmt(lab.safe)} 个，组合数不能当成概率。下载表中的整数列除以 ticksPerKg 即为准确质量。`);
+  const files={state:'data/state.json',ledger:'data/ledger.csv',spec:'SPEC.md',matrix:'arrival-matrix.csv',proof:'arrival-proof.json',bands:'arrival-bands.csv'};
+  put('fingerprints',Object.entries(lab.source).map(([k,h])=>`<p><b>${files[k]} · SHA-256</b><code>${h}</code></p>`).join(''));
+  $('dateRange').oninput=e=>select(+e.target.value,mass);
+  $('massRange').oninput=e=>select(arrival,BigInt(e.target.value)*U);
+  $('timeline').oninput=e=>jumpToDay(+e.target.value);
+  for(const id of ['mass','date']){
+    $(id).addEventListener('change',focusInput);
+    $(id).addEventListener('keydown',e=>{
+      if(e.key==='Enter'){e.preventDefault();focusInput();return;}
+      if(e.key==='Escape'){e.preventDefault();updateInput();display('invalid',false);return;}
+      if(!['ArrowUp','ArrowDown'].includes(e.key))return;
+      e.preventDefault();const step=(e.key==='ArrowUp'?1:-1)*(e.shiftKey?10:1);
+      if(id==='mass')select(arrival,mass+BigInt(step)*U);else select(arrival+step,mass);
+    });
+  }
+  $('dateLess').onclick=()=>select(arrival-1,mass);$('dateMore').onclick=()=>select(arrival+1,mass);
+  $('massLess').onclick=()=>select(arrival,mass-U);$('massMore').onclick=()=>select(arrival,mass+U);
+  $('original').onclick=()=>select(batch.start,batch.weight);
+  $('wholeCase').onclick=()=>select(batch.last,defaultMass(batch));
+  $('fullLast').onclick=()=>select(batch.last,batch.weight);
+  $('late').onclick=()=>{if(!batch.censored)select(batch.last+1,batch.weight);};
+  $('skip').onclick=()=>select(batch.start,0n);
+  $('less').onclick=()=>{if(!batch.censored)select(batch.last,defaultMass(batch)-U);};
+  $('exact').onclick=()=>select(batch.last,batch.min);
+  $('zoom').onclick=()=>{fullMap=false;drawMap();};
+  $('all').onclick=()=>{fullMap=true;drawMap();};
+  $('localLine').onclick=()=>{fullTrace=false;drawTrend();};
+  $('fullLine').onclick=()=>{fullTrace=true;drawTrend();};
+  $('closeManual').onclick=()=>$('manual').close();
+  $('print').onclick=()=>window.print();
+  $('example16').onclick=()=>{choose(batchById.get('E16'),872,0n);$('tabs').scrollIntoView();};
+  $('example18').onclick=()=>{choose(batchById.get('E18'),1000,0n);$('tabs').scrollIntoView();};
+  bindGraph('map');bindGraph('trend');
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[data-key]');
+    if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
+      const b=batchById.get(a.dataset.key);
+      if(location.hash===a.hash){e.preventDefault();choose(b,b.last,defaultMass(b));}
+      if(a.closest('table'))$('tabs').scrollIntoView();
+    }
+    const btn=e.target.closest('button');if(!btn)return;
+    if(btn.hasAttribute('data-copy'))copy();
+    if(btn.hasAttribute('data-save'))save();
+    if(btn.dataset.probe)jumpToDay(+btn.dataset.probe);
+  });
+  readHash();
+  window.addEventListener('hashchange',readHash);
+  const paint=()=>{drawMap();drawTrend();};
+  const observer=new ResizeObserver(paint);
+  observer.observe($('map'));observer.observe($('trend'));
+  window.addEventListener('beforeprint',paint);
+  window.addEventListener('afterprint',paint);
+}
+start();
+</script>
+</body>
+</html>

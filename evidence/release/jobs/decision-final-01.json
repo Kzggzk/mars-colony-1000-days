@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:22:36.369+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IB",
+    "analysis/decision/build-decision.py",
+    "--project",
+    ".",
+    "--out",
+    "../../work/qa/decision-final",
+    "--guide",
+    "analysis/scenario-lab.py"
+  ],
+  "diskFreeStart": 303301824512,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:23:06.446+00:00",
+  "elapsedSeconds": 30.075953,
+  "userCpuSeconds": 13.278492,
+  "systemCpuSeconds": 0.514484,
+  "wait4PeakRssBytes": 179372032,
+  "sampledTreeRssBytes": 174997504,
+  "samples": 15,
+  "diskFreeStop": 303241101312
+}

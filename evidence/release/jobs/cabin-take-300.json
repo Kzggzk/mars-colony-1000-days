@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T11:03:00.814+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/take.mjs",
+    "evidence/03/SOL-88-D01-f552.camera.json",
+    "../../work/qa/flight-300.mp4",
+    "--size",
+    "1080",
+    "--rejoin",
+    "1"
+  ],
+  "diskFreeStart": 688538333184,
+  "exit": 0,
+  "utcStop": "2026-12-28T11:03:10.194+00:00",
+  "elapsedSeconds": 9.378959,
+  "userCpuSeconds": 13.547551,
+  "systemCpuSeconds": 1.890292,
+  "wait4PeakRssBytes": 1070710784,
+  "sampledTreeRssBytes": 2483798016,
+  "samples": 5,
+  "diskFreeStop": 688556871680
+}

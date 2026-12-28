@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:03:37.300+00:00",
+  "platform": "darwin",
+  "command": [
+    "sh",
+    "../../work/technical/xp05.sh"
+  ],
+  "diskFreeStart": 371082825728,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:04:43.928+00:00",
+  "elapsedSeconds": 66.62737,
+  "userCpuSeconds": 63.316479,
+  "systemCpuSeconds": 6.626611,
+  "wait4PeakRssBytes": 2592292864,
+  "sampledTreeRssBytes": 2279784448,
+  "samples": 33,
+  "diskFreeStop": 364969291776
+}

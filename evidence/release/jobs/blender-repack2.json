@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:16:25.512+00:00",
+  "platform": "darwin",
+  "command": [
+    "sh",
+    "-ec",
+    "cd ../../work/technical/exchange-final;python3 -B tools/package.py;python3 -B tools/check.py;mkdir -p ../verify2;unzip -qo Mars-1000-Exchange.zip -d ../verify2;python3 -B \"$(find ../verify2 -name check.py|head -1)\";shasum -a 256 Mars-1000-Exchange.zip"
+  ],
+  "diskFreeStart": 490111787008,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:16:28.841+00:00",
+  "elapsedSeconds": 3.328553,
+  "userCpuSeconds": 2.843654,
+  "systemCpuSeconds": 0.334791,
+  "wait4PeakRssBytes": 409944064,
+  "sampledTreeRssBytes": 265764864,
+  "samples": 2,
+  "diskFreeStop": 489818787840
+}

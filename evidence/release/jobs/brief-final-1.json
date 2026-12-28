@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:15:18.598+00:00",
+  "platform": "darwin",
+  "command": [
+    "sh",
+    "post/brief/run.sh",
+    "--project",
+    ".",
+    "--plates",
+    "../../work/render/final",
+    "--out",
+    "../../work/render/brief-final"
+  ],
+  "diskFreeStart": 308136882176,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:22:20.661+00:00",
+  "elapsedSeconds": 422.059105,
+  "userCpuSeconds": 546.627519,
+  "systemCpuSeconds": 21.870088,
+  "wait4PeakRssBytes": 3047669760,
+  "sampledTreeRssBytes": 3716939776,
+  "samples": 205,
+  "diskFreeStop": 303394418688
+}

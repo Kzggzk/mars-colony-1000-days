@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:39:10.739+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "analysis/decision/test-decision.mjs",
+    "--project",
+    ".",
+    "--dir",
+    "../../work/qa/decision-r10",
+    "--demo",
+    ".cache/field-r10.html"
+  ],
+  "diskFreeStart": 291848421376,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:41:07.034+00:00",
+  "elapsedSeconds": 116.29327,
+  "userCpuSeconds": 199.700166,
+  "systemCpuSeconds": 73.670038,
+  "wait4PeakRssBytes": 1124663296,
+  "sampledTreeRssBytes": 2786967552,
+  "samples": 57,
+  "diskFreeStop": 291527802880
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:39:09.401+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/passenger.mjs",
+    ".cache/field-r10.html",
+    "../../work/qa/field-r10-manifest"
+  ],
+  "diskFreeStart": 291842924544,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:39:32.792+00:00",
+  "elapsedSeconds": 23.390059,
+  "userCpuSeconds": 24.640437,
+  "systemCpuSeconds": 4.020144,
+  "wait4PeakRssBytes": 693207040,
+  "sampledTreeRssBytes": 1560363008,
+  "samples": 12,
+  "diskFreeStop": 291862462464
+}

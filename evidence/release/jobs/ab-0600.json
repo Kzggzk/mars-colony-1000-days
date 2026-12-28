@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T12:36:25.593+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/bill-ab.mjs",
+    "../../work/qa/bill-ab"
+  ],
+  "diskFreeStart": 681329602560,
+  "exit": 0,
+  "utcStop": "2026-12-28T12:36:34.815+00:00",
+  "elapsedSeconds": 9.222516,
+  "userCpuSeconds": 8.389292,
+  "systemCpuSeconds": 1.496119,
+  "wait4PeakRssBytes": 591626240,
+  "sampledTreeRssBytes": 2473689088,
+  "samples": 5,
+  "diskFreeStop": 681161527296
+}

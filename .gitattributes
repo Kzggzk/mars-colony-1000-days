@@ -5,3 +5,4 @@ data/*.csv -text
 *.flac binary
 evidence/release/brief/*.csv -text whitespace=cr-at-eol
 docs/licenses/*.txt whitespace=cr-at-eol
+demo/*.html -diff linguist-generated=true

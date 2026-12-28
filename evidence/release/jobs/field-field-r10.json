@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:38:47.179+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/field-browser.mjs",
+    ".cache/field-r10.html",
+    "../../work/qa/field-r10"
+  ],
+  "diskFreeStart": 291948138496,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:38:57.883+00:00",
+  "elapsedSeconds": 10.703106,
+  "userCpuSeconds": 7.237223,
+  "systemCpuSeconds": 2.006764,
+  "wait4PeakRssBytes": 821624832,
+  "sampledTreeRssBytes": 2025340928,
+  "samples": 6,
+  "diskFreeStop": 291908755456
+}

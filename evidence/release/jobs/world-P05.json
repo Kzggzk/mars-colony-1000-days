@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:07:46.742+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/world-audit.mjs",
+    "1000"
+  ],
+  "diskFreeStart": 346667945984,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:07:50.747+00:00",
+  "elapsedSeconds": 4.004637,
+  "userCpuSeconds": 4.178299,
+  "systemCpuSeconds": 0.142717,
+  "wait4PeakRssBytes": 462159872,
+  "sampledTreeRssBytes": 456720384,
+  "samples": 2,
+  "diskFreeStop": 346344787968
+}

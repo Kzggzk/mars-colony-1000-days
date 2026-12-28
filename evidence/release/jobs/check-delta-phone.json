@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:31:07.760+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/plate-delta.py",
+    "../../work/render/verified-phone/matching-v1.json",
+    "../../work/render/final-phone/delivery.json",
+    "--full",
+    "--workers",
+    "3",
+    "--change",
+    "scene/industry.js"
+  ],
+  "diskFreeStart": 299787149312,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:31:50.359+00:00",
+  "elapsedSeconds": 42.598024,
+  "userCpuSeconds": 61.484567,
+  "systemCpuSeconds": 4.473857,
+  "wait4PeakRssBytes": 416776192,
+  "sampledTreeRssBytes": 400064512,
+  "samples": 21,
+  "diskFreeStop": 298042077184
+}

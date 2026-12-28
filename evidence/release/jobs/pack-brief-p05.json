@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:51:57.459+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "-c",
+    "from pathlib import Path as P;from zipfile import ZipFile,ZIP_DEFLATED; b=P('../../work/technical/brief/final'); dest=P('../赤昼-汇报版工程.zip'); items=[b/q.split('  ',1)[-1]for q in (b/'SHA256SUMS').read_text().splitlines()];z=ZipFile(dest,'x',ZIP_DEFLATED,compresslevel=4);[z.write(x,'Brief/'+x.relative_to(b).as_posix())for x in items+[b/'SHA256SUMS']];z.close();print(len(items),dest.stat().st_size);assert ZipFile(dest).testzip()is None"
+  ],
+  "diskFreeStart": 378500808704,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:51:59.411+00:00",
+  "elapsedSeconds": 1.950845,
+  "userCpuSeconds": 1.718752,
+  "systemCpuSeconds": 0.106807,
+  "wait4PeakRssBytes": 22134784,
+  "sampledTreeRssBytes": 147456,
+  "samples": 1,
+  "diskFreeStop": 378381266944
+}

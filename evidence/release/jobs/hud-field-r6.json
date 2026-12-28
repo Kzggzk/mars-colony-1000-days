@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:38:11.821+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/hud.mjs",
+    ".cache/field-r6.html",
+    "../../work/qa/field-r6"
+  ],
+  "diskFreeStart": 426079326208,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:38:24.498+00:00",
+  "elapsedSeconds": 12.676099,
+  "userCpuSeconds": 13.504663,
+  "systemCpuSeconds": 2.792744,
+  "wait4PeakRssBytes": 965902336,
+  "sampledTreeRssBytes": 2023178240,
+  "samples": 7,
+  "diskFreeStop": 425883770880
+}

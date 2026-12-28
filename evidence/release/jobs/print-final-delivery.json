@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:04:22.473+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/render.mjs",
+    "--out",
+    "../../work/render/final",
+    "--ranges",
+    "0-3455",
+    "--task",
+    "delivery",
+    "--samples",
+    "4",
+    "--workers",
+    "2",
+    "--recheck"
+  ],
+  "diskFreeStart": 367391907840,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:11:13.729+00:00",
+  "elapsedSeconds": 411.252217,
+  "userCpuSeconds": 720.325987,
+  "systemCpuSeconds": 115.420849,
+  "wait4PeakRssBytes": 1177452544,
+  "sampledTreeRssBytes": 3772121088,
+  "samples": 200,
+  "diskFreeStop": 333695483904
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T19:40:01.374+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/browser.mjs",
+    ".cache/site-first.html",
+    "../../work/qa/field1"
+  ],
+  "diskFreeStart": 520980127744,
+  "exit": 0,
+  "utcStop": "2026-12-28T19:40:21.521+00:00",
+  "elapsedSeconds": 20.146236,
+  "userCpuSeconds": 11.605153,
+  "systemCpuSeconds": 2.951048,
+  "wait4PeakRssBytes": 1037058048,
+  "sampledTreeRssBytes": 2246082560,
+  "samples": 10,
+  "diskFreeStop": 521033641984
+}

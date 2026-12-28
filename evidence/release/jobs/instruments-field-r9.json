@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:25:34.212+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/instruments.mjs",
+    ".cache/field-r9.html",
+    "../../work/qa/field-r9-meter"
+  ],
+  "diskFreeStart": 298443190272,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:26:00.740+00:00",
+  "elapsedSeconds": 26.526968,
+  "userCpuSeconds": 18.138351,
+  "systemCpuSeconds": 2.726538,
+  "wait4PeakRssBytes": 986398720,
+  "sampledTreeRssBytes": 2071019520,
+  "samples": 13,
+  "diskFreeStop": 298288439296
+}

@@ -10,3 +10,21 @@
 |Sol 1000|128|62|44,000 字段|3,456 帧核时|18 事件|9.7 / 9.5 / 9.8 / 9.6 = 38.6|[简报](evidence/milestones/1000/brief.md) · [验收](evidence/milestones/1000/validated.json) · e0e393f|
 
 全程 10/10 单元，1,000/1,000 sol。4 环库存和未满足需求分开检查。原案欠供为 0，10 批外来补给在内。[独立千日核账](evidence/audit-1000.json)识别 255 个注入错误。[早期版本复查](evidence/10/prefix1000-audit.json)比较 11 个前缀，原读数不回填。演示模型的主观评分不作可靠性概率。后期制作只报告实际测量，不上调里程碑分数。
+
+## 从开工到最后一个长片版本封装
+
+2026-12-28 UTC 09:38:17 至 21:32:49.446。42,872.446 s ÷ 144 s = 297.725319 倍。采用最后一份完整 HEVC 无字版任务返回时刻。正片保持原生 3,840 × 2,160、24 帧/秒。原生分辨率不等同于所有中间环节保留 10 位。光照和曝光在 HDR 缓冲内计算，底片是 8 位 RGB PNG，最终母版 10 位 ProRes 422 HQ、Rec.709、PCM。未主张 HDR 成片。
+
+|有记录的制作期命令|实数|解释|
+|---|---:|---|
+|完整退出|244|包括 8 次非零退出，结论以修订后验证为准|
+|原命令历时合计|17,516.005 s|有并行重叠，不能用作总时长|
+|115 个互不重叠工作区间|6,548.318 s|按每条 UTC 时段求并集。策划、研究、审片及其他未打点工作不外推|
+|进程累计 CPU|43,372.448 s|包含多个 CPU 核心同一秒的工作|
+|单个进程树采样 RSS 峰|6,783,549,440 B|采样有间隔，共享页会重复，非系统总峰值|
+|横版 / 竖版底片|35,127,601,383 / 8,302,371,418 B|每版 3,456 帧，最后一轮重出内部重试均为 0|
+|GPU / 令牌 / 费用|未知|本机 ANGLE Metal、Apple M5 Max。没有逐任务 GPU 核时或平台账单|
+
+原始[时间和命令记录](evidence/release/jobs)由 [measure.py](tools/measure.py) 生成。[去重与切点](tools/ledger.py)按实际结束时刻分组，另列编码验收后的工作。`geo-0600` 仅有开始记录，未填补终点。第 600 日有 [r4](evidence/release/jobs/geo-0600-r4.json) 和 [r5](evidence/release/jobs/geo-0600-r5.json) 复跑。`picture` 与 `post` 有可能在墙钟上交叠，两者的区间时长不可直接相加。复算所有计量并检查原始记录散列可在项目根运行 `python3 -B tools/ledger.py --verify evidence/release/time.json`。
+
+[测试结果](evidence/release/tests.log) · [发行时工程核验](evidence/release/source.json) · [成片记录](evidence/release/print) · [时间汇总](evidence/release/time.json)

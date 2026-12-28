@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:32:30.108+00:00",
+  "platform": "darwin",
+  "command": [
+    "sh",
+    "tools/finish-check/release.sh"
+  ],
+  "diskFreeStart": 294638190592,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:33:09.279+00:00",
+  "elapsedSeconds": 39.170061,
+  "userCpuSeconds": 44.291406,
+  "systemCpuSeconds": 6.592166,
+  "wait4PeakRssBytes": 1215823872,
+  "sampledTreeRssBytes": 3147481088,
+  "samples": 20,
+  "diskFreeStop": 292771954688
+}

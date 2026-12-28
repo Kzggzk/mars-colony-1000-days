@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T15:09:43.158+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/crew-support.mjs",
+    "--end",
+    "900"
+  ],
+  "diskFreeStart": 650550194176,
+  "exit": 0,
+  "utcStop": "2026-12-28T15:10:18.271+00:00",
+  "elapsedSeconds": 35.112188,
+  "userCpuSeconds": 35.046634,
+  "systemCpuSeconds": 0.394202,
+  "wait4PeakRssBytes": 407797760,
+  "sampledTreeRssBytes": 300269568,
+  "samples": 17,
+  "diskFreeStop": 650200408064
+}

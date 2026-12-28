@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:25:33.397+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/passenger.mjs",
+    ".cache/field-r9.html",
+    "../../work/qa/field-r9-manifest"
+  ],
+  "diskFreeStart": 298469412864,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:26:07.926+00:00",
+  "elapsedSeconds": 34.526211,
+  "userCpuSeconds": 29.338113,
+  "systemCpuSeconds": 4.64899,
+  "wait4PeakRssBytes": 915767296,
+  "sampledTreeRssBytes": 1969635328,
+  "samples": 17,
+  "diskFreeStop": 298165518336
+}

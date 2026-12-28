@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:37:39.122+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "--test",
+    "tests/cargo-case.test.mjs",
+    "tests/clock.test.mjs",
+    "tests/contacts.test.mjs",
+    "tests/crops.test.mjs",
+    "tests/delivery.test.mjs",
+    "tests/edit.test.mjs",
+    "tests/engine.test.mjs",
+    "tests/field.test.mjs",
+    "tests/grid-study.test.mjs",
+    "tests/margin.test.mjs",
+    "tests/motion.test.mjs",
+    "tests/permit.test.mjs",
+    "tests/stores.test.mjs",
+    "tests/track.test.mjs"
+  ],
+  "diskFreeStart": 292444094464,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:37:42.445+00:00",
+  "elapsedSeconds": 3.321192,
+  "userCpuSeconds": 9.983753,
+  "systemCpuSeconds": 0.422369,
+  "wait4PeakRssBytes": 442548224,
+  "sampledTreeRssBytes": 463372288,
+  "samples": 2,
+  "diskFreeStop": 292442210304
+}

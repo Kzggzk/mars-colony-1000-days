@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:29:45.936+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "analysis/decision/test-decision.mjs",
+    "--project",
+    ".",
+    "--dir",
+    "../../work/qa/decision-final",
+    "--demo",
+    "../赤昼-离线演示器.html"
+  ],
+  "diskFreeStart": 300725686272,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:31:05.301+00:00",
+  "elapsedSeconds": 79.364234,
+  "userCpuSeconds": 207.451287,
+  "systemCpuSeconds": 92.988376,
+  "wait4PeakRssBytes": 1157693440,
+  "sampledTreeRssBytes": 3263791104,
+  "samples": 39,
+  "diskFreeStop": 299806187520
+}

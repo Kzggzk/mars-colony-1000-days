@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:31:43.135+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/finish-check/witness.mjs"
+  ],
+  "diskFreeStart": 298813497344,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:32:01.133+00:00",
+  "elapsedSeconds": 17.998171,
+  "userCpuSeconds": 17.31545,
+  "systemCpuSeconds": 3.070185,
+  "wait4PeakRssBytes": 1044021248,
+  "sampledTreeRssBytes": 2543222784,
+  "samples": 9,
+  "diskFreeStop": 297110437888
+}

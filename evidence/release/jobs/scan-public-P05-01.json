@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:15:37.188+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "../../work/scan-public.py",
+    "--index"
+  ],
+  "diskFreeStart": 307510718464,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:19:00.857+00:00",
+  "elapsedSeconds": 203.667741,
+  "userCpuSeconds": 35.76236,
+  "systemCpuSeconds": 0.917723,
+  "wait4PeakRssBytes": 195330048,
+  "sampledTreeRssBytes": 246153216,
+  "samples": 99,
+  "diskFreeStop": 305174413312
+}

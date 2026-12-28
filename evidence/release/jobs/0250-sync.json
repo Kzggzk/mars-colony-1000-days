@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T10:44:45.235+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/check-sync.mjs"
+  ],
+  "diskFreeStart": 697496256512,
+  "exit": 0,
+  "utcStop": "2026-12-28T10:44:45.380+00:00",
+  "elapsedSeconds": 0.145376,
+  "userCpuSeconds": 0.027983,
+  "systemCpuSeconds": 0.007339,
+  "wait4PeakRssBytes": 64765952,
+  "sampledTreeRssBytes": 1097728,
+  "samples": 1,
+  "diskFreeStop": 697496236032
+}

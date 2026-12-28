@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:28:53.482+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/finish-check/accept.mjs",
+    "../../work/regress/P01"
+  ],
+  "diskFreeStart": 299550810112,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:29:18.138+00:00",
+  "elapsedSeconds": 24.655493,
+  "userCpuSeconds": 27.655035,
+  "systemCpuSeconds": 3.844658,
+  "wait4PeakRssBytes": 1148502016,
+  "sampledTreeRssBytes": 4099604480,
+  "samples": 12,
+  "diskFreeStop": 299439501312
+}

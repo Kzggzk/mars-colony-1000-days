@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T12:31:07.291+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/crew-support.mjs",
+    "--end",
+    "600"
+  ],
+  "diskFreeStart": 681581957120,
+  "exit": null
+}

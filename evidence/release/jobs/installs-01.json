@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:10:09.174+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/installation.mjs"
+  ],
+  "diskFreeStart": 337124245504,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:10:23.229+00:00",
+  "elapsedSeconds": 14.054286,
+  "userCpuSeconds": 11.385147,
+  "systemCpuSeconds": 0.23,
+  "wait4PeakRssBytes": 507871232,
+  "sampledTreeRssBytes": 477069312,
+  "samples": 7,
+  "diskFreeStop": 336204554240
+}

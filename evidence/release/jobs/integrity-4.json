@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:18:17.576+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/integrity.py",
+    "--root",
+    ".",
+    "--end",
+    "1000"
+  ],
+  "diskFreeStart": 305415122944,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:18:21.163+00:00",
+  "elapsedSeconds": 3.586058,
+  "userCpuSeconds": 0.79421,
+  "systemCpuSeconds": 0.166689,
+  "wait4PeakRssBytes": 136380416,
+  "sampledTreeRssBytes": 419479552,
+  "samples": 2,
+  "diskFreeStop": 305345241088
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T11:54:23.067+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/soundcheck.py",
+    ".cache/sound",
+    "--frames",
+    "1834"
+  ],
+  "diskFreeStart": 683296571392,
+  "exit": 0,
+  "utcStop": "2026-12-28T11:54:24.919+00:00",
+  "elapsedSeconds": 1.85038,
+  "userCpuSeconds": 4.960151,
+  "systemCpuSeconds": 0.378374,
+  "wait4PeakRssBytes": 324419584,
+  "sampledTreeRssBytes": 0,
+  "samples": 1,
+  "diskFreeStop": 683209379840
+}

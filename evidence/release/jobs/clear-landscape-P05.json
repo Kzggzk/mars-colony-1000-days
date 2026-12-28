@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:24:55.829+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/lens-clearance-shift.mjs",
+    ".",
+    "1000",
+    "0",
+    "3455"
+  ],
+  "diskFreeStart": 455668768768,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:25:46.035+00:00",
+  "elapsedSeconds": 50.205579,
+  "userCpuSeconds": 11.60283,
+  "systemCpuSeconds": 0.336369,
+  "wait4PeakRssBytes": 436649984,
+  "sampledTreeRssBytes": 430587904,
+  "samples": 25,
+  "diskFreeStop": 450975715328
+}

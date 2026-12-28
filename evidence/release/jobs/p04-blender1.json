@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:15:10.632+00:00",
+  "platform": "darwin",
+  "command": [
+    "sh",
+    "../../work/technical/xlast.sh"
+  ],
+  "diskFreeStart": 491422437376,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:15:45.630+00:00",
+  "elapsedSeconds": 34.997832,
+  "userCpuSeconds": 44.417361,
+  "systemCpuSeconds": 5.453084,
+  "wait4PeakRssBytes": 2683076608,
+  "sampledTreeRssBytes": 2156953600,
+  "samples": 17,
+  "diskFreeStop": 490181840896
+}

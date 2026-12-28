@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:31:07.288+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/plate-delta.py",
+    "../../work/render/verified/matching-v1.json",
+    "../../work/render/final/delivery.json",
+    "--full",
+    "--workers",
+    "3",
+    "--change",
+    "scene/industry.js"
+  ],
+  "diskFreeStart": 299788283904,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:33:01.860+00:00",
+  "elapsedSeconds": 114.571649,
+  "userCpuSeconds": 227.248687,
+  "systemCpuSeconds": 17.424861,
+  "wait4PeakRssBytes": 1681784832,
+  "sampledTreeRssBytes": 1631174656,
+  "samples": 56,
+  "diskFreeStop": 292759564288
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:08:44.193+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/hud.mjs",
+    ".cache/field-r8.html",
+    "../../work/qa/field-r8"
+  ],
+  "diskFreeStart": 342657507328,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:09:03.104+00:00",
+  "elapsedSeconds": 18.910092,
+  "userCpuSeconds": 17.424517,
+  "systemCpuSeconds": 4.008373,
+  "wait4PeakRssBytes": 756039680,
+  "sampledTreeRssBytes": 1654947840,
+  "samples": 10,
+  "diskFreeStop": 341579292672
+}

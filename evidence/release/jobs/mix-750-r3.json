@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T13:38:25.309+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/mix.py",
+    "--conform",
+    ".cache/conform",
+    "--out",
+    ".cache/sound"
+  ],
+  "diskFreeStart": 670222213120,
+  "exit": 0,
+  "utcStop": "2026-12-28T13:38:29.191+00:00",
+  "elapsedSeconds": 3.881442,
+  "userCpuSeconds": 3.026838,
+  "systemCpuSeconds": 1.821038,
+  "wait4PeakRssBytes": 1429553152,
+  "sampledTreeRssBytes": 922206208,
+  "samples": 2,
+  "diskFreeStop": 670071230464
+}

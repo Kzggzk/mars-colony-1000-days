@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T16:43:45.043+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/browser.mjs",
+    ".cache/app1000-r2.html",
+    "../../work/qa/app1000-r2"
+  ],
+  "diskFreeStart": 633036906496,
+  "exit": 0,
+  "utcStop": "2026-12-28T16:44:05.213+00:00",
+  "elapsedSeconds": 20.169678,
+  "userCpuSeconds": 10.91301,
+  "systemCpuSeconds": 3.017247,
+  "wait4PeakRssBytes": 1028702208,
+  "sampledTreeRssBytes": 2227109888,
+  "samples": 10,
+  "diskFreeStop": 632988803072
+}

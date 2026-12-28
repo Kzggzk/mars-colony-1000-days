@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T21:32:40.371+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IB",
+    "analysis/scenario-lab.py",
+    "--examples",
+    "--out",
+    "../../work/lab-final/examples"
+  ],
+  "diskFreeStart": 293806350336,
+  "exit": 0,
+  "utcStop": "2026-12-28T21:32:49.557+00:00",
+  "elapsedSeconds": 9.185167,
+  "userCpuSeconds": 8.722154,
+  "systemCpuSeconds": 0.458289,
+  "wait4PeakRssBytes": 141705216,
+  "sampledTreeRssBytes": 156942336,
+  "samples": 5,
+  "diskFreeStop": 293027102720
+}

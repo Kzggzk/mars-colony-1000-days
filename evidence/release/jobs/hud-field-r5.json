@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:36:12.430+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/hud.mjs",
+    ".cache/field-r5.html",
+    "../../work/qa/field-r5"
+  ],
+  "diskFreeStart": 426666954752,
+  "exit": 1,
+  "utcStop": "2026-12-28T20:36:13.230+00:00",
+  "elapsedSeconds": 0.799349,
+  "userCpuSeconds": 0.311324,
+  "systemCpuSeconds": 0.167101,
+  "wait4PeakRssBytes": 144326656,
+  "sampledTreeRssBytes": 1146880,
+  "samples": 1,
+  "diskFreeStop": 426662572032
+}

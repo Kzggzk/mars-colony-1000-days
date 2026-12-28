@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T16:48:53.672+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/reels.mjs",
+    "../../work/qa/events-10-r3",
+    "E17",
+    "E18"
+  ],
+  "diskFreeStart": 632836194304,
+  "exit": 0,
+  "utcStop": "2026-12-28T16:49:11.620+00:00",
+  "elapsedSeconds": 17.948182,
+  "userCpuSeconds": 32.330477,
+  "systemCpuSeconds": 3.124909,
+  "wait4PeakRssBytes": 619692032,
+  "sampledTreeRssBytes": 1785610240,
+  "samples": 9,
+  "diskFreeStop": 632622522368
+}

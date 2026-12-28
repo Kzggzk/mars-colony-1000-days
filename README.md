@@ -1,0 +1,62 @@
+# 赤昼 · 火星殖民地 1000 天
+
+**SOL 1000**　可交互 3D 模拟重建　·　1,000 个火星日　·　4 → 128 人　·　62 个模块　·　18 起事件
+
+第 1,000 日，基地还有 20 张空床、6,371.703 kg 干粮。能取消一船补给吗？取消最后一批 3,000 kg，在这个时间窗内仍有余粮。但如果第 872 日的 6,100 kg 没有送到，**第 958 日就会断粮**。等第 967 日下一船到，9 天的缺口已无法弥补。[逐日证据](evidence/milestones/1000/last-batch.md) · [改变一项条件](analysis/LAB-GUIDE.md)
+
+![第 1000 日，62 个模块依次响应。正片画面。](docs/frames/final.jpg)
+
+[单文件 3D 演示器](demo/赤昼-离线演示器.html)　[决策实验台](demo/赤昼-决策实验台.html)　[研究与反证](demo/赤昼-研究与反证.html)　[逐日复算表](analysis/SOL-1000.ods)　[发行文件](https://github.com/Kzggzk/mars-colony-1000-days/releases)
+
+**先看**　下载演示器的原始 HTML，用带 WebGL 2 的桌面 Chrome 打开，点“观看正片”。运行时不访网。GitHub 文件页只显示源码。把决策实验台和演示器放在同一个目录，保留两个中文文件名，试验后可回看原版同日场景。无需先安装依赖。
+
+## 成绩账
+
+|时间点|人数 / 床位|投运模块|连续日账已查字段|阶段评分，满分 40|
+|---|---:|---:|---:|---:|
+|[Sol 250](evidence/milestones/0250/brief.md)|24 / 40|18|11,000|34.7|
+|[Sol 500](evidence/milestones/0500/brief.md)|60 / 64|32|22,000|36.2|
+|[Sol 750](evidence/milestones/0750/brief.md)|84 / 112|48|33,000|37.6|
+|[Sol 1000](evidence/milestones/1000/brief.md)|128 / 148|62|44,000|38.6|
+
+- **建造**　1,000 / 1,000 sol，10 / 10 阶段。18 起事件含 10 批补给、3 次扩建里程碑、3 次故障和 2 次尘暴。终局有居住 13、温室 12、水冰矿 7、制氧 7、能源 10、熔岩管避险 5、发射坪 2、实验室 6。[模块](data/modules.csv) · [名册](data/crew.csv) · [事件](data/events.csv)
+- **四环**　原案未满足需求为 0，无负库存。末日氧 1,520 kg、水 3,600 kg、粮 6,371.703 kg、储电 13,200 kWh。[原账](data/ledger.csv) · [独立复算](evidence/audit-1000.json) · [注入 255 个错误](evidence/mutations-1000.json)
+- **制作时长**　UTC 2026-12-28 09:38:17 至 21:32:49.446，覆盖预检到最后一份全长成片编码验收。11 小时 54 分 32.446 秒 ÷ 144 秒 = **297.73 倍**。后续独立审片、归档和下载验证另计。
+- **烧量**　令牌、费用、GPU 核时均未知。制作期内取得 244 条完整命令计量，墙钟区间并集 6,548.318 秒，累计 CPU 43,372.448 秒，单任务进程树最高采样 6.78 GB。仅代表有完整起止记录的任务。8 次非零退出已保留，另有 1 次缺结束记录，未计时。[计算口径与原始账](SCORE.md) · [机器记录](evidence/release/time.json)
+- **影像**　144 秒，24 fps，92 个镜头，11 章，横版原生 3840 × 2160，竖版独立 1080 × 1920。各 3,456 帧，按实际文件哈希各有 3,456 个不同画面。相同时间线配英文合成通话及中文字幕。48 kHz、24 位、5 条同起点音轨。[横版底片](evidence/release/plates/final-4k.json) · [竖版底片](evidence/release/plates/final-phone.json) · [编码收据](evidence/release/print)
+
+评分是制作方按数值可信、场景真实、事件逻辑、细节密度的判断。日账、几何和复验另有机器记录。[成绩明细](SCORE.md) · [10 个单元](progress.md) · [失败与改法](FAILURES.md)
+
+## 暂停后查 4 个地方
+
+|时码 / 帧|可操作的现场|能推翻什么|
+|---|---|---|
+|00:16:20 · f404|[G01 温室](docs/frames/greenhouse.jpg)，选微距看通电，再查粮环|接通不代表当日就有收成。[安装日与间隙](evidence/release/geometry/installation.json)|
+|01:33:20 · f2252|[P07 电柜](docs/frames/blackout.jpg)，看断路器和储电表|把 E13 恢复日从 644 改为 645，首个电力缺口出现在第 644 日。[复算](analysis/LAB-GUIDE.md)|
+|01:48:16 · f2608|[I06 水表](docs/frames/water.jpg)，切对照，比较 91.012% 与 91.013%|本方案临界值约 91.012285%。降至 90% 的首次缺水在第 498 日。[区间推导](evidence/milestones/1000/brief.md)|
+|02:08:08 · f3080|[C128 头盔](docs/frames/pov.jpg)，在 E18 进入四屏，逐帧看到许可|降落、坡板接通、首车停稳、许可和当日入册分属不同时间。[批评与复验](evidence/10/gate.md)|
+
+J / K / L 可倒放、暂停、正放。按 S 在原片与现场声间切换。输入人员或设备编号、点选三维对象、近看、切剖面或自由运镜。导出自选镜头后可按原时码接回。实际 MP4 导出取决于浏览器的 H.264、AAC 和 WebCodecs 支持。[现场实测](evidence/release/field) · [3 组试验](analysis/decision)
+
+## 本地构建
+
+需要 Node.js 22+、npm、Python 3.9+。三维画面、日账和脚本均可独立读取。以下命令在项目根目录运行，演示器使用随附 MP3，可在安装依赖后离线生成。
+
+```sh
+npm ci
+npm test
+python3 -B tools/audit.py --end 1000
+node tools/build.mjs index.html
+python3 -B tools/ledger.py --verify evidence/release/time.json
+```
+
+- [模拟规格](SPEC.md) · [不可变阶段表](PLAN.md) · [引擎](engine) · [场景](scene) · [镜头](film) · [界面](ui) · [坐标与时钟](docs/INTERFACE.md)
+- [研究资料复建](analysis/REBUILD.md)需要本机 LibreOffice Calc。改变参数用[单变量命令](analysis/LAB-GUIDE.md)，输出写入新目录。
+- [30 秒汇报版](post/brief) · [可编辑模型](post/exchange) · [材质对照](tools/finish-check) · [叶轮曝光](evidence/release/rotors)
+- 起始规格提交 `f60b6bd`，完整千日验收 `e0e393f`，终版场景 `d1a9da4`。历史验收绑定当时的输入，复验时要检出相应提交。
+
+## 结论边界
+
+模拟采用阿卡迪亚平原假想站址。局部地形、熔岩管、可开采冰层、备用能源、近火轨道预置船队和连续补给为建模条件。末日 12 座成熟温室仅覆盖当天干粮需求的 18.75%。日级闭合无法证明小时级峰值、人员安全、选址、发射窗口或设施寿命。设备尺寸、材料、舱内声场和遮挡为可重演的视觉与听觉重建。
+
+[原始来源与冲突](SOURCES.md) · [关键选择](DECISIONS.md) · [边界试验](analysis/README.md) · [MIT 许可](LICENSE) · [字体、生成声音及第三方声明](NOTICE.md)

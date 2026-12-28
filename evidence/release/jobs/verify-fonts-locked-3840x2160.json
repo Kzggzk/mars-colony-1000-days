@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T20:21:30.933+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "tools/titles.py",
+    "--width",
+    "3840",
+    "--height",
+    "2160",
+    "--verify"
+  ],
+  "diskFreeStart": 465199890432,
+  "exit": 0,
+  "utcStop": "2026-12-28T20:22:02.458+00:00",
+  "elapsedSeconds": 31.525038,
+  "userCpuSeconds": 29.470755,
+  "systemCpuSeconds": 0.695185,
+  "wait4PeakRssBytes": 207601664,
+  "sampledTreeRssBytes": 207601664,
+  "samples": 16,
+  "diskFreeStop": 463351615488
+}

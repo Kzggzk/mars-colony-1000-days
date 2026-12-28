@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T14:16:57.236+00:00",
+  "platform": "darwin",
+  "command": [
+    "node",
+    "tools/identity.mjs",
+    "../../work/qa/id800-r3",
+    "3840",
+    "2160",
+    "1:whole",
+    "800:whole",
+    "2383:film",
+    "2562:film",
+    "2585:film",
+    "2598:film",
+    "2497:film",
+    "2513:film"
+  ],
+  "diskFreeStart": 663088959488,
+  "exit": 0,
+  "utcStop": "2026-12-28T14:17:04.552+00:00",
+  "elapsedSeconds": 7.315556,
+  "userCpuSeconds": 6.405621,
+  "systemCpuSeconds": 1.289719,
+  "wait4PeakRssBytes": 739966976,
+  "sampledTreeRssBytes": 1975713792,
+  "samples": 4,
+  "diskFreeStop": 663203110912
+}
