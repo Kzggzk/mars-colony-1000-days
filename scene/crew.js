@@ -1,5 +1,5 @@
 import {C,Q,PI,TWO,smooth,clamp} from './kit.js';
-import {landingPose,cabinSpec,cabinStation} from './motion.js';
+import {landingPose,cabinSpec,cabinStation,crewScale} from './motion.js';
 import {layout} from './layout.js';
 
 function astronaut(k,accent){
@@ -28,10 +28,22 @@ function astronaut(k,accent){
   body.drum(0,1.314,0,.206,.084,C.dark,null,'paint',12);
   body.flush();
   const head=k.group(root,0,1.347,0),helmet=k.batch(head);
-  helmet.ball(0,.213,0,.241,.262,.237,C.ceramic,null,'paint',12);
-  helmet.ball(0,.212,.114,.213,.19,.189,0x233d49,null,'window',12);
+  head.name='Helmet';
+  helmet.ball(0,.213,0,.241,.262,.237,C.ceramic,null,'paint',20);
+  helmet.ball(0,.212,.114,.213,.19,.189,0x233d49,null,'window',20);
   helmet.cube(0,.302,.259,.208,.027,.024,0x91bcc4,[-.279,0,0]);
-  for(const s of [-1,1])helmet.drum(s*.222,.192,0,.084,.058,accent,[0,0,Q],'paint',8);
+  // Recessed headset rings and service socket stay inside the shoulder span.
+  for(const s of [-1,1]){
+    helmet.drum(s*.219,.192,0,.099,.044,C.deep,[0,0,Q],'paint',16);
+    helmet.drum(s*.246,.192,0,.085,.017,accent,[0,0,Q],'paint',16);
+    helmet.drum(s*.257,.192,0,.057,.009,C.steel,[0,0,Q],'paint',16);
+    helmet.drum(s*.263,.192,0,.041,.006,C.rim,[0,0,Q],'paint',12);
+    for(const v of [-1,1])helmet.drum(s*.256,.192+v*.07,0,.007,.005,C.rim,[0,0,Q],'paint',6);
+    helmet.cube(s*.266,.192,0,.003,.009,.054,C.deep,[s*.32,0,0]);
+  }
+  helmet.drum(0,.213,-.207,.098,.058,C.steel,[Q,0,0],'paint',16);
+  helmet.drum(0,.213,-.241,.077,.014,C.dark,[Q,0,0],'paint',16);
+  helmet.cube(0,.213,-.251,.099,.026,.008,accent);
   helmet.flush();
   for(const s of [-1,1]){
     const arm=k.group(root,s*.38,.985,.059),b=k.batch(arm);
@@ -86,13 +98,14 @@ export function makeCrew(k,scene,state,support){
   const people=new Map(),models=[C.orange,C.mint,C.ochre,C.deep].map(c=>astronaut(k,c)),roster=state?.crew||[];
   const arrivals=new Map((state?.events||[]).filter(e=>e.kind==='supply').map(e=>[e.id,e]));
   const homes={},manifest={},prior=[];
+  const point=new k.T.Vector3(),eye=new k.T.Vector3();
   function add(rec,index){
     const g=models[index%4].clone();
     g.name=rec.id;g.userData.crewId=rec.id;g.userData.home=rec.home;
     const h=layout[rec.home]||layout.T01,n=(homes[rec.home]??=0),r=(manifest[rec.event]??=0);
     homes[rec.home]++;manifest[rec.event]++;
     const entry=arrivals.get(rec.event);
-    const tall=.93+.079*(.5+.5*Math.sin(index*57.1));
+    const tall=crewScale(index);
     g.scale.setScalar(tall);
     const dx=rec.home==='T01'?[-3.12,-4.78,4.66,5.88][n%4]:(n%2===0?-1:1)*(2.724+1.161*(n%6>>1)+.42*Math.sin(index));
     const dz=rec.home==='T01'?[6.39,6.43,6.517,5.916][n%4]:5.226+Math.floor(n/6)*1.484+.374*Math.cos(index*2.63);
@@ -103,6 +116,7 @@ export function makeCrew(k,scene,state,support){
   }
   roster.forEach((c,i)=>add(c,i));
   function update(day,t,opt){
+    if(opt.eye)eye.fromArray(opt.eye);
     if(!roster.length)while(people.size<day.population){
       const n=people.size;
       add({id:'C'+String(n+1).padStart(3,'0'),home:n<4?'T01':'H'+String(1+Math.floor((n-4)/12)).padStart(2,'0'),sol:day.sol,event:'initial'},n);
@@ -112,7 +126,7 @@ export function makeCrew(k,scene,state,support){
       const {rec,x,y,z,rotation,r,entry}=g.userData.station;
       const i=index++;
       g.visible=i<day.population;
-      if(!g.visible){g.userData.onBoard=false;continue}
+      if(!g.visible){g.userData.onBoard=false;g.children[1].visible=true;continue}
       const landing=entry?.start===day.sol,pad=landing?layout[entry.targets[0]]:null;
       if(landing){
         // The ledger is a sol-end roll. No 2-second mass boarding animation.
@@ -126,6 +140,9 @@ export function makeCrew(k,scene,state,support){
       // Clone child order follows build order. Stable across seeks and lighting changes.
       const head=g.children[1],left=g.children[2],right=g.children[3];
       head.rotation.y=.36*Math.sin(t*.82+4.37*i);head.rotation.x=.104+.139*Math.cos(t*.567+3.17*i);
+      // An eye inside its own helmet must see through the visor. Only this
+      // child is masked. The same condition serves surface and flight shots.
+      head.visible=!opt.eye||head.localToWorld(point.set(0,.213,0)).distanceToSquared(eye)>=.18**2;
       // Keep forearms tucked into the restraint footprint while aboard.
       left.rotation.x=landing?-.591-.097*Math.sin(t*.687+2.34*i):-.446-.29*Math.sin(t*.687+2.34*i);
       right.rotation.x=landing?-.696-.106*Math.sin(t*.768+2.53*i):-(i%4===0?1.584:.719)-.246*Math.sin(t*.768+2.53*i);

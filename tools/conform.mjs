@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {landingPose} from '../scene/motion.js'
 import {landingTable} from '../film/contact.js'
 import path from 'node:path'
 import {shots,frameOf,atFrame,tc,FPS,chapterList} from '../film/timeline.js'
@@ -25,6 +26,15 @@ csv('frames.csv',[['frame','tc','sol','phase','shot','id','rig','x','y','z','tx'
 csv('shots.csv',[['shot','in','out_exclusive','first_sol','last_sol','subject','camera','lens_mm','title','cut'],...shots.filter(s=>s.lo<=through).map(s=>[s.id,tc(s.first),tc(Math.min(s.last,last)+1),s.lo,Math.min(s.hi,through),s.target,s.rig,s.mm,s.title,s.why])])
 csv('events.csv',[['id','start_sol','peak_sol','end_sol','start_tc','peak_tc','out_exclusive','targets','title'],...data.events.map(e=>[e.id,e.start,e.peak,e.end,tc(frameOf(e.start)),tc(frameOf(e.peak,.58)),tc(frameOf(e.end,1)+1),e.targets.join('|'),e.title])])
 write('landings.json',JSON.stringify(landingTable(data),null,2)+'\n')
+const plume=[]
+for(const ev of data.events.filter(e=>e.kind==='supply')){
+ const id=ev.targets[0],pad=layout[id]
+ for(let f=frameOf(ev.start);f<=frameOf(ev.start,1);f++){
+   const c=atFrame(f),pose=landingPose(c.phase),xyz=[pad.x,pose.altitude+pose.suspension+.741,pad.z]
+   plume.push({f,event:ev.id,id,sol:c.sol,xyz,ear:directed(c).eye,rig:c.shot.rig,thrust:c.phase<.58})
+ }
+}
+write('plume.json',JSON.stringify(plume,null,1)+'\n')
 write('layout.json',JSON.stringify({layout,anchors},null,2)+'\n')
 const stamp=(s)=>{const t=Math.round(1000*s);return [Math.floor(t/3600000),Math.floor(t/60000)%60,Math.floor(t/1000)%60].map(v=>String(v).padStart(2,0)).join(':')+','+String(t%1000).padStart(3,0)}
 for(const [code,k] of [['zh-Hans',4],['en',3]]){

@@ -102,13 +102,13 @@ function object(d,id,member){
  const detail={G:nd<35?'试种中 · 还需 '+(35-nd)+' sol':'已进入滚动收获',I:off?'停机 · 0 kg/sol':'产能 32 kg/sol',O:off?'停机 · 0 kg/sol':'产能 24.660 kg/sol',P:off?'汇流隔离 · 储电可用':'基荷与光伏在线',H:people.length+' / 12 床',T:people.length+' / 4 床',D:'接驳 '+hours.filter(i=>eventById[i].kind==='supply').length+' 批'}[m.type]
  return `<div class="eyebrow">${id}　/　SOL ${m.sol} → ${d.sol}</div><div class="group"><h2>${m.name}</h2><small class="${off?'bad':'green'}">●　${off?'离线':'已投运'}</small></div>
  <p class="lead">${r[0]}</p>
- ${member?`<div class="em"><strong>${member.id}</strong><p>Sol ${member.sol} · ${from?from.id+' 经 '+from.targets[0]+' 到达':'首批成员'}<br>分配至 ${member.home} ${from&&member.sol===d.sol?'· 当前随船':''}</p>${go(member.sol,'看抵达日')}</div>`:''}
+ ${member?`<div class="em"><strong>${member.id}</strong><p>Sol ${member.sol} · ${from?from.id+' 经 '+from.targets[0]+' 到达':'首批成员'}<br>分配至 ${member.home} ${from&&member.sol===d.sol?'· 当前随船':''}</p><div class="gridlink">${go(member.sol,'看抵达日')}<button data-mode="pov">本人视角</button>${from?`<button data-cabin="${member.id}">随船着陆</button>`:''}</div></div>`:''}
  ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z,1)+' m')}
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
  ${people.length?'<h3>常住名册</h3>'+chips(people.map(p=>p.id)):''}
- ${m.type==='D'&&d.arrivals.length&&d.eventIds.some(e=>eventById[e].targets.includes(id))?'<h3>本批到达</h3>'+chips(d.arrivals):''}
+ ${m.type==='D'&&d.arrivals.length&&d.eventIds.some(e=>eventById[e].targets.includes(id))?'<h3>本批到达</h3><p class="lead">选择成员后可随船看着陆。舱内标牌为整批干粮质量，坡板上展示其中一车。</p>'+chips(d.arrivals):''}
  ${[['上游',r[1]],['下游',r[2]]].map(([k,t])=>t?' <h3>'+k+' · 系统关联</h3>'+chips(available(d,t)):'').join('')}
  <p class="lead">按共享母线和集中仓储关联，单站间没有虚构的独占管路。</p>
  <details><summary>全站编号 · ${d.moduleCount}</summary>${chips(d.active)}</details>`

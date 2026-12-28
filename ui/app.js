@@ -138,7 +138,7 @@ function pinMap(){
    if((!ui.labels&&k!==ui.id&&!ui.day.offline.includes(k))||seen.some(q=>Math.abs(q[0]-x)<45&&Math.abs(q[1]-y)<25))continue
    seen.push([x,y]);pins.push(`<button class="pin ${k===ui.id?'sel':''} ${ui.day.offline.includes(k)?'warn':''}" style="left:${x}px;top:${y}px" data-id="${k}">${k}</button>`)
  }
- if(ui.member){
+ if(ui.member&&ui.mode!=='pov'){
    const p=app.project(ui.member.id)
    if(p&&Math.abs(p[2])<=1&&p[0]>.03&&p[0]<.97&&p[1]>.05&&p[1]<.99)pins.push('<span class="person" style="left:'+p[0]*100+'%;top:'+p[1]*100+'%">'+ui.member.id+'</span>')
  }
@@ -155,7 +155,7 @@ function draw(){
     if(ui.id!==expected){ui.id=expected;ui.mode=onboard?'section':'inspection';ui.free=null}
  }
  if(isTest()&&!ui.id.startsWith('I')){ui.id=d.active.find(x=>x.startsWith('I'))??ui.id}
- const rec=app.draw(ui.frame,{mode:ui.mode,selected:ui.id,free:ui.free,compare:isTest()?ui.variant:null,film:ui.mode==='film'})
+ const rec=app.draw(ui.frame,{mode:ui.mode,selected:ui.id,member:ui.member?.id,free:ui.free,compare:isTest()?ui.variant:null,film:ui.mode==='film'})
  const v=rec.views[0],film=isFilm(),multi=ui.mode==='multi'
  document.body.classList.toggle('filming',film)
  document.body.classList.toggle('multiple',multi||isTest())
@@ -167,7 +167,7 @@ function draw(){
  const live=eventById[d.eventIds[0]]
  by('sceneMessage').textContent=live?live.id+'　'+live.title:film?'':d.commissioned.length&&d.sol>1?'新投运　'+d.commissioned.join(' · '):''
  by('inspect').innerHTML=`<b>${ui.id}</b> ${moduleById[ui.id].name} ${icons('right')}`
- by('cameraStat').innerHTML=`<b>${film?c.shot.id+' · '+c.shot.title:names[ui.mode]}</b>　${v.preset.mm.toFixed(0)} mm　/　f ${String(c.frame).padStart(4,'0')}`
+ by('cameraStat').innerHTML=`<b>${film?c.shot.id+' · '+c.shot.title:v.member?v.member+(v.aboard?' · 随船':' · 舱外'):names[ui.mode]}</b>　${v.preset.mm.toFixed(0)} mm　/　f ${String(c.frame).padStart(4,'0')}`
  by('views').innerHTML=multi?rec.views.map((v,i)=>`<div class="quad" style="left:${50*(i%2)}%;top:${i>1?50:0}%"><span>0${i+1}　${names[v.kind]} · ${v.target}　/　Sol ${d.sol}</span></div>`).join(''):isTest()?splits(d,ui.variant,ui.rate):''
  by('timecode').textContent=tc(ui.frame)
  visible(by('returnCam'),!film)
@@ -284,7 +284,7 @@ function preview(t){
  pause()
  if(dialog.open)dialog.close()
  if(isTest())showTab('life',{keep:true})
- ui.shot=t;ui.frame=t.start;ui.id=t.id;ui.locked=true;ui.mode='free'
+ ui.member=null;ui.shot=t;ui.frame=t.start;ui.id=t.id;ui.locked=true;ui.mode='free'
  draw();if(t.last>t.start)play()
 }
 async function takeAction(act){
@@ -391,6 +391,11 @@ document.addEventListener('click',e=>{
  else if(a.loop){if(ui.tab!=='life')showTab('life');ui.loop=a.loop;panel(true,true)}
  else if(a.event)revealEvent(a.event)
  else if(a.replay)revealEvent(a.replay,true)
+ else if(a.cabin){
+   const person=crewById[a.cabin]
+   if(!person||!eventById[person.event])return
+   pause();ui.shot=null;ui.frame=frameOf(person.sol);pick(person.id);mode('pov')
+ }
  else if(a.rate)adjustRate(a.rate)
  else if(b.hasAttribute('data-firstcrop')){mode('film');day(74,0);play()}
 })

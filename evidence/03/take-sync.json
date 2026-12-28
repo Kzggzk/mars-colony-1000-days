@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "atFrame": 552,
+  "rejoin": 624,
+  "lagSamples": 0,
+  "r": 0.9999594922447554,
+  "decodedSamples": 192512,
+  "trimmedSamples": 192000,
+  "peakNeighbourOffset": 0,
+  "neighbourRange": [
+    -16,
+    16
+  ],
+  "sampleType": "stereo mean, float64"
+}

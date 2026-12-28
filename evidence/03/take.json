@@ -1,0 +1,3164 @@
+{
+  "result": "PASS",
+  "output": "flight-300.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "first": 552,
+  "last": 647,
+  "frames": 96,
+  "rejoin": 624,
+  "audioFrameSamples": 192000,
+  "audioDecodedPadded": 192512,
+  "state": "2ce2897d403a89c5e03932d78625da553e699c44e877bad31ca9f9311594c093",
+  "source": "4e596c31be8cfae5e9aff4e60b19f72b275bcf0517e79c0eec3a3cb4aa4e27f4",
+  "mix": "992f7c03c0836c1711596aba2b134401f199504380b14aecdc86e3a80a9bb11b",
+  "outputSha256": "6fc0bd32cdd7c18f09f0f7e5f8c821766376c44f6d177c231c07c474a4026a8c",
+  "elapsedMs": 8486,
+  "records": [
+    {
+      "frame": 552,
+      "tc": "00:00:23:00",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            21.448035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            21.337,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "c19999b3c370c520f5511a0b2a585afc8ad6fe158011a355c911e88d9d470788"
+    },
+    {
+      "frame": 553,
+      "tc": "00:00:23:01",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            20.743368461622154,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            20.63233335566311,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "045e38c7c2f53d728c2ec84d48877e4463f6d6fed067a936464d3d73c054df9f"
+    },
+    {
+      "frame": 554,
+      "tc": "00:00:23:02",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            20.055449150272487,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            19.94441404431344,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "162553a9cd2628fc267ec718361926757c46b8de88eba9a42d2edf4dfe903ed1"
+    },
+    {
+      "frame": 555,
+      "tc": "00:00:23:03",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            19.384277171910043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            19.273242065950996,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "64b82a0c96170fe18238952c203a8bfe49e0ac3656f09b54a6e4c0c8ddd2966f"
+    },
+    {
+      "frame": 556,
+      "tc": "00:00:23:04",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            18.72985252653482,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            18.618817420575773,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "285d309ca9f15489e5a4aa7af36b11cf19fd5540e37a9b0c4ef0e1265a90487a"
+    },
+    {
+      "frame": 557,
+      "tc": "00:00:23:05",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            18.092175214146817,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            17.981140108187773,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "1bc126bee903750357345542d641f242f82821de9a587045591b5fb861300824"
+    },
+    {
+      "frame": 558,
+      "tc": "00:00:23:06",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            17.471245234746032,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            17.36021012878699,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "6a3aeaf58c029ec0961ee01026e1329e7b8fd2e2454e82fca469a2880c86094b"
+    },
+    {
+      "frame": 559,
+      "tc": "00:00:23:07",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            16.867062588332473,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            16.75602748237343,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "5eb3c40e964691d4472d81b761a2b6ee0b73b4b95dcb73159e7948c03e985210"
+    },
+    {
+      "frame": 560,
+      "tc": "00:00:23:08",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            16.27962727490614,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            16.168592168947097,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "e89e1d1fea27a4ed8b5cea0dc8ba320c26e74ebb23e4fe578f34c7bae544e412"
+    },
+    {
+      "frame": 561,
+      "tc": "00:00:23:09",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            15.70893929446702,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            15.597904188507979,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "c65d5f2002a95d231cddccbabcd44855d18941e41f3f3d5ca41ae512eeb9a2f7"
+    },
+    {
+      "frame": 562,
+      "tc": "00:00:23:10",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            15.154998647015129,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            15.043963541056087,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "4d4ccfce1dc49d90ad9caa511dca7e279774225a80d87f2dad2da45b439114bc"
+    },
+    {
+      "frame": 563,
+      "tc": "00:00:23:11",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            14.617805332550459,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            14.506770226591417,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "d76b5b2e59a9e9aa0adff31ddff82c127f6a7de1822c32fded519cdfabcea561"
+    },
+    {
+      "frame": 564,
+      "tc": "00:00:23:12",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            14.097359351073008,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            13.986324245113964,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7608ae909bd908d5b23f9f4fc5bc3b06129002a4cf6263b4198ce00f7f27ff43"
+    },
+    {
+      "frame": 565,
+      "tc": "00:00:23:13",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            13.59366070258278,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            13.482625596623738,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "b126dd79296598eb16c83f0fe6542c3ecc64246addeba5af3f077e7087bb09dd"
+    },
+    {
+      "frame": 566,
+      "tc": "00:00:23:14",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            13.106709387079773,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            12.995674281120731,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "fa2977e669cfabd45d4223cbc56a0abe2536ed9a41bf0711cf04eab69a1a0950"
+    },
+    {
+      "frame": 567,
+      "tc": "00:00:23:15",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            12.636505404563989,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            12.525470298604947,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "47fededdd1f34faf5eae3a50f99564d26a4a3cfbd55a4d95916fc5bc8671db11"
+    },
+    {
+      "frame": 568,
+      "tc": "00:00:23:16",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            12.183048755035427,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            12.072013649076386,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "a77d86d6e09f299b1631f191553634fc044959e4f236a98c49f72e4964818b7e"
+    },
+    {
+      "frame": 569,
+      "tc": "00:00:23:17",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            11.746339438494088,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            11.635304332535044,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "5cc71fee7bb419a559769ef79be69c73d702d760fbddae1f2b52642f0af23cc1"
+    },
+    {
+      "frame": 570,
+      "tc": "00:00:23:18",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            11.326377454939967,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            11.215342348980926,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "44340e8bb93d5bb01d76f31438681a6e341d8f5ded26fc73109d668a0caa37b2"
+    },
+    {
+      "frame": 571,
+      "tc": "00:00:23:19",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            10.923162804373073,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            10.812127698414029,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "a98bd778c6f522669419737de1ac99b3bee1fa1ba0f044166fa0f82458c3ce5e"
+    },
+    {
+      "frame": 572,
+      "tc": "00:00:23:20",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            10.536695486793393,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            10.425660380834351,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "a53897debd690038a3aa7ab94dabd03fd4f49d3672c831a7d23ed0f2f84855b1"
+    },
+    {
+      "frame": 573,
+      "tc": "00:00:23:21",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            10.166975502200941,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            10.0559403962419,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "3a3689cd1978456597260dad914ef54538d371fb9f56bb937273ee205d09322e"
+    },
+    {
+      "frame": 574,
+      "tc": "00:00:23:22",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            9.81400285059571,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            9.702967744636666,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9b94724d0821c9b4688dabc8c63dc43e8c2fd608882f3c16d098b31255093ae5"
+    },
+    {
+      "frame": 575,
+      "tc": "00:00:23:23",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            9.477777531977699,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            9.366742426018657,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "1e69d73104f2afc6309a7668fb23d64497a706e2fe40b1b7f9b6b7f1c936f954"
+    },
+    {
+      "frame": 576,
+      "tc": "00:00:24:00",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            9.15829954634691,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            9.047264440387867,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "34f1c4139df8cae81c107069e49af66fc29bacc2f812d5cfc72c181ee2b78731"
+    },
+    {
+      "frame": 577,
+      "tc": "00:00:24:01",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            8.855568893703346,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            8.744533787744302,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "d0637786327f38d2d37524b29e5348b47fdee8fdea90acf99f956b77b2f12ff4"
+    },
+    {
+      "frame": 578,
+      "tc": "00:00:24:02",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            8.569585574046998,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            8.458550468087957,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "588f191e1206269a6dd2331751009466158c56553ac5ee3ac2e90f66867af8bb"
+    },
+    {
+      "frame": 579,
+      "tc": "00:00:24:03",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            8.300349587377877,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            8.189314481418833,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9ceea27b6be15ab64a15d5a089c4479d87fc187434f7b98687600aaed040fd56"
+    },
+    {
+      "frame": 580,
+      "tc": "00:00:24:04",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            8.047860933695976,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            7.936825827736933,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "130af8c6e47452dd4585811568e2ef89eacf725af05ae0e53db9475c6a38c8c5"
+    },
+    {
+      "frame": 581,
+      "tc": "00:00:24:05",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            7.812119613001296,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            7.701084507042253,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "4ba95cc5d25d0675e895f69c97eb89f61a54966965ac7ff374489cbbd288ecd7"
+    },
+    {
+      "frame": 582,
+      "tc": "00:00:24:06",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            7.593125625293839,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            7.482090519334795,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "8bd23107c027e4c2c270428b9670d40e0caa3dc78d2829441a9fcfeff6ea07a6"
+    },
+    {
+      "frame": 583,
+      "tc": "00:00:24:07",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            7.390878970573603,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            7.279843864614561,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "4a588f64b37c6899f304c4904910a0b9a0b3bb1814e81a564ed24947a8bcb2ad"
+    },
+    {
+      "frame": 584,
+      "tc": "00:00:24:08",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            7.205379648840589,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            7.094344542881546,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "c6b067e92133e6a1edf24e99651eaac2936dc3689429d0d3ab38c8d008022c3d"
+    },
+    {
+      "frame": 585,
+      "tc": "00:00:24:09",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            7.036627660094797,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.925592554135754,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "df5394089a94120b5a391359d0f98f4ab5775220721c397bc5806120839e29e5"
+    },
+    {
+      "frame": 586,
+      "tc": "00:00:24:10",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.884623004336227,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.773587898377184,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "3272d0f249a6fa35d2be73de78cf340fc8b7a172de68139f2429fbe49bb0c128"
+    },
+    {
+      "frame": 587,
+      "tc": "00:00:24:11",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.7493656815648775,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.638330575605835,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "ab6c1c868ca671db35f4f8b8e943901d4e3f1aa9314c55d495d328c847d87919"
+    },
+    {
+      "frame": 588,
+      "tc": "00:00:24:12",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.63085569178075,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.519820585821709,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "be7c57d7f05f0e4cdd65b5eeb963e03a893cc9760c4e6057b75ea164a8cf0522"
+    },
+    {
+      "frame": 589,
+      "tc": "00:00:24:13",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.529093034983846,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.418057929024803,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "0b3150c54044f46180862464e8c4b5dedd1da907c957edfbd7203b43ecdc3a07"
+    },
+    {
+      "frame": 590,
+      "tc": "00:00:24:14",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.444077711174162,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.33304260521512,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "f131ca2ee4866f7c6da05fd3c4800344271d7a28a692880315f3676f3fe74d6b"
+    },
+    {
+      "frame": 591,
+      "tc": "00:00:24:15",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.3758097203517,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.264774614392658,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "1487255cd19bd2eae0d6bff7a423a434d912c4a18c8cfb690fd5ef2aee194062"
+    },
+    {
+      "frame": 592,
+      "tc": "00:00:24:16",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.324289062516461,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.213253956557418,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "d4e308916a86bb20afd8a934aaa31be59bd65896b36731102142fd4297d63922"
+    },
+    {
+      "frame": 593,
+      "tc": "00:00:24:17",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.289515737668443,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.178480631709401,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "139bb156eeb81365f631fab2b62c1cb9386f8cdf5ecd75bd84426a3f061da515"
+    },
+    {
+      "frame": 594,
+      "tc": "00:00:24:18",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.214154457486894,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.103119351527852,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9471252884a1f9e83fc8b36c5038b470e7d30b43b213c3b6dc576c32c1d70d74"
+    },
+    {
+      "frame": 595,
+      "tc": "00:00:24:19",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.2080261073461385,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.096991001387096,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "b6e1323be6c016ac2870b08180449d8c34dd91a97d111cf83ca44b77547df969"
+    },
+    {
+      "frame": 596,
+      "tc": "00:00:24:20",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.25176851120367,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.140733405244627,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7a6d2b4c98db65e0c52ca8748c679c84c418d1d6d1df904f043be928f212db2d"
+    },
+    {
+      "frame": 597,
+      "tc": "00:00:24:21",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.294933285554065,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.1838981795950225,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "65f8e91cf34fa7e0c0affd8dc70a5bbdc115f9d1513e482444e78a7e54c336c3"
+    },
+    {
+      "frame": 598,
+      "tc": "00:00:24:22",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.3114805169977695,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.200445411038727,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "6bb153a6c23b60ff85fb698908e7d62f9881304aeea5393c144643e5f4a29215"
+    },
+    {
+      "frame": 599,
+      "tc": "00:00:24:23",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.304014783665798,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.192979677706755,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "e67d219ed5af6b4186ec0c1157133a6e6b125cca5338338c1cd3ed4106ae710c"
+    },
+    {
+      "frame": 600,
+      "tc": "00:00:25:00",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.288538147188711,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.177503041229668,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "126a5997bd64976884af362ea28eefd7a398728e37885e8dd06d2f7dc997d57c"
+    },
+    {
+      "frame": 601,
+      "tc": "00:00:25:01",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.278305921896584,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.167270815937542,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "ea2a27a1c462af6d5476ab996cdeaeef653389ff451ab053ac2f95f6814a54b3"
+    },
+    {
+      "frame": 602,
+      "tc": "00:00:25:02",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.277056131167744,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.1660210252087015,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7bfb6152ebfab393204b7471dc3cee3083deccbc1a63c275be449a2d730cd545"
+    },
+    {
+      "frame": 603,
+      "tc": "00:00:25:03",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.282367989243778,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.171332883284736,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "af1aa9865ba30d7a57959083fbbca1bff76f1eb1c6447cc356c7680c76a0e557"
+    },
+    {
+      "frame": 604,
+      "tc": "00:00:25:04",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285184109536288,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174149003577245,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "0646c15c8f90d2eadfc4b4c73bd429e294dbd4f31c4ad63e747fea6ff96903eb"
+    },
+    {
+      "frame": 605,
+      "tc": "00:00:25:05",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9a60dc0fc5c1c9f5e2092e8090e082a3a5973b451f9fb170e1f9425ea7f7dd6a"
+    },
+    {
+      "frame": 606,
+      "tc": "00:00:25:06",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "96e88331b058f85daa56f9f269e58e3515e9cf3f6c055346aacca32b7dc37b21"
+    },
+    {
+      "frame": 607,
+      "tc": "00:00:25:07",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9fd462b7cffe6eade1e7bba8e71a76f3d2bed1fd5097cfa5869bdeb21f52ee1b"
+    },
+    {
+      "frame": 608,
+      "tc": "00:00:25:08",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "40ec8291e884ff2ecaf2dfb193019928c62a7211f97fb16ee397d108979ab937"
+    },
+    {
+      "frame": 609,
+      "tc": "00:00:25:09",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "55858321f1dcd0823ed29fe0ca37c6c02cbdaa792e0717a7ef45130c030efa98"
+    },
+    {
+      "frame": 610,
+      "tc": "00:00:25:10",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "d57772c6e31335081c4169881a4e382dc72ae6949a30d461530c875766a85463"
+    },
+    {
+      "frame": 611,
+      "tc": "00:00:25:11",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "f00166e172971b750315b446db655879f50cd43fdb22289fcb51d56d7c421f1c"
+    },
+    {
+      "frame": 612,
+      "tc": "00:00:25:12",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "a6bc19845b06a44279f132b467cbd54ce7706f824273be679203d1b0c74c6cc3"
+    },
+    {
+      "frame": 613,
+      "tc": "00:00:25:13",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "e48f5f803a32ca9bf0ac67f229da2934ed20a81ef14870b828e156c41f8cd0d6"
+    },
+    {
+      "frame": 614,
+      "tc": "00:00:25:14",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7bce75766a21b2c94baa15546772f76852cc56e3389ba89397e6d96c83997c45"
+    },
+    {
+      "frame": 615,
+      "tc": "00:00:25:15",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "6d576b77560dd64c5cda4e21de219e0b3157d2fd14813c3fdeefd0c1b3f2d0ca"
+    },
+    {
+      "frame": 616,
+      "tc": "00:00:25:16",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "57b431480c4e7c4415eba1f6c267400c99f38091fbb09c24fd49dd5d6bf77c67"
+    },
+    {
+      "frame": 617,
+      "tc": "00:00:25:17",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "9afa83807419e3098ae1aa5165658c4b538cdf8acba8c1c66a2ef1bd4305aeb8"
+    },
+    {
+      "frame": 618,
+      "tc": "00:00:25:18",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "304bc93e32cc5139a97507cadde0b8d4dd66f73a4f38b9ede6ade0c0b5d9f233"
+    },
+    {
+      "frame": 619,
+      "tc": "00:00:25:19",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "3bfe7501d783bb5df02434a1538232226c87e5495f122100fa38b78ee9291d39"
+    },
+    {
+      "frame": 620,
+      "tc": "00:00:25:20",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "962e5f83a1332655b3da103df8f6a07f1304c84ed9fc87e7cc498df932be48ca"
+    },
+    {
+      "frame": 621,
+      "tc": "00:00:25:21",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "f6165e4027b114a74072b55bc09577a8d2feb0238c990d687ec99ac8298a36a2"
+    },
+    {
+      "frame": 622,
+      "tc": "00:00:25:22",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "77a5c9ddee8c41d1e4c91c6fcd664c597aaac6718242f9758d32c1927a1ede62"
+    },
+    {
+      "frame": 623,
+      "tc": "00:00:25:23",
+      "sol": 88,
+      "original": false,
+      "camera": {
+        "preset": {
+          "eye": [
+            110.533,
+            6.285035105959043,
+            -33.467
+          ],
+          "at": [
+            109.43063730207108,
+            6.174,
+            -31.311541340027294
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "mm": 17,
+          "aperture": 6.3,
+          "focus": 2.4235375688014007,
+          "section": false
+        },
+        "kind": "free",
+        "target": "D01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "001ce427b032b367a5a2cc96dc34a5a19ea287752f41009afa842a4f9e893100"
+    },
+    {
+      "frame": 624,
+      "tc": "00:00:26:00",
+      "sol": 89,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            48,
+            48,
+            82
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.2845950283492
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "cd6cef1df93522d9237caeccad5bd59989f3ea8cd027f67764716719e95f689f"
+    },
+    {
+      "frame": 625,
+      "tc": "00:00:26:01",
+      "sol": 89,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.93052225688876,
+            48.018012748214026,
+            82.02058599795889
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.27997835555989
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "37a6d2147f822937d15c1a5cdd4ce11e19ea040b8c0f3b75d249a33b56dc1cc5"
+    },
+    {
+      "frame": 626,
+      "tc": "00:00:26:02",
+      "sol": 90,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.8473381659134,
+            48.03957899402245,
+            82.04523313602566
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.27452377729742
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "2cf7d617ae32d87486cc7ffd65bce7eb30b1c9062ec6a9b25f84d8d44dbaefe2"
+    },
+    {
+      "frame": 627,
+      "tc": "00:00:26:03",
+      "sol": 90,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.75074248724304,
+            48.064622318122176,
+            82.07385407785391
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.26828941770968
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "481cf14537d6649dbe8dd2a549642e333182ee82d4f4b1deae522e58a26a2a09"
+    },
+    {
+      "frame": 628,
+      "tc": "00:00:26:04",
+      "sol": 91,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.6410299810468,
+            48.09306630121009,
+            82.10636148709725
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.26133839265121
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "d95b4fe6ea6f683d6f4cac11d10e22921aced373aa058cc0c7ca901df66b8fd9"
+    },
+    {
+      "frame": 629,
+      "tc": "00:00:26:05",
+      "sol": 92,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.5184954074938,
+            48.12483452398309,
+            82.14266802740924
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.25373836549318
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "4cadf32424fbba0e5441127706ab03396917cd7f734c1970e3930d52fa914ecb"
+    },
+    {
+      "frame": 630,
+      "tc": "00:00:26:06",
+      "sol": 92,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.38343352675317,
+            48.159850567138065,
+            82.1826863624435
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.24556111283033
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "0fd8071d17a9dfc2d92160b8294ff4b1345f6bb83ddfe2524883b692d89610e4"
+    },
+    {
+      "frame": 631,
+      "tc": "00:00:26:07",
+      "sol": 93,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.23613909899402,
+            48.19803801137192,
+            82.22632915585362
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.2368820999259
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "c3bf2d43caef73a09f8e10c92f1c3b7a7aa83406e2db07a97d9472a11f625bd4"
+    },
+    {
+      "frame": 632,
+      "tc": "00:00:26:08",
+      "sol": 94,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            47.07690688438548,
+            48.239320437381544,
+            82.27350907129319
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.22778006574777
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "dcba1fde1920a9cb82d3b62d1c01411eb257c6c34d5cae6cff6243976484e175"
+    },
+    {
+      "frame": 633,
+      "tc": "00:00:26:09",
+      "sol": 94,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            46.90603164309666,
+            48.28362142586383,
+            82.32413877241581
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.21833661746278
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7278875b2fe9f1fb709f72630d29976a94fc588ae55d3c6d531d459dd93652ed"
+    },
+    {
+      "frame": 634,
+      "tc": "00:00:26:10",
+      "sol": 95,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            46.72380813529669,
+            48.330864557515675,
+            82.37813092287506
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.20863583427176
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "5075db1f841e56aba3dd9296972712b60d501a2b2e7d07bff1ae9103010facca"
+    },
+    {
+      "frame": 635,
+      "tc": "00:00:26:11",
+      "sol": 96,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            46.53053112115469,
+            48.38097341303397,
+            82.43539818632453
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.1987638804831
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "b90aa7e64b9600e3f67b8db018c2cf3360f44c0a234d252aa287f31fd87913a1"
+    },
+    {
+      "frame": 636,
+      "tc": "00:00:26:12",
+      "sol": 96,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            46.32649536083977,
+            48.43387157311562,
+            82.49585322641785
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.18880862774041
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "061e113e0fe423c0018e7c9107f98736d7df70743ae99b5b4cc3ca7002d11b63"
+    },
+    {
+      "frame": 637,
+      "tc": "00:00:26:13",
+      "sol": 97,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            46.111995614521064,
+            48.4894826184575,
+            82.55940870680857
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.17885928633608
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "44600bc6d4402d3b8496bfe2a1310116d13a66919f1528fd1e9b6b9962117ff3"
+    },
+    {
+      "frame": 638,
+      "tc": "00:00:26:14",
+      "sol": 98,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            45.88732664236769,
+            48.54773012975652,
+            82.62597729115032
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.1690060455607
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "744f568ccc54d7f245f46c4f69918c839eb5c4a4b0007be36fa95646889841b9"
+    },
+    {
+      "frame": 639,
+      "tc": "00:00:26:15",
+      "sol": 98,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            45.65278320454877,
+            48.60853768770958,
+            82.69547164309667
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.15933972305548
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "7daf6d4c47abb4f509925f7aa5ec36a0ec3fb0714a1d6105adfbd1df15b2d17f"
+    },
+    {
+      "frame": 640,
+      "tc": "00:00:26:16",
+      "sol": 99,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            45.40866006123342,
+            48.67182887301356,
+            82.76780442630121
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.14995142315237
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "a2a633303ed22fffe31fc9028f0fdbf16f4dc4e36e7da4be8dc1ff8f1d433bcc"
+    },
+    {
+      "frame": 641,
+      "tc": "00:00:26:17",
+      "sol": 99,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            45.155251972590754,
+            48.73752726636536,
+            82.84288830441756
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.14093220420365
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "e94b74ace3ec0e9f38f777060f3651451f42eb0d9453dde2b59be2815e45ee2f"
+    },
+    {
+      "frame": 642,
+      "tc": "00:00:26:18",
+      "sol": 100,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            44.892853698789914,
+            48.80555644846188,
+            82.92063594109929
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.13237275491919
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "97c2abc73b021eb2eab3cd49b1045cbf6d77ff8610977f7a3b87ef445b087624"
+    },
+    {
+      "frame": 643,
+      "tc": "00:00:26:19",
+      "sol": 101,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            44.62176,
+            48.875840000000004,
+            83.00096
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.12436307974598
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "c48b7183552bf39236fcfd784d29c0a26be4d3fabd62d56e56087a55c2ff460b"
+    },
+    {
+      "frame": 644,
+      "tc": "00:00:26:20",
+      "sol": 101,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            44.342265636390145,
+            48.94830150167663,
+            83.08377314477329
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.11699219333926
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "432f2a8230b04eaa9b149510cc04352c0647360b3b1158a23868cbe51c690982"
+    },
+    {
+      "frame": 645,
+      "tc": "00:00:26:21",
+      "sol": 102,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            44.05466536812946,
+            49.022864534188656,
+            83.16898803907276
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.11034782418945
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "ace9bf8529f6d2b787898635a5b5500ccd550c69f5155fbd5053d8e2abf42b94"
+    },
+    {
+      "frame": 646,
+      "tc": "00:00:26:22",
+      "sol": 103,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            43.75925395538708,
+            49.09945267823298,
+            83.25651734655197
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.1045161274819
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "3b34434a9e2446da3f98af873af9446ded304271f89e3387647592fb3f472a45"
+    },
+    {
+      "frame": 647,
+      "tc": "00:00:26:23",
+      "sol": 103,
+      "original": true,
+      "camera": {
+        "preset": {
+          "eye": [
+            43.45632615833212,
+            49.177989514506486,
+            83.34627373086455
+          ],
+          "at": [
+            6,
+            1,
+            4
+          ],
+          "mm": 36,
+          "aperture": 10,
+          "section": false,
+          "focus": 100.09958140727932
+        },
+        "kind": "film",
+        "target": "T01",
+        "member": null,
+        "aboard": false
+      },
+      "sha256": "3e995ab2b1cb997c00928729e8301157d60e16715563aad2b0fa2f81edd6ce0c"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {createWorld,layout} from '../scene/index.js'
+import {createWorld,layout,cabinView} from '../scene/index.js'
 import {anchors} from '../scene/layout.js'
 import {atFrame,frameOf} from '../film/timeline.js'
 import {directed,viewMatrix,inspection,cameraAt} from '../film/camera.js'
@@ -11,17 +11,20 @@ function lens(r,w,h,msaa=2){
  const cap=r.extensions.has('EXT_color_buffer_float')
  const rt=new T.WebGLRenderTarget(w,h,{type:cap?T.HalfFloatType:T.UnsignedByteType,depthTexture:new T.DepthTexture(w,h),samples:msaa})
  const stage=new T.Scene(),quadCam=new T.OrthographicCamera(-1,1,1,-1,0,1)
- const uniforms={raw:{value:rt.texture},depth:{value:rt.depthTexture},inv:{value:new T.Matrix4()},prev:{value:new T.Matrix4()},wh:{value:new T.Vector2(w,h)},params:{value:new T.Vector4()},stop:{value:1}}
+ const uniforms={raw:{value:rt.texture},depth:{value:rt.depthTexture},inv:{value:new T.Matrix4()},prev:{value:new T.Matrix4()},wh:{value:new T.Vector2(w,h)},params:{value:new T.Vector4()},stop:{value:1},ride:{value:new T.Vector3()}}
  const shader=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms,
  vertexShader:'varying vec2 st; void main(){st=uv;gl_Position=vec4(position.xy,0.,1.);}',
  fragmentShader:`
  varying vec2 st; uniform sampler2D raw,depth;uniform mat4 inv,prev;uniform vec2 wh;
- uniform vec4 params;uniform float stop;
+ uniform vec4 params;uniform float stop;uniform vec3 ride;
  float linearZ(float d){return (params.x*params.y)/(params.y-d*(params.y-params.x));}
  void main(){
   float d=texture2D(depth,st).x;
   float z=linearZ(d);
   vec4 world=inv*vec4(st*2.-1.,d*2.-1.,1.);
+  // The passenger, window posts and cabin share one moving rigid frame.
+  // Its diameter bounds the near mask. Exterior terrain stays in world space.
+  world.xyz+=ride*world.w*(1.-smoothstep(5.65,6.8,z));
   vec4 p=prev*world;
   vec2 vel=clamp((p.xy/p.w-(st*2.-1.))*.25*wh,vec2(-18.),vec2(18.));
   float focus=params.z, f=params.w/1000.;
@@ -46,13 +49,13 @@ function lens(r,w,h,msaa=2){
   #include <colorspace_fragment>
  }`})
  const quad=new T.Mesh(new T.PlaneGeometry(2,2),shader);stage.add(quad)
- return {draw(scene,cam,preset,pv,prior){
+ return {draw(scene,cam,preset,pv,prior,ride){
    r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
    r.render(scene,cam)
    const performance={...r.info.render}
    uniforms.inv.value.copy(pv).invert();uniforms.prev.value.copy(prior)
    uniforms.params.value.set(cam.near,cam.far,preset.focus,preset.mm)
-   uniforms.stop.value=preset.aperture||6
+   uniforms.stop.value=preset.aperture||6;uniforms.ride.value.copy(ride)
    r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
    return performance
  },dispose(){rt.dispose();quad.geometry.dispose();shader.dispose()}}
@@ -82,17 +85,34 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   list.forEach((kind,i)=>{
    const x=cw*(i%2),y=quad?ch*(1-Math.floor(i/2)):0,aspect=cw/ch
    const current=i===1&&opt.compare?opt.compare.days[day.sol-1]:day
-   const preset=kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
    const target=kind==='film'?clock.shot.target:id
+   const member=kind==='pov'&&opt.member&&world.crewObjects.has(opt.member)?opt.member:null
+   const slot=member?current.arrivals.indexOf(member):-1
+   const aboard=slot>=0&&target.startsWith('D')
+   let preset=kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
+   if(aboard)preset=cabinView(target,clock.phase,slot,member)
+   else if(member){
+    // Sample the actual neck and ground orientation before masking the visor.
+    world.update(current,clock.seconds,{...options,selected:target})
+    const g=world.crewObjects.get(member),head=g.getObjectByName('Helmet')
+    if(g.visible&&head){
+     const eye=head.localToWorld(new T.Vector3(0,.213,0)).toArray()
+     const at=head.localToWorld(new T.Vector3(0,.213,8)).toArray()
+     const up=new T.Vector3(0,1,0).applyQuaternion(g.quaternion).toArray()
+     preset={eye,at,up,focus:Math.hypot(...at.map((v,i)=>eye[i]-v)),mm:18,aperture:6.3,section:false}
+    }
+   }
    world.update(current,clock.seconds,{...options,selected:target,section:!!preset.section,eye:preset.eye})
    const matrix=viewMatrix(T,cam,preset,aspect)
-   const view={x,y,w:cw,h:ch,kind,preset,target,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
+   const view={x,y,w:cw,h:ch,kind,preset,target,member,aboard,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
    views.push(view)
    if(!i)mainPass={calls:0,triangles:0,points:0,passes:0}
    let metrics
    if(post&&list.length===1){
     const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
-    metrics=post.draw(world.scene,cam,preset,matrix,prev)
+    const ride=new T.Vector3()
+    if(kind==='film'&&clock.shot.rig==='cabin'&&clock.frame>clock.shot.first)ride.subVectors(priorCam.position,cam.position)
+    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride)
    }else{
     r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam);metrics=r.info.render
    }
@@ -101,7 +121,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   })
   r.setScissorTest(false)
   last={...clock,day,mode,id}
-  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target})=>({preset,kind,target})),width:w,height:h}
+  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target,member,aboard})=>({preset,kind,target,member,aboard})),width:w,height:h}
   return exportState
  }
  function pick(x,y) {

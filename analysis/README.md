@@ -53,3 +53,30 @@ python3 -B analysis/summary.py --output research.json
 | `crosscheck` | 基准核验字段数、最大绝对误差和首次出现该误差的日号与列名。额外的 `definitions` 字段在单独分享 JSON 时保留计算口径。 |
 
 **三个量分开看。** `grossShortfallKg` 是未获供的循环水毛需求。居民未获供量乘以 1 减回收率，再加温室未获供量，才是 `netMakeupShortfallKg`，即当天还须补入的净水。两项均按日累计。`closeDeltaVsBaseKg` 是试验期末水库存减基准期末水库存。库存相同也可能多采了水、多用了电。某档一旦失供，后续仍按原班表追踪计划缺口，不能据此判定该方案可维持居住。
+
+## 用连续区间确定最低回收率
+
+[intervals.py](intervals.py) 只读工程已保存的数据。单独执行时会核对 CSV、JSON、规格版本和实际日数，输出含精确分数的 JSON。要同时核对 39 档试验并导出按日明细，在工程根目录运行以下命令。
+
+```sh
+python3 -B analysis/intervals.py
+python3 -B analysis/summary.py --output research.json
+python3 -B analysis/intervals.py --research research.json --out reports
+```
+
+`--out` 在 `data/` 之外写入 `interval.json` 与 `daily.csv`。摘要列出输入和明细的 SHA-256。可用 `--through` 指定必须完全匹配的日数，不会补算或截断。可加 `--variant` 传入同一截点、90% 回收率的 JS 状态文件，逐日核对四环、负载和用水分配。省略时仍有独立的 90% 复算值，`dailyRecordsCompared` 为 0。复核其他封存副本时用 `--data` 指向同一规格下的五个数据文件所在目录，`--spec` 默认取其同级的 SPEC.md。
+
+对任意区间 [s,t]，令 R 为当日居民毛需求，G 为温室净补水，A 为在线水冰矿产能，C 为已装仓容。首日用初存 450 kg 代替前一日仓容。只要需求全部满足，日末余水等于前日余水加 A 减 G 再减 (1−r)R，与 C 取小值。展开递推可知，每一段都须满足下式。
+
+```text
+(1−r) × ΣR ≤ C[s−1] + ΣA − ΣG
+```
+
+以半千克为整数单位逐区间求 r 的最大下界，低于 0 时取 0。再从首日开始对每个前缀直接递推，核实该回收率可满供且略低时会欠供。对整个观测期另取上下各 0.0001 个百分点，在合法参数范围内复核四环和供电。临界值来自分数运算，外部浮点日账才使用 0.00001 容差。
+
+- `primaryWaterBound` 记录最紧区间、并列数和精确下界。没有应急余量要求。若临界点不能满足全部四环，`provedMinimumForAllResources` 为假，只可引用水量下界。供电失败时，产品按计划需求记账以估算缺口。
+- `researchVerification` 在指定研究摘要时核验每档首次欠供、欠供天数、通过状态及 17 项水电读数，包含累计值、期末值、相对基准变动和最低库存。扫描档位的最低通过值可能高于精确下界。
+- `daily.csv` 的 `criticalFraction` 为**截至该日**的滚动下界。`exactCritical_`、`aboveCritical_` 和 `belowCritical_` 各列则从首日固定采用**整个文件**的临界值或相邻值。换截止日后，这几组试验列会随参数改变。其他固定回收率试验沿用相同日历。
+- `food` 和每日表分别以先吃自产、先吃外来的顺序限制来源占比。初存和接驳计外来，不提前使用未收获粮食。`staticNetCoverSols` 为期末存粮除以当日消耗减自产，净耗非正时留空。`stockOverGrossDemandSols` 为期末存粮除以当日毛需求。前者固定当前人数和产量，后者不抵扣收成，两者均假设零新增到货，不推算耗尽日期。
+
+适用范围限冻结的日步长、同日回收、温室先供、仓容不减少、无额外净水到货的剧本。该试验不能验证小时功率、实际可回收效率、储备安全线或真实任务可行性。

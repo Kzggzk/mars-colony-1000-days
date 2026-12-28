@@ -21,9 +21,9 @@ const rows=[
  ['13B',41,230,235,'reserve','I02',40,'水位下降','左侧局部放大刻度显示仓量下降，右侧给绝对比例。'],
  ['14A',44,236,245,'clutch','I02',40,'井泵复机','返回断电机位，接点重新接合。'],
  ['14B',45,246,263,'wells','I02',35,'两座井再度工作','带着运行声移到双井上方，再接入一批船员。'],
- ['15',46,264,264,'tower','D01',34,'第 3 批接驳','从塔台看 12 人与干粮进入基地。'],
- ['16',48,265,347,'rack','P03',32,'靠光，也靠基荷','沿阵列斜向掠过固定基座。'],
- ['17',53,348,355,'storm','P04',36,'九成光伏消失','锁定阵列与远山，画面先失去远方。'],
+ ['15',48.5,264,264,'tower','D01',34,'第 3 批接驳','从塔台看 12 人与干粮进入基地。'],
+ ['16',51,265,347,'rack','P03',32,'靠光，也靠基荷','沿阵列斜向掠过固定基座。'],
+ ['17',55,348,355,'storm','P04',36,'九成光伏消失','锁定阵列与远山，画面先失去远方。'],
  ['18',58,356,376,'storm','P04',36,'远山重新出现','同轴看尘雾散尽，基荷端继续运行。'],
  ['19',61,377,377,'landing','D01',33,'风暴后的着陆','接地声替代恢复的稳定节拍。'],
  ['20',63,378,445,'front','O02',32,'产能与实产','先见压缩机工作。'],
@@ -49,17 +49,26 @@ const rows=[
  ['40',131,968,999,'line','H07',31,'最后一排常住床位','由地面观察逐段扩张，保留人的尺度。'],
  ['41',136,1000,1000,'reveal','T01',38,'赤昼 · 第 1000 个火星日','第一次交代全阵与原点，最后一声来自起点。']
 ];
-export const shots=rows.map(([id,start,lo,hi,rig,target,mm,title,why],i)=>({id,start,lo,hi,rig,target,mm,title,why,end:rows[i+1]?.[1]??DURATION,first:start*FPS,last:(rows[i+1]?.[1]??DURATION)*FPS-1}))
+const spans=rows.map(([id,start,lo,hi,rig,target,mm,title,why],i)=>({id,start,lo,hi,rig,target,mm,title,why,end:rows[i+1]?.[1]??DURATION,first:start*FPS,last:(rows[i+1]?.[1]??DURATION)*FPS-1}))
+// Changing viewpoint during a single landing may not reset its daily physics.
+// Subshots share the parent sol span and its continuous 0…1 action phase.
+export const shots=spans.flatMap(s=>s.id==='15'?[
+  {...s,id:'15A',last:1187,end:1188/FPS,rig:'cabin',mm:17,slot:9,crewId:'C034',title:'舷窗外的温室',why:'从 C034 的约束位看地平线上升，临近触地时转到塔台。'},
+  {...s,id:'15B',first:1188,start:1188/FPS,mm:37,title:'第 3 批接驳',why:'高位保留 4 条支腿和舱门，紧跟接地、停稳与下货。'}
+]:[s])
 // Dwell on an actuator cue while still reserving >=1 frame for every other sol.
 const holdFrames={74:9,151:56,236:10,455:16,535:35,637:13,946:13}
 function boundary(s,day){
  const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
  if(!k)return s.first
+ // Preserve the signed prefix to Sol 250. Finish the spoken water balance
+ // before switching to the arriving crew, without skipping the intervening sols.
+ if(s.id==='14B')return s.first+(k<=5?Math.ceil(k*24/18-1e-8):7+Math.ceil((k-5)*(f-7)/13-1e-8))
  if(hold)return s.first+hold+Math.ceil((k-1)*(f-hold)/(n-1)-1e-8)
  return s.first+Math.ceil(k*f/n-1e-8)
 }
 export const frameOf=(sol,phase=0)=>{
-  const s=shots.find(s=>s.lo<=sol&&sol<=s.hi)
+  const s=spans.find(s=>s.lo<=sol&&sol<=s.hi)
   if(!s)throw RangeError('Sol outside the film')
   const a=boundary(s,sol),b=boundary(s,sol+1)-1
   return a+Math.round((b-a)*Math.max(0,Math.min(1,phase)))
@@ -67,8 +76,9 @@ export const frameOf=(sol,phase=0)=>{
 export function atFrame(value) {
  const frame=Math.min(FRAMES-1,Math.max(0,Math.round(value)))
  const shot=shots.find(s=>frame<=s.last)
- let sol=shot.lo
- while(sol<shot.hi&&frame>=boundary(shot,sol+1))sol++
+ const span=spans.find(s=>frame<=s.last)
+ let sol=span.lo
+ while(sol<span.hi&&frame>=boundary(span,sol+1))sol++
  const a=frameOf(sol),b=frameOf(sol,1)
  return {frame,shot,sol,seconds:frame/FPS,phase:a===b?0.8:(frame-a)/(b-a),u:(frame-shot.first)/(shot.last-shot.first)}
 }
@@ -76,4 +86,4 @@ export function tc(f) {
  let a=Math.floor(f/FPS);
  return [Math.floor(a/3600),Math.floor(a/60)%60,a%60,Math.floor(f)%FPS].map(i=>String(i).padStart(2,'0')).join(':')
 }
-export const chapterList=[[0,'第一顶帐篷'],[16,'先耗电的温室'],[30,'熔岩管与水罐'],[48,'失去阳光'],[63,'制氧冗余'],[78,'第二发射坪'],[89,'六天储电试验'],[106,'水回收率'],[117,'第二次尘暴'],[127,'最后一船']]
+export const chapterList=[[0,'第一顶帐篷'],[16,'先耗电的温室'],[30,'熔岩管与水罐'],[51,'失去阳光'],[63,'制氧冗余'],[78,'第二发射坪'],[89,'六天储电试验'],[106,'水回收率'],[117,'第二次尘暴'],[127,'最后一船']]

@@ -1,0 +1,142 @@
+{
+  "result": "PASS",
+  "cueSha256": "205be551c250331e56800ebaa09317844174f0b0ffed07075dba74e6bfc4e216",
+  "contacts": 27,
+  "exact": [
+    [
+      "E02 strut 1",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 2",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 3",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 4",
+      594,
+      "D01"
+    ],
+    [
+      "E02 peak compression",
+      595,
+      "D01"
+    ],
+    [
+      "E02 suspension settled",
+      605,
+      "D01"
+    ],
+    [
+      "E02 ramp",
+      606,
+      "D01"
+    ],
+    [
+      "E02 pallet",
+      623,
+      "D01"
+    ],
+    [
+      "E04 strut 1",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 2",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 3",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 4",
+      844,
+      "D01"
+    ],
+    [
+      "E04 peak compression",
+      844,
+      "D01"
+    ],
+    [
+      "E04 suspension settled",
+      851,
+      "D01"
+    ],
+    [
+      "E04 ramp",
+      852,
+      "D01"
+    ],
+    [
+      "E04 pallet",
+      863,
+      "D01"
+    ],
+    [
+      "E06 strut 1",
+      1199,
+      "D01"
+    ],
+    [
+      "E06 strut 2",
+      1199,
+      "D01"
+    ],
+    [
+      "E06 strut 3",
+      1199,
+      "D01"
+    ],
+    [
+      "E06 strut 4",
+      1199,
+      "D01"
+    ],
+    [
+      "E06 peak compression",
+      1199,
+      "D01"
+    ],
+    [
+      "E06 suspension settled",
+      1208,
+      "D01"
+    ],
+    [
+      "E06 ramp",
+      1209,
+      "D01"
+    ],
+    [
+      "E06 pallet",
+      1223,
+      "D01"
+    ],
+    [
+      "I02 isolation",
+      961,
+      "I02"
+    ],
+    [
+      "I02 brake",
+      967,
+      "I02"
+    ],
+    [
+      "I02 live",
+      1060,
+      "I02"
+    ]
+  ]
+}

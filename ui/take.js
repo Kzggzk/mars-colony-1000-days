@@ -3,10 +3,11 @@
 import {measureLag,trimMovie} from './edits.js'
 import {Muxer,ArrayBufferTarget} from 'mp4-muxer'
 import {FPS,atFrame,frameOf,tc} from '../film/timeline.js'
-import {directed} from '../film/camera.js'
+import {clipAt,trackFromView,validateTrack} from '../film/track.js'
+export {clipAt}
 import state from '../data/state.json'
 const max=frameOf(state.days.length,1)
-const schema='sol1000.camera.1'
+
 export function save(blob,filename){
  const a=document.createElement('a'),url=URL.createObjectURL(blob)
  a.href=url;a.download=filename;document.body.append(a);a.click();a.remove()
@@ -15,37 +16,17 @@ export function save(blob,filename){
 export function takeDialog(rec){
  const v=rec.views[0],p=v.preset
  return `<h3>${v.target}　·　Sol ${rec.sol}　·　${tc(rec.frame)}</h3>
- <p>先拖动三维画面选好机位，再导出从这一帧起的镜头。接近片尾将自动缩短。分屏取左上视图，视频使用基准账与正片原声。</p>
+ <p>先拖动三维画面选好机位，再导出从这一帧起的镜头。接近片尾将自动缩短。随船镜头在着陆日结束时接回正片。分屏取左上视图，视频使用基准账与正片原声。</p>
  <div class="code">XYZ　${p.eye.map(x=>x.toFixed(3)).join('　')} m<br>焦距　${p.mm} mm　 / 　对焦　${p.focus.toFixed(2)} m</div>
- <div class="takeForm"><label>轨迹<select id="trackType"><option value="orbit">缓慢环绕 12°</option><option value="lock">锁定当前机位</option><option value="original">按原片轨迹</option></select></label>
+ <div class="takeForm"><label>轨迹<select id="trackType">${v.aboard?'<option value="cabin">随船至着陆日结束</option>':''}<option value="orbit">缓慢环绕 12°</option><option value="lock">锁定当前机位</option><option value="original">按原片轨迹</option></select></label>
  <label>时长<select id="trackTime"><option value="2">2 秒</option><option value="4" selected>4 秒</option><option value="6">6 秒</option></select></label></div>
  <div class="gridlink"><button data-act="preview">预演并接回正片</button><button data-act="track">导出轨迹 JSON</button><button data-act="png">当前画面 PNG</button></div>
  <div class="linkrow"><button class="hot" data-act="mp4">导出有声 MP4</button><button class="ghost" data-act="load">读入轨迹</button></div>
  <p>MP4 逐帧渲染 1280 × 720、24 fps，需浏览器支持 WebCodecs。预演在最后一帧后自动接回原机位。轨迹文件可在此重新读入，不包含场景素材。</p>
  <input type="file" accept=".json,application/json" id="takeFile" hidden>`
 }
-export function beginShot(rec,style='orbit',duration=4){
- const {frame}=rec,{target,preset}=rec.views[0]
- return {schema,seed:state.seed,start:frame,last:Math.min(max,frame+duration*FPS-1),tc:tc(frame),fps:FPS,sol:rec.sol,id:target,style,origin:structuredClone(preset)}
-}
-export function loadTake(track){
- const {start,last,id,origin,style,seed,fps}=track??{}
- const validVec=v=>Array.isArray(v)&&v.length===3&&v.every(x=>Number.isFinite(x)&&Math.abs(x)<=2000)
- const inRange=(v,lo,hi)=>Number.isFinite(v)&&v>=lo&&v<=hi
- if(track?.schema!==schema||seed!==state.seed||fps!==FPS||!Number.isInteger(start)||!Number.isInteger(last)||start<0||last<start||last>max||last-start>=FPS*6||
- !['orbit','lock','original'].includes(style)||!state.days[atFrame(start).sol-1].active.includes(id)||track.sol!==atFrame(start).sol||
- !validVec(origin?.eye)||!validVec(origin?.at)||!inRange(origin.mm,10,200)||!inRange(origin.aperture,.7,40)||!inRange(origin.focus,.005,3000)||typeof origin.section!=='boolean'||
- Math.hypot(...origin.eye.map((x,i)=>x-origin.at[i]))<.01)throw Error('轨迹格式、时码、坐标或已投运目标不符合当前工程。')
- return {schema,start,last,id,origin:{eye:origin.eye,at:origin.at,focus:origin.focus,mm:origin.mm,aperture:origin.aperture,section:origin.section},style,seed,fps,sol:track.sol,tc:tc(start)}
-}
-export function clipAt(track,frame){
- if(track.style==='original')return directed(atFrame(frame))
- const p=track.origin
- if(track.style==='lock')return p
- const t=(frame-track.start)/Math.max(1,track.last-track.start)
- const a=t*t*(3-2*t)*Math.PI/15,x=p.eye[0]-p.at[0],z=p.eye[2]-p.at[2]
- return {...p,eye:[p.at[0]+x*Math.cos(a)+z*Math.sin(a),p.eye[1],p.at[2]+z*Math.cos(a)-x*Math.sin(a)]}
-}
+export const beginShot=(rec,style,duration)=>trackFromView(state,rec,style,duration)
+export const loadTake=track=>validateTrack(state,track)
 async function firstSupported(Encoder,candidates){
  for(const cfg of candidates)try{if((await Encoder.isConfigSupported(cfg)).supported)return cfg}catch{}
  throw Error('浏览器缺少视频或音频编码器。可下载轨迹 JSON 并用本地命令渲染。')

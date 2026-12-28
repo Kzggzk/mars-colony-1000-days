@@ -10,6 +10,7 @@ import {makeCrew} from './crew.js';
 import {service,makeHighlight} from './service.js';
 
 export {layout,anchors};
+export {cabinView} from './cabin.js';
 export function createWorld(THREE,state){
   const scene=new THREE.Scene(),kit=makeKit(THREE),land=makeTerrain(THREE,scene),wires=service(kit);
   const objects=new Map(),vehicles=new Map(),builders=new Map(),marker=makeHighlight(kit,scene);

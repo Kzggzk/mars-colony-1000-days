@@ -1,0 +1,54 @@
+{
+  "result": "PASS",
+  "errors": [],
+  "sha256": {
+    "scene/pad.js": "3221ed4277dad75321467381d9070d9531ae955e374fbc0adc064dc2fc8b5a38",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/kit.js": "da1f1fd29704224d8e9348c1008a4b05c9a102b8b03b7ca52578017608052664",
+    "data/state.json": "2ce2897d403a89c5e03932d78625da553e699c44e877bad31ca9f9311594c093"
+  },
+  "frames": 60,
+  "probes": {
+    "deck / foot pads": {
+      "pairs": 240,
+      "maxAbsErrorM": 5.0242958677880805e-15
+    },
+    "foot pads / lower case": {
+      "pairs": 240,
+      "maxAbsErrorM": 5.0242958677880805e-15
+    },
+    "lower case / stack pads": {
+      "pairs": 240,
+      "maxAbsErrorM": 7.32410687763558e-15
+    },
+    "stack pads / upper case": {
+      "pairs": 240,
+      "maxAbsErrorM": 7.32410687763558e-15
+    },
+    "upper case / clamp rails": {
+      "pairs": 240,
+      "maxAbsErrorM": 3.972054645195637e-15
+    },
+    "clamp rails / tie downs": {
+      "pairs": 240,
+      "maxAbsErrorM": 7.32410687763558e-15
+    },
+    "deck / tie downs": {
+      "pairs": 240,
+      "maxAbsErrorM": 5.0242958677880805e-15
+    },
+    "axle blocks / deck": {
+      "pairs": 240,
+      "maxAbsErrorM": 7.944109290391274e-15
+    },
+    "spindle / tyre": {
+      "pairs": 240,
+      "maxAbsErrorM": 1.1234667099445444e-14
+    },
+    "journal / bore": {
+      "pairs": 1536,
+      "maxAbsErrorM": 1.4237188301936096e-8
+    }
+  },
+  "overheadM": 0.017499998211860657
+}

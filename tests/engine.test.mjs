@@ -283,3 +283,44 @@ if (end >= 250) test('03a | eight days without I02, then recovery with a newly c
   closeTo(bySol(alternate,236).ledger.water.close,1459.5);
   assert.deepEqual(simulate(250,.93).days,state.days.slice(0,250));
 });
+
+if (end >= 300) test('03b | D01 books C025–036 and 2500 kg once, G03 starts harvest on 271', () => {
+  const section = state.days.slice(250,300);
+  assert.equal(section.length,50);
+  assert.deepEqual(section.flatMap(d => d.commissioned),['B02','O03']);
+  assert.deepEqual(sol(255).commissioned,['B02']);
+  assert.equal(sol(255).beds,sol(254).beds);
+  assert.deepEqual(sol(279).commissioned,['O03']);
+  assert.equal(sol(278).ledger.oxygen.cap,620);
+  assert.equal(sol(279).ledger.oxygen.cap,800);
+  closeTo(sol(279).ledger.oxygen.produced,3*HOUR);
+  const intake = state.events.find(e => e.id === 'E06');
+  assert.deepEqual([intake.kind,intake.start,intake.peak,intake.end,intake.targets,intake.people,intake.food],
+                   ['supply',264,264,264,['D01'],12,2500]);
+  assert.deepEqual(section.flatMap(d => d.eventIds),['E06']);
+  assert.deepEqual([263,264,265].map(n => sol(n).ledger.food.delivered),[0,2500,0]);
+  assert.equal(section.reduce((total,d) => total+d.ledger.food.delivered,0),2500);
+  const ids = Array.from({length:12},(_,i) => 'C0'+(25+i));
+  assert.deepEqual(sol(264).arrivals,ids);
+  assert.deepEqual(section.flatMap(d => d.arrivals),ids);
+  assert.deepEqual(state.crew.filter(c => c.event === 'E06'),
+                   ids.map((id,i) => ({id,sol:264,home:i<4 ? 'H02' : 'H03',event:'E06'})));
+  const alternate = simulate(300,.90);
+  for (const d of section) {
+    const before = d.sol<264;
+    assert.equal(d.population,before ? 24 : 36);
+    assert.equal(d.beds,40);
+    assert.equal(d.mature,d.sol<271 ? 2 : 3);
+    closeTo(d.ledger.food.produced,(d.sol<271 ? 4 : 6)*DAY*.62);
+    closeTo(d.ledger.water.produced,before ? 38.1 : 54.9);
+    closeTo(d.ledger.water.close,1600);
+    const alt = alternate.days[d.sol-1];
+    closeTo(alt.ledger.water.close,1600-12.5*Math.max(0,d.sol-263));
+    closeTo(alt.ledger.water.shortfall,0);
+    assert.equal(alt.feasible,true);
+  }
+  closeTo(sol(264).ledger.food.close,sol(263).ledger.food.close+2500-32*DAY*.62);
+  closeTo(sol(300).ledger.food.close,
+          sol(250).ledger.food.close+2500-(13*24+37*36-20*4-30*6)*DAY*.62);
+  assert.deepEqual(simulate(300,.93).days,state.days.slice(0,300));
+});

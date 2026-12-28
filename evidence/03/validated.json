@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "sol": 300,
+  "people": 36,
+  "installed": 20,
+  "fields": 13200,
+  "caught": 119,
+  "stateSha256": "2ce2897d403a89c5e03932d78625da553e699c44e877bad31ca9f9311594c093",
+  "worldSha256": "c34937e6aee2a25b8eb760f8e5bc0d3f57a950b181cdb126ac7e0f42fdca0bbf"
+}

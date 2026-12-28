@@ -1,5 +1,6 @@
 // One spatial authority for the film, the interactive viewer and sound positions.
 import {layout,anchors} from '../scene/layout.js'
+import {cabinView} from '../scene/cabin.js'
 import {atFrame,shots} from './timeline.js'
 const mix=(a,b,u)=>a+(b-a)*u
 const lerp=(a,b,u)=>a.map((v,i)=>mix(v,b[i],u))
@@ -39,7 +40,11 @@ export function directed(clock){
     return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
   case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
-  case 'tower':return rel([6,39,-28],[-4,36,-29],add(c,[0,1.4,0]))
+  case 'cabin':return cabinView(id,clock.phase,shot.slot,shot.crewId)
+  case 'tower':{
+    const follow=shot.id==='15B'?0:10*Math.pow(Math.max(0,1-u/.66),2)
+    return rel([11,30,22],[9,28,23],add(c,[0,1.2+follow,1.1]))
+  }
   case 'cut':{
     const k=clock.frame-shot.first
     const travel=pace(Math.min(1,k/41))
@@ -82,7 +87,7 @@ export function inspection(kind,id,day,aspect=1.6){
 export function cameraAt(frame){return directed(atFrame(frame))}
 export function viewMatrix(three,cam,preset,aspect){
  cam.position.fromArray(preset.eye)
- cam.up.set(0,1,0)
+ cam.up.fromArray(preset.up??[0,1,0])
  cam.aspect=aspect
  // A portrait device uses the 20.25 mm side of the 16:9 gate.
  const gate=36/Math.max(1,aspect)

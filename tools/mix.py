@@ -173,6 +173,63 @@ def jet(start,end,amp):
     add(fx,start,g*(core+.47*osc(46*a+2.8*a**2)),.03,amp)
     for side in [-.55,.55]:
         add(fx,start+.01,g*noise(len(a),49,310),side,.21*amp)
+# A continuous source follows the centroid of the four engine bells. Keep
+# its structure channel sync-locked. Interpolating the airborne path delay
+# yields Doppler within each cut; never infer velocity across a picture cut.
+plume=json.loads((args.conform/'plume.json').read_text(encoding='utf-8'))
+flight_log=[]
+def flyby(ev):
+    path=[p for p in plume if p['event']==ev['id']]
+    t0=path[0]['f']/FPS-.38
+    end=next(p for p in path if not p['thrust'])['f']/FPS
+    assert end==landings[ev['id']]['touch']/FPS
+    timeline=local(end-t0+.5)
+    clock=timeline+t0
+    env=ramp(timeline/.18)*ramp((end+.035-clock)/.135)
+    broad=noise(len(clock),33,218); hiss=noise(len(clock),285,5250)
+    body=osc(np.cumsum(45.1+6.6*env+1.54*osc(timeline*2.3))/SR)*.50
+    flow=env*(broad+body+.172*hiss)
+    baffled=filt(flow,26,490)
+    begin=0
+    records=[]
+    while begin<len(path):
+        stop=begin+1
+        while stop<len(path) and path[stop]['rig']==path[begin]['rig']:stop+=1
+        piece=path[begin:stop]
+        cabin=piece[0]['rig']=='cabin'
+        ptime=np.array([p['f']/FPS for p in piece])
+        dist=[];pans=[];walls=[]
+        for p in piece:
+            row=rows[p['f']]
+            ear,dd,pp=location(row,p['xyz'])
+            assert math.dist(p['ear'],ear)<.000001
+            dist.append(dd)
+            pans.append(min(.85,max(-.85,pp*1.5)))
+            walls.append(occlusion(ear,p['xyz'],p['id'],days['days'][p['sol']-1])+int(cabin))
+        attenuation=1/(1+np.interp(clock,ptime,dist)/32)**.63
+        pan=np.interp(clock,ptime,pans)*(.4 if cabin else 1)
+        occ=np.interp(clock,ptime,walls)
+        delay=np.interp(clock,ptime,dist)/240
+        # Short equal-clock overlap bridges listener changes without pitch jumps.
+        gate=(ramp((clock-ptime[0]+.017)/.034) if begin else 1.)
+        if stop<len(path):gate=gate*ramp((path[stop]['f']/FPS-clock+.017)/.034)
+        for i,p in enumerate(piece):
+            records.append(dict(frame=p['f'],xyz=p['xyz'],listener=p['ear'],event=p['event'],
+                rig=p['rig'],thrust=p['thrust'],distance_m=dist[i],azimuth_pan=pans[i],
+                received_pan=pans[i]*(.4 if cabin else 1),occlusion=walls[i],air_s=dist[i]/240,
+                pathSlope=0 if not i else (dist[i]-dist[i-1])*FPS/240))
+        # Baffled upper register when listening through a pressure hull.
+        dry=(.56 if cabin else .32)*baffled
+        airpath=np.interp(clock-delay,clock,baffled if cabin else flow,left=0,right=0)
+        y=attenuation*gate*(.051*dry+.062*airpath*.67**occ)
+        for ch,sign in enumerate([-1.,1.]):
+            x=y*np.sqrt(1+sign*pan)
+            k=round(t0*SR);n=min(len(x),length-k)
+            fx[k:k+n,ch]+=x[:n]
+        begin=stop
+    flight_log.extend(records)
+
+
 # Opening latch and a return in the far field at the close.
 servo(.36,.9,.021,.06,375)
 hit(.42,'relay',.117,-.12,'macro','T01 guide')
@@ -196,7 +253,7 @@ for ev in days['events']:
         contact=landings[ev['id']]
         ground=contact['touch']/FPS
         pad=contact['id']
-        jet(max(.1,lo-.38),ground+.058,.048)
+        flyby(ev)
         for j,foot in enumerate(contact['feet']):
             # Separate turbine low end from all four simultaneous physical foot contacts.
             hit(ground,'foot',[.227,.204,.198,.209][j],0,foot,ev['id']+' strut '+str(j+1),2.66+.04*j,pad)
@@ -270,6 +327,7 @@ for name,y in tracks.items():
     save(name,n);mix+=n
 save('mix',mix)
 (dest/'sound-cues.json').write_text(json.dumps(sorted(cue,key=lambda x:x['t']),ensure_ascii=False,indent=2)+'\n')
+(dest/'flight.json').write_text(json.dumps(flight_log,indent=1)+'\n')
 (dest/'mix.json').write_text(json.dumps(info,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(info,indent=1))
 

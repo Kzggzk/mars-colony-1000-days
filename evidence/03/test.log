@@ -1,0 +1,29 @@
+✔ mapping is onto, consecutive, bounded and reversible (5.73825ms)
+✔ no shot points to a future module across the verified prefix (0.13725ms)
+✔ E02 contact, compression, rebound, ramp and wheels (0.699625ms)
+✔ E04 contact, compression, rebound, ramp and wheels (0.205ms)
+✔ E06 contact, compression, rebound, ramp and wheels (0.185667ms)
+✔ WebCodecs offset is measured from samples, including 0 and 2112 (53.590875ms)
+✔ input bounds and a complete exported day index (1.260417ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (12.073833ms)
+✔ no future state leaks into prefixes and no run or day aliases another (24.775416ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (1.615417ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (2.776292ms)
+✔ independent rate, maturation, weather, storage and energy calculations (1.02725ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.104416ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (13.984333ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.200458ms)
+✔ 03a | eight days without I02, then recovery with a newly connected G03 (2.215208ms)
+✔ 03b | D01 books C025–036 and 2500 kg once, G03 starts harvest on 271 (2.091334ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (21.231083ms)
+✔ reversible subshots leave landing pose and arrival day continuous (1.450042ms)
+✔ ride-along tracks prove membership, local optics and end-exclusive handoff (4.347833ms)
+✔ a free rig can orbit, lock or return to the current shot with true clock (0.263292ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.765292

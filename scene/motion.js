@@ -18,6 +18,7 @@ export const rampSpec=Object.freeze({
 export const cabinSpec=Object.freeze({
   capacity:16,pitch:.978,footY:4.731,heel:.008,backZ:.463
 });
+export const crewScale=index=>.93+.079*(.5+.5*Math.sin(index*57.1));
 export function cabinStation(i){
   if(!Number.isInteger(i)||i<0||i>=cabinSpec.capacity)throw Error('Cabin station '+i);
   return {x:(i%4-1.5)*cabinSpec.pitch,z:(Math.floor(i/4)-1.5)*cabinSpec.pitch};
