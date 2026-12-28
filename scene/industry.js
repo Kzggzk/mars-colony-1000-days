@@ -1,3 +1,4 @@
+import {ice} from './ice.js';
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
 import {casing,pedestal,plaque} from './habitat.js';
 
@@ -51,82 +52,6 @@ function power(k,rec,root){
   }
   b.flush();solar.flush();
   return (day,t,opt)=>{lid.visible=!opt.cut;lever(opt.offline?0:opt.activation)};
-}
-function ice(k,rec,root){
-  const b=k.batch(root),canopy=k.group(root),s=k.batch(canopy),x=-2.3;
-  pedestal(b,13.82,8.9,C.deep);
-  b.drum(x,.37,0,1.84,.302,C.dark);b.ring(x,.538,0,1.504,.124,C.orange,[Q,0,0]);
-  b.drum(x,.54,0,1.11,.114,0x435b62);
-  for(const dx of [-1,1])for(const dz of [-1,1]){
-    b.strut([x+dx*2.18,.24,dz*2.31],[x+dx*.847,9.18,dz*.91],.21,C.ivory);
-    b.cube(x+dx*2.18,.432,dz*2.31,.646,.428,.688,C.steel);
-    for(let i=0;i<4;i++){
-      const y=.692+i*2.04,w=2.23-i*.312;
-      b.strut([x+dx*(w-.12),y,dz*w],[x-dx*(w-.436),y+2.04,dz*(w-.308)],.084,C.steel);
-      b.strut([x+dx*(w-.125),y,dz*w],[x+dx*(w-.435),y+2.04,-dz*(w-.312)],.069,C.rim);
-    }
-  }
-  s.cube(x,9.239,0,2.36,.444,2.372,C.dark);
-  s.drum(x,9.912,0,.808,1.031,C.orange);
-  s.drum(x,10.471,0,.73,.094,C.ivory);
-  s.cube(x-1,9.86,-.805,.123,1.213,.117,C.dark);
-  s.ball(x-1,10.516,-.805,.081,.129,.086,C.hot,null,'light',8);
-  const shaft=k.group(root,x,.597,0),drill=k.batch(shaft);
-  drill.drum(0,3.78,0,.253,8.681,C.steel,null,'metal',18);
-  for(let i=0;i<72;i++){
-    const r=i*.498;
-    drill.cube(.371*Math.sin(r),i*.068,.371*Math.cos(r),.257,.066,.373,i%12<3?C.ochre:C.rim,[0,r,.238],'metal');
-  }
-  for(let i=0;i<4;i++)drill.drum(0,5.004+i*.239,0,.515,.117,C.dark,null,'metal',16);
-  drill.drum(0,5.923,0,.613,.721,C.orange);
-  drill.cube(0,5.97,.602,.107,.58,.044,C.dark);
-  for(const sx of [2.471,4.75]){
-    b.drum(sx,.335,-.562,1.075,.172,C.dark);
-    b.drum(sx,2.312,-.562,1.048,3.852,C.ivory);
-    b.ball(sx,4.239,-.562,1.044,.493,1.04,C.ceramic);
-    for(const y of [1.476,3.714])b.drum(sx,y,-.562,1.066,.24,C.deep);
-    b.pipe([sx,4.522,-.562],[sx,5.002,-.562],.113,C.dark);
-    b.pipe([sx,5.002,-.562],[.547,5.002,-.562],.115,C.dark);
-    b.pipe([sx,1.205,.18],[sx,1.205,2.064],.123,C.mint);
-    casing(b,sx,1.174,2.88,2.11,1.847,1.827,C.mint);
-  }
-  b.pipe([.547,5.002,-.562],[.547,.891,-.562],.119,C.dark);
-  b.pipe([.547,.891,-.562],[-1.121,.891,-.562],.119,C.dark);
-  b.cube(-4.96,.986,3.782,2.1,1.462,.74,C.ceramic);
-  plaque(b,rec.id,-4.96,1.172,4.172,1.53,C.mint);
-  const lever=latch(k,root,b,.39,1.056,3.925);
-  b.cube(.39,.918,3.45,1.052,1.343,.736,C.ivory);
-  // Remote reserve indicator. Every station reads the colony ledger. Its
-  // position on one drum does not assign that drum the entire stored mass.
-  const bottom=2.253,span=1.719;
-  b.cube(4.75,3.113,.511,.687,2.041,.205,C.dark);
-  b.cube(4.75,3.113,.628,.422,1.837,.053,C.black);
-  for(const side of [-1,1]){
-    b.cube(4.75+side*.318,3.113,.63,.058,2.076,.132,C.steel);
-    for(let j=0;j<=10;j++){
-      const h=bottom+span*j*.1,w=j%5===0?.146:.083;
-      b.cube(4.75+side*(.29-.5*w),h,.674,w,.027,.041,j<3?C.ochre:C.ceramic);
-    }
-  }
-  for(const h of [bottom-.058,bottom+span+.058]){
-    b.drum(4.75,h,.711,.147,.112,C.rim,null,'metal',12);
-    b.pipe([4.75,h,.72],[4.75,h,.432],.069,C.deep);
-  }
-  const column=k.group(root,4.75,bottom,.716),gauge=k.batch(column);
-  column.name='I • colony water reserve';
-  gauge.drum(0,span*.5,0,.098,span,0x28cbd0,null,'light',14);
-  gauge.flush();b.flush();s.flush();drill.flush();
-  const update=(day,t,opt)=>{
-    const work=day.ledger?.water?.produced||0;
-    const {close=0,cap=0}=day.ledger?.water||{},fraction=cap>0?clamp(close/cap):0;
-    column.visible=fraction>0;column.scale.y=fraction;
-    root.userData.waterGauge={scope:'colony',kg:close,capacity:cap,fraction};
-    shaft.rotation.y=opt.offline||!work?0:-t*3.941;
-    shaft.position.y=.597+(opt.offline?.42:.131*Math.sin(1.8*t));canopy.visible=!opt.cut;
-    lever(opt.offline?0:opt.activation);
-  };
-  update.reset=()=>{delete root.userData.waterGauge};
-  return update;
 }
 function oxygen(k,rec,root){
   const b=k.batch(root),cap=k.group(root),s=k.batch(cap);pedestal(b,14.43,8.71,C.mint);
@@ -325,6 +250,6 @@ function greenhouse(k,rec,root){
     lever(active);channels.forEach((g,i)=>g.visible=active>=.84&&(age>0||opt.phase>.46+i*.117));
   };
 }
-export function industry(k,rec,root){
-  return ({P:power,I:ice,O:oxygen,G:greenhouse})[rec.type](k,rec,root);
+export function industry(k,rec,root,events=[]){
+  return ({P:power,I:ice,O:oxygen,G:greenhouse})[rec.type](k,rec,root,events);
 }

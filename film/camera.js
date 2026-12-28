@@ -28,7 +28,15 @@ export function directed(clock){
     return point(add(a.eye,[s*3.5,Math.sin(step)*.017,Math.sin(step*.5)*.023]),add(a.pov,[0,-.05,.1*m]),4)
   }
   case 'garden':return rel([16,8,16],[7,4,19],add(c,[.4,-.3,.1]))
-  case 'front':return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
+  case 'wellOpen':return point(lerp(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),pace((clock.frame-864)/95)),c,7)
+  case 'clutch':{
+   const follow=shot.id==='14A'?1-u*.35:(clock.frame-912)/71
+   return point(lerp(add(a.clutchEye,[.14,.28,.46]),add(a.clutchEye,[-.27,-.06,-.12]),pace(Math.min(1,follow))),a.clutch,6.3)
+  }
+  case 'reserve':return move(add(a.reserveEye,[.32,.19,.45]),add(a.reserveEye,[-.55,-.05,.26]),a.reserve,6.3)
+  case 'wells':return rel([6,12.5,43],[11,10,42],add(c,[12.2,-1,0]),8)
+  case 'front':if(id==='I01')return move(add(a.front,[3.5,2,4]),add(a.front,[-1.71,.4,2.1]),add(c,[0,.92,0]),7)
+    return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
   case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'tower':return rel([6,39,-28],[-4,36,-29],add(c,[0,1.4,0]))

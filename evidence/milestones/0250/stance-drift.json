@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "range": [
+    0,
+    1086
+  ],
+  "frames": 1087,
+  "stats": {
+    "exterior": {
+      "frames": 10728,
+      "corners": 85824,
+      "maxDriftM": 0
+    },
+    "cabin": {
+      "frames": 1152,
+      "corners": 9216,
+      "maxDriftM": 3.552713678800501e-15
+    }
+  },
+  "sha256": {
+    "data/state.json": "59faa2a91be465469d38f80f68a7a92a00b62213a28ca8c12452c0923535aebf",
+    "scene/crew.js": "eee751935019b4d17d7702954ed188c4e250483dea8b94d79c7233878e06d37d",
+    "scene/terrain.js": "a1b3be27d571fc49a77078495f8ddd32e56b2a2c29bbe13e7bde905a92b87a0a",
+    "scene/pad.js": "82026af89b9dfb2e49dadda5686813f7678d0754b462f8e4544a698f6b00044f",
+    "film/timeline.js": "aaea258f55a93eeed94f1f18435c9116b9adf0bb0a3dbbf2a99e052e41d9bbb4"
+  }
+}

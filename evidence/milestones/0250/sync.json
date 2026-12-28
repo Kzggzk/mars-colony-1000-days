@@ -1,0 +1,102 @@
+{
+  "result": "PASS",
+  "cueSha256": "027d89349b0f6f7021b43d08c600bef8a1de8fd5059ddf486d437dc5b66008c9",
+  "contacts": 19,
+  "exact": [
+    [
+      "E02 strut 1",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 2",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 3",
+      594,
+      "D01"
+    ],
+    [
+      "E02 strut 4",
+      594,
+      "D01"
+    ],
+    [
+      "E02 peak compression",
+      595,
+      "D01"
+    ],
+    [
+      "E02 suspension settled",
+      605,
+      "D01"
+    ],
+    [
+      "E02 ramp",
+      606,
+      "D01"
+    ],
+    [
+      "E02 pallet",
+      623,
+      "D01"
+    ],
+    [
+      "E04 strut 1",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 2",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 3",
+      844,
+      "D01"
+    ],
+    [
+      "E04 strut 4",
+      844,
+      "D01"
+    ],
+    [
+      "E04 peak compression",
+      844,
+      "D01"
+    ],
+    [
+      "E04 suspension settled",
+      851,
+      "D01"
+    ],
+    [
+      "E04 ramp",
+      852,
+      "D01"
+    ],
+    [
+      "E04 pallet",
+      863,
+      "D01"
+    ],
+    [
+      "I02 isolation",
+      961,
+      "I02"
+    ],
+    [
+      "I02 brake",
+      967,
+      "I02"
+    ],
+    [
+      "I02 live",
+      1060,
+      "I02"
+    ]
+  ]
+}

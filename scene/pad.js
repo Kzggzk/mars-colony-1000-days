@@ -1,6 +1,87 @@
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
 import {rampSpec,cargoKinematics,landingPose,cabinSpec,cabinStation} from './motion.js';
 import {casing,plaque} from './habitat.js';
+
+// Local +Y follows the track, +Z points into the leaf. At full deployment
+// the world drop is y sin(a) + z cos(a). Cut the toe against the pad plane
+// and cut the heel against the bay sill, preserving the complete z=0 track.
+function rampSection(k,front,back){
+  return k.primitive('D:leaf:'+front+':'+back,()=>{
+    const geo=new k.T.BoxGeometry(1,1,1),p=geo.attributes.position;
+    const slope=Math.tan(rampSpec.angle);
+    for(let i=0;i<p.count;i++){
+      const z=Math.fround(p.getZ(i)<0?front:back);
+      const heel=z*slope,toe=rampSpec.length-z/slope;
+      const end=p.getY(i)>0;
+      let y=Math.fround(end?toe:heel);
+      // Round towards the interior at the two clipping planes.
+      if(end&&y>toe)y=Math.fround(y-2**-22);
+      if(!end&&y<heel)y=Math.fround(y+2**-26);
+      p.setXYZ(i,p.getX(i),y,z);
+    }
+    geo.computeVertexNormals();return geo;
+  });
+}
+
+// Keep inspectable mechanical subassemblies under the same moving pallet.
+// The case corner rails carry the load. Four elastomer buttons at each
+// interface transfer compression into the deck, clear of the thin case skin.
+function palletParts(k,cargo){
+  const part=(name,draw)=>{
+    const first=cargo.children.length,b=k.batch(cargo);draw(b);b.flush();
+    for(const m of cargo.children.slice(first))m.name='Cargo '+name;
+  };
+  const width=1.416,h=.736,spacing=.776,center=.587,xRail=width*.419,zPad=.277;
+  const railH=h*.516,underside=center-railH,deck=.19;
+  const joint=center+railH,jointEnd=center+spacing-railH,top=joint+spacing;
+  const sides=[-1,1];
+  for(let i=0;i<2;i++)part(i?'upper case':'lower case',b=>{
+    casing(b,0,center+i*spacing,0,width,h,.846,i?C.orange:C.ochre);
+  });
+  part('deck',b=>{
+    // Raised wings leave each rolling tyre 17.5 mm overhead clearance.
+    b.cube(0,(.122+deck)/2,0,.998,deck-.122,1.117,C.dark);
+    for(const s of sides)b.cube(s*.633,(.16+deck)/2,0,.268,deck-.16,1.117,C.dark);
+  });
+  for(const [name,bottom,upper] of [['foot pads',deck,underside],['stack pads',joint,jointEnd]]){
+    part(name,b=>{
+      for(const sx of sides)for(const sz of sides)
+        b.cube(sx*xRail,(bottom+upper)/2,sz*zPad,.054,upper-bottom,.138,C.ochre,null,'rubber');
+    });
+  }
+  part('clamp rails',b=>{
+    for(const sz of sides)b.cube(0,top+.022,sz*zPad,1.322,.044,.127,C.steel);
+  });
+  part('tie downs',b=>{
+    for(const sx of sides){
+      const x=sx*.383;
+      b.cube(x,top+.054,0,.074,.02,.946,C.deep);
+      for(const sz of sides){
+        b.cube(x,(deck+top+.044)/2,sz*.461,.074,top+.044-deck,.024,C.deep);
+        b.cube(x,deck+.047,sz*.504,.166,.094,.062,C.steel);
+        b.cube(x,.978,sz*.488,.122,.132,.03,C.dark);
+        b.cube(x,.978,sz*.516,.069,.081,.026,C.ochre);
+      }
+    }
+  });
+  // Fixed spindle and bored axle blocks. The wheel faces rotate against
+  // the spindle ends. Both the bore and journal share the same 128 sides.
+  const block=k.primitive('D:spindle-block',()=>{
+    const s=new k.T.Shape();
+    s.moveTo(-.079,.122);s.lineTo(.079,.122);s.lineTo(.079,-.039);
+    s.lineTo(.041,-.08);s.lineTo(-.041,-.08);s.lineTo(-.079,-.039);s.closePath();
+    const bore=new k.T.Path();bore.absarc(0,0,.052,0,TWO,false);
+    s.holes.push(bore);
+    return new k.T.ExtrudeGeometry(s,{depth:.082,steps:1,bevelEnabled:false,curveSegments:64});
+  });
+  part('spindles',b=>{
+    for(const sz of sides)b.drum(0,0,sz*rampSpec.base/2,.052,rampSpec.track-.116,C.steel,[0,0,Q],'metal',128);
+  });
+  part('axle blocks',b=>{
+    for(const sx of sides)for(const sz of sides)
+      b.shape(block,sx*.443-.041,0,sz*rampSpec.base/2,1,1,1,C.steel,[0,Q,0]);
+  });
+}
 export function pad(k,rec,root,vehicles,events){
   const b=k.batch(root);
   b.drum(0,.076,0,16.8,.159,C.dark,null,'paint',48);
@@ -26,7 +107,8 @@ export function pad(k,rec,root,vehicles,events){
     b.drum(16.48*x,.281,16.48*z,.227,.28,C.dark,null,'paint',8);
     b.drum(16.48*x,.475,16.48*z,.143,.126,C.hot,null,'light',8);
   }
-  for(const x of [-3.614,3.614])b.cube(x,.224,0,.822,.034,7.47,C.ceramic);
+  // Keep the H clear of all four circular soles, including their outer rims.
+  for(const x of [-3.614,3.614])b.cube(x,.224,0,.822,.034,6.106,C.ceramic);
   b.cube(0,.224,0,7.75,.036,.824,C.ceramic);
   // Armoured service tower and deluge-free landing guidance beacons.
   for(const sx of [-1,1]){
@@ -44,6 +126,9 @@ export function pad(k,rec,root,vehicles,events){
   const ship=k.group(root),body=k.group(ship),cover=k.group(body),h=k.batch(cover),legs=k.group(ship),l=k.batch(legs);
   ship.visible=false;ship.name='Orbital courier • '+rec.id;vehicles.set(rec.id,ship);
   body.name='D • sprung cabin';cover.name='D • pressure shell';
+  legs.name='D • unsprung pads';
+  const socketY=1.257,kneeY=1.562,shock=k.group(ship,0,socketY,0),rod=k.batch(shock);
+  shock.name='D • damper rods';
   h.shape(k.primitive('D:outer',()=>new k.T.CylinderGeometry(.921,1,1,32,1,true,.386,TWO-.772)),0,3.99,0,2.984,4.672,2.984,C.ivory);
   h.drum(0,1.71,0,3.006,.594,C.dark,null,'metal',32);
   h.drum(0,2.058,0,2.976,.262,C.orange,null,'paint',32);
@@ -114,18 +199,18 @@ export function pad(k,rec,root,vehicles,events){
     for(let i=0;i<9;i++)h.drum(side*1.145,2.293+i*.335,3.149,.039,.033,C.rim,[Q,0,0],'metal',6);
   }
   h.cube(0,5.653,2.884,1.87,.331,.32,C.dark);h.cube(0,5.662,3.055,.943,.102,.042,C.hot,null,'light');
-  const ramp=k.group(body,0,rampSpec.floorY,rampSpec.hingeZ),r=k.batch(ramp);
+  // Match the Float32 sill mesh exactly at the common hinge plane.
+  const ramp=k.group(body,0,rampSpec.floorY,Math.fround(rampSpec.hingeZ)),r=k.batch(ramp);
   ramp.name='Cargo guides';
   // At full extension local +Y runs downhill. Local Z = 0 is the contact
   // plane. Guide tops are flush; recessed traction bars cannot lift a tyre.
-  const half=rampSpec.length/2;
-  r.cube(0,half,.123,2.114,rampSpec.length,.197,C.ceramic);
-  for(let i=0;i<9;i++)r.cube(0,.159+i*.357,.041,.877,.085,.057,C.dark);
+  r.shape(rampSection(k,.0245,.2215),0,0,0,2.114,1,1,C.ceramic);
+  for(let i=0;i<9;i++)r.cube(0,.159+i*.357,.0185,.877,.085,.012,C.dark);
   for(const sign of [-1,1]){
-    r.cube(sign*rampSpec.track/2,half,.025,.218,rampSpec.length,.05,C.ochre);
-    r.cube(sign*.95,half,.038,.097,rampSpec.length,.065,C.steel);
+    r.shape(rampSection(k,0,.0245),sign*rampSpec.track/2,0,0,.218,1,1,C.ochre);
+    r.shape(rampSection(k,.0055,.0245),sign*.95,0,0,.097,1,1,C.steel);
   }
-  r.cube(0,1.596,.231,.931,.214,.041,C.orange);
+  r.cube(0,1.596,.2365,.931,.214,.03,C.orange);
   r.flush();
   const plume=k.group(ship),jet=k.batch(plume);
   for(let i=0;i<4;i++){
@@ -133,39 +218,47 @@ export function pad(k,rec,root,vehicles,events){
     const loc=(r,y)=>[x*r,y,z*r];
     h.pipe(loc(2.732,4.346),loc(4.491,1.562),.153,C.steel,'metal',10);
     h.pipe(loc(2.927,2.661),loc(4.446,1.566),.127,C.dark,'metal',10);
-    h.pipe(loc(2.981,2.786),loc(4.773,1.14),.088,C.rim,'metal',10);
-    l.pipe(loc(4.446,1.585),loc(5.27,.485),.112,C.rim,'chrome',10);
+    h.pipe([2.741*x+.656*z,2.786,2.741*z-.656*x],loc(4.529,1.548),.088,C.rim,'metal',10);
+    l.pipe(loc(4.491,1.11),loc(5.27,.485),.123,C.rim,'chrome',12);
+    l.drum(x*4.491,1.1145,z*4.491,.168,.285,C.steel,null,'paint',16);
+    l.drum(x*4.491,1.206,z*4.491,.174,.049,C.ochre,null,'paint',16);
+    rod.drum(x*4.491,.5,z*4.491,.089,1,C.rim,null,'chrome',14);
+    h.ball(x*4.491,kneeY,z*4.491,.173,.164,.173,C.dark,null,'paint',14);
     l.drum(x*5.27,.364,z*5.27,.597,.222,C.dark,null,'metal',12);
+    // 38.5 mm replaceable abrasion pad. Its lower face and the undisturbed
+    // hardstand share the same datum as the unloaded ramp and landing tyres.
+    const thickness=.253-rampSpec.padY;
+    l.drum(x*5.27,rampSpec.padY+thickness*.5,z*5.27,.587,thickness,C.black,null,'rubber',12);
     l.drum(x*5.27,.501,z*5.27,.391,.147,C.orange,null,'paint',12);
     h.drum(x*1.77,1.155,z*1.77,.678,.756,C.steel,null,'metal',18,.57);
     h.drum(x*1.77,.741,z*1.77,.677,.147,C.ink,null,'metal',18);
     jet.drum(x*1.77,-.693,z*1.77,.132,2.776,0xffac62,null,'light',12,3.695);
     jet.drum(x*1.77,.158,z*1.77,.511,1.04,C.hot,null,'light',14,1.17);
   }
-  jet.flush();l.flush();h.flush();
-  const cargo=k.group(body),load=k.batch(cargo);
+  jet.flush();l.flush();rod.flush();h.flush();
+  const cargo=k.group(body);
   cargo.name='Cargo pallet';
-  for(let i=0;i<2;i++)casing(load,0,.587+i*.776,0,1.416,.736,.846,i===1?C.orange:C.ochre);
-  load.cube(0,.173,0,1.534,.102,1.117,C.dark);
+  palletParts(k,cargo);
   const axles=[];
   for(const sign of [-1,1]){
     const dz=sign*rampSpec.base/2;
     const a=k.group(cargo,0,0,dz),w=k.batch(a);
     a.name=sign===1?'Cargo front axle':'Cargo rear axle';
-    w.drum(0,0,0,.052,rampSpec.track,C.steel,[0,0,Q],'metal',16);
     for(const sx of [-1,1]){
       const dx=sx*rampSpec.track/2;
       // 128 segments bound tyre chord error below 0.043 mm.
       w.drum(dx,0,0,rampSpec.radius,.116,C.black,[0,0,Q],'rubber',128);
-      w.drum(dx+sx*.059,0,0,.084,.016,C.rim,[0,0,Q],'metal',24);
-      w.cube(dx+sx*.071,.037,0,.012,.061,.023,C.orange);
-      load.cube(dx-sx*.102,.07,dz,.079,.189,.127,C.steel);
+      w.drum(dx+sx*.066,0,0,.084,.016,C.rim,[0,0,Q],'metal',24);
+      w.cube(dx+sx*.08,.037,0,.012,.061,.023,C.orange);
     }
     w.flush();axles.push(a);
   }
-  load.flush();
   const T=k.T,rnd=seeded(240919);
   const grains=new T.BufferGeometry(),count=1380,phase=[],col=new T.PointsMaterial({color:0xd69867,size:.268,transparent:true,opacity:.5,depthWrite:false});
+  col.onBeforeCompile=shader=>{
+    shader.fragmentShader=shader.fragmentShader.replace('#include <map_particle_fragment>',
+      '#include <map_particle_fragment>\ndiffuseColor.a*=1.0-smoothstep(.09,.5,length(gl_PointCoord-.5));');
+  };
   for(let i=0;i<count;i++)phase.push([rnd()*TWO,rnd(),rnd(),rnd()]);
   grains.setAttribute('position',new T.Float32BufferAttribute(new Float32Array(count*3),3));
   const cloud=new T.Points(grains,col);cloud.frustumCulled=false;root.add(cloud);
@@ -177,6 +270,7 @@ export function pad(k,rec,root,vehicles,events){
     if(!flight)return;
     const phaseT=clamp(opt.phase),{altitude:y,suspension,gate}=landingPose(phaseT);
     ship.position.y=y;body.position.y=suspension;ramp.rotation.x=gate;
+    shock.scale.y=kneeY+suspension-socketY;
     plume.visible=phaseT<.58;
     plume.scale.y=Math.min(1+.046*Math.sin(time*73),.25+y*.349);
     plume.position.y=.725*(1-plume.scale.y);

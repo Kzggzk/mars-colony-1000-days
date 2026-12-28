@@ -107,6 +107,19 @@ try{
  assert(await p.evaluate(()=>JSON.stringify(sol1000.state)===JSON.stringify(sol1000.ui.variant)))
  await p.locator('#rate').focus();await p.keyboard.press('ArrowLeft')
  assert.equal((await inspect()).rate,92.9)
+ const slider=p.locator('#rate')
+ await slider.scrollIntoViewIfNeeded()
+ const trackBox=await slider.boundingBox(),rates=[]
+ const slide=async u=>{
+   await p.mouse.move(trackBox.x+trackBox.width*u,trackBox.y+trackBox.height/2)
+   rates.push((await inspect()).rate)
+ }
+ await slide(.68);await p.mouse.down()
+ for(const pos of [.55,.38,.22,.36,.58,.8])await slide(pos)
+ await p.mouse.up()
+ assert.ok(rates[0]>rates[1]&&rates[1]>rates[2]&&rates[2]>rates[3]&&rates[3]<rates[4]&&rates[4]<rates[5]&&rates[5]<rates[6],JSON.stringify(rates))
+ assert.ok((await control('#rateValue')).includes(String(rates[6])))
+ log('Continuous unbroken range drag',rates)
  await click('[data-rate="90"]')
  const variant=await download('[data-act=variant]')
  assert.notEqual(digest(variant),digest(csv))

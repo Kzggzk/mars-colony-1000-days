@@ -1,0 +1,24 @@
+✔ mapping is onto, consecutive, bounded and reversible (5.618167ms)
+✔ no shot points to a future module across the verified prefix (0.159625ms)
+✔ E02 contact, compression, rebound, ramp and wheels (0.812083ms)
+✔ E04 contact, compression, rebound, ramp and wheels (0.150875ms)
+✔ WebCodecs offset is measured from samples, including 0 and 2112 (57.957458ms)
+✔ input bounds and a complete exported day index (0.994333ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (11.607041ms)
+✔ no future state leaks into prefixes and no run or day aliases another (21.322584ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (1.329625ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (2.68675ms)
+✔ independent rate, maturation, weather, storage and energy calculations (1.198459ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.202875ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (17.549625ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.23275ms)
+✔ 03a | eight days without I02, then recovery with a newly connected G03 (2.4925ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (21.419167ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113.082834

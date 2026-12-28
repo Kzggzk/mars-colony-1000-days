@@ -245,3 +245,41 @@ if (end >= 200) test('02 | B01 refuge adds no beds; D01 intake occupies permanen
   closeTo(sol(200).ledger.food.close,
           sol(100).ledger.food.close + 1450 - (76*12 + 24*24 - 100*2 - 34*2) * .62 * DAY);
 });
+
+if (end >= 250) test('03a | eight days without I02, then recovery with a newly connected G03', () => {
+  const alternate = simulate(250,.90);
+  const bySol = (calendar,n) => calendar.days[n-1];
+  for (const [calendar,delta,full] of [[state,4.6,237],[alternate,19,249]]) {
+    const before = bySol(calendar,227);
+    closeTo(before.ledger.water.close,1600);
+    assert.equal(before.waterCapacity,64);
+    for (let i=228; i<=235; i++) {
+      const d = bySol(calendar,i);
+      assert.deepEqual(d.eventIds,['E05']);
+      assert.deepEqual(d.offline,['I02']);
+      assert.ok(d.active.includes('I02') && d.active.includes('I01'));
+      assert.equal(d.waterCapacity,32);
+      assert.equal(d.ledger.water.cap,1600);
+      assert.equal(d.ledger.water.produced,32);
+      assert.equal(d.ledger.water.shortfall,0);
+      closeTo(d.ledger.water.close,1600-delta*(i-227));
+      closeTo(d.powerLoads.water,70.4);
+    }
+    const restored=bySol(calendar,236);
+    assert.deepEqual(restored.offline,[]);
+    assert.deepEqual(restored.commissioned,['G03']);
+    assert.equal(restored.mature,2);
+    assert.equal(restored.waterGreenhouseUsed,4.5);
+    assert.equal(restored.waterCapacity,64);
+    closeTo(restored.ledger.water.produced,64);
+    closeTo(restored.powerLoads.water,140.8);
+    assert.equal(calendar.days.find(d => d.sol>235 && d.ledger.water.close>=1600-1e-7).sol,full);
+  }
+  closeTo(sol(235).ledger.water.close,1563.2);
+  closeTo(sol(236).ledger.water.close,1589.1);
+  closeTo(sol(237).ledger.water.produced,49);
+  closeTo(sol(238).ledger.water.produced,38.1);
+  closeTo(bySol(alternate,235).ledger.water.close,1448);
+  closeTo(bySol(alternate,236).ledger.water.close,1459.5);
+  assert.deepEqual(simulate(250,.93).days,state.days.slice(0,250));
+});

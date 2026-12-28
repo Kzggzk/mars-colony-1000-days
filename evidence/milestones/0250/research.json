@@ -1,0 +1,2752 @@
+{
+  "schema": "sol-research-1",
+  "throughSol": 250,
+  "seed": 240919,
+  "baselineRecovery": 0.93,
+  "source": {
+    "path": "data/state.json",
+    "sha256": "59faa2a91be465469d38f80f68a7a92a00b62213a28ca8c12452c0923535aebf",
+    "independentModelSha256": "d192d341c421252ad8fdb1636dbcfcb17389a75b4514a5af282f2901c86890bf"
+  },
+  "crosscheck": {
+    "numericFieldsPerSol": 55,
+    "checked": 13750,
+    "maximumAbsoluteError": 7.105427357601002e-15,
+    "where": {
+      "sol": 8,
+      "field": "temp"
+    },
+    "tolerance": 1e-05
+  },
+  "population": {
+    "start": 4,
+    "end": 24,
+    "personSols": 3192,
+    "finalBeds": 40,
+    "modules": 18
+  },
+  "baseline": {
+    "oxygen": {
+      "delivered": 0.0,
+      "produced": 3162.1942180999995,
+      "recycled": 0.0,
+      "demand": 2722.1942180999995,
+      "used": 2722.1942180999995,
+      "loss": 0.0,
+      "spill": 0.0,
+      "shortfall": 0.0,
+      "unit": "kg",
+      "open": 180,
+      "close": 620,
+      "minimum": {
+        "value": 139.06474860000014,
+        "sol": 12,
+        "firstWithinToleranceSol": 12
+      },
+      "residual": 0.0,
+      "largestDailyAbsResidual": 7.993605777301127e-14,
+      "largestCarryDifference": 0.0
+    },
+    "water": {
+      "delivered": 0.0,
+      "produced": 6136.2999999999965,
+      "recycled": 59371.200000000004,
+      "demand": 64357.5,
+      "used": 64357.5,
+      "loss": 0.0,
+      "spill": 0.0,
+      "shortfall": 0.0,
+      "unit": "kg",
+      "open": 450,
+      "close": 1600,
+      "minimum": {
+        "value": 410.79999999999984,
+        "sol": 7,
+        "firstWithinToleranceSol": 7
+      },
+      "residual": 9.094947017729282e-13,
+      "largestDailyAbsResidual": 8.526512829121202e-14,
+      "largestCarryDifference": 0.0
+    },
+    "food": {
+      "delivered": 2300.0,
+      "produced": 331.263179,
+      "recycled": 0.0,
+      "demand": 2033.4462834,
+      "used": 2033.4462834,
+      "loss": 0.0,
+      "spill": 0.0,
+      "shortfall": 0.0,
+      "unit": "kg",
+      "open": 650,
+      "close": 1247.8168955999881,
+      "minimum": {
+        "value": 444.87164684999857,
+        "sol": 87,
+        "firstWithinToleranceSol": 87
+      },
+      "residual": 1.1766587704187259e-11,
+      "largestDailyAbsResidual": 8.881784197001252e-14,
+      "largestCarryDifference": 0.0
+    },
+    "energy": {
+      "delivered": 0.0,
+      "produced": 397593.768488,
+      "recycled": 0.0,
+      "demand": 213464.1906172,
+      "used": 213464.1906172,
+      "loss": 0.0,
+      "spill": 180529.57787079996,
+      "shortfall": 0.0,
+      "unit": "kWh",
+      "open": 1200,
+      "close": 4800,
+      "minimum": {
+        "value": 786,
+        "sol": 3,
+        "firstWithinToleranceSol": 3
+      },
+      "residual": 2.9103830456733704e-11,
+      "largestDailyAbsResidual": 9.094947017729282e-13,
+      "largestCarryDifference": 0
+    }
+  },
+  "foodDependency": {
+    "basis": "累计实供减累计自产，假定先吃当地产出的干粮。初存与接驳干粮均为外来。未追踪批次，故只估计外来依赖下限。",
+    "usedKg": 2033.4462834,
+    "localProducedKg": 331.263179,
+    "initialPlusDeliveredKg": 2950.0,
+    "netExternalDrawKg": 1702.1831044,
+    "minimumExternalConsumedKg": 1702.1831044,
+    "minimumExternalShareOfUse": 0.8370927318295739,
+    "maximumExternalShareOfUse": 1.0,
+    "localOutputOverUse": 0.16290726817042606,
+    "externalShareOfAllInflows": 0.899044008075891,
+    "lastSolLocalOutputOverDemand": 0.16666666666666666,
+    "lastStockInLastSolRations": 81.61496493396794,
+    "warning": "外来量与全部入库之比包括剩余库存。末日口粮可用天数按当日消耗折算，未预测下一日。"
+  },
+  "outagesAndStorms": [
+    {
+      "id": "E05",
+      "kind": "fault",
+      "title": "取冰驱动停机",
+      "targets": [
+        "I02"
+      ],
+      "start": 228,
+      "peak": 228,
+      "end": 235,
+      "completedInPrefix": true,
+      "baseline": {
+        "resource": "water",
+        "unit": "kg",
+        "beforeSol": 227,
+        "beforeClose": 1600.0,
+        "eventMinimum": {
+          "value": 1563.2000000000007,
+          "sol": 235,
+          "firstWithinToleranceSol": 235
+        },
+        "drawdownFromPriorClose": 36.79999999999927,
+        "firstOperationalAfterSol": 236,
+        "firstPostEventRestoreToPriorCloseSol": 237,
+        "recoveryStatus": "库存已回到事件前水平",
+        "path": [
+          {
+            "sol": 227,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 36.59999999999998,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1600.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 80.51999999999997,
+            "powerDemandKWh": 1454.1315083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 228,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1595.4,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 229,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1590.8000000000002,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 230,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1586.2000000000003,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 231,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1581.6000000000004,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 232,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1577.0000000000005,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 233,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1572.4000000000005,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 234,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1567.8000000000006,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 235,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 36.59999999999998,
+            "closing": 1563.2000000000007,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 236,
+            "offline": [],
+            "commissioned": [
+              "G03"
+            ],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 38.09999999999998,
+            "closing": 1589.1000000000008,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 237,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 48.99999999999916,
+            "demand": 484.5,
+            "recycled": 446.40000000000003,
+            "netDemandIfFullyServed": 38.09999999999998,
+            "closing": 1600.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 107.79999999999816,
+            "powerDemandKWh": 1607.411508399998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          }
+        ]
+      },
+      "trial90": {
+        "resource": "water",
+        "unit": "kg",
+        "beforeSol": 227,
+        "beforeClose": 1600.0,
+        "eventMinimum": {
+          "value": 1448.0,
+          "sol": 235,
+          "firstWithinToleranceSol": 235
+        },
+        "drawdownFromPriorClose": 152.0,
+        "firstOperationalAfterSol": 236,
+        "firstPostEventRestoreToPriorCloseSol": 249,
+        "recoveryStatus": "库存已回到事件前水平",
+        "path": [
+          {
+            "sol": 227,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 50.999999999999986,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1600.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 112.19999999999997,
+            "powerDemandKWh": 1485.8115083999999,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 228,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1581.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 229,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1562.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 230,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1543.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 231,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1524.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 232,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1505.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 233,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1486.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 234,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1467.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 235,
+            "offline": [
+              "I02"
+            ],
+            "commissioned": [],
+            "eventIds": [
+              "E05"
+            ],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 1,
+            "onlineCapacity": 32,
+            "produced": 32,
+            "demand": 483.0,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 50.999999999999986,
+            "closing": 1448.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 70.4,
+            "powerDemandKWh": 1444.0115084,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 236,
+            "offline": [],
+            "commissioned": [
+              "G03"
+            ],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1459.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 237,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1471.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 238,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1482.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 239,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1494.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 240,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1505.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 241,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1517.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 242,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1528.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 243,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1540.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 244,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1551.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 245,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1563.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 246,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1574.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 247,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1586.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1640.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 248,
+            "offline": [],
+            "commissioned": [
+              "L02"
+            ],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 64,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1597.5,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 140.8,
+            "powerDemandKWh": 1646.4115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          },
+          {
+            "sol": 249,
+            "offline": [],
+            "commissioned": [],
+            "eventIds": [],
+            "population": 24,
+            "dust": 0,
+            "activeSupplyCount": 2,
+            "onlineCapacity": 64,
+            "produced": 54.999999999999986,
+            "demand": 484.5,
+            "recycled": 432.0,
+            "netDemandIfFullyServed": 52.499999999999986,
+            "closing": 1600.0,
+            "spill": 0,
+            "shortfall": 0.0,
+            "processKWh": 120.99999999999997,
+            "powerDemandKWh": 1626.6115083999998,
+            "storedEnergyKWh": 4800.0,
+            "photovoltaicKWh": 343.2,
+            "harvestKg": 2.5481783
+          }
+        ]
+      }
+    }
+  ],
+  "scan": {
+    "input": "resident water recovery",
+    "minPercent": 80,
+    "maxPercent": 99,
+    "stepPercentagePoints": 0.5,
+    "count": 39,
+    "fullySuppliedCount": 28,
+    "lowestObservedFullySuppliedPercent": 85.5,
+    "highestObservedShortfallPercent": 85.0,
+    "monotoneOnGrid": true,
+    "rows": [
+      {
+        "recovery": 0.8,
+        "percent": 80.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 154,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 12.0,
+            "extractedKg": 32,
+            "recycledKg": 164.00000000000006,
+            "grossDemandKg": 243.0,
+            "grossServedKg": 208.00000000000006,
+            "closingKg": 0.0,
+            "grossShortfallKg": 34.99999999999994,
+            "residentGrossShortfallKg": 34.99999999999994,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 6.999999999999987
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 50130.00000000001,
+          "grossShortfallKg": 14227.499999999996,
+          "netMakeupDemandKg": 13285.499999999996,
+          "netMakeupShortfallKg": 2845.4999999999986,
+          "recycledKg": 39690.00000000001,
+          "extractedKg": 9990.0,
+          "shortfallDays": 78,
+          "firstShortfallSol": 154,
+          "minimum": {
+            "value": 0.0,
+            "sol": 154,
+            "firstWithinToleranceSol": 154
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3853.7000000000035
+        },
+        "energy": {
+          "demandKWh": 221942.33061719997,
+          "extractionKWh": 21978.0,
+          "demandDeltaVsBaseKWh": 8478.139999999985,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.805,
+        "percent": 80.5,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 159,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 2.2000000000032003,
+            "extractedKg": 32,
+            "recycledKg": 128.80000000001326,
+            "grossDemandKg": 243.0,
+            "grossServedKg": 163.00000000001646,
+            "closingKg": 0.0,
+            "grossShortfallKg": 79.99999999998354,
+            "residentGrossShortfallKg": 79.99999999998354,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 15.599999999996788
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 51223.65384615387,
+          "grossShortfallKg": 13133.846153846129,
+          "netMakeupDemandKg": 12966.299999999997,
+          "netMakeupShortfallKg": 2561.0999999999945,
+          "recycledKg": 40818.45384615387,
+          "extractedKg": 9955.199999999999,
+          "shortfallDays": 72,
+          "firstShortfallSol": 159,
+          "minimum": {
+            "value": 0.0,
+            "sol": 159,
+            "firstWithinToleranceSol": 159
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3818.9000000000024
+        },
+        "energy": {
+          "demandKWh": 221865.77061719997,
+          "extractionKWh": 21901.44,
+          "demandDeltaVsBaseKWh": 8401.579999999987,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.81,
+        "percent": 81.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 184,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 25.200000000000784,
+            "extractedKg": 64,
+            "recycledKg": 367.48421052631926,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 456.68421052632004,
+            "closingKg": 0.0,
+            "grossShortfallKg": 26.315789473679956,
+            "residentGrossShortfallKg": 26.315789473679956,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 4.99999999999919
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 52374.86842105264,
+          "grossShortfallKg": 11982.63157894736,
+          "netMakeupDemandKg": 12647.099999999997,
+          "netMakeupShortfallKg": 2276.6999999999975,
+          "recycledKg": 42004.46842105264,
+          "extractedKg": 9920.400000000001,
+          "shortfallDays": 67,
+          "firstShortfallSol": 184,
+          "minimum": {
+            "value": 0.0,
+            "sol": 184,
+            "firstWithinToleranceSol": 184
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3784.100000000005
+        },
+        "energy": {
+          "demandKWh": 221789.21061719998,
+          "extractionKWh": 21824.880000000005,
+          "demandDeltaVsBaseKWh": 8325.01999999999,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.815,
+        "percent": 81.5,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 189,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 9.799999999998988,
+            "extractedKg": 64,
+            "recycledKg": 311.90270270269815,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 385.70270270269714,
+            "closingKg": 0.0,
+            "grossShortfallKg": 97.29729729730286,
+            "residentGrossShortfallKg": 97.29729729730286,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 18.000000000001034
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 53588.3108108108,
+          "grossShortfallKg": 10769.1891891892,
+          "netMakeupDemandKg": 12327.900000000003,
+          "netMakeupShortfallKg": 1992.3000000000025,
+          "recycledKg": 43252.7108108108,
+          "extractedKg": 9885.599999999999,
+          "shortfallDays": 62,
+          "firstShortfallSol": 189,
+          "minimum": {
+            "value": 0.0,
+            "sol": 189,
+            "firstWithinToleranceSol": 189
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3749.300000000002
+        },
+        "energy": {
+          "demandKWh": 221712.65061719998,
+          "extractionKWh": 21748.32,
+          "demandDeltaVsBaseKWh": 8248.459999999992,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.82,
+        "percent": 82.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 194,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 18.399999999994463,
+            "extractedKg": 64,
+            "recycledKg": 361.71111111108576,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 444.1111111110802,
+            "closingKg": 0.0,
+            "grossShortfallKg": 38.88888888891978,
+            "residentGrossShortfallKg": 38.88888888891978,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 7.000000000005563
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 54869.16666666663,
+          "grossShortfallKg": 9488.333333333369,
+          "netMakeupDemandKg": 12008.700000000003,
+          "netMakeupShortfallKg": 1707.9000000000067,
+          "recycledKg": 44568.36666666663,
+          "extractedKg": 9850.800000000001,
+          "shortfallDays": 57,
+          "firstShortfallSol": 194,
+          "minimum": {
+            "value": 0.0,
+            "sol": 194,
+            "firstWithinToleranceSol": 194
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3714.5000000000045
+        },
+        "energy": {
+          "demandKWh": 221636.09061719998,
+          "extractionKWh": 21671.760000000006,
+          "demandDeltaVsBaseKWh": 8171.899999999994,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.825,
+        "percent": 82.5,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 201,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 5.0,
+            "extractedKg": 64,
+            "recycledKg": 311.14285714285705,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 380.14285714285705,
+            "closingKg": 0.0,
+            "grossShortfallKg": 102.85714285714295,
+            "residentGrossShortfallKg": 102.85714285714295,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 18.00000000000002
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 56223.21428571428,
+          "grossShortfallKg": 8134.285714285718,
+          "netMakeupDemandKg": 11689.500000000004,
+          "netMakeupShortfallKg": 1423.5000000000011,
+          "recycledKg": 45957.21428571428,
+          "extractedKg": 9816.0,
+          "shortfallDays": 50,
+          "firstShortfallSol": 201,
+          "minimum": {
+            "value": 0.0,
+            "sol": 201,
+            "firstWithinToleranceSol": 201
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3679.7000000000035
+        },
+        "energy": {
+          "demandKWh": 221559.53061719998,
+          "extractionKWh": 21595.2,
+          "demandDeltaVsBaseKWh": 8095.3399999999965,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.83,
+        "percent": 83.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 209,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 4.600000000003661,
+            "extractedKg": 64,
+            "recycledKg": 320.28235294119423,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 388.8823529411979,
+            "closingKg": 0.0,
+            "grossShortfallKg": 94.1176470588021,
+            "residentGrossShortfallKg": 94.1176470588021,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 15.999999999996362
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 57656.9117647059,
+          "grossShortfallKg": 6700.588235294099,
+          "netMakeupDemandKg": 11370.300000000003,
+          "netMakeupShortfallKg": 1139.099999999997,
+          "recycledKg": 47425.7117647059,
+          "extractedKg": 9781.199999999999,
+          "shortfallDays": 42,
+          "firstShortfallSol": 209,
+          "minimum": {
+            "value": 0.0,
+            "sol": 209,
+            "firstWithinToleranceSol": 209
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3644.9000000000024
+        },
+        "energy": {
+          "demandKWh": 221482.9706172,
+          "extractionKWh": 21518.64,
+          "demandDeltaVsBaseKWh": 8018.779999999999,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.835,
+        "percent": 83.5,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 219,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 6.200000000001182,
+            "extractedKg": 64,
+            "recycledKg": 340.0727272727332,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 410.27272727273436,
+            "closingKg": 0.0,
+            "grossShortfallKg": 72.72727272726564,
+            "residentGrossShortfallKg": 72.72727272726564,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 11.999999999998833
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 59177.50000000001,
+          "grossShortfallKg": 5179.9999999999945,
+          "netMakeupDemandKg": 11051.100000000002,
+          "netMakeupShortfallKg": 854.6999999999994,
+          "recycledKg": 48981.1,
+          "extractedKg": 9746.400000000001,
+          "shortfallDays": 32,
+          "firstShortfallSol": 219,
+          "minimum": {
+            "value": 0.0,
+            "sol": 219,
+            "firstWithinToleranceSol": 219
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3610.100000000005
+        },
+        "energy": {
+          "demandKWh": 221406.4106172,
+          "extractionKWh": 21442.080000000005,
+          "demandDeltaVsBaseKWh": 7942.220000000001,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.84,
+        "percent": 84.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 229,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [
+            "E05"
+          ],
+          "water": {
+            "openingKg": 23.79999999999808,
+            "extractedKg": 32,
+            "recycledKg": 277.19999999998987,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 332.99999999998795,
+            "closingKg": 0.0,
+            "grossShortfallKg": 150.00000000001205,
+            "residentGrossShortfallKg": 150.00000000001205,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 24.000000000001933
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 60793.124999999985,
+          "grossShortfallKg": 3564.3750000000127,
+          "netMakeupDemandKg": 10731.900000000001,
+          "netMakeupShortfallKg": 570.3000000000022,
+          "recycledKg": 50631.52499999999,
+          "extractedKg": 9711.599999999999,
+          "shortfallDays": 22,
+          "firstShortfallSol": 229,
+          "minimum": {
+            "value": 0.0,
+            "sol": 229,
+            "firstWithinToleranceSol": 229
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3575.300000000002
+        },
+        "energy": {
+          "demandKWh": 221329.85061719996,
+          "extractionKWh": 21365.519999999997,
+          "demandDeltaVsBaseKWh": 7865.659999999974,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.845,
+        "percent": 84.5,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 234,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [
+            "E05"
+          ],
+          "water": {
+            "openingKg": 28.399999999990825,
+            "extractedKg": 32,
+            "recycledKg": 312.9225806451112,
+            "grossDemandKg": 483.0,
+            "grossServedKg": 373.32258064510205,
+            "closingKg": 0.0,
+            "grossShortfallKg": 109.67741935489795,
+            "residentGrossShortfallKg": 109.67741935489795,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 17.000000000009184
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 62512.983870967684,
+          "grossShortfallKg": 1844.516129032318,
+          "netMakeupDemandKg": 10412.7,
+          "netMakeupShortfallKg": 285.90000000000936,
+          "recycledKg": 52386.18387096769,
+          "extractedKg": 9676.800000000001,
+          "shortfallDays": 17,
+          "firstShortfallSol": 234,
+          "minimum": {
+            "value": 0.0,
+            "sol": 234,
+            "firstWithinToleranceSol": 234
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3540.5000000000045
+        },
+        "energy": {
+          "demandKWh": 221253.29061719996,
+          "extractionKWh": 21288.960000000003,
+          "demandDeltaVsBaseKWh": 7789.099999999977,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.85,
+        "percent": 85.0,
+        "isBaseline": false,
+        "fullySupplied": false,
+        "firstShortfall": {
+          "sol": 250,
+          "resources": [
+            "water"
+          ],
+          "eventIds": [],
+          "water": {
+            "openingKg": 11.0,
+            "extractedKg": 64,
+            "recycledKg": 399.49999999999994,
+            "grossDemandKg": 484.5,
+            "grossServedKg": 474.49999999999994,
+            "closingKg": 0.0,
+            "grossShortfallKg": 10.000000000000057,
+            "residentGrossShortfallKg": 10.000000000000057,
+            "greenhouseShortfallKg": 0.0,
+            "netMakeupShortfallKg": 1.5000000000000087
+          },
+          "energyShortfallKWh": 0.0
+        },
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64347.5,
+          "grossShortfallKg": 10.000000000000057,
+          "netMakeupDemandKg": 10093.500000000002,
+          "netMakeupShortfallKg": 1.5000000000000087,
+          "recycledKg": 54255.5,
+          "extractedKg": 9642.0,
+          "shortfallDays": 1,
+          "firstShortfallSol": 250,
+          "minimum": {
+            "value": 0.0,
+            "sol": 250,
+            "firstWithinToleranceSol": 250
+          },
+          "closeKg": 0.0,
+          "closeDeltaVsBaseKg": -1600.0,
+          "extractedDeltaVsBaseKg": 3505.7000000000035
+        },
+        "energy": {
+          "demandKWh": 221176.73061719997,
+          "extractionKWh": 21212.4,
+          "demandDeltaVsBaseKWh": 7712.539999999979,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.855,
+        "percent": 85.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 9774.300000000001,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 54583.2,
+          "extractedKg": 9607.199999999999,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 282.9000000000085,
+            "sol": 250,
+            "firstWithinToleranceSol": 250
+          },
+          "closeKg": 282.9000000000085,
+          "closeDeltaVsBaseKg": -1317.0999999999915,
+          "extractedDeltaVsBaseKg": 3470.9000000000024
+        },
+        "energy": {
+          "demandKWh": 221100.17061719997,
+          "extractionKWh": 21135.84,
+          "demandDeltaVsBaseKWh": 7635.979999999981,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.86,
+        "percent": 86.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 9455.1,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 54902.4,
+          "extractedKg": 9572.400000000001,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 371.6,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 567.3000000000047,
+          "closeDeltaVsBaseKg": -1032.6999999999953,
+          "extractedDeltaVsBaseKg": 3436.100000000005
+        },
+        "energy": {
+          "demandKWh": 221023.61061719997,
+          "extractionKWh": 21059.280000000006,
+          "demandDeltaVsBaseKWh": 7559.419999999984,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.865,
+        "percent": 86.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 9135.900000000001,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 55221.6,
+          "extractedKg": 9537.599999999999,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 374.4,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 851.6999999999953,
+          "closeDeltaVsBaseKg": -748.3000000000047,
+          "extractedDeltaVsBaseKg": 3401.300000000002
+        },
+        "energy": {
+          "demandKWh": 220947.05061719997,
+          "extractionKWh": 20982.719999999998,
+          "demandDeltaVsBaseKWh": 7482.859999999986,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.87,
+        "percent": 87.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 8816.7,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 55540.8,
+          "extractedKg": 9502.800000000001,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 377.20000000000016,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1136.0999999999894,
+          "closeDeltaVsBaseKg": -463.90000000001055,
+          "extractedDeltaVsBaseKg": 3366.5000000000045
+        },
+        "energy": {
+          "demandKWh": 220870.49061719998,
+          "extractionKWh": 20906.160000000003,
+          "demandDeltaVsBaseKWh": 7406.299999999988,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.875,
+        "percent": 87.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 8497.5,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 55860.0,
+          "extractedKg": 9392.0,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 380.0,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1344.5,
+          "closeDeltaVsBaseKg": -255.5,
+          "extractedDeltaVsBaseKg": 3255.7000000000035
+        },
+        "energy": {
+          "demandKWh": 220626.73061719997,
+          "extractionKWh": 20662.4,
+          "demandDeltaVsBaseKWh": 7162.539999999979,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.88,
+        "percent": 88.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 8178.299999999999,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 56179.2,
+          "extractedKg": 9127.999999999998,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 382.79999999999984,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1399.700000000002,
+          "closeDeltaVsBaseKg": -200.2999999999979,
+          "extractedDeltaVsBaseKg": 2991.7000000000016
+        },
+        "energy": {
+          "demandKWh": 220045.93061719998,
+          "extractionKWh": 20081.6,
+          "demandDeltaVsBaseKWh": 6581.739999999991,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.885,
+        "percent": 88.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 7859.099999999999,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 56498.4,
+          "extractedKg": 8864.0,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 385.6,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1454.8999999999992,
+          "closeDeltaVsBaseKg": -145.10000000000082,
+          "extractedDeltaVsBaseKg": 2727.7000000000035
+        },
+        "energy": {
+          "demandKWh": 219465.1306172,
+          "extractionKWh": 19500.800000000003,
+          "demandDeltaVsBaseKWh": 6000.940000000002,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.89,
+        "percent": 89.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 7539.9,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 56817.6,
+          "extractedKg": 8600.0,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 388.40000000000003,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1510.1000000000008,
+          "closeDeltaVsBaseKg": -89.89999999999918,
+          "extractedDeltaVsBaseKg": 2463.7000000000035
+        },
+        "energy": {
+          "demandKWh": 218884.33061719997,
+          "extractionKWh": 18920.0,
+          "demandDeltaVsBaseKWh": 5420.139999999985,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.895,
+        "percent": 89.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 7220.699999999999,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 57136.8,
+          "extractedKg": 8336.0,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 391.20000000000016,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1565.299999999998,
+          "closeDeltaVsBaseKg": -34.70000000000209,
+          "extractedDeltaVsBaseKg": 2199.7000000000035
+        },
+        "energy": {
+          "demandKWh": 218303.53061719998,
+          "extractionKWh": 18339.2,
+          "demandDeltaVsBaseKWh": 4839.3399999999965,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.9,
+        "percent": 90.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 6901.499999999998,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 57456.0,
+          "extractedKg": 8051.499999999998,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 394.0,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 1915.2000000000016
+        },
+        "energy": {
+          "demandKWh": 217677.6306172,
+          "extractionKWh": 17713.299999999996,
+          "demandDeltaVsBaseKWh": 4213.440000000002,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.905,
+        "percent": 90.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 6582.299999999998,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 57775.200000000004,
+          "extractedKg": 7732.2999999999965,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 396.79999999999984,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 1596.0
+        },
+        "energy": {
+          "demandKWh": 216975.39061719997,
+          "extractionKWh": 17011.059999999994,
+          "demandDeltaVsBaseKWh": 3511.1999999999825,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.91,
+        "percent": 91.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 6263.0999999999985,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 58094.4,
+          "extractedKg": 7413.0999999999985,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 399.59999999999997,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 1276.800000000002
+        },
+        "energy": {
+          "demandKWh": 216273.15061719998,
+          "extractionKWh": 16308.819999999998,
+          "demandDeltaVsBaseKWh": 2808.959999999992,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.915,
+        "percent": 91.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 5943.899999999998,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 58413.600000000006,
+          "extractedKg": 7093.899999999997,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 402.40000000000003,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 957.6000000000004
+        },
+        "energy": {
+          "demandKWh": 215570.91061719996,
+          "extractionKWh": 15606.579999999994,
+          "demandDeltaVsBaseKWh": 2106.719999999972,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.92,
+        "percent": 92.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 5624.699999999997,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 58732.8,
+          "extractedKg": 6774.699999999999,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 405.20000000000016,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 638.4000000000024
+        },
+        "energy": {
+          "demandKWh": 214868.67061719997,
+          "extractionKWh": 14904.339999999998,
+          "demandDeltaVsBaseKWh": 1404.4799999999814,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.925,
+        "percent": 92.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 5305.499999999997,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 59052.0,
+          "extractedKg": 6455.499999999997,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 408.0,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 319.2000000000007
+        },
+        "energy": {
+          "demandKWh": 214166.43061719998,
+          "extractionKWh": 14202.099999999995,
+          "demandDeltaVsBaseKWh": 702.2399999999907,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.93,
+        "percent": 93.0,
+        "isBaseline": true,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 4986.299999999997,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 59371.200000000004,
+          "extractedKg": 6136.2999999999965,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 410.79999999999984,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": 0.0
+        },
+        "energy": {
+          "demandKWh": 213464.1906172,
+          "extractionKWh": 13499.859999999993,
+          "demandDeltaVsBaseKWh": 0.0,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.935,
+        "percent": 93.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 4667.099999999997,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 59690.4,
+          "extractedKg": 5817.099999999997,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 413.5999999999999,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -319.1999999999998
+        },
+        "energy": {
+          "demandKWh": 212761.95061719997,
+          "extractionKWh": 12797.619999999994,
+          "demandDeltaVsBaseKWh": -702.2400000000198,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.94,
+        "percent": 94.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 4347.900000000003,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 60009.6,
+          "extractedKg": 5497.900000000002,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 416.4000000000001,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -638.3999999999942
+        },
+        "energy": {
+          "demandKWh": 212059.71061719998,
+          "extractionKWh": 12095.380000000006,
+          "demandDeltaVsBaseKWh": -1404.4800000000105,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.945,
+        "percent": 94.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 4028.700000000003,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 60328.799999999996,
+          "extractedKg": 5178.7000000000035,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 419.20000000000016,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -957.5999999999931
+        },
+        "energy": {
+          "demandKWh": 211357.4706172,
+          "extractionKWh": 11393.140000000009,
+          "demandDeltaVsBaseKWh": -2106.720000000001,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.95,
+        "percent": 95.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 3709.5000000000027,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 60648.0,
+          "extractedKg": 4859.500000000003,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 422.0,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -1276.7999999999938
+        },
+        "energy": {
+          "demandKWh": 210655.2306172,
+          "extractionKWh": 10690.900000000007,
+          "demandDeltaVsBaseKWh": -2808.959999999992,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.955,
+        "percent": 95.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 3390.3000000000025,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 60967.2,
+          "extractedKg": 4540.300000000002,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 424.79999999999984,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -1595.9999999999945
+        },
+        "energy": {
+          "demandKWh": 209952.9906172,
+          "extractionKWh": 9988.660000000005,
+          "demandDeltaVsBaseKWh": -3511.1999999999825,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.96,
+        "percent": 96.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 3071.100000000002,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 61286.399999999994,
+          "extractedKg": 4221.100000000003,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 427.5999999999998,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -1915.1999999999935
+        },
+        "energy": {
+          "demandKWh": 209250.75061719998,
+          "extractionKWh": 9286.420000000007,
+          "demandDeltaVsBaseKWh": -4213.440000000002,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.965,
+        "percent": 96.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 2751.900000000002,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 61605.6,
+          "extractedKg": 3901.900000000001,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 430.40000000000026,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -2234.3999999999955
+        },
+        "energy": {
+          "demandKWh": 208548.51061719997,
+          "extractionKWh": 8584.180000000002,
+          "demandDeltaVsBaseKWh": -4915.680000000022,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.97,
+        "percent": 97.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 2432.7000000000016,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 61924.799999999996,
+          "extractedKg": 3582.700000000002,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 433.20000000000016,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -2553.5999999999945
+        },
+        "energy": {
+          "demandKWh": 207846.27061719997,
+          "extractionKWh": 7881.940000000005,
+          "demandDeltaVsBaseKWh": -5617.920000000013,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.975,
+        "percent": 97.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 2113.5000000000014,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 62244.0,
+          "extractedKg": 3263.5000000000014,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 436.0,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -2872.799999999995
+        },
+        "energy": {
+          "demandKWh": 207144.03061719998,
+          "extractionKWh": 7179.7000000000035,
+          "demandDeltaVsBaseKWh": -6320.1600000000035,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.98,
+        "percent": 98.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 1794.300000000001,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 62563.2,
+          "extractedKg": 2944.3000000000006,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 438.79999999999984,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -3191.999999999996
+        },
+        "energy": {
+          "demandKWh": 206441.7906172,
+          "extractionKWh": 6477.460000000002,
+          "demandDeltaVsBaseKWh": -7022.399999999994,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.985,
+        "percent": 98.5,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 1475.1000000000008,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 62882.4,
+          "extractedKg": 2625.1000000000017,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 441.5999999999997,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -3511.199999999995
+        },
+        "energy": {
+          "demandKWh": 205739.55061719997,
+          "extractionKWh": 5775.220000000004,
+          "demandDeltaVsBaseKWh": -7724.640000000014,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      },
+      {
+        "recovery": 0.99,
+        "percent": 99.0,
+        "isBaseline": false,
+        "fullySupplied": true,
+        "firstShortfall": null,
+        "water": {
+          "grossDemandKg": 64357.5,
+          "grossServedKg": 64357.5,
+          "grossShortfallKg": 0.0,
+          "netMakeupDemandKg": 1155.9000000000005,
+          "netMakeupShortfallKg": 0.0,
+          "recycledKg": 63201.6,
+          "extractedKg": 2305.8999999999996,
+          "shortfallDays": 0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 444.4000000000003,
+            "sol": 7,
+            "firstWithinToleranceSol": 7
+          },
+          "closeKg": 1600.0,
+          "closeDeltaVsBaseKg": 0.0,
+          "extractedDeltaVsBaseKg": -3830.399999999997
+        },
+        "energy": {
+          "demandKWh": 205037.31061719998,
+          "extractionKWh": 5072.98,
+          "demandDeltaVsBaseKWh": -8426.880000000005,
+          "shortfallKWh": 0.0,
+          "firstShortfallSol": null,
+          "minimum": {
+            "value": 786.0,
+            "sol": 3,
+            "firstWithinToleranceSol": 3
+          },
+          "closeKWh": 4800.0
+        }
+      }
+    ]
+  },
+  "definitions": {
+    "scope": "按当前前缀逐日结算。不能由此推断后续日期、小时级峰值、真实任务或选址安全。",
+    "residual": "期初 + 到货 + 生产 + 回收 − 实供 − 损失 − 溢出 − 期末。最低值取日末，另列容差内最早日。",
+    "shortfall": "欠供为需求减实供，逐日累加。居民未满足毛需乘以 1−r，再加温室缺口，得到净补水缺口。",
+    "inventoryDifference": "期末差为试验库存减基准库存。生产量、毛需缺口、净补水缺口与库存差分别列示。",
+    "trial": "仅改居民回收率。首先满足温室净补水，再限制居民用水并按实供回收。失供后仍按原班表测算代价，生产需求不代表可行。",
+    "scan": "零缺供判断采用逐日绝对误差 0.00001。最低通过档只在采样网格和本期输入有效，不做插值。",
+    "events": "故障容量按工作设备求和，尘暴点位仅作观测。复机、库存恢复和满仓是不同指标。恢复路径从事件前一日至解除后恢复到此前库存，未恢复则止于截点。",
+    "storm": "仅列按当天有效设备、成熟冠层和居民数直接换算的遮光减产与附加热控。没有另跑无风暴剧本。"
+  }
+}

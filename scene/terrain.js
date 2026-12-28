@@ -74,7 +74,29 @@ function buildLand(T,scene){
     s.fragmentShader='varying vec2 marsXZ; uniform vec3 cavity;\n'+s.fragmentShader.replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\n if(distance(marsXZ,cavity.xy)<cavity.z)discard;');
   };
   const mesh=new T.Mesh(geo,mat);mesh.receiveShadow=true;mesh.name='Arcadia • procedural basalt / regolith';scene.add(mesh);
-  return {cavity,dispose(){geo.dispose();mat.dispose();tex.dispose();height.dispose()}};
+  // Local support query reads the rendered Float32 triangles. Re-evaluating
+  // the continuous noise field would be wrong between tessellation samples.
+  const position=geo.attributes.position;
+  const cell=q=>{
+    let lo=0,hi=N;
+    while(hi-lo>1){
+      const mid=(hi+lo)>>1;
+      if(position.getX(mid)<=q)lo=mid;else hi=mid;
+    }
+    return lo;
+  };
+  function support(x,z){
+    const i=cell(x),j=cell(z),nearby=[],corner=a=>new T.Vector3().fromBufferAttribute(position,a);
+    for(let v=Math.max(0,j-2);v<=Math.min(N-1,j+2);v++)for(let u=Math.max(0,i-2);u<=Math.min(N-1,i+2);u++){
+      const a=v*idx+u;
+      for(const sign of [1,-1]){
+        const k=sign>0?a:a+idx+1;
+        nearby.push(new T.Triangle(corner(k),corner(k+idx*sign),corner(k+sign)));
+      }
+    }
+    return nearby;
+  }
+  return {cavity,support,dispose(){geo.dispose();mat.dispose();tex.dispose();height.dispose()}};
 }
 function stones(T,scene,cavity){
   const meshes=[],rnd=seeded(576294),d=new T.Object3D(),c=new T.Color(),lo=new T.Color(0x493833),hi=new T.Color(0xa7775a);
@@ -197,5 +219,5 @@ export function makeTerrain(T,scene){
       v.needsUpdate=true;moteMat.opacity=.45*d;
     }
   }
-  return {update,cavity:land.cavity,dispose(){land.dispose();rocksDispose();env.dispose();skyMat.dispose();sky.geometry.dispose();moteGeo.dispose();moteMat.dispose();atlas.dispose()}};
+  return {update,cavity:land.cavity,support:land.support,dispose(){land.dispose();rocksDispose();env.dispose();skyMat.dispose();sky.geometry.dispose();moteGeo.dispose();moteMat.dispose();atlas.dispose()}};
 }

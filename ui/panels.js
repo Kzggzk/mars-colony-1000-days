@@ -113,20 +113,32 @@ function object(d,id,member){
  <p class="lead">按共享母线和集中仓储关联，单站间没有虚构的独占管路。</p>
  <details><summary>全站编号 · ${d.moduleCount}</summary>${chips(d.active)}</details>`
 }
+const runningTotals=new WeakMap()
+function cumulative(data,sol){
+ if(!runningTotals.has(data)){
+  let ice=0,load=0
+  runningTotals.set(data,data.days.map(x=>({ice:ice+=x.ledger.water.produced,load:load+=x.powerLoads.water})))
+ }
+ return runningTotals.get(data)[sol-1]
+}
 function test(d,b,rate){
- const other=b.days[d.sol-1],first=b.days.find(i=>!i.feasible)
+ const other=b.days[d.sol-1],first=b.days.find(i=>!i.feasible),A=cumulative(state,d.sol),B=cumulative(b,d.sol)
  const f=(k,g,v)=>`<div class="tableline"><span>${k}</span><b>${num(g,1)}</b><b>${num(v,1)}</b></div>`
  return `<div class="group"><h2>水回收率试验</h2><small>种子 ${state.seed}</small></div>
  <p class="lead">只改居民废水回收率，沿用同一套设施、天气、到货与人数，从首日重算。</p>
- <div class="group spaced"><span>基准 93%</span><b class="green">试验 ${num(rate,1)}%</b></div>
+ <div class="group spaced"><span>基准 93%</span><b class="green" id="rateValue">试验 ${num(rate,1)}%</b></div>
  <input id="rate" type="range" min="80" max="99" step=".1" value="${rate}" aria-label="试验回收率百分比">
  <div class="group"><small>80%</small><small>99%</small></div>
- <div class="tableline"><span>Sol ${d.sol}</span><span>基准 A</span><span class="green">试验 B</span></div>
+ <div id="rateResults"><div class="tableline"><span>Sol ${d.sol}</span><span>基准 A</span><span class="green">试验 B</span></div>
  ${[['取冰 kg',x=>x.ledger.water.produced],['回收 kg',x=>x.ledger.water.recycled],['存水 kg',x=>x.ledger.water.close],['取冰电 kWh',x=>x.powerLoads.water],['储电 kWh',x=>x.ledger.energy.close],['水欠供 kg',x=>x.ledger.water.shortfall],['累欠水 kg',x=>x.cumulativeShortfall.water],['累欠电 kWh',x=>x.cumulativeShortfall.energy]].map(([k,fn])=>f(k,fn(d),fn(other))).join('')}
+ <div class="effect"><p>截至第 ${d.sol} 日，试验相比基准</p>
+ ${row('累计采冰',signed(B.ice-A.ice,2)+' kg')}
+ ${row('累计取冰耗电',signed(B.load-A.load,2)+' kWh')}
+ <p>“累欠水”为未满足的总用水需求，与净补水缺口不同。</p></div>
  <h3>全期水库存 · kg</h3>${plot(b.days.map(q=>q.ledger.water.close),d.sol-1,'#7addc3',true,stockSeries.water)}
  <p>灰线为基准，绿线为试验，重合时只见绿线。</p><div class="hint">${first?'试验组在 Sol '+first.sol+' 首次欠供。此后只追踪缺口，不代表可生存。':'在本时段的日级假设下没有欠供。瞬时功率和夜间负载未求解。'}</div>
  <div class="gridlink">${first?`<button data-day="${first.sol}">首个缺口</button>`:''}<button data-day="${n}">看期末</button><button data-rate="90">90%</button><button data-rate="93">同基准</button></div>
- <button class="ghost" data-act="variant">${icons('download')} 导出试验日账</button>`
+ <button class="ghost" data-act="variant">${icons('download')} 导出试验日账</button></div>`
 }
 export function panelContent({day,tab,loop,id,member,runningEvent,variant,rate}){
  if(tab==='life')return loop?daily(day,loop):life(day)

@@ -13,8 +13,8 @@ export {layout,anchors};
 export function createWorld(THREE,state){
   const scene=new THREE.Scene(),kit=makeKit(THREE),land=makeTerrain(THREE,scene),wires=service(kit);
   const objects=new Map(),vehicles=new Map(),builders=new Map(),marker=makeHighlight(kit,scene);
-  const {people:crewObjects,update:updateCrew}=makeCrew(kit,scene,state);
-  const contacts=makeContacts(THREE,scene,crewObjects),disposeSurface=installSurface(THREE,kit.mats);
+  const {people:crewObjects,update:updateCrew}=makeCrew(kit,scene,state,land.support);
+  const contacts=makeContacts(THREE,scene,crewObjects,vehicles),disposeSurface=installSurface(THREE,kit.mats);
   function install(rec){
     const {id,type}=rec,pos=layout[id];
     if(!pos)throw Error('Missing site for '+id);
@@ -24,7 +24,7 @@ export function createWorld(THREE,state){
     const subsystem=kit.group(g,-pos.x,0,-pos.z);subsystem.name=id+' • umbilical';wires.connect(subsystem,id);
     let apply;
     if('THL'.includes(type))apply=habitat(kit,rec,g);
-    else if('GIPO'.includes(type))apply=industry(kit,rec,g);
+    else if('GIPO'.includes(type))apply=industry(kit,rec,g,state?.events||[]);
     else if(type==='B')apply=shelter(kit,rec,g,land.cavity);
     else if(type==='D')apply=pad(kit,rec,g,vehicles,state?.events||[]);
     else throw Error('Pending installation '+id);

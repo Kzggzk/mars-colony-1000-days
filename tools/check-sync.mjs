@@ -1,0 +1,39 @@
+// Verify the source contact time, before the intentionally delayed air path.
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {createHash} from 'node:crypto'
+import {landingTable} from '../film/contact.js'
+import {layout} from '../scene/layout.js'
+import {atFrame} from '../film/timeline.js'
+const dir=process.argv[2]||'.cache'
+const load=p=>JSON.parse(fs.readFileSync(p))
+const table=landingTable(load('data/state.json'))
+assert.deepEqual(load(dir+'/conform/landings.json'),table)
+const path=dir+'/sound/sound-cues.json',cues=load(path)
+const exact=[]
+function match(name,frame,id,location){
+ const list=cues.filter(c=>c.name===name&&c.frame===frame)
+ assert.equal(list.length,1,name+' at '+frame)
+ const c=list[0]
+ assert.equal(c.emitter,id)
+ assert.equal(c.sol,atFrame(frame).sol)
+ assert.ok(Math.abs(c.t-frame/24)<.0000051)
+ if(location)assert.deepEqual(c.source_xyz_m,location)
+ exact.push([name,frame,id])
+}
+for(const [eid,r] of Object.entries(table)){
+ const {x,z}=layout[r.id]
+ for(const [i,p] of r.feet.entries())match(eid+' strut '+(i+1),r.touch,r.id,p)
+ match(eid+' peak compression',r.compress,r.id,[x,1.562-r.travel_m,z])
+ match(eid+' suspension settled',r.rebound,r.id,[x,1.562,z])
+ match(eid+' ramp',r.ramp,r.id,r.toe)
+ match(eid+' pallet',r.stop,r.id,r.pallet)
+ assert.equal(cues.filter(c=>c.name.startsWith(eid+' strut ')).length,4)
+}
+if(load('data/state.json').days.length>=236){
+ for(const [n,f] of [['isolation',961],['brake',967],['live',1060]])match('I02 '+n,f,'I02')
+ const pulses=cues.filter(c=>c.frame>=967&&c.frame<1060&&c.name==='I01 pulse')
+ assert.deepEqual(pulses.map(c=>[c.frame,c.emitter]),Array.from({length:8},(_,i)=>[968+12*i,'I01']))
+ assert.equal(cues.filter(c=>c.frame>967&&c.frame<1060&&c.emitter==='I02'&&/pulse|load/.test(c.name)).length,0)
+}
+console.log(JSON.stringify({result:'PASS',cueSha256:createHash('sha256').update(fs.readFileSync(path)).digest('hex'),contacts:exact.length,exact},null,2))

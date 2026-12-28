@@ -42,10 +42,50 @@ function astronaut(k,accent){
   }
   return root;
 }
-export function makeCrew(k,scene,state){
+// Erode a nearby terrain triangle by the yawed, scaled outline of both boots.
+// Project the requested station onto the remaining valid patch. Feet and legs
+// share this rigid transformation; no sole, ankle or shin is stretched.
+function footing(T,support,home,rec,dx,dz,yaw,tall,prior){
+  const vec=(...args)=>new T.Vector3(...args),up=vec(0,1,0);
+  const target=vec(home.x+dx,0,home.z+dz),turn=new T.Quaternion().setFromAxisAngle(up,yaw);
+  const boots=[];
+  for(const side of [-1,1])for(const i of [-1,1])for(const j of [-1,1]){
+    const point=vec(i*.104,0,j*.1675).applyAxisAngle(up,side*.105);
+    boots.push(point.add(vec(side*.154,0,side*.093+.046)).multiplyScalar(tall));
+  }
+  let best;
+  for(const tri of support(target.x,target.z)){
+    const {a,b,c}=tri,normal=tri.getNormal(vec()),rotation=new T.Quaternion().setFromUnitVectors(up,normal).multiply(turn);
+    const wx=c.x-a.x,wz=b.z-a.z;
+    let minU=0,minV=0,maxSum=1;
+    for(const p of boots){
+      const point=p.clone().applyQuaternion(rotation),u=point.x/wx,v=point.z/wz;
+      minU=Math.max(minU,-u);minV=Math.max(minV,-v);maxSum=Math.min(maxSum,1-u-v);
+    }
+    minU+=.009;minV+=.009;maxSum-=.013;
+    if(minU+minV>=maxSum)continue;
+    const at=(u,v)=>a.clone().addScaledVector(c.clone().sub(a),u).addScaledVector(b.clone().sub(a),v);
+    const patch=new T.Triangle(at(minU,minV),at(minU,maxSum-minU),at(maxSum-minV,minV));
+    const nearest=patch.closestPointToPoint(target,vec());
+    for(const p of [nearest,patch.a,patch.b,patch.c,patch.getMidpoint(vec())]){
+      const distance=p.distanceToSquared(target);
+      if(best&&distance>=best.distance)continue;
+      const x=Math.abs(p.x-home.x),z=p.z-home.z;
+      if(x<2.21||x>6.33||z<4.67||z>8.31)continue;
+      if(rec.home==='T01'&&(x<4.2?z<6.18:Math.hypot(x,z)<7.61))continue;
+      if(prior.some(q=>q.distanceToSquared(p)<1.15**2))continue;
+      best={distance,p,rotation,normal};
+    }
+  }
+  if(!best)throw Error('No terrain support at '+rec.id);
+  prior.push(best.p);
+  const origin=best.p.clone().addScaledVector(best.normal,-cabinSpec.heel*tall);
+  return {x:origin.x,y:origin.y,z:origin.z,rotation:best.rotation};
+}
+export function makeCrew(k,scene,state,support){
   const people=new Map(),models=[C.orange,C.mint,C.ochre,C.deep].map(c=>astronaut(k,c)),roster=state?.crew||[];
   const arrivals=new Map((state?.events||[]).filter(e=>e.kind==='supply').map(e=>[e.id,e]));
-  const homes={},manifest={};
+  const homes={},manifest={},prior=[];
   function add(rec,index){
     const g=models[index%4].clone();
     g.name=rec.id;g.userData.crewId=rec.id;g.userData.home=rec.home;
@@ -54,9 +94,10 @@ export function makeCrew(k,scene,state){
     const entry=arrivals.get(rec.event);
     const tall=.93+.079*(.5+.5*Math.sin(index*57.1));
     g.scale.setScalar(tall);
-    const dx=rec.home==='T01'?[-4.87,-6.85,4.66,5.88][n%4]:(n%2===0?-1:1)*(2.724+1.161*(n%6>>1)+.42*Math.sin(index));
-    const dz=rec.home==='T01'?[6.422,6.499,6.517,5.916][n%4]:5.226+Math.floor(n/6)*1.484+.374*Math.cos(index*2.63);
-    const data={x:h.x+dx,z:h.z+dz,yaw:-Math.sign(dx)*(.84+.481*Math.sin(index)),rec,n,r,entry};
+    const dx=rec.home==='T01'?[-3.12,-4.78,4.66,5.88][n%4]:(n%2===0?-1:1)*(2.724+1.161*(n%6>>1)+.42*Math.sin(index));
+    const dz=rec.home==='T01'?[6.39,6.43,6.517,5.916][n%4]:5.226+Math.floor(n/6)*1.484+.374*Math.cos(index*2.63);
+    const yaw=-Math.sign(dx)*(.84+.481*Math.sin(index));
+    const data={...footing(k.T,support,h,rec,dx,dz,yaw,tall,prior),yaw,rec,n,r,entry};
     g.userData.station=data;people.set(rec.id,g);scene.add(g);g.visible=false;
     return g;
   }
@@ -68,7 +109,7 @@ export function makeCrew(k,scene,state){
     }
     let index=0;
     for(const g of people.values()){
-      const {rec,x,z,yaw,r,entry}=g.userData.station;
+      const {rec,x,y,z,rotation,r,entry}=g.userData.station;
       const i=index++;
       g.visible=i<day.population;
       if(!g.visible){g.userData.onBoard=false;continue}
@@ -79,9 +120,9 @@ export function makeCrew(k,scene,state){
         const {altitude,suspension}=landingPose(opt.phase),y=altitude+suspension;
         const pos=cabinStation(r);
         g.position.set(pad.x+pos.x,cabinSpec.footY-cabinSpec.heel*g.scale.y+y,pad.z+pos.z);
-        g.rotation.y=0;
+        g.quaternion.identity();
         g.userData.onBoard=true;
-      }else{g.position.set(x,.018,z);g.rotation.y=yaw;g.userData.onBoard=false}
+      }else{g.position.set(x,y,z);g.quaternion.copy(rotation);g.userData.onBoard=false}
       // Clone child order follows build order. Stable across seeks and lighting changes.
       const head=g.children[1],left=g.children[2],right=g.children[3];
       head.rotation.y=.36*Math.sin(t*.82+4.37*i);head.rotation.x=.104+.139*Math.cos(t*.567+3.17*i);

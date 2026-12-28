@@ -19,6 +19,36 @@ length=frames*spf
 days=json.loads(Path('data/state.json').read_text(encoding='utf-8'))
 assert len(days['days'])==int(rows[-1]['sol'])
 voice=json.loads(Path('film/voice.json').read_text(encoding='utf-8'))
+locations=json.loads((args.conform/'layout.json').read_text(encoding='utf-8'))
+anchors=locations['anchors']
+sites=locations['layout']
+landings=json.loads((args.conform/'landings.json').read_text(encoding='utf-8'))
+def site(id,x,y,z):
+    r=sites[id]
+    return [r['x']+x,r['y']+y,r['z']+z]
+def emit(row,id,anchor):
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar'}
+    anchor=anchor or keys.get(row['rig'],'center')
+    return anchors[id][anchor] if isinstance(anchor,str) else anchor
+def location(row,source):
+    ear=[float(row[i]) for i in ('x','y','z')]
+    forward=[float(row[i])-v for i,v in zip(('tx','ty','tz'),ear)]
+    dx,dy,dz=(x-y for x,y in zip(source,ear))
+    dist=math.hypot(dx,dy,dz)
+    projected=(-forward[2]*dx+forward[0]*dz)/(math.hypot(forward[0],forward[2])*dist)
+    return ear,dist,projected
+def occlusion(ear,source,id,day):
+    # Conservative cylinder proxies only for intervening buildings.
+    count=0
+    dx,dy,dz=(x-y for x,y in zip(source,ear))
+    for k in day['active']:
+        if k==id or k[0] in 'PD':continue
+        q=sites[k]
+        scale=((q['x']-ear[0])*dx+(q['z']-ear[2])*dz)/max(.001,dx*dx+dz*dz)
+        if .03<scale<.97 and ear[1]+scale*dy<anchors[k]['center'][1]*1.3:
+            if math.hypot(ear[0]+dx*scale-q['x'],ear[2]+dz*scale-q['z'])<q['radius']*.43:
+                count+=1
+    return min(3,count)
 rnd=np.random.default_rng(int(days['seed']))
 t=np.arange(length,dtype=np.float64)/SR
 pi=np.pi
@@ -99,12 +129,17 @@ for ch in range(2):
 air*=((1-.89*envelope(0,2.6,.01,.7))*(1-.35*duck)*ramp((143.7-t)/3.3))[:,None]
 # Material impulse bank. Each impact has a mechanical return channel plus two
 # short reflections. Projected distance attenuates and delays the airborne component.
-def hit(sec,kind='steel',amp=.20,side=0.0,dist=None,tag=None,mass=1.0):
+def hit(sec,kind='steel',amp=.20,side=0.0,anchor=None,tag=None,mass=1.0,emitter=None):
     if sec<0 or sec>=length/SR:return
     j=min(frames-1,max(0,round(sec*FPS)))
     r=rows[j]
-    dist=float(r['source_m']) if dist is None else dist
-    pan=np.clip(float(r['pan'])*1.5+side,-.86,.86)
+    active=days['days'][int(r['sol'])-1]
+    emitter=emitter or r['id']
+    assert emitter in active['active'],(emitter,r)
+    xyz=emit(r,emitter,anchor)
+    ear,dist,projection=location(r,xyz)
+    walls=occlusion(ear,xyz,emitter,active)
+    pan=np.clip(projection*1.5+side,-.86,.86)
     a=local(1.42)
     bands={'steel':[(194,.9,.12),(478,.53,.135),(1317,.43,.086),(2937,.33,.049),(4861,.21,.025)],
            'clamp':[(127,.7,.102),(692,.43,.124),(1837,.62,.064),(3471,.25,.066)],
@@ -117,13 +152,13 @@ def hit(sec,kind='steel',amp=.20,side=0.0,dist=None,tag=None,mass=1.0):
     x*=ramp(a/.00055)
     x=x/np.max(np.abs(x))
     gain=amp*(1+dist/18)**(-.4)
-    cutoff=max(750.,12700./(1+dist/29.))
-    wet=filt(x,25,cutoff)
+    cutoff=max(750.,12700./((1+dist/29.)*(1+.87*walls)))
+    wet=filt(x,25,cutoff)*.72**walls
     add(fx,sec,x,pan,.66*gain)
     add(fx,sec+dist/240,wet,pan,.48*gain)
     add(fx,sec+.019+dist/250,wet,-pan*.47,.14*gain)
     add(fx,sec+.057+dist/240,wet,-pan*.82,.069*gain)
-    cue.append(dict(name=tag or kind,t=round(sec,5),frame=j,sol=int(r['sol']),id=r['id'],shape=kind,pan=round(float(pan),3),distance_m=round(dist,3),air_delay_s=round(dist/240,5)))
+    cue.append(dict(name=tag or kind,t=round(sec,5),frame=j,sol=int(r['sol']),id=r['id'],emitter=emitter,source_xyz_m=xyz,side=float(side),occluders=walls,resonance_ratio=mass,shape=kind,pan=round(float(pan),5),distance_m=round(dist,5),air_delay_s=round(dist/240,5)))
 def servo(start,end,gain,pan=.0,fr=255):
     if start>=length/SR:return
     a=local(end-start)
@@ -140,10 +175,10 @@ def jet(start,end,amp):
         add(fx,start+.01,g*noise(len(a),49,310),side,.21*amp)
 # Opening latch and a return in the far field at the close.
 servo(.36,.9,.021,.06,375)
-hit(.42,'relay',.117,-.12,1.6,'T01 guide')
-hit(.88,'clamp',.438,.08,.95,'T01 contact')
-hit(1.047,'steel',.119,-.09,1.3,'T01 settle')
-hit(1.816,'relay',.045,-.6,7.,'acknowledgement')
+hit(.42,'relay',.117,-.12,'macro','T01 guide')
+hit(.88,'clamp',.438,.08,'macro','T01 contact')
+hit(1.047,'steel',.119,-.09,'macro','T01 settle')
+hit(1.816,'relay',.045,-.43,'center','acknowledgement')
 span={}
 for i,row in enumerate(rows):
     day=int(row['sol'])
@@ -153,32 +188,36 @@ for rec in days['modules']:
     day=rec['sol']
     if day==1:continue
     first,last=span[day];at=(first+.55*(last-first))/FPS
-    pos=json.loads((args.conform/'layout.json').read_text())['layout'][rec['id']]
-    frame=rows[int(at*FPS)]
-    vx,vy,vz=(float(frame[k]) for k in ['x','y','z'])
-    u,v=pos['x']-vx,pos['z']-vz
-    dist=math.hypot(u,vy-1,v)
-    direction_x,direction_z=float(frame['tx'])-vx,float(frame['tz'])-vz
-    azimuth=(direction_x*v-direction_z*u)/max(1.,math.hypot(direction_x,direction_z)*dist)
-    hit(at,'relay',.087,azimuth,dist,rec['id']+' commissioned')
+    hit(at,'relay',.087,0,'macro',rec['id']+' commissioned',emitter=rec['id'])
 for ev in days['events']:
     a,b=span[ev['start']][0],span[ev['end']][1]
     lo,hi=a/FPS,(b+1)/FPS
     if ev['kind']=='supply':
-        ground=(a+math.ceil(.58*(b-a)))/FPS
-        jet(max(.1,lo-.38),ground+.068,.049)
-        for j,x in enumerate([-.17,.33,-.42,.1]):
-            hit(ground+[0,.027,.064,.108][j],'foot',[.62,.31,.25,.16][j],x,None,ev['id']+' strut '+str(j+1),2.7)
-        servo(lo+(hi-lo)*.60,lo+(hi-lo)*.78,.025,.16,143)
-        hit(lo+(hi-lo)*.77,'clamp',.192,.12,None,ev['id']+' ramp',1.44)
-        hit(hi-.065,'steel',.104,-.22,None,ev['id']+' pallet',1.35)
+        contact=landings[ev['id']]
+        ground=contact['touch']/FPS
+        pad=contact['id']
+        jet(max(.1,lo-.38),ground+.058,.048)
+        for j,foot in enumerate(contact['feet']):
+            # Separate turbine low end from all four simultaneous physical foot contacts.
+            hit(ground,'foot',[.227,.204,.198,.209][j],0,foot,ev['id']+' strut '+str(j+1),2.66+.04*j,pad)
+        hit(contact['compress']/FPS,'steel',.133,0,site(pad,0,1.562-contact['travel_m'],0),ev['id']+' peak compression',2.14,pad)
+        hit(contact['rebound']/FPS,'relay',.075,0,site(pad,0,1.562,0),ev['id']+' suspension settled',1.19,pad)
+        servo(lo+(b-a)/FPS*.60,contact['ramp']/FPS,.025,.16,143)
+        hit(contact['ramp']/FPS,'clamp',.192,.12,contact['toe'],ev['id']+' ramp',1.44,pad)
+        hit(contact['stop']/FPS,'steel',.104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
     if ev['kind']=='fault':
         for index,t0 in enumerate(np.arange(lo-3.,lo-.11,.5)):
             hit(t0,'foot' if index%2==0 else 'relay',.124,-.28+.54*(index%2),tag='load pulse')
         hit(lo-.075,'clamp',.162,-.24,tag=ev['id']+' trip')
+        if ev['id']=='E05':
+            hit(961/FPS,'relay',.129,-.31,tag='I02 isolation')
+            hit(967/FPS,'foot',.275,.07,tag='I02 brake',mass=1.95)
+            for m in range(8):
+                hit(lo+.33+m*.50,'relay',.103,0,'drive','I01 pulse',emitter='I01')
+            hit(1060/FPS,'clamp',.187,-.12,tag='I02 live')
         servo(lo-.46,lo-.025,.023,.18,181)
         for j in range(len(ev['targets'])):
-            hit(hi+j*.124,'steel',.201,-.49+j*.45,tag=ev['id']+' reclose')
+            hit(hi+j*.124,'steel',.201,-.49+j*.45,anchor='macro',tag=ev['id']+' reclose',emitter=ev['targets'][j])
         servo(hi,hi+1.38,.018,-.24,171)
         for j in range(4):hit(hi+.18+j*.5,'foot',.128,.35,tag='load returns')
     if ev['kind']=='storm':
@@ -186,7 +225,7 @@ for ev in days['events']:
     if ev['id']=='E03':
         m=(b-a)/FPS
         servo(lo+.072*m,lo+.561*m,.022,-.23,110)
-        hit(lo+.561*m,'foot',.214,-.23,tag='B01 lift seat',mass=1.9)
+        hit(lo+.561*m,'foot',.214,-.23,'lower',tag='B01 lift seat',mass=1.9)
         servo(lo+.512*m,lo+.809*m,.017,.23,244)
         hit(lo+.809*m,'clamp',.189,.19,tag='B01 pressure door')
         hit(lo+.934*m,'relay',.116,.48,tag='B01 interlock')
@@ -199,13 +238,14 @@ servo(9.015,11.91,.014,-.055,164)
 for s in [20.71,21.27,21.83,22.39,22.95]:
     hit(s,'foot',.064,.21*math.cos(5.61*s),tag='walkway transducer')
 servo(19,20.52,.019,-.3,215)
-hit(20.56,"clamp",.121,-.17,tag="first harvest")
+hit(20.55,"clamp",.121,-.17,anchor=site("G01",5.1,.7,7),tag="first harvest",emitter="G01")
 if frames==3456:
     for j in range(8):
-        hit(136.21+.348*j,'relay',.18-.011*j,-.655+.157*j,3+21*j,'relay echo')
-    hit(139.42,'foot',.39,.06,60,'array answer',2.75)
-    hit(142.36,'clamp',.237,.09,1.05,'T01 final')
-    hit(142.54,'steel',.066,-.16,1.38,'mechanical return')
+        node=['I07','B04','H08','T01','G08','P03','P06','P10'][j]
+        hit(136.21+.348*j,'relay',.255-.011*j,0,'macro','relay echo',emitter=node)
+    hit(139.42,'foot',.56,.06,'center','array answer',2.75,emitter='P10')
+    hit(142.36,'clamp',.45,.09,'macro','T01 final')
+    hit(142.54,'steel',.171,-.16,'macro','mechanical return')
 fx*=(1-.32*duck)[:,None]
 # Whole-program trim and common gain control keep all stems exactly additive.
 tracks={'dialogue':speech,'foley':fx,'ambience':air,'score':music}

@@ -1,0 +1,432 @@
+{
+  "entrySha": "173db9d88fb06a66b0cda39ca9c8646dcd431231b3be8be3f4fe6a02dedf13ce",
+  "through": 250,
+  "checks": [
+    {
+      "name": "Boot in flight mode",
+      "detail": {
+        "modules": [
+          "T01"
+        ],
+        "crew": 4
+      }
+    },
+    {
+      "name": "Film clock with local audio",
+      "detail": [
+        1.21621,
+        45.291667,
+        4,
+        false
+      ]
+    },
+    {
+      "name": "Unrounded daily export",
+      "detail": {
+        "rows": 250
+      }
+    },
+    {
+      "name": "Indexed crew and arrival-to-home transfer",
+      "detail": "C024"
+    },
+    {
+      "name": "Ray-pick and six same-frame views",
+      "detail": {
+        "target": "T01",
+        "frame": 1086
+      }
+    },
+    {
+      "name": "Continuous unbroken range drag",
+      "detail": [
+        92.9,
+        90.5,
+        87.1,
+        83.9,
+        86.7,
+        91.1,
+        95.5
+      ]
+    },
+    {
+      "name": "Counterfactual, restoring the control and CSV",
+      "detail": {
+        "missing": {
+          "oxygen": 0,
+          "water": 0,
+          "food": 0,
+          "energy": 0
+        }
+      }
+    },
+    {
+      "name": "Encoder priming",
+      "detail": {
+        "frames": 48,
+        "lag": 2112,
+        "correlation": 0.999385558771365,
+        "audio": "mp4a.40.2",
+        "video": "avc1.42001f",
+        "bytes": 2246174
+      }
+    },
+    {
+      "name": "Offline custom camera MP4, PNG and editable track",
+      "detail": {
+        "frames": 48,
+        "audioSamples": 96192
+      }
+    },
+    {
+      "name": "Import and automatic rejoin",
+      "detail": {
+        "at": 804,
+        "expected": 804
+      }
+    },
+    {
+      "name": "Phone, tablet and desktop geometry",
+      "detail": 10
+    }
+  ],
+  "downloads": {
+    "SOL-250-r93.0.csv": {
+      "bytes": 142425,
+      "sha256": "311cc4c934f328ca4d83f64c094d10e5a048560fbba1888562b3589f2f404d30"
+    },
+    "SOL-250-r90.0.csv": {
+      "bytes": 137146,
+      "sha256": "5b889345478884190908727d887b0ed2c0233f8d67892cca3b425d2e6931ef6c"
+    },
+    "SOL-151-B01-f756.camera.json": {
+      "bytes": 435,
+      "sha256": "c94419bf0d3dd4e18e3cd6e7efa05bb55237822d00b5bd096db2864d9fc4a4bd"
+    },
+    "SOL-151-B01-f756.png": {
+      "bytes": 1318596,
+      "sha256": "299f9e55df540301ea66eccebd4bac7b0faf8a12b23a87e67b06853737900a43"
+    },
+    "SOL-151-B01-f756.mp4": {
+      "bytes": 2246174,
+      "sha256": "b51e5c50b5b90cd5234faecbbd6ed9e6fd5fa818670644c4078ccbb73138dcf7"
+    }
+  },
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "sizes": {
+        "#shell": [
+          1440,
+          1440,
+          900
+        ],
+        "header": [
+          1440,
+          1440,
+          71
+        ],
+        "#stage": [
+          1080,
+          1080,
+          710
+        ],
+        "#transport": [
+          1380,
+          1380,
+          59
+        ],
+        "#panel": [
+          359,
+          359,
+          657
+        ]
+      }
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "sizes": {
+        "#shell": [
+          1280,
+          1280,
+          720
+        ],
+        "header": [
+          1280,
+          1280,
+          61
+        ],
+        "#stage": [
+          960,
+          960,
+          555
+        ],
+        "#transport": [
+          1226,
+          1226,
+          51
+        ],
+        "#panel": [
+          319,
+          319,
+          510
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "sizes": {
+        "#shell": [
+          1024,
+          1024,
+          768
+        ],
+        "header": [
+          1024,
+          1024,
+          71
+        ],
+        "#stage": [
+          720,
+          720,
+          578
+        ],
+        "#transport": [
+          990,
+          990,
+          59
+        ],
+        "#panel": [
+          303,
+          303,
+          525
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "sizes": {
+        "#shell": [
+          820,
+          820,
+          1180
+        ],
+        "header": [
+          820,
+          820,
+          58
+        ],
+        "#stage": [
+          820,
+          820,
+          640
+        ],
+        "#transport": [
+          794,
+          794,
+          50
+        ],
+        "#panel": [
+          820,
+          820,
+          342
+        ]
+      }
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "sizes": {
+        "#shell": [
+          932,
+          932,
+          430
+        ],
+        "header": [
+          932,
+          932,
+          46
+        ],
+        "#stage": [
+          632,
+          632,
+          305
+        ],
+        "#transport": [
+          898,
+          898,
+          41
+        ],
+        "#panel": [
+          299,
+          299,
+          260
+        ]
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "sizes": {
+        "#shell": [
+          430,
+          430,
+          932
+        ],
+        "header": [
+          430,
+          430,
+          58
+        ],
+        "#stage": [
+          430,
+          430,
+          484
+        ],
+        "#transport": [
+          404,
+          404,
+          50
+        ],
+        "#panel": [
+          430,
+          430,
+          250
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sizes": {
+        "#shell": [
+          390,
+          390,
+          844
+        ],
+        "header": [
+          390,
+          390,
+          58
+        ],
+        "#stage": [
+          390,
+          390,
+          429
+        ],
+        "#transport": [
+          364,
+          364,
+          50
+        ],
+        "#panel": [
+          390,
+          390,
+          217
+        ]
+      }
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "sizes": {
+        "#shell": [
+          375,
+          375,
+          812
+        ],
+        "header": [
+          375,
+          375,
+          58
+        ],
+        "#stage": [
+          375,
+          375,
+          409
+        ],
+        "#transport": [
+          349,
+          349,
+          50
+        ],
+        "#panel": [
+          375,
+          375,
+          205
+        ]
+      }
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "sizes": {
+        "#shell": [
+          360,
+          360,
+          740
+        ],
+        "header": [
+          360,
+          360,
+          58
+        ],
+        "#stage": [
+          360,
+          360,
+          364
+        ],
+        "#transport": [
+          334,
+          334,
+          50
+        ],
+        "#panel": [
+          360,
+          360,
+          178
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "sizes": {
+        "#shell": [
+          320,
+          320,
+          720
+        ],
+        "header": [
+          320,
+          320,
+          58
+        ],
+        "#stage": [
+          320,
+          320,
+          351
+        ],
+        "#transport": [
+          294,
+          294,
+          50
+        ],
+        "#panel": [
+          320,
+          320,
+          171
+        ]
+      }
+    }
+  ],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "version": "159.0.8154.113",
+  "network": [],
+  "browserErrors": [],
+  "result": "PASS"
+}

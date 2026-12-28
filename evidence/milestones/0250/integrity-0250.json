@@ -1,0 +1,179 @@
+{
+  "scope": "current source, browser imports, media, receipts and frame-clock alignment",
+  "end": 250,
+  "notChecked": [],
+  "npmPins": {
+    "mp4-muxer": "5.2.2",
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.0"
+  },
+  "pythonThirdParty": [
+    "numpy",
+    "scipy"
+  ],
+  "sourceSha256": {
+    "PLAN.md": "144ea351a00375b5f7ee0ce6be43853a68b6a76032844141f72605ac476e4ecc",
+    "SOURCES.md": "bb2ba0518f86015c87776d8c903615e66378cad6f3c8c45674a9a4edec37493f",
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "analysis/README.md": "2abda36832dbe22fa130fc135ede282d5e499d76f8b85367245b6c4f99c3154b",
+    "analysis/SOL-1000.ods": "0f90c1d2b6d3685d20c31ff750049d2bdba5fcd51b3804f87a0b1b16e6ca6134",
+    "analysis/build.py": "bed180cfbf2e5d513710e522ad4f29180d76c7d3cb55a7a378544ab5d2a7710f",
+    "analysis/model.py": "d192d341c421252ad8fdb1636dbcfcb17389a75b4514a5af282f2901c86890bf",
+    "analysis/ods.py": "63bedca3f4e69aec0ab7ed67f771945cc9b06562243e5b83594cd8d0cc64c6c8",
+    "analysis/summary.py": "af172bd148c686fa89bfbd14565b5a71c9d76a458c90b488482d49a624a11b0b",
+    "analysis/verify.py": "9baa50c409909c4c466782a240d49707fd57832f495564c4c941e80646d05442",
+    "data/crew.csv": "aa6dce3e80f6c9a060c7b4df36cb1fe1a88b3883bd44e10d27cc2b0c292d89e9",
+    "data/events.csv": "036d3a71028df1c79bbe3c5d74b1ee4a5492413fd7d57917cdea4ea500f4bb76",
+    "data/ledger.csv": "483cba6e18f489ee98d0692dc2c6c17fdea7a01f6d4f6c9f135c01250f89e599",
+    "data/modules.csv": "a5967f8f9590773f24bfc7abb19805f71b5461c3dc33e7b0da88039681f9f5af",
+    "data/state.json": "59faa2a91be465469d38f80f68a7a92a00b62213a28ca8c12452c0923535aebf",
+    "docs/FOUNDATION.json": "b07e41c1c58b3b842471727da63bf5ac1d304dd5fd61a456a066c7fad1f110a5",
+    "docs/INTERFACE.md": "1645a7b79ebfeeff961e2ec1340efc3c7a4d8a8011d7a88ebaf9905df53a1de0",
+    "engine/calendar.js": "0472a0b2fcd971458b45ecb88d6aec6f8319b05cb88563f850b1b5f61a7a506c",
+    "engine/export.js": "6b37e3e6c953583c8c877f363a4e85feeecc09cca58ec9c7c1965c8df913b034",
+    "engine/format.js": "483f0fae3d6409b1410a73783efd2d4fb5884a46e193b19f3393334bf2994f95",
+    "engine/index.js": "30008727a5d7224fa41fc8c61ec35f5ddcb68ab7fdd555bc496251564bebe432",
+    "film/camera.js": "6b10c1c1edf112557c1f7fd4bdc5c308f2133aed1d3692992a8260a096adf605",
+    "film/sources/dialogue.flac": "54f7676237a2fe2fdbf2a62e4c127dd916c77d6843a5b864d8dbaaaff40f34b7",
+    "film/sources/score.flac": "fc8cc17e687988f5788e903a6549c1b8dae28580ee0f77475ee4571ab2c4a122",
+    "film/timeline.js": "aaea258f55a93eeed94f1f18435c9116b9adf0bb0a3dbbf2a99e052e41d9bbb4",
+    "film/voice.json": "a66fa94c23025133fe4672f57c6015a9e76339c5e21ffbacab9362a0864c48a6",
+    "package-lock.json": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af",
+    "package.json": "cd8fb5239ce8d517aabfc03a530e539ffe4bc8fd87d00ec5b14aef95389eb66f",
+    "requirements.txt": "689017d59cd1925845c22511a2b764dd26ebab68644fa9147b9873ee7a473fb5",
+    "scene/crew.js": "0fb36d1171bcf248d66e71698380450bb95f1833407a6c7690890376497aa357",
+    "scene/habitat.js": "854fa94a345c7b9c11314f7ee0c5926053ce68f24133f25ba4eb339fe7ab6721",
+    "scene/ice.js": "c3d281c76f0a4737ff397228118d134c8fdc3067a899b18cec4bf989ce0b8419",
+    "scene/index.js": "841f1ee96f1c1f9ca45894e89cc356e55454fc2a714508b28e980ded0f44b63e",
+    "scene/industry.js": "0e21092fc908d3e354b92c1326b0b10fcf6af77c95960fbdc6afa7538ad33cf8",
+    "scene/kit.js": "33fb8f4ff6dee165dac1a09c187d94a91a7337597363b6e139f5c76bd295c130",
+    "scene/layout.js": "2e7af9bff3591e6a0fd8835c937f4bd2b8812770ae551d5f2cd818d9a221ac70",
+    "scene/motion.js": "1d4dee85877fc0163647f180d36f72031b74195832e51db9f55796398c12334b",
+    "scene/pad.js": "2898079107cdcff8341d1c1020fd38ed782b7dac2c394cfa5dd38d9b8f0c9998",
+    "scene/service.js": "3203d521acbdc6060550fca450f3a6dfa637577215bcdd23ba4259256b02e37c",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "scene/surface.js": "188b4feb02595d4d870dd1e363d6a51f3e6b82e098de5233c4643d996e73d722",
+    "scene/terrain.js": "5b1499447181849d562b551df8ef3d46cb17864a955c28baac3c1d08c961e283",
+    "tests/clock.test.mjs": "b5d5cf902e3553ba0d33f1a4d434e464106115ef21805e9901bb68b52ce6381f",
+    "tests/edit.test.mjs": "92137e1b47ebc625123c3882591676b5314b7814b84161948bb12e5902886a7a",
+    "tests/engine.test.mjs": "7e5acf1fca01f454a7a6043aec10e0fb83c589aee92b72fa54aa427f663307e6",
+    "tests/motion.test.mjs": "0d182e629dc2cc51135e82738ce2c7eb2372536906169db55a0e147d0334d540",
+    "tools/audit.py": "91af08be29e2ba1a9ca8150af96a0fedad455ad6280581c6064dc3fbc5de0b00",
+    "tools/browser.mjs": "1b4d886b25c4f05fab684bb86eb0121a79c5d533b83be0a9bf63da88cad9d206",
+    "tools/build.mjs": "55026060d3dab76551f1779e7368961196cbc8f2f5d45c5e6ea3a66b2631c066",
+    "tools/challenge-all.py": "19b37fc2170964f296ac868abbd5f8d1e5eda47a9102c6cc174168a52004fa0c",
+    "tools/challenge.py": "079cbd6798e43b2795953f2ab7c17359084d05ccc3a6ac2a771f3366411e83ed",
+    "tools/clearance.mjs": "da7ee204937a1f3bc6978de00b7dd7fba5c56300caabb0cadede0012c497390c",
+    "tools/conform.mjs": "1d513c1fc40e2459a737a3b50171b30a496c53cb07d904032c2cb30dc17195b1",
+    "tools/contact.mjs": "4a8b2c3eacc36f143d664d317adfc98858d028fe87cbea69bf181b3615853482",
+    "tools/dailies.mjs": "5c54a2be8d40a4a768ac594f3127caf9f90cae9506a7019ca5a5f78f8bfd3d45",
+    "tools/gate.py": "ca938434a8be273fbe2437ddaa8d52465657833364bc10de31e294775147870d",
+    "tools/integrity.py": "46abf92234f075bb95adb3965b64dfc4f24355dd5b69d86e379e186766e48b89",
+    "tools/launch.mjs": "45668ac5bad142e6fc25b28f80c2c0495f107ce58dff0f198ebab5023c9bc865",
+    "tools/look.mjs": "dae30fa4adf7b7b0190ee59168cedba079b8fc525e90a2482cbd3d513695fdaf",
+    "tools/mix.py": "b39d55e5f5258d1fa208d8965dd947d79f0097c5ce77828d104cc6fd69f2c4cd",
+    "tools/reels.mjs": "f69d8df0c9385ab0f47ad3f0dd62cc5a0c050c3bb6ee0858e7da6c5d580aaf2f",
+    "tools/render.mjs": "e186746608299b7e023f700cf69e5ade48fc00bcc000401c799ae3d84365ff5d",
+    "tools/studio.mjs": "183cc26678c2bffe722071259c5081c3d9cd1fb256390ff879dc7ff0baad20c4",
+    "tools/wheels.mjs": "2bc5a75264458dfb104b27edffd1ca2962bb3f03734c7136ad4e22d892222270",
+    "tools/world-audit.mjs": "162042e1a52cb15626427d5b46b203050bbe807d77a266419bd1a0c7f331ae62",
+    "ui/app.js": "08f226dc9334df4795827c94af06d4d950293aa8a868e733c66c9e8792342589",
+    "ui/edits.js": "e864a8ba2b76abc5e561938e105173e6bf00104979fb53b491f9a8b8218b2751",
+    "ui/navigate.js": "7c2d6f04f3a57265bda6235934aa970f640bde22279e10bd47acac5a4b62904c",
+    "ui/panels.js": "016c133d79c3cc62627b2f51808f69a26a47311eaa0dfcd2a335bf173c6873f0",
+    "ui/render.js": "935e203a75aa239c5c6ae34428d14debe57f26cf49f052cfcaeef21b381ec0a0",
+    "ui/studio.js": "ab089401e6c7cdea81aaca141136c6cb7574d226a4581951a7fe75006896dc3f",
+    "ui/style.css": "b63178c2809c9c0579a6b6151037d39da224d0dff73c7987a090d926d17340ba",
+    "ui/take.js": "bfb714371ed51bb6824600acdb519f4ba182f6ec0581b143c93323c9c7d403fc",
+    "ui/template.html": "8ca8fa2cb31a2b7632df6ef78d9bb283e1c5262b1db74968e43d4e75dadf4ddd"
+  },
+  "git": {
+    "trackedInputs": 74,
+    "untrackedInputs": []
+  },
+  "sourceCount": 74,
+  "audioSources": {
+    "film/sources/dialogue.flac": {
+      "seconds": 96,
+      "hz": 48000,
+      "channels": 2,
+      "sourceBits": 16
+    },
+    "film/sources/score.flac": {
+      "seconds": 144,
+      "hz": 48000,
+      "channels": 2,
+      "sourceBits": 16
+    }
+  },
+  "clock": {
+    "frames": 1087,
+    "sols": 250,
+    "through": "00:00:45:06",
+    "fps": 24,
+    "events": 5,
+    "shots": 19,
+    "sourceSamples": 2174000,
+    "soundAnchorFrames": {
+      "latch → macro": 72,
+      "front → center": 144,
+      "machine → macro": 72,
+      "street → center": 96,
+      "switch → macro": 26,
+      "garden → center": 37,
+      "harvest → center": 48,
+      "aisle → center": 57,
+      "landing → center": 72,
+      "camp → center": 96,
+      "cut → collar": 96,
+      "dock → center": 48,
+      "wellOpen → center": 48,
+      "clutch → drive": 96,
+      "reserve → waterColumn": 72,
+      "wells → center": 7
+    }
+  },
+  "offline": {
+    "browserFiles": 27,
+    "userNavigation": [
+      "https://github.com/Kzggzk/mars-colony-1000-days",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/SOURCES.md",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/SPEC.md"
+    ],
+    "method": "esbuild metadata and first-party source scan, not a network trace"
+  },
+  "milestoneSha256": {
+    "sheet-check.json": "95edbac34a179bdabe2dd2804fe1b021bbc14cf870516ab23ab66766f3ab8781",
+    "prefix.json": "117064aa700ffaad50091d0dc6f8e8c00129c5dd04cfe76ca900e504c79dc7d9"
+  },
+  ".cache/conform": {
+    "frames": 1087,
+    "events": 5,
+    "shots": 19,
+    "subtitlePairs": 8,
+    "chapterCount": 3
+  },
+  "mix": {
+    "samplesPerChannel": 2174000,
+    "stems": 5,
+    "cues": 79,
+    "mixSha256": "b2a4ce759bb09c0a5be3d235934884b1a2271cf57ad26025507afb997ac70999",
+    "positioned": 71,
+    "remotePulses": [
+      968,
+      980,
+      992,
+      1004,
+      1016,
+      1028,
+      1040,
+      1052
+    ]
+  },
+  "checkerSha256": "46abf92234f075bb95adb3965b64dfc4f24355dd5b69d86e379e186766e48b89",
+  "errors": [
+    "receiptSha256 stale world receipt scene/ice.js"
+  ],
+  "result": "FAIL"
+}

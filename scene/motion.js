@@ -57,7 +57,9 @@ function axle(z,home){
   return {z,y,surface,normal,bottomY:y-radius,contactZ,contactY,railY,gap:contactY-railY,spin:distance/radius};
 }
 export function cargoKinematics(phase){
-  const progress=smooth((clamp(phase)-.754)/.245);
+  // The guides seat at .752. Hold the pallet for a full frame even on the
+  // shortest 48-frame approach, and finish before the last exposure.
+  const progress=smooth((clamp(phase)-.777)/.222);
   const z=initialZ+(finishZ-initialZ)*progress;
   // Simultaneous axle constraints, preserving rigid wheelbase as the front
   // pair breaks over the crest or reaches the apron before the rear pair.

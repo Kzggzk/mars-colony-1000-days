@@ -58,17 +58,19 @@ function falloff(T,square){
   }
   const tex=new T.DataTexture(a,n,n);tex.minFilter=tex.magFilter=T.LinearFilter;tex.needsUpdate=true;return tex;
 }
-export function makeContacts(T,scene,people){
+export function makeContacts(T,scene,people,vehicles){
   const geometry=new T.PlaneGeometry(2,2);geometry.rotateX(-Math.PI/2);
   const temp=new T.Object3D(),patches=[false,true].map(square=>{
     const mat=new T.MeshBasicMaterial({color:0x28150f,map:falloff(T,square),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1});
     const mesh=new T.InstancedMesh(geometry,mat,768);mesh.frustumCulled=false;mesh.renderOrder=-5;mesh.count=0;mesh.name='Ambient contact • '+(square?'plinth':'feet');
     mesh.raycast=()=>{};scene.add(mesh);return mesh;
   });
-  function set(x,z,sx,sz,rect=0,y=.035){
+  function set(x,z,sx,sz,rect=0,y=.035,rotation=null){
     const mesh=patches[rect];
+    if(rotation)temp.quaternion.copy(rotation);else temp.quaternion.identity();
     temp.position.set(x,y,z);temp.scale.set(sx,1,sz);temp.updateMatrix();mesh.setMatrixAt(mesh.count++,temp.matrix);
   }
+  const sole=new T.Vector3();
   const footprint={T:[7.62,7.61,0],G:[9.96,6.91,1],O:[9.114,5.631,1],H:[9.164,4.577,1],L:[9.164,4.577,1],I:[8.634,5.692,1],D:[20.2,20.2,0],B:[10.7,10.7,0]};
   function update(day,options){
     for(const m of patches)m.count=0;
@@ -79,14 +81,38 @@ export function makeContacts(T,scene,people){
         set(x,z+5.08,10.486,2.244,1);
         for(const dx of [-9.27,-5.27,-1.27,1.27,5.27,9.27])for(const dz of [-4.922,.285])set(x+dx,z+dz,.895,.863);
       }else set(x,z,...footprint[key]);
+      if(key==='D'&&vehicles.get(id)?.visible){
+        const r=.938*clamp(1-vehicles.get(id).position.y/.3);
+        if(r>0)for(const dx of [-1,1])for(const dz of [-1,1]){
+          const p=5.27/Math.SQRT2;
+          set(x+dx*p,z+dz*p,r,r,0,.216);
+        }
+      }
+      if(key==='I'){
+        const top=.251;
+        set(x-2.3,z,2.27,2.27,0,top);
+        for(const side of [-1,1]){
+          for(const end of [-1,1])set(x-2.3+side*2.18,z+end*2.31,.589,.566,1,top);
+          set(x+side*7.158,z,.934,4.289,0,.031);
+        }
+        for(const dx of [2.471,4.75]){
+          set(x+dx,z-.562,1.598,1.598,0,top);
+          set(x+dx,z+2.88,1.403,1.224,1,top);
+        }
+        set(x+.21,z+3.379,1.137,.73,1,top);
+        set(x-4.96,z+3.782,1.309,.563,1,top);
+      }
       if('THL'.includes(key)){
         set(x,z+(key==='T'?6:4.78),1.964,2.265,1);
         if(key==='T')for(const s of [-1,1])set(x+s*3.46,z+4.93,1.21,1.134,1);
       }
     }
     for(const g of people.values())if(g.visible&&!g.userData.onBoard){
-      const {x,y,z}=g.position;set(x,z,.479,.414,0,Math.max(.034,y+.014));
-      for(const s of [-1,1])set(x+s*.153*Math.cos(g.rotation.y)+s*.094*Math.sin(g.rotation.y),z-s*.153*Math.sin(g.rotation.y)+s*.094*Math.cos(g.rotation.y),.222,.243,0,Math.max(.036,y+.016));
+      const rotation=g.quaternion;
+      for(const sign of [-1,0,1]){
+        sole.set(sign*.154,.0096,sign*.093+.046).multiply(g.scale).applyQuaternion(rotation).add(g.position);
+        set(sole.x,sole.z,sign?.196:.469,sign?.255:.423,0,sole.y,rotation);
+      }
     }
     for(const m of patches)m.instanceMatrix.needsUpdate=true;
   }

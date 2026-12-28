@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "sol": 250,
+  "people": 24,
+  "installed": 18,
+  "fields": 11000,
+  "caught": 107,
+  "stateSha256": "59faa2a91be465469d38f80f68a7a92a00b62213a28ca8c12452c0923535aebf",
+  "worldSha256": "e3155a2bfa280b837468062337f70e5169322746d6fd4b8844c1430fa466002c",
+  "completedAt": "2026-12-28T10:50:20.459855+00:00",
+  "beds": 40,
+  "eventProof": {
+    "E01": "9784bbb2cd318d554581a715b942770f277c38f82631b6472f4ecd0ddc31226c",
+    "E02": "31955ae763c32bb2a83cd547917b2d7a8709f6a832b3fcb940ad4aae47b8c4f2",
+    "E03": "99d634919352b84cee9e42079c12fe4e92beb6ebe6dae4cfb526f97d69b716b5",
+    "E04": "e33e1fff3d239db67ea460909a48c07433602a0c3c7a4e845bb6d9007287d1c3",
+    "E05": "88ede3948dc7b04049de38ea0e71cfd2d885c14c119853d8cac8b7c4e57b6e3f"
+  },
+  "clockFrames": 1087,
+  "trackedSources": 83,
+  "assetReceipt": "4897f6a827bb2eee38ff06d3c35387d45aa48ae4c638ad23b0eef6a681fa7680",
+  "browserTest": "727f29bb413a345c6302cba09e55c34406a434a4490ddd0a7933b879efec1110",
+  "odsFormulas": 28163,
+  "recoveryTrials": 39,
+  "independentComparisons": 13750
+}

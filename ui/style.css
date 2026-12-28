@@ -111,3 +111,6 @@ body.filming #meta{gap:10px}
  .sceneFoot{bottom:54px}body.filming .caption{bottom:5%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#panel .effect{padding:13px;margin:12px -1px;background:#20282b;border-radius:7px}
+#panel .effect p:last-child{margin-top:9px}
+#panel .effect .row b{white-space:nowrap;color:var(--mint)}

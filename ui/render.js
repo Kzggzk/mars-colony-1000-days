@@ -49,10 +49,12 @@ function lens(r,w,h,msaa=2){
  return {draw(scene,cam,preset,pv,prior){
    r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
    r.render(scene,cam)
+   const performance={...r.info.render}
    uniforms.inv.value.copy(pv).invert();uniforms.prev.value.copy(prior)
    uniforms.params.value.set(cam.near,cam.far,preset.focus,preset.mm)
    uniforms.stop.value=preset.aperture||6
    r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
+   return performance
  },dispose(){rt.dispose();quad.geometry.dispose();shader.dispose()}}
 }
 export function createStage(canvas,state,{cinema=false,msaa=2}={}){
@@ -63,7 +65,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
  const renderer=ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):'WebGL2'
  const world=createWorld(T,state)
  const cam=new T.PerspectiveCamera(),priorCam=new T.PerspectiveCamera(),ray=new T.Raycaster()
- let w=1,h=1,post=null,views=[],last,exportState
+ let w=1,h=1,post=null,views=[],last,exportState,mainPass
  function resize(width,height){
    if(w===width&&h===height)return
    w=width;h=height;r.setSize(width,height,false)
@@ -86,12 +88,16 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    const matrix=viewMatrix(T,cam,preset,aspect)
    const view={x,y,w:cw,h:ch,kind,preset,target,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
    views.push(view)
+   if(!i)mainPass={calls:0,triangles:0,points:0,passes:0}
+   let metrics
    if(post&&list.length===1){
     const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
-    post.draw(world.scene,cam,preset,matrix,prev)
+    metrics=post.draw(world.scene,cam,preset,matrix,prev)
    }else{
-    r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam)
+    r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam);metrics=r.info.render
    }
+   for(const k of ['calls','triangles','points'])mainPass[k]+=metrics[k]
+   mainPass.passes++
   })
   r.setScissorTest(false)
   last={...clock,day,mode,id}
@@ -128,7 +134,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
  }
  function census(){
    const visible=map=>[...(map??[])].filter(([id,obj])=>{let p=obj;while(p){if(!p.visible)return false;p=p.parent}return true}).map(([id])=>id)
-   return {frame:last.frame,sol:last.sol,selected:last.id,mode:last.mode,visible:visible(world.objects),crew:visible(world.crewObjects),ships:visible(world.vehicles),drawCalls:r.info.render.calls,triangles:r.info.render.triangles,geometries:r.info.memory.geometries,renderer,width:gl.drawingBufferWidth,height:gl.drawingBufferHeight}
+   return {frame:last.frame,sol:last.sol,selected:last.id,mode:last.mode,visible:visible(world.objects),crew:visible(world.crewObjects),ships:visible(world.vehicles),drawCalls:mainPass.calls,triangles:mainPass.triangles,pointSprites:mainPass.points,scenePasses:mainPass.passes,geometries:r.info.memory.geometries,renderer,width:gl.drawingBufferWidth,height:gl.drawingBufferHeight}
  }
  return {resize,draw,pick,project,census,renderer,world,r,cam,get record(){return exportState},dispose(){world.dispose();post?.dispose();r.dispose()}}
 }

@@ -58,8 +58,11 @@ function panel(reset=false,force=false){
  // A native range thumb must survive its own input events.
  if(old&&isTest()){
   const content=document.createElement('div')
-  content.innerHTML=panelContent(ui);content.querySelector('#rate').replaceWith(old)
-  p.replaceChildren(...content.childNodes);old.value=ui.rate
+  content.innerHTML=panelContent(ui)
+  // Reparenting a range input releases its native pointer capture on Blink.
+  by('rateValue').textContent=content.querySelector('#rateValue').textContent
+  by('rateResults').replaceChildren(...content.querySelector('#rateResults').childNodes)
+  if(+old.value!==ui.rate)old.value=ui.rate
  }else p.innerHTML=panelContent(ui)
  if(idx!==-1&&!reset)p.querySelectorAll('button,input')[idx]?.focus({preventScroll:true})
  p.scrollTop=scroll
@@ -245,7 +248,7 @@ function adjustRate(value){
  const old=by('rate'),s=Number(value)
  ui.rate=clamp(Math.round(s*10)/10,80,99)
  ui.variant=experiment(ui.rate/100)
- if(old)old.value=ui.rate
+ if(old&&+old.value!==ui.rate)old.value=ui.rate
  draw()
 }
 function toggleWide(){document.body.classList.toggle('wide');resize()}
