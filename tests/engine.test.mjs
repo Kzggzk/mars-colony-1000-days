@@ -1,0 +1,220 @@
+// These tests deliberately never simulate beyond the exported checkpoint.
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {simulate} from '../engine/index.js';
+import {artifacts, RESOURCES, TERMS} from '../engine/format.js';
+
+const read = name => readFileSync(new URL('../data/' + name, import.meta.url), 'utf8');
+const state = JSON.parse(read('state.json'));
+const end = state.days.length;
+const sol = n => state.days[n - 1];
+const closeTo = (actual, expected, msg = '') => assert.ok(
+  Number.isFinite(actual) && Number.isFinite(expected) && Math.abs(actual - expected) <= 1e-7,
+  msg + ' ' + actual + ' ≠ ' + expected);
+const DAY = 88775.244 / 86400;
+const HOUR = 88775.244 / 3600;
+const locks = [
+  [1,4,1], [100,12,8], [200,24,14], [250,24,18], [300,36,20],
+  [400,48,26], [500,60,32], [600,72,38], [700,84,44], [750,84,48],
+  [800,96,50], [900,112,56], [1000,128,62],
+];
+
+test('input bounds and a complete exported day index', () => {
+  assert.ok(end >= 1 && end <= 1000);
+  assert.equal(state.seed, 240919);
+  assert.equal(state.recovery, .93);
+  for (const bad of [0, -1, 1.01, NaN, Infinity, true, null, '1', 1001])
+    assert.throws(() => simulate(bad), RangeError);
+  for (const bad of [-.00001, 1.00001, '0.93', NaN, Infinity, true, null])
+    assert.throws(() => simulate(1, bad), RangeError);
+  for (let i = 1; i <= end; i++) assert.equal(sol(i).sol, i);
+  for (const [i, n, m] of locks) if (i <= end)
+    assert.deepEqual([sol(i).population, sol(i).moduleCount], [n, m], 'Sol ' + i);
+});
+
+test('JSON and all CSV bytes regenerate from the same checkpoint', () => {
+  const run = simulate(end);
+  assert.deepEqual(run, state);
+  for (const [file, content] of Object.entries(artifacts(run))) {
+    assert.equal(read(file), content, file + ' drift');
+    if (file.endsWith('.csv')) assert.ok(content.endsWith('\r\n'));
+  }
+});
+
+test('no future state leaks into prefixes and no run or day aliases another', () => {
+  const boundaries = new Set([1, end, Math.max(1, end - 10)]);
+  for (const [n] of locks) if (n <= end) boundaries.add(n);
+  for (const event of state.events) {
+    for (const n of [event.start - 1, event.peak, event.end + 1])
+      if (n >= 1 && n <= end) boundaries.add(n);
+  }
+  for (const n of boundaries) {
+    const run = simulate(n);
+    for (const field of ['crew', 'modules', 'events', 'days'])
+      assert.deepEqual(run[field], state[field].filter(r => (r.sol ?? r.start) <= n), field + ' ' + n);
+  }
+  const dirty = simulate(end);
+  dirty.days[0].active.splice(0);
+  dirty.days[0].ledger.water.close = 0;
+  dirty.days[0].cumulativeShortfall.food = 22;
+  dirty.crew[0].home = 'bogus';
+  dirty.modules[0].id = 'bogus';
+  if (dirty.events.length) dirty.events[0].targets.push('bogus');
+  if (end > 1) assert.deepEqual(dirty.days[1], sol(2));
+  assert.deepEqual(simulate(end), state);
+});
+
+test('crew identity, unique housing allocation, commissioned and operational sets', () => {
+  for (const rows of [state.modules, state.events, state.crew])
+    assert.equal(new Set(rows.map(r => r.id)).size, rows.length);
+  const occupancy = new Map();
+  for (const [i, c] of state.crew.entries()) {
+    assert.equal(c.id, 'C' + String(i + 1).padStart(3, '0'));
+    assert.ok(sol(c.sol).active.includes(c.home));
+    assert.match(c.home, /^[TH]\d{2}$/);
+    occupancy.set(c.home, (occupancy.get(c.home) || 0) + 1);
+    assert.ok(occupancy.get(c.home) <= (c.home === 'T01' ? 4 : 12));
+    if (i < 4) assert.deepEqual([c.sol, c.home, c.event], [1, 'T01', 'INITIAL']);
+    else assert.ok(state.events.some(e => e.kind === 'supply' && c.event === e.id && e.start === c.sol));
+  }
+  for (const d of state.days) {
+    const id = x => x.id, arrived = x => x.sol === d.sol;
+    const events = state.events.filter(e => e.start <= d.sol && d.sol <= e.end);
+    assert.deepEqual(d.active, state.modules.filter(m => m.sol <= d.sol).map(id));
+    assert.deepEqual(d.commissioned, state.modules.filter(arrived).map(id));
+    assert.equal(d.moduleCount, d.active.length);
+    assert.deepEqual(d.arrivals, state.crew.filter(arrived).map(id));
+    assert.equal(d.population, state.crew.filter(c => c.sol <= d.sol).length);
+    assert.equal(d.beds, 4 + 12 * d.active.filter(x => x.startsWith('H')).length);
+    assert.ok(d.beds >= d.population);
+    assert.deepEqual(d.eventIds, events.map(id));
+    assert.deepEqual(d.offline, events.filter(e => e.kind === 'fault').flatMap(e => e.targets));
+    assert.ok(d.offline.every(x => d.active.includes(x)));
+  }
+});
+
+test('ledger continuity, no fictitious deliveries, no hidden debit, no shortfall', () => {
+  const opens = {oxygen: 180, water: 450, food: 650, energy: 1200};
+  for (const d of state.days) {
+    assert.equal(d.feasible, true);
+    const deliveries = state.events.filter(e => e.kind === 'supply' && e.start === d.sol);
+    for (const key of RESOURCES) {
+      const a = d.ledger[key];
+      assert.deepEqual(Object.keys(a).sort(), [...TERMS].sort());
+      for (const term of TERMS) {
+        if (term === 'cap' && key === 'food') assert.equal(a.cap, null);
+        else assert.ok(Number.isFinite(a[term]) && a[term] >= 0, d.sol + ' ' + key + ' ' + term);
+      }
+      assert.equal(a.open, opens[key], key + ' discontinuity at ' + d.sol);
+      assert.equal(a.delivered, key === 'food' ? deliveries.reduce((t,e) => t + e.food, 0) : 0);
+      assert.equal(a.shortfall, 0);
+      assert.equal(d.cumulativeShortfall[key], 0);
+      assert.equal(a.demand, a.used);
+      assert.equal(a.loss, 0);
+      if (key !== 'water') assert.equal(a.recycled, 0);
+      const balance = a.open + a.delivered + a.produced + a.recycled - a.used - a.loss;
+      closeTo(a.spill, a.cap === null ? 0 : Math.max(0, balance - a.cap));
+      closeTo(a.close + a.spill, balance);
+      if (a.cap !== null) assert.ok(a.close <= a.cap + 1e-7);
+      opens[key] = a.close;
+    }
+  }
+});
+
+test('independent rate, maturation, weather, storage and energy calculations', () => {
+  for (const d of state.days) {
+    const N = d.population, M = d.active.length;
+    const installed = type => d.active.filter(id => id[0] === type).length;
+    const working = type => installed(type) - d.offline.filter(id => id[0] === type).length;
+    const G = working('G');
+    const mature = state.modules.filter(m => m.type === 'G' && m.sol + 35 <= d.sol).length;
+    const {oxygen:o, water:w, food:f, energy:p} = d.ledger;
+    let dust = 0;
+    for (const [start, peak, endSol, strength] of [[348,355,365,.9], [928,936,945,.96]]) {
+      if (d.sol < start || d.sol > endSol) continue;
+      dust = strength * (d.sol <= peak ? (d.sol + 1 - start) / (peak + 1 - start)
+                                        : (endSol + 1 - d.sol) / (endSol + 1 - peak));
+    }
+    closeTo(d.dust, dust);
+    closeTo(d.ls, (42 + 360 * (d.sol - 1) / 668.5921) % 360);
+    closeTo(d.temp, -55 + 17 * Math.sin(Math.PI * d.ls / 180) - 6 * dust);
+    assert.equal(o.cap, 260 + 180 * installed('O'));
+    assert.equal(w.cap, 800 + 400 * installed('I'));
+    assert.equal(p.cap, 1200 + 1200 * installed('P'));
+    closeTo(d.oxygenCapacity, working('O') * HOUR);
+    closeTo(d.waterCapacity, working('I') * 32);
+    closeTo(o.demand, N * DAY * .83);
+    closeTo(o.produced, Math.min(d.oxygenCapacity, o.cap - o.open + o.demand));
+    closeTo(w.demand, 20 * N + 1.5 * G);
+    closeTo(w.recycled, 18.6 * N);
+    closeTo(w.produced, Math.min(d.waterCapacity, w.cap - w.open + 1.4 * N + 1.5 * G));
+    closeTo(f.demand, N * DAY * .62);
+    assert.equal(d.mature, mature);
+    closeTo(f.produced, 2 * mature * DAY * .62 * (1 - .45 * dust));
+    closeTo(d.solar, 114.4 * working('P') * (1 - dust));
+    closeTo(d.basePower, 34.4 * HOUR * working('P'));
+    closeTo(p.produced, d.solar + d.basePower);
+    closeTo(p.demand, (33 + 13 * dust) * N + 6 * M + 120 * G + 12 * o.produced + 2.2 * w.produced);
+    closeTo(Object.values(d.powerLoads).reduce((s, x) => s + x, 0), p.demand);
+    closeTo(d.margins.oxygen, d.oxygenCapacity - o.demand);
+    closeTo(d.margins.water, d.waterCapacity - (w.demand - w.recycled));
+    closeTo(d.margins.food, f.produced - f.demand);
+    closeTo(d.margins.energy, p.produced - p.demand);
+  }
+});
+
+test('supply booked once, named fault windows restore, first harvest starts after 35 sols', () => {
+  for (const e of state.events) {
+    assert.ok(e.start <= end && e.start <= e.peak && e.peak <= e.end);
+    assert.ok(e.targets.every(id => sol(e.start).active.includes(id)));
+    const d = sol(e.start);
+    if (e.kind === 'supply') {
+      assert.equal(d.arrivals.length, e.people);
+      assert.equal(d.ledger.food.delivered, e.food);
+      if (e.start < end) assert.equal(sol(e.start + 1).ledger.food.delivered, 0);
+    }
+    if (e.kind === 'expansion') assert.deepEqual(d.commissioned, e.targets);
+  }
+  for (const [start, stop, ids] of [[228,235,['I02']], [446,454,['O02']], [631,636,['P04','P05','P06']]]) {
+    if (start > end) continue;
+    assert.deepEqual(sol(start - 1).offline, []);
+    for (let n = start; n <= Math.min(end, stop); n++) assert.deepEqual(sol(n).offline, ids);
+    if (stop < end) assert.deepEqual(sol(stop + 1).offline, []);
+  }
+  if (end >= 75) {
+    assert.equal(sol(74).ledger.food.produced, 0);
+    closeTo(sol(75).ledger.food.produced, 2 * DAY * .62);
+  }
+  if (end >= 100) closeTo(sol(100).ledger.food.close, 1500 - (87 * 4 + 13 * 12 - 26 * 2) * .62 * DAY);
+});
+
+test('single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits', () => {
+  for (const r of [0, .17, .333, .57, .75, .84, .89, .9, .92, .94, .98, 1]) {
+    const alternate = simulate(end, r);
+    assert.equal(alternate.recovery, r);
+    for (const k of ['modules','crew','events','seed']) assert.deepEqual(alternate[k], state[k]);
+    let missing = 0;
+    for (const d of alternate.days) {
+      const base = sol(d.sol);
+      for (const k of ['sol','active','offline','eventIds','population','dust','solar','mature'])
+        assert.deepEqual(d[k], base[k]);
+      for (const k of ['food','oxygen']) assert.deepEqual(d.ledger[k], base.ledger[k]);
+      const w = d.ledger.water, G = d.active.filter(x => x[0] === 'G').length;
+      closeTo(w.produced, Math.min(d.waterCapacity, w.cap - w.open + 20*d.population*(1-r) + 1.5*G));
+      const net = w.open + w.produced;
+      closeTo(d.waterGreenhouseUsed, Math.min(1.5*G, net));
+      closeTo(d.waterResidentUsed, r === 1 ? 20*d.population :
+        Math.min(20*d.population, (net - d.waterGreenhouseUsed)/(1-r)));
+      closeTo(w.used, d.waterResidentUsed + d.waterGreenhouseUsed);
+      closeTo(w.recycled, r * d.waterResidentUsed);
+      closeTo(w.shortfall, w.demand - w.used);
+      closeTo(w.close + w.spill, w.open + w.produced + w.recycled - w.used);
+      closeTo(d.ledger.energy.demand - base.ledger.energy.demand, 2.2 * (w.produced - base.ledger.water.produced));
+      missing += w.shortfall;
+      closeTo(d.cumulativeShortfall.water, missing);
+      assert.equal(d.feasible, Object.values(d.cumulativeShortfall).every(x => x === 0));
+    }
+    if (end >= 100 && r === 0) assert.ok(missing > 0 && !alternate.days.at(-1).feasible);
+  }
+});

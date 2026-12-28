@@ -1,0 +1,18 @@
+{
+  "name": "mars-colony-1000-days",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "simulate": "node engine/export.js 1000",
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "python3 tools/audit.py",
+    "verify": "npm run check && npm test && npm run build && node tools/browser.mjs",
+    "render": "node tools/render.mjs"
+  },
+  "dependencies": {"three":"0.180.0"},
+  "devDependencies": {"esbuild":"0.28.2","playwright-core":"1.65.0"}
+}

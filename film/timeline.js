@@ -1,0 +1,76 @@
+// Index by integer frame. End times are exclusive. Sol spans are inclusive.
+// ID, start second, first/last sol, rig, target, lens, label, editorial handoff.
+export const FPS=24, DURATION=144, FRAMES=FPS*DURATION, SEED=240919;
+const rows=[
+ ['01',0,1,1,'latch','T01',58,'第一声','先听见锁扣闭合，再听回复，保留帐篷外的空间。'],
+ ['02',3,2,7,'front','T01',33,'4 人的气闸','从同侧看入口，保留 4 人居住尺度。'],
+ ['03',7,8,12,'front','I01',32,'地表以下','给井架与取水管路一个共同方向。'],
+ ['04',9,13,23,'machine','O01',42,'从空气中取氧','旋转取冰设备接压缩机，转到第二种外源。'],
+ ['05',12,24,39,'street','H01',29,'第 1 座居住舱','沿支架推向气密舱，先备床位再来人。'],
+ ['06A',16,40,40,'switch','G01',31,'把电送入种床','开关合位后，照明沿床架依次点亮。'],
+ ['06B',410/24,41,73,'garden','G01',32,'先供电，再收获','由透明围护结构看种床，保留周围荒地。'],
+ ['07A',447/24,74,75,'harvest','G01',31,'首收出库','先见空轨再推出收获箱，第一克干粮在当日入账。'],
+ ['07B',495/24,76,87,'aisle','G01',24,'第 1 批收成','沿温室走道追踪第一次收成。'],
+ ['08',23,88,88,'landing','D01',31,'来自近火轨道','第一次落地拍全支腿、接地、卸货。'],
+ ['09',26,89,150,'camp','T01',36,'从 4 人到 12 人','侧向越过原点，给下一批落地留出足够床位。'],
+ ['10',30,151,176,'cut','B01',29,'洞口之下','沿暗色断面辨认加固层，避难设施不重复算床位。'],
+ ['11',34,177,177,'dock','D01',32,'24 人到齐','在落点侧面看货物到站。'],
+ ['12',36,178,227,'front','I02',32,'两口井','保留运转节拍，交代两台机器如何互为备份。'],
+ ['13',40,228,235,'machine','I02',40,'少了一拍','切近同一机构，停止运动，水罐补差。'],
+ ['14',44,236,263,'front','I02',32,'井泵复机','回到原视点，看产量恢复。'],
+ ['15',46,264,264,'tower','D01',34,'第 3 批接驳','从塔台看 12 人与干粮进入基地。'],
+ ['16',48,265,347,'rack','P03',32,'靠光，也靠基荷','沿阵列斜向掠过固定基座。'],
+ ['17',53,348,355,'storm','P04',36,'九成光伏消失','锁定阵列与远山，画面先失去远方。'],
+ ['18',58,356,376,'storm','P04',36,'远山重新出现','同轴看尘雾散尽，基荷端继续运行。'],
+ ['19',61,377,377,'landing','D01',33,'风暴后的着陆','接地声替代恢复的稳定节拍。'],
+ ['20',63,378,445,'front','O02',32,'产能与实产','先见压缩机工作。'],
+ ['21',67,446,454,'machine','O02',39,'压缩机隔离','压缩机停机，其他设备填上流量缺口。'],
+ ['22',70,455,465,'front','O02',32,'备用量回来','回到同机位，分清储备与产量。'],
+ ['23',72,466,466,'dock','D01',32,'第 60 位居民','落货后从居住区回认地面人数。'],
+ ['24',74,467,534,'laboratory','L03',35,'走廊里的分工','沿实验室到走廊，转向第二个交通节点。'],
+ ['25',78,535,572,'pad','D02',35,'第二发射坪','保留空坪，辨认与第一坪的间距。'],
+ ['26',82,573,573,'landing','D02',30,'换一个入口','原地构图接船，核对第二坪开始使用。'],
+ ['27',85,574,630,'rack','P06',31,'七路发电','太阳板与传输端的秩序建立节奏。'],
+ ['28',89,631,636,'blackout','P06',33,'汇流排断开','耳朵先察觉缺拍，看到断开的 3 路和储电下降。'],
+ ['29',94,637,669,'blackout','P06',33,'重新充电','固定角度追踪恢复，电池随后回填。'],
+ ['30',97,670,670,'tower','D02',33,'第 84 位居民','从已恢复的电站引向新着陆。'],
+ ['31',99,671,779,'homes','H06',34,'生活区向南扩展','沿居住区侧向移动，让同规格舱体成为尺子。'],
+ ['32',104,780,780,'dock','D02',32,'接驳频率','在舷侧核对货重。'],
+ ['33',106,781,871,'water','I05',31,'水的去向','回到采水区，在扩建之间显示净补水。'],
+ ['34',111,872,872,'tower','D02',34,'单次增员 16 人','俯视着陆姿态与本批名单。'],
+ ['35',113,873,927,'garden','G09',34,'温室的代价','从供水接到日光下的种床。'],
+ ['36',117,928,936,'storm','P10',34,'第 2 次尘锋','保留近处框架，远处对比度消退。'],
+ ['37',121,937,945,'inside','G10',25,'热控仍在耗电','切入温室，从内部看风暴退去。'],
+ ['38',125,946,966,'pad','D02',35,'等候最后一艘船','留出空坪和无乐时间。'],
+ ['39',127,967,967,'landing','D02',31,'3 吨口粮','记录完整着陆动作，最后一批进入名册。'],
+ ['40',131,968,999,'line','H07',31,'最后一排常住床位','由地面观察逐段扩张，保留人的尺度。'],
+ ['41',136,1000,1000,'reveal','T01',38,'赤昼 · 第 1000 个火星日','第一次交代全阵与原点，最后一声来自起点。']
+];
+export const shots=rows.map(([id,start,lo,hi,rig,target,mm,title,why],i)=>({id,start,lo,hi,rig,target,mm,title,why,end:rows[i+1]?.[1]??DURATION,first:start*FPS,last:(rows[i+1]?.[1]??DURATION)*FPS-1}))
+// Dwell on an actuator cue while still reserving >=1 frame for every other sol.
+const holdFrames={74:9,151:26,236:10,455:16,535:35,637:13,946:13}
+function boundary(s,day){
+ const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
+ if(!k)return s.first
+ if(hold)return s.first+hold+Math.ceil((k-1)*(f-hold)/(n-1)-1e-8)
+ return s.first+Math.ceil(k*f/n-1e-8)
+}
+export const frameOf=(sol,phase=0)=>{
+  const s=shots.find(s=>s.lo<=sol&&sol<=s.hi)
+  if(!s)throw RangeError('Sol outside the film')
+  const a=boundary(s,sol),b=boundary(s,sol+1)-1
+  return a+Math.round((b-a)*Math.max(0,Math.min(1,phase)))
+}
+export function atFrame(value) {
+ const frame=Math.min(FRAMES-1,Math.max(0,Math.round(value)))
+ const shot=shots.find(s=>frame<=s.last)
+ let sol=shot.lo
+ while(sol<shot.hi&&frame>=boundary(shot,sol+1))sol++
+ const a=frameOf(sol),b=frameOf(sol,1)
+ return {frame,shot,sol,seconds:frame/FPS,phase:a===b?0.8:(frame-a)/(b-a),u:(frame-shot.first)/(shot.last-shot.first)}
+}
+export function tc(f) {
+ let a=Math.floor(f/FPS);
+ return [Math.floor(a/3600),Math.floor(a/60)%60,a%60,Math.floor(f)%FPS].map(i=>String(i).padStart(2,'0')).join(':')
+}
+export const chapterList=[[0,'第一顶帐篷'],[16,'先耗电的温室'],[30,'熔岩管与水罐'],[48,'失去阳光'],[63,'制氧冗余'],[78,'第二发射坪'],[89,'六天储电试验'],[106,'水回收率'],[117,'第二次尘暴'],[127,'最后一船']]

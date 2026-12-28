@@ -1,0 +1,132 @@
+import * as T from 'three'
+import {createWorld,layout} from '../scene/index.js'
+import {anchors} from '../scene/layout.js'
+import {atFrame,frameOf} from '../film/timeline.js'
+import {directed,viewMatrix,inspection,cameraAt} from '../film/camera.js'
+
+// Physical depth-of-field and camera shutter on a linear HDR buffer.
+// A 36mm gate and the actual focus distance produce the disk of confusion.
+// The camera path is evaluated twice, so single-frame seeks match forward playback.
+function lens(r,w,h,msaa=2){
+ const cap=r.extensions.has('EXT_color_buffer_float')
+ const rt=new T.WebGLRenderTarget(w,h,{type:cap?T.HalfFloatType:T.UnsignedByteType,depthTexture:new T.DepthTexture(w,h),samples:msaa})
+ const stage=new T.Scene(),quadCam=new T.OrthographicCamera(-1,1,1,-1,0,1)
+ const uniforms={raw:{value:rt.texture},depth:{value:rt.depthTexture},inv:{value:new T.Matrix4()},prev:{value:new T.Matrix4()},wh:{value:new T.Vector2(w,h)},params:{value:new T.Vector4()},stop:{value:1}}
+ const shader=new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms,
+ vertexShader:'varying vec2 st; void main(){st=uv;gl_Position=vec4(position.xy,0.,1.);}',
+ fragmentShader:`
+ varying vec2 st; uniform sampler2D raw,depth;uniform mat4 inv,prev;uniform vec2 wh;
+ uniform vec4 params;uniform float stop;
+ float linearZ(float d){return (params.x*params.y)/(params.y-d*(params.y-params.x));}
+ void main(){
+  float d=texture2D(depth,st).x;
+  float z=linearZ(d);
+  vec4 world=inv*vec4(st*2.-1.,d*2.-1.,1.);
+  vec4 p=prev*world;
+  vec2 vel=clamp((p.xy/p.w-(st*2.-1.))*.25*wh,vec2(-18.),vec2(18.));
+  float focus=params.z, f=params.w/1000.;
+  float coc=clamp(.5*wh.x*abs((f*f/stop)*(z-focus)/(z*max(.01,focus-f)))/.036,0.,wh.x*.006);
+  vec3 rgb=texture2D(raw,st).rgb;
+  if(coc>.45||dot(vel,vel)>1.){
+   float weights=1.;
+   for(int i=0;i<13;i++){
+    float q=(float(i)+.5)/13.;
+    float a=2.39996323*float(i);
+    vec2 pos=st+(vec2(cos(a),sin(a))*sqrt(q)*coc+vel*(fract(7.*q)-.5))/wh;
+    float dist=linearZ(texture2D(depth,pos).x);
+    float weight=(dist<z*.935&&dist<focus*1.1)?.12:1.;
+    rgb+=texture2D(raw,pos).rgb*weight;weights+=weight;
+   }
+   rgb/=weights;
+  }
+  float radius=dot(st-vec2(.5),st-vec2(.5));
+  rgb*=1.015-.47*radius*radius-.16*radius;
+  gl_FragColor=vec4(max(rgb,0.),1.);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+ }`})
+ const quad=new T.Mesh(new T.PlaneGeometry(2,2),shader);stage.add(quad)
+ return {draw(scene,cam,preset,pv,prior){
+   r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
+   r.render(scene,cam)
+   uniforms.inv.value.copy(pv).invert();uniforms.prev.value.copy(prior)
+   uniforms.params.value.set(cam.near,cam.far,preset.focus,preset.mm)
+   uniforms.stop.value=preset.aperture||6
+   r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
+ },dispose(){rt.dispose();quad.geometry.dispose();shader.dispose()}}
+}
+export function createStage(canvas,state,{cinema=false,msaa=2}={}){
+ const r=new T.WebGLRenderer({canvas,alpha:false,antialias:!cinema,preserveDrawingBuffer:true,powerPreference:'high-performance'})
+ r.setPixelRatio(1);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1
+ r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.autoClear=false
+ const gl=r.getContext(), ext=gl.getExtension('WEBGL_debug_renderer_info')
+ const renderer=ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):'WebGL2'
+ const world=createWorld(T,state)
+ const cam=new T.PerspectiveCamera(),priorCam=new T.PerspectiveCamera(),ray=new T.Raycaster()
+ let w=1,h=1,post=null,views=[],last,exportState
+ function resize(width,height){
+   if(w===width&&h===height)return
+   w=width;h=height;r.setSize(width,height,false)
+   post?.dispose();post=cinema?lens(r,w,h,msaa):null
+ }
+ function draw(frame,opt={}){
+  const clock=atFrame(frame),day=state.days[clock.sol-1],id=day.active.includes(opt.selected)?opt.selected:clock.shot.target
+  const options={quality:cinema||opt.film?'film':'live',phase:clock.phase,selected:id}
+  const mode=opt.mode||'film',quad=mode==='multi'
+  const list=quad?['whole','inspection','macro','pov']:opt.compare?[mode,mode]:[mode]
+  const cw=quad||opt.compare?Math.floor(w/2):w,ch=quad?Math.floor(h/2):h
+  r.setScissorTest(false);r.setViewport(0,0,w,h);r.clear()
+  views=[]
+  list.forEach((kind,i)=>{
+   const x=cw*(i%2),y=quad?ch*(1-Math.floor(i/2)):0,aspect=cw/ch
+   const current=i===1&&opt.compare?opt.compare.days[day.sol-1]:day
+   const preset=kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
+   const target=kind==='film'?clock.shot.target:id
+   world.update(current,clock.seconds,{...options,selected:target,section:!!preset.section,eye:preset.eye})
+   const matrix=viewMatrix(T,cam,preset,aspect)
+   const view={x,y,w:cw,h:ch,kind,preset,target,camera:cam.clone()}
+   views.push(view)
+   if(post&&list.length===1){
+    const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
+    post.draw(world.scene,cam,preset,matrix,prev)
+   }else{
+    r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam)
+   }
+  })
+  r.setScissorTest(false)
+  last={...clock,day,mode,id}
+  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target})=>({preset,kind,target})),width:w,height:h}
+  return exportState
+ }
+ function pick(x,y) {
+  const px=x*w,py=(1-y)*h, v=views.find(t=>px>=t.x&&px<t.x+t.w&&py>=t.y&&py<t.y+t.h)
+  if(!v)return null
+  ray.setFromCamera({x:2*(px-v.x)/v.w-1,y:2*(py-v.y)/v.h-1},v.camera)
+  const selectable=[]
+  world.scene.traverseVisible(o=>{ if(o.isMesh&&!o.isSkinnedMesh&&!o.isInstancedMesh&&o.material?.opacity!==0){
+    let p=o;while(p&&!(p.userData.moduleId||p.userData.crewId))p=p.parent
+    if(p)selectable.push(o)
+  }})
+  const hits=ray.intersectObjects(selectable,false)
+  for(const hit of hits){
+    let o=hit.object
+    while(o){
+      if(o.userData.crewId)return o.userData.crewId
+      if(o.userData.moduleId)return o.userData.moduleId
+      o=o.parent
+    }
+  }
+  return null
+ }
+ function project(id,idx=0){
+  const a=anchors[id]?.center,v=views[idx]
+  if(!a||!v)return null
+  const p=new T.Vector3(...a).project(v.camera)
+  return [(v.x+(p.x*.5+.5)*v.w)/w,1-(v.y+(p.y*.5+.5)*v.h)/h,p.z]
+ }
+ function census(){
+   const visible=map=>[...(map??[])].filter(([id,obj])=>{let p=obj;while(p){if(!p.visible)return false;p=p.parent}return true}).map(([id])=>id)
+   return {frame:last.frame,sol:last.sol,selected:last.id,mode:last.mode,visible:visible(world.objects),crew:visible(world.crewObjects),ships:visible(world.vehicles),drawCalls:r.info.render.calls,triangles:r.info.render.triangles,geometries:r.info.memory.geometries,renderer,width:gl.drawingBufferWidth,height:gl.drawingBufferHeight}
+ }
+ return {resize,draw,pick,project,census,renderer,world,r,cam,get record(){return exportState},dispose(){world.dispose();post?.dispose();r.dispose()}}
+}

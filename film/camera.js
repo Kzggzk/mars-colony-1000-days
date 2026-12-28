@@ -1,0 +1,84 @@
+// One spatial authority for the film, the interactive viewer and sound positions.
+import {layout,anchors} from '../scene/layout.js'
+import {atFrame,shots} from './timeline.js'
+const mix=(a,b,u)=>a+(b-a)*u
+const lerp=(a,b,u)=>a.map((v,i)=>mix(v,b[i],u))
+const add=(a,b)=>a.map((v,i)=>v+b[i])
+const pace=t=>t*t*(3-2*t)*.78+t*.22
+const mag=x=>Math.hypot(...x)
+const minus=(a,b)=>a.map((v,i)=>v-b[i])
+function camera(eye,at,mm=35,aperture=6,section=false){
+ return {eye,at,mm,aperture,section,focus:mag(minus(eye,at))}
+}
+export function directed(clock){
+ const {u,seconds,shot}=clock,{target:id,mm,rig}=shot
+ const a=anchors[id],c=a.center,s=pace(u),m=s-.5
+ const point=(pos,look=c,ap=6,section=false)=>camera(pos,look,mm,ap,section)
+ const move=(lo,hi,look=c,ap=6,section=false)=>point(lerp(lo,hi,s),look,ap,section)
+ const rel=(lo,hi,look=c,ap=6)=>move(add(c,lo),add(c,hi),look,ap)
+ switch(rig){
+  case 'latch':return move(add(a.close,[.04,.055,.31]),add(a.close,[-.18,.043,.11]),add(a.macro,[.085,.057,.01]),5.6)
+  case 'machine':return move(add(a.close,[-.55,.13,.66]),add(a.close,[.52,-.18,.12]),a.macro,4.5)
+  case 'harvest':return move([32.25,2.38,9.50],[31.67,1.42,9.87],[29.02,.76,5.98],6.3)
+  case 'switch':return move(add(a.close,[1.18,.3,.51]),add(a.close,[.35,.2,.24]),a.macro,6.3)
+  case 'street':return rel([14,2.4,17],[8,.2,17],add(c,[0,-.45,0]),7)
+  case 'aisle':
+  case 'inside':{
+    const step=seconds*7.82
+    return point(add(a.eye,[s*3.5,Math.sin(step)*.017,Math.sin(step*.5)*.023]),add(a.pov,[0,-.05,.1*m]),4)
+  }
+  case 'garden':return rel([16,8,16],[7,4,19],add(c,[.4,-.3,.1]))
+  case 'front':return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
+  case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
+  case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
+  case 'tower':return rel([6,39,-28],[-4,36,-29],add(c,[0,1.4,0]))
+  case 'cut':return move(add(a.section,[3,4,1]),add(a.section,[-3,1,5]),add(c,[0,-3,0]),6,true)
+  case 'pad':return rel([-30,22,26],[-21,14,33],add(c,[0,-.6,0]))
+  case 'rack':return rel([17,10,21],[1,8,25],add(c,[0,.25,0]))
+  case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
+  case 'camp':return move([48,48,82],[21,55,90],[6,1,4],10)
+  case 'water':return rel([-9,6,22],[11,7.5,23],add(c,[0,-.6,0]))
+  case 'laboratory':return rel([18,5,15],[7,9,19],c,5)
+  case 'homes':return move([46,18,101],[46,24,62],[1,5,57],9)
+  case 'blackout':return move([124,41,96],[124,41,96],[89,2,39],8)
+  case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
+  case 'reveal':return move([102,135,282],[-7,161,318],[14,0,11],11)
+  default:throw Error('Unknown rig '+rig)
+ }
+}
+export function inspection(kind,id,day,aspect=1.6){
+ const a=anchors[id]??anchors.T01
+ const crowd=Math.max(1,day.moduleCount)
+ if(kind==='whole'){
+   const active=day.active.map(k=>layout[k])
+   const x0=Math.min(...active.map(q=>q.x-q.radius)),x1=Math.max(...active.map(q=>q.x+q.radius)),z0=Math.min(...active.map(q=>q.z-q.radius)),z1=Math.max(...active.map(q=>q.z+q.radius))
+   const target=[(x0+x1)/2,1.2,(z0+z1)/2]
+   const wide=x1-x0,high=z1-z0
+   const dist=Math.max(29,(wide*.90+high*.39)*.98,(wide*.41+high*.92)*.64*aspect)
+   return camera(add(target,[dist*.39,dist*.655,dist*.643]),target,28,11)
+ }
+ if(kind==='macro')return camera(a.close,a.macro,44,5)
+ if(kind==='pov')return camera(a.eye,a.pov,21,4.5)
+ if(kind==='section')return camera(a.section,add(a.center,[0,id[0]==='B'?-3:-.8,0]),24,8,true)
+ if(kind==='bird')return camera(add(a.center,[0,44,.15]),a.center,30,7)
+ if(kind==='inspection'&&id[0]==='D')return camera(a.front,add(a.center,[0,2.5,0]),26)
+ return camera(a.front,a.center,28)
+}
+export function cameraAt(frame){return directed(atFrame(frame))}
+export function viewMatrix(three,cam,preset,aspect){
+ cam.position.fromArray(preset.eye)
+ cam.up.set(0,1,0)
+ cam.aspect=aspect
+ // A portrait device uses the 20.25 mm side of the 16:9 gate.
+ const gate=36/Math.max(1,aspect)
+ cam.fov=2*Math.atan(gate/(2*preset.mm))*180/Math.PI
+ cam.lookAt(...preset.at)
+ cam.near=Math.max(.022,Math.min(4,preset.focus*.012))
+ cam.far=3600
+ cam.updateProjectionMatrix();cam.updateMatrixWorld()
+ return new three.Matrix4().multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse)
+}
+export function positionTable(){
+ return shots.map(s=>({id:s.id,sol:s.lo,through:s.hi,frame:s.first,end:s.last,mm:s.mm,start:cameraAt(s.first),finish:cameraAt(s.last)}))
+}
+

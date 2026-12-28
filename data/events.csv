@@ -1,0 +1,3 @@
+id,kind,start,peak,end,targets,title,description,people,food,peakDust
+E01,expansion,40,40,40,G01,温室接通,首批作物开始生长。当天开始补水与供电，满 35 个火星日后首次收获。,0,0,
+E02,supply,88,88,88,D01,D01 · 8 人抵达,近火轨道接驳船在 D01 降落。8 人当天入住，850 kg 预置干粮一次入库。,8,850,

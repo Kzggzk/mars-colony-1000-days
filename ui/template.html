@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111416"><title>赤昼 · 火星殖民地 1000 天</title>
+<style>/*CSS*/</style></head>
+<body>
+<svg id="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.4a1 1 0 0 1 1.54-.84L21 11.18a1 1 0 0 1 0 1.64L7.54 21.44A1 1 0 0 1 6 20.6Z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16" stroke-width="4.2"/></symbol>
+<symbol id="i-previous" viewBox="0 0 24 24"><path d="M5 5v14M19 5l-10 7 10 7z"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7z"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.2" cy="10.2" r="6.8"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5v9l-9 5-9-5z M3 8l9 5 9-5M12 13v9"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM15 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 5h12v14H3zM15 10l6-3v10l-6-3z"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.8"/><path d="M2 12h5m10 0h5M12 2v5m0 10v5"/></symbol>
+<symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.6"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M3 15v5h18v-5m-9 0V3m-5 7 5 5 5-5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 4h16v16H4zm11 0v16"/></symbol>
+<symbol id="i-dot" viewBox="0 0 24 24"><path d="M12 3s-6 7-6 11a6 6 0 1 0 12 0c0-4-6-11-6-11z"/></symbol>
+<symbol id="i-oxygen" viewBox="0 0 24 24"><circle cx="10" cy="13.5" r="7.3"/><circle cx="17.5" cy="7" r="3.6"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M4 22 17 8m-9 10C3 8 11 5 21 3c-1 12-5 18-13 15Z"/></symbol>
+<symbol id="i-energy" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2 20v-1c0-6 14-6 14 0v1m1-15c4 1 4 5 0 6m1 4c3 1 4 2 4 5"/></symbol>
+</defs></svg>
+<div id="shell">
+<header>
+ <div class="brand">
+ <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#ff774c"/><path d="M1 17h29M1 22h22M2 27h15M2 32h11" fill="none" stroke="#101518" stroke-width="2.6"/><path d="m6 41 34-34" stroke="#101518" stroke-width="3.3"/><circle cx="40" cy="7" r="3.2" fill="#ffe1b8"/></svg>
+ <div><h1>赤昼<span> / </span> SOL 1000</h1><p>火星殖民地 1000 天</p></div></div>
+ <div class="location"><i></i>阿卡迪亚拟址 <b>·</b> 模拟重建</div>
+ <button id="screening" class="hot" title="从第 1 帧播放正片"><svg><use href="#i-play"/></svg>观看正片</button>
+ <div class="search"><svg><use href="#i-search"/></svg><input id="find" aria-label="按编号、名称或火星日检索" autocomplete="off" spellcheck="false" placeholder="找模块、成员或日期"><kbd>/</kbd><div id="results" hidden></div></div>
+ <button id="help" class="icon" aria-label="操作与来源" title="操作与来源"><svg><use href="#i-about"/></svg></button>
+</header>
+<main>
+ <section id="stage" aria-label="三维基地">
+ <canvas id="space" tabindex="0" aria-label="拖动旋转，滚轮缩放，点选对象查阅"></canvas>
+ <div id="views"></div>
+ <div id="readout"><div class="solar"><small>SOL</small> <strong id="day">1</strong> <span id="terminus"></span></div>
+ <div id="meta"></div><div id="sky"></div></div>
+ <div id="maplabels"></div>
+ <div id="sceneMessage"></div>
+ <nav id="viewbar" aria-label="视角">
+ <button data-mode="whole"><svg><use href="#i-home"/></svg>总览</button><button data-mode="inspection">近景</button><button data-mode="pov">第一视角</button><button data-mode="macro">微距</button><button data-mode="section">剖视</button><button data-mode="multi" title="同时看 4 个机位"><svg><use href="#i-grid"/></svg>四屏</button>
+ </nav>
+ <div id="cameraTools"><button data-act="zoom-in" aria-label="放大" title="放大"><svg><use href="#i-plus"/></svg></button><button data-act="zoom-out" aria-label="缩小" title="缩小"><svg><use href="#i-minus"/></svg></button><button data-act="focus" title="定位当前对象" aria-label="定位当前对象"><svg><use href="#i-target"/></svg></button><button data-act="labels" title="切换编号" aria-label="切换编号">ID</button></div>
+ <div class="caption" id="caption" hidden></div>
+ <button id="inspect" title="查看当前对象" aria-label="查看当前对象"></button>
+ <div class="sceneFoot"><div id="cameraStat"></div><button class="chip" id="returnCam" hidden>接回正片</button></div>
+ <div id="loading"><span></span>正在装配三维场景</div>
+ </section>
+ <aside>
+  <nav id="tabs" aria-label="查阅面板"><button data-tab="life">四环</button><button data-tab="events">事件</button><button data-tab="object">对象</button><button data-tab="test">对照</button></nav>
+  <div id="panel"></div>
+ </aside>
+</main>
+<footer>
+ <div id="ruler"><div id="track"><div id="fill"></div></div><div id="ticks"></div><input id="scrub" type="range" min="0" max="3455" value="0" aria-label="按帧定位"><div id="marks"></div><div id="tip" hidden></div></div>
+ <div id="transport">
+  <button class="circle" id="play" title="播放或暂停（空格）" aria-label="播放或暂停"><svg><use href="#i-play"/></svg></button>
+  <button data-act="prevDay" title="上一个火星日" aria-label="上一个火星日" class="icon"><svg><use href="#i-previous"/></svg></button><button data-act="nextDay" title="下一个火星日" aria-label="下一个火星日" class="icon"><svg><use href="#i-next"/></svg></button>
+  <div class="field"><label for="jump">SOL</label><input type="number" min="1" value="1" id="jump" aria-label="跳到火星日"></div>
+  <button data-act="prev" aria-label="上一帧" title="上一帧 (←)" class="icon step"><svg><use href="#i-left"/></svg></button><div class="clock" title="时、分、秒、帧"><span id="timecode"></span><em id="run"></em></div><button data-act="next" aria-label="下一帧" title="下一帧 (→)" class="icon step"><svg><use href="#i-right"/></svg></button>
+  <div class="spacer"></div>
+  <select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
+  <button id="cc" title="切换字幕" aria-label="字幕">中</button>
+  <button id="audio" title="声音开关" class="icon" aria-label="声音开关"><svg><use href="#i-sound"/></svg></button>
+  <button id="take" title="导出新镜头" aria-label="导出新镜头"><svg><use href="#i-cam"/></svg><span>导出镜头</span></button>
+  <button id="collapse" class="icon" aria-label="显示或收起面板" title="显示或收起面板"><svg><use href="#i-expand"/></svg></button>
+  <button id="fullscreen" class="icon" aria-label="全屏" title="全屏"><svg><use href="#i-full"/></svg></button>
+ </div>
+</footer>
+</div>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<dialog id="modal"><div class="dialogBar"><b id="dialogTitle"></b><button class="icon" aria-label="关闭" data-act="close"><svg><use href="#i-x"/></svg></button></div><div id="dialogBody"></div></dialog>
+<audio id="soundtrack" preload="auto" src="/*MIX*/"></audio>
+<script>/*BUNDLE*/</script></body></html>
