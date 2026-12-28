@@ -1,4 +1,5 @@
 // One spatial authority for the film, the interactive viewer and sound positions.
+import {permitSpec} from '../scene/permit.js'
 import {overviewFit} from './survey.js'
 import {layout,anchors} from '../scene/layout.js'
 import {landingPose,cargoKinematics} from '../scene/motion.js'
@@ -88,7 +89,7 @@ export function directed(clock){
     return move(add(o,[6.75,2.68,12.44]),add(o,[5.42,1.08,11.43]),add(o,lerp([0,1.85,4.69],[0,1.07,6.41],s)),7.1)
   }
   case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
-  case 'cabin':return cabinView(id,clock.phase,shot.slot,shot.crewId)
+  case 'cabin':return cabinView(id,clock.phase,shot.slot,shot.crewId,clock.sol>=872?clock.seconds:undefined)
   case 'tower':{
     const follow=shot.id==='15B'?0:10*Math.pow(Math.max(0,1-u/.66),2)
     return rel([11,30,22],[9,28,23],add(c,[0,1.2+follow,1.1]))
@@ -135,8 +136,19 @@ export function directed(clock){
   case 'roster':{
     const {altitude,suspension}=landingPose(clock.phase)
     const o=[layout[id].x,altitude+suspension,layout[id].z]
+    if(shot.id==='34A')return point(lerp(add(o,[-1.98,14.14,3.16]),add(o,[-1.50,13.56,3.49]),s),add(o,[.04,5.86,.05]),8.5,true)
     return point(lerp(add(o,[-.13,15.63,3.54]),add(o,[.28,14.54,3.92]),s),add(o,[0,5.61,.16]),9,true)
   }
+  case 'handover':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[-6.88,3.94,18.92]),add(o,[-6.48,3.46,18.31]),add(o,[0,4.03-.27*s,4.17+.92*s]),8)
+  }
+  case 'permit':{
+    const q=permitSpec.face
+    return move(add(q,[.56,.39,6.30]),add(q,[.18,.16,5.61]),q,9)
+  }
+  case 'homesEast':return rel([15.7,3.33,17.2],[13.2,2.16,16.77],add(c,[-.93,-.84,2.05]),8)
+  case 'sampleLab':return point(lerp(add(a.cellsEye,[.65,.32,.51]),add(a.cellsEye,[-.57,-.1,-.24]),s),a.cells,9,true)
   case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
   case 'residents':return move([-8.35,3.4,43.2],[-5.5,2.98,42.1],[0,2.05,29.29],7.1)
   case 'bunks':return move([-24.55,7.9,40.5],[-24,7.35,39.6],[-24,2.76,23.55],8,true)
@@ -151,7 +163,7 @@ export function directed(clock){
     return move(add(o,[5.97,2.04,10.42]),add(o,[5.55,1.68,10.57]),add(o,[.27,1.64-.73*s,4.86+1.83*s]),8.5)
   }
   case 'coupler':return move([128.94,.85,103.80],[128.69,.72,103.68],[126.79,.862,102.22],8)
-  case 'water':return rel([18.5,8.9,26.6],[22.25,11.78,28.42],add(c,[5.35,-.61,0]))
+  case 'water':return move([-122,60,-59],[-119,63,-35],[-60,1.7,-48],11)
   case 'balance':return move(add(a.waterEye,[.32,.22,.63]),add(a.waterEye,[-.12,.17,.1]),a.waterGrid,7.1)
   case 'laboratory':return point(lerp(add(c,[18,5,15]),add(c,[7,9,19]),pace((clock.frame-1796)/75)),c,5)
   case 'earthwork':return move([57,59,101],[60,58.8,98],[132,0,64],9)
@@ -169,6 +181,7 @@ export function inspection(kind,id,day,aspect=1.6){
    const {eye,at,mm}=overviewFit(day,aspect)
    return camera(eye,at,mm,11)
  }
+ if(id==='L06'&&kind==='macro')return camera(a.cellsEye,a.cells,Math.min(51,54*aspect,71/aspect),9,true)
  if(id==='I06'&&kind==='macro')return camera(a.waterEye,a.waterGrid,Math.min(46,44*aspect,68/aspect),8)
  if(id==='P07'&&kind==='macro')return camera(a.tripEye,a.trip,34*Math.min(1,aspect,1.82/aspect),8)
  if(id==='P07'&&kind==='pov')return camera([139.55,1.68,39.41],a.store,34*Math.min(1,aspect,1.82/aspect),7)

@@ -40,7 +40,7 @@ export function validateTrack(state,track){
 export function clipAt(track,frame){
  if(frame<track.start||frame>track.last||!Number.isInteger(frame))throw RangeError('Outside camera take')
  if(track.style==='original')return directed(atFrame(frame))
- if(track.style==='cabin')return cabinView(track.id,atFrame(frame).phase,track.slot,track.crewId)
+ if(track.style==='cabin')return cabinView(track.id,atFrame(frame).phase,track.slot,track.crewId,track.sol>=872?frame/FPS:undefined)
  const p=track.origin
  if(track.style==='lock')return p
  const t=(frame-track.start)/Math.max(1,track.last-track.start)

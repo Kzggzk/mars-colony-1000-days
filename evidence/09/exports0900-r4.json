@@ -1,0 +1,90 @@
+{
+  "result": "PASS",
+  "app": "app0900-r4",
+  "files": {
+    "SOL-900-r93.000.csv": "cd2dc08442af383b94dbfaf94dfc35a7eddf9185525ecac6ec4fdab68cc5e50d",
+    "SOL-900-r90.000.csv": "14c6c7dfea128d02cb5df550b1a7fb5c14610c370143d008d6efa2e83305d68d",
+    "SOL-872-D02-f2710.camera.json": "b2d3c7316fb8e4ef5a192a0279448f9527b72746984b5d36540eaa8e6a3e477a",
+    "result.json": "1d0aceb4067171c340206035bcbbf16f46b1cf7bac38958a897b75855f6717bb",
+    "05-water.jpg": "69545259b749a3163af42c87e4d25e2aacafe2d80d0b4b689f2c16f08474920f",
+    "05-stores.jpg": "e98e8937fcf461575c162ee5c67b399579e2ab731ff0111da20a3ad89fadceca",
+    "05-return.jpg": "3e56947d04c1c520eebaf41ece41c89ef4d5ae2c5163763de8a2beae6f65c552",
+    "05-margin.jpg": "5fd2da1bb3d4035017c4ab7d4e0c737b58612bee72a98fb19da1de7a5379e006",
+    "05-permit.jpg": "a930c62c6c103a5787ade275067b0cd05bffdc0edbddd512ef4cc9ce856a96e2",
+    "05-compare.jpg": "b06c2dc37dd83170d94ec6b83b9f6d05ef90916141ed148da71fa34fed663e9a"
+  },
+  "source": "29b595989e47076f18965ca44aa7b8885885f8337ac43edcb6b334a7c2048cfe",
+  "variant": "21b1e4ac01cce03b98540459a67711f292436b15854abbd264244b1cf033f1a9",
+  "clock": "66e9531ddede50f1e4903ebaa49f5cb4956689f03e3e4397d2456eb04a0f6750",
+  "card": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+  "cells": 140400,
+  "maxError": 0,
+  "frames": 47,
+  "checks": 564,
+  "storedPairs": [
+    [
+      3200,
+      0
+    ]
+  ],
+  "eyeVsRoundedClock": 4.778353428491755e-07,
+  "readouts": {
+    "readings": [
+      [
+        2735,
+        "HOLD · 180.00 mm"
+      ],
+      [
+        2752,
+        "HOLD · 1.60 mm"
+      ],
+      [
+        2753,
+        "EXIT · 触极"
+      ],
+      [
+        2752,
+        "HOLD · 1.60 mm"
+      ],
+      [
+        2753,
+        "EXIT · 触极"
+      ]
+    ],
+    "grid": [
+      "677.0",
+      "192.0",
+      "192.0",
+      "485.0"
+    ],
+    "nums": [
+      "173.3",
+      "240.5",
+      "173.3",
+      "677.0",
+      "0.0",
+      "48.5"
+    ],
+    "visor": {
+      "eye": [
+        127.47085091956444,
+        6.172923973101514,
+        96.49149847783535
+      ],
+      "at": [
+        127.70981504176619,
+        6.174,
+        97.03767821869648
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "mm": 17,
+      "aperture": 6.3,
+      "focus": 0.596168867738559,
+      "section": false
+    }
+  }
+}

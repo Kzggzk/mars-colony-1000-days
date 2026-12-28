@@ -3,6 +3,7 @@ import {rampSpec,cargoKinematics,landingPose,cabinSpec,cabinStation} from './mot
 import {casing,plaque} from './habitat.js';
 import {fitCabin} from './cabin.js';
 import {layout} from './layout.js';
+import {fitPermit} from './permit.js';
 import {receiver,manifest} from './receipt.js';
 import {fitTerminal} from './terminal.js';
 
@@ -343,10 +344,12 @@ export function pad(k,rec,root,vehicles,events){
   const relevant=events.filter(e=>e.kind==='supply'&&e.targets.includes(rec.id));
   const cabin=fitCabin(k,body,layout[rec.id],relevant);
   const batch=east?palletDocument(k,cargo,relevant):null;
+  const full=relevant.find(e=>e.id==='E16');
+  const permit=full?fitPermit(k,cover,pips,full):null;
   const intake=relevant.find(e=>e.id==='E15');
   const receive=intake?receiver(k,root,intake):null;
   const reset=()=>{
-    receive?.(null);batch?.(null);cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
+    permit?.(null);receive?.(null);batch?.(null);cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
     cover.visible=true;pips.forEach(p=>p.visible=false);
   };
   const update=(day,time,opt)=>{
@@ -364,6 +367,7 @@ export function pad(k,rec,root,vehicles,events){
     plume.position.y=.725*(1-plume.scale.y);
     cover.visible=!opt.cut;frame.visible=!!opt.cut;
     pips.forEach((p,i)=>p.visible=i<flight.people&&phaseT>=.58);
+    permit?.(flight,day.arrivals,phaseT);
     const travel=cargoKinematics(phaseT);
     cargo.position.set(0,travel.y,travel.z);cargo.rotation.x=travel.pitch;
     axles[0].rotation.x=travel.rear.spin-travel.pitch;

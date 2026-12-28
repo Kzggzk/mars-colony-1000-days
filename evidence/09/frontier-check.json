@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "through": 900,
+  "intervals": 405450,
+  "exactBounds": 900,
+  "inRange": 747,
+  "engineTrials": 1494,
+  "fields": 18558,
+  "maxError": 1.303931185248075e-9,
+  "final": {
+    "from": 264,
+    "to": 900,
+    "gross": 1722560,
+    "garden": 13392,
+    "mine": 169408,
+    "start": 3200,
+    "missing": 1563344,
+    "intervals": 405450,
+    "ratio": "97709/107660",
+    "percent": 90.75701281813116,
+    "low": 90.757,
+    "high": 90.75800000000001
+  },
+  "inputs": {
+    "evidence/09/frontier.json": "a3dd9b1d953b2c1ca9eec84ca4bfcd0170dd17aad6fd394bdd6219b326fbbb4d",
+    "ui/margin.js": "5a9b91c4018db7896ed36f8155166f1069415b323b7ef4df7f3166f8a5e9ab04",
+    "engine/index.js": "5b15e7da5ebcc43d66b474d35b4463842694b5b3bcdc86ea6a104577f17f4ad0",
+    "tools/frontier-compare.mjs": "74f5ff4cb4dbfcd0409ff2de5f592a243230f22f0e52d5066d1a6315e3114e63",
+    "data/state.json": "29b595989e47076f18965ca44aa7b8885885f8337ac43edcb6b334a7c2048cfe"
+  }
+}

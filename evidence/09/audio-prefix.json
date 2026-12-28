@@ -1,0 +1,17 @@
+{
+  "result": "PASS",
+  "priorFrames": 2611,
+  "newFrames": 2800,
+  "tailFadeExcludedFrames": 12,
+  "checkedFrames": 2599,
+  "sharedStreams": 287,
+  "newStreams": 22,
+  "prefixSHA256": {
+    "mix": "13fefe6d56e0a69af46a8774f1567a55461982db56ebea261f12325e45a54f5f",
+    "foley": "7f4534a7b9d388d22c8e3a9bc06d331102588fc5eadc1b35cbb3381890e1a2a5",
+    "dialogue": "07800a76cfb8a3f61efc8a128e5a0f20dd74856a595421de151540bff9baff37",
+    "score": "bc6f5d61f335332b59a3a16f9f5eb8c6825b0bd4e22e583981a8def90afd0ced",
+    "ambience": "ee4a80da34484d8c415de2cba25a0bc7b085ab33f39400bcee0af2bb7a111590"
+  },
+  "samplesPerChannel": 5198000
+}

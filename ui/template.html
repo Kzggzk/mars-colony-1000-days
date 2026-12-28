@@ -2,7 +2,8 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#111416"><title>赤昼 · 火星殖民地 1000 天</title>
-<style>/*CSS*/</style></head>
+<style>/*CSS*/
+</style></head>
 <body>
 <svg id="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs>
 <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.4a1 1 0 0 1 1.54-.84L21 11.18a1 1 0 0 1 0 1.64L7.54 21.44A1 1 0 0 1 6 20.6Z"/></symbol>
@@ -53,6 +54,7 @@
  <button data-mode="whole"><svg><use href="#i-home"/></svg>总览</button><button data-mode="inspection">近景</button><button data-mode="pov">第一视角</button><button data-mode="macro">微距</button><button data-mode="section">剖视</button><button data-mode="multi" title="同时看 4 个机位"><svg><use href="#i-grid"/></svg>四屏</button>
  </nav>
  <div id="cameraTools"><button data-act="zoom-in" aria-label="放大" title="放大"><svg><use href="#i-plus"/></svg></button><button data-act="zoom-out" aria-label="缩小" title="缩小"><svg><use href="#i-minus"/></svg></button><button data-act="focus" title="定位当前对象" aria-label="定位当前对象"><svg><use href="#i-target"/></svg></button><button data-act="labels" title="切换编号" aria-label="切换编号">ID</button></div>
+ <button id="filmWater" hidden data-reclaim="90" title="暂停并在同日对照 2 个实体水表"></button>
  <div class="caption" id="caption" hidden></div>
  <button id="inspect" title="查看当前对象" aria-label="查看当前对象"></button>
  <div class="sceneFoot"><div id="cameraStat"></div><button class="chip" id="returnCam" hidden>接回正片</button></div>

@@ -1,6 +1,8 @@
 import fs from 'node:fs'
+import {waterPair} from '../film/water.js'
 import {landingPose} from '../scene/motion.js'
 import {lockTable} from '../film/lock.js'
+import {permitTable} from '../film/permit.js'
 import {receiptTable} from '../film/receipt.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
@@ -31,6 +33,8 @@ csv('frames.csv',[['frame','tc','sol','phase','shot','id','rig','x','y','z','tx'
 csv('shots.csv',[['shot','in','out_exclusive','first_sol','last_sol','subject','camera','lens_mm','title','cut'],...shots.filter(s=>s.lo<=through).map(s=>[s.id,tc(s.first),tc(Math.min(s.last,last)+1),s.lo,Math.min(s.hi,through),s.target,s.rig,s.mm,s.title,s.why])])
 csv('events.csv',[['id','start_sol','peak_sol','end_sol','start_tc','peak_tc','out_exclusive','targets','title'],...data.events.map(e=>[e.id,e.start,e.peak,e.end,tc(frameOf(e.start)),tc(frameOf(e.peak,.58)),tc(frameOf(e.end,1)+1),e.targets.join('|'),e.title])])
 write('lock.json',JSON.stringify(lockTable(),null,2)+'\n')
+write('water-pair.json',JSON.stringify(frames.map(([f])=>waterPair(data,atFrame(f))).filter(Boolean),null,1)+'\n')
+write('permit.json',JSON.stringify(permitTable(data),null,2)+'\n')
 write('receipt.json',JSON.stringify(receiptTable(data),null,2)+'\n')
 write('bus.json',JSON.stringify(busTable(data),null,2)+'\n')
 write('terminal.json',JSON.stringify(terminalTable(data),null,2)+'\n')

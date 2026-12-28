@@ -7,6 +7,7 @@ import {frameOf,atFrame,tc,FPS} from '../film/timeline.js'
 import {inspection,directed} from '../film/camera.js'
 import {panelContent,splits,lookup,icons,num,crewById,eventById,moduleById,kinds} from './panels.js'
 import {takeDialog,loadTake,beginShot,clipAt,save,exportVideo} from './take.js'
+import {waterPair} from '../film/water.js'
 import words from '../film/voice.json'
 import {installNavigation} from './navigate.js'
 
@@ -196,6 +197,9 @@ function draw(){
  scrub.setAttribute('aria-valuetext','Sol '+d.sol+'，'+tc(c.frame))
  const line=words.find(t=>c.seconds>=t[2]-.06&&c.seconds<t[2]+t[1]-t[0]+.18)
  visible(by('caption'),!!(line&&ui.cc&&(film||ui.playing)&&!multi&&!isTest()))
+ const pair=film&&waterPair(state,c)
+ visible(by('filmWater'),!!pair)
+ if(pair)by('filmWater').innerHTML=`<small>回收率　/　${pair.label}　·　${pair.unit}</small>`+pair.items.map(v=>`<span>${Math.round(100*v.rate)}% <b>${num(v.stored,0)}</b></span>`).join('')
  by('caption').textContent=line&&ui.cc?line[ui.cc]:''
  by('screening').innerHTML=film?icons('grid')+'退出正片':icons('play')+'观看正片'
  by('screening').title=film?'保留时码，切到总览':'从第 1 帧播放正片'
@@ -444,6 +448,18 @@ document.addEventListener('click',e=>{
    if(c.frame>max||!state.days[c.sol-1]?.active.includes(c.shot.target))return
    pause();ui.shot=null;ui.member=null;ui.frame=c.frame;ui.id=c.shot.target;ui.locked=true
    ui.mode='free';ui.free=directed(c);draw()
+ }
+ else if(a.launchwatch){
+   if(!ui.day.active.includes(a.launchwatch))return
+   pause();ui.shot=null;ui.member=null;ui.id=a.launchwatch
+   ui.locked=true;ui.mode='multi';ui.free=null
+   if(ui.tab!=='object')showTab('object',{keep:true})
+   else draw()
+ }
+ else if(a.visor){
+   const person=crewById[a.visor]
+   if(!person||!ui.day.arrivals.includes(person.id))return
+   pause();ui.shot=null;pick(person.id);mode('pov')
  }
  else if(a.cabin){
    const person=crewById[a.cabin]

@@ -5,9 +5,11 @@ import {atFrame,tc} from '../film/timeline.js'
 import {landingTable} from '../film/contact.js'
 import {receiptPose} from '../scene/receipt.js'
 import {receiptTable} from '../film/receipt.js'
+import {permitTable} from '../film/permit.js'
+import {permitPose} from '../scene/permit.js'
 import {deliveryCard} from './delivery.js'
 import state from '../data/state.json'
-const landings=landingTable(state),receiver=receiptTable(state)
+const landings=landingTable(state),receiver=receiptTable(state),permit=permitTable(state)
 const cards=new Map()
 function distribution(d){
  if(!cards.has(d.sol))cards.set(d.sol,deliveryCard(state,d))
@@ -32,6 +34,16 @@ export function padReadout(d,id,frame){
    row('坡板转角',(ship.gate*180/Math.PI).toFixed(1)+'°'),row('首车行程比例',(100*p.progress).toFixed(1)+'%'),
    links([[event.touch,'触地'],[event.compress,'减震'],[event.ramp,'接地轨'],[event.stop,current.id==='E12'?'看运单':'首车停稳']]),
    `<p>${current.people} 人，${number(current.food)} kg 干粮。整批按当日日账一次记入。镜头展示首车。</p>`)
+   if(current.id===permit?.event){
+    const a=permitPose(phase)
+    body.push(`<div id="permit" data-open="${+a.permitted}">
+     ${row('出舱许可',a.permitted?'EXIT · 允许出舱':'HOLD · 等待放行')}
+     ${row('锁舌余隙',(a.gap*1000).toFixed(3)+' mm')}
+     ${row('乘员位',permit.crew[0]+'–'+permit.crew.at(-1)+'　'+permit.crew.length+'/16')}
+     ${links([[permit.stop,'首车停稳'],[permit.exit-1,'触极前'],[permit.exit,'放行']])}
+     <div class="gridlink"><button data-launchwatch="${id}">同步四屏</button><button data-visor="C112">C112 当前视线</button></div>
+     <p>前面板与两侧重复显示同一组 16 人。转青表示允许出舱，人员仍在船上。下一日按住舱显示。</p></div>`)
+   }
    if(current.id===receiver?.event){
     const k=receiptPose(phase)
     body.push(row('托架行程',(k.lift*1000).toFixed(1)+' / 176 mm'),row('夹持',

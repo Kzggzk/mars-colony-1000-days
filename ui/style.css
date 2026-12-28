@@ -154,3 +154,11 @@ body.filming #meta{gap:10px}
 .cropList span{text-align:right}
 #panel .growCard summary{font-size:12px;line-height:1.6;color:var(--mint);cursor:pointer;margin-top:10px}
 #panel #lockRead p,#panel .growCard p{font-size:12px;line-height:1.68}
+
+#filmWater{position:absolute;top:5%;right:4%;font-size:clamp(13px,1.2vw,22px);background:#0f1719eb;text-align:right;color:#dce3de;border-left:3px solid #7addc3;border-radius:0 5px 5px 0;box-shadow:0 2px 18px #21130f1f;padding:.62em 1em .69em;font-variant-numeric:tabular-nums}
+#filmWater small{display:block;margin:0 0 .25em;letter-spacing:.07em;color:#eae9de;font-size:.84em}
+#filmWater span{display:flex;justify-content:space-between;align-items:center;gap:2em;line-height:1.24}
+#filmWater span b{font-size:1.32em;color:#7addc3}
+#filmWater span:last-child b{color:#ff9d65}
+#filmWater:hover{background:#132b2b}
+@media(max-width:660px){#filmWater{font-size:12px;top:12px;right:12px;padding:.5em .75em}}

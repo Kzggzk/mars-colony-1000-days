@@ -1,4 +1,5 @@
 import {layout} from './layout.js';
+import {helmetPose} from './helmet.js';
 import {fitRestraints} from './restraints.js';
 import {landingPose,cabinSpec,cabinStation,crewScale} from './motion.js';
 import {C,TWO,PI,Q} from './kit.js';
@@ -6,13 +7,21 @@ import {C,TWO,PI,Q} from './kit.js';
 // Slots follow the arrival manifest, starting at zero, in four banks of four.
 // Retain a fixed upright sightline at visor height rather than inheriting
 // the small idle helmet animation. The camera is tied to the moving cabin.
-export function cabinView(id,phase,slot=0,crewId){
+export function cabinView(id,phase,slot=0,crewId,seconds){
   const pad=layout[id];
   if(!pad||id[0]!=='D')throw RangeError('Flight pad '+id);
   const {altitude,suspension}=landingPose(phase),{x,z}=cabinStation(slot);
   const index=typeof crewId==='string'?Number(crewId.slice(1))-1:slot;
   const tall=crewScale(index),y=altitude+suspension;
   const eye=[pad.x+x,y+cabinSpec.footY+(1.56-cabinSpec.heel)*tall,pad.z+z];
+  // When a specific restrained passenger is followed, transform the eye
+  // through exactly the same neck joint as Helmet.localToWorld(0,.213,0).
+  // Omitting seconds preserves legacy fixed-height cabin cameras.
+  if(Number.isFinite(seconds)&&index>=96){
+    const r=helmetPose(index,seconds,phase),h=.213*tall;
+    const cx=Math.cos(r.x),sx=Math.sin(r.x),cy=Math.cos(r.y),sy=Math.sin(r.y),cz=Math.cos(r.z),sz=Math.sin(r.z);
+    eye[0]-=cy*sz*h;eye[1]+=(cx*cz-sx*sy*sz-1)*h;eye[2]+=(sx*cz+cx*sy*sz)*h;
+  }
   const outer=Math.abs(x)>.98,row=slot>>2;
   const angle=(outer?[75,75,49,40]:[105,75,51,39])[row]*Math.sign(x)*PI/180;
   const at=[pad.x+2.66*Math.sin(angle),y+6.174,pad.z+2.66*Math.cos(angle)];
@@ -22,7 +31,7 @@ export function cabinView(id,phase,slot=0,crewId){
 
 // Inside-facing liner. It is only submitted for an on-board camera. The shell,
 // suspension, footplates, travellers and hold all use the same sprung frame.
-function liner(k,body){
+function liner(k,body,east){
   const room=k.group(body),b=k.batch(room),T=k.T;
   room.name='D • cabin liner';room.visible=false;
   const once=(name,make)=>k.primitive('D:liner:'+name,make);
@@ -64,9 +73,26 @@ function liner(k,body){
     b.cube(...station(2.692,5.842),.48,.106,.085,C.dark,[0,t,0]);
     b.cube(...station(2.642,5.842),.238,.035,.017,C.ochre,[0,t,0]);
     if(i!==0&&i!==11){
-      b.cube(...station(2.691,5.459),.862,.568,.101,C.deep,[0,t,0]);
-      b.cube(...station(2.631,5.459),.738,.432,.023,C.black,[0,t,0]);
-      for(let j=0;j<6;j++)b.cube(...station(2.613,5.289+j*.068),.677,.037,.018,C.steel,[0,t,0]);
+      // The two aft corner seat backs and head rests run through this
+      // bulkhead. Split each of their vents into separately bolted plenums,
+      // leaving a 248 mm chase centred 100 mm off the local vent axis.
+      // Each louvre terminates inside its own sill, clear of the restraints.
+      // The east-pad transport also seats passengers in the front row.
+      // The original west-pad transport retains its solid forward grilles.
+      const aft=i===4?1:i===7?-1:0,forward=east?(i===1?1:i===10?-1:0):0;
+      const vent=(r,y,w,h,d,colour,lip=0)=>{
+        // At the forward corners the full forearm arc fits the bulkhead
+        // but needs a recess in the grille and its black backing only.
+        if(!aft&&(!forward||!lip)){b.cube(...station(r,y),w,h,d,colour,[0,t,0]);return}
+        const mid=aft ? .100*aft : .064*forward,half=(aft ? .124 : .077)+lip,[x,,z]=station(r,y);
+        for(const [lo,hi] of [[-w/2,mid-half],[mid+half,w/2]]){
+          const dx=(lo+hi)/2;
+          b.cube(x+dx*Math.cos(t),y,z-dx*Math.sin(t),hi-lo,h,d,colour,[0,t,0]);
+        }
+      };
+      vent(2.691,5.459,.862,.568,.101,C.deep);
+      vent(2.631,5.459,.738,.432,.023,C.black,.012);
+      for(let j=0;j<6;j++)vent(2.613,5.289+j*.068,.677,.037,.018,C.steel,.020);
       for(const v of [-1,1])for(const h of [5.216,5.702]){
         const a=t+v*.144;
         b.drum(Math.sin(a)*2.652,h,Math.cos(a)*2.652,.017,.061,C.rim,[Q,a,0,'YXZ'],'paint',6);
@@ -132,7 +158,7 @@ function rosterPlate(k,body,flight,arrivals){
   b.flush();return plate;
 }
 export function fitCabin(k,body,pad,events){
-  const cabin=liner(k,body),hold=stores(k,body),deck=k.group(body),b=k.batch(deck);
+  const cabin=liner(k,body,pad===layout.D02),hold=stores(k,body),deck=k.group(body),b=k.batch(deck);
   deck.name='D • seat indicators';deck.visible=false;
   const stations=[];
   for(let i=0;i<cabinSpec.capacity;i++){

@@ -1,0 +1,1657 @@
+{
+  "review": {
+    "sha256": "124077de9ab84779aa69cd50b6bdb471bf98dd5be3a0f784c1f3c16d369e3a4a",
+    "aac": "6ee7cf71e5941d6996b29230511138e2f09c553b357441a9bedc480c323c100c",
+    "pcm": "07f725c4667c98d6a9da83046066aa6c5a040b6af659e3898f917316a249653b",
+    "frames": 189,
+    "unique": 189,
+    "ptsStep": 2000,
+    "decodedPerChannel": 378880
+  },
+  "paired": {
+    "sha256": "d13eb88f5b4dd35bafe6a59cf4b33d91c7d867c91494f9b619edb51e0e24dc6c",
+    "aac": "6ee7cf71e5941d6996b29230511138e2f09c553b357441a9bedc480c323c100c",
+    "pcm": "07f725c4667c98d6a9da83046066aa6c5a040b6af659e3898f917316a249653b",
+    "frames": 189,
+    "unique": 189,
+    "ptsStep": 2000,
+    "decodedPerChannel": 378880,
+    "subtitles": {
+      "active": [
+        [
+          2621,
+          2755
+        ]
+      ],
+      "blankHelmets": [
+        1476,
+        1541
+      ],
+      "baselineComparison": "count of Y > 172 and positive difference from unlettered image > 34 in 430x22 subtitle strip",
+      "windowOn": [
+        1021,
+        1194
+      ]
+    },
+    "left": {
+      "x": [
+        337,
+        454
+      ],
+      "glyphPixels": 345,
+      "surroundPixels": 1556,
+      "at2702": {
+        "f": 2702,
+        "glyph": 250.0,
+        "background": 20.0,
+        "delta": 230.0,
+        "estimate": 17.650076557814703
+      },
+      "windowMedian": 17.650076557814703,
+      "from2716": 18.495066789319175,
+      "allRows": [
+        {
+          "f": 2702,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2703,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2704,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2705,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2706,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2707,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2708,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2709,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2710,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2711,
+          "glyph": 250.0,
+          "background": 21.0,
+          "delta": 229.0,
+          "estimate": 17.49548327166661
+        },
+        {
+          "f": 2712,
+          "glyph": 250.0,
+          "background": 20.0,
+          "delta": 230.0,
+          "estimate": 17.650076557814703
+        },
+        {
+          "f": 2713,
+          "glyph": 249.0,
+          "background": 20.0,
+          "delta": 229.0,
+          "estimate": 17.49801490078635
+        },
+        {
+          "f": 2714,
+          "glyph": 249.0,
+          "background": 20.0,
+          "delta": 229.0,
+          "estimate": 17.49801490078635
+        },
+        {
+          "f": 2715,
+          "glyph": 249.0,
+          "background": 19.0,
+          "delta": 230.0,
+          "estimate": 17.647666592153232
+        },
+        {
+          "f": 2716,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2717,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2718,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2719,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2720,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2721,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2722,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2723,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2724,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2725,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2726,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2727,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2728,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2729,
+          "glyph": 250.0,
+          "background": 66.0,
+          "delta": 184.0,
+          "estimate": 9.628356542523807
+        },
+        {
+          "f": 2730,
+          "glyph": 250.0,
+          "background": 66.0,
+          "delta": 184.0,
+          "estimate": 9.628356542523807
+        },
+        {
+          "f": 2731,
+          "glyph": 250.0,
+          "background": 66.0,
+          "delta": 184.0,
+          "estimate": 9.628356542523807
+        },
+        {
+          "f": 2732,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2733,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2734,
+          "glyph": 251.0,
+          "background": 66.0,
+          "delta": 185.0,
+          "estimate": 9.711749264498266
+        },
+        {
+          "f": 2735,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2736,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2737,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2738,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2739,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2740,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2741,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2742,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2743,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2744,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2745,
+          "glyph": 250.0,
+          "background": 13.5,
+          "delta": 236.5,
+          "estimate": 18.558425809207275
+        },
+        {
+          "f": 2746,
+          "glyph": 250.0,
+          "background": 14.0,
+          "delta": 236.0,
+          "estimate": 18.495066789319175
+        },
+        {
+          "f": 2747,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2748,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2749,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2750,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2751,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2752,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2753,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2754,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        },
+        {
+          "f": 2755,
+          "glyph": 250.0,
+          "background": 13.0,
+          "delta": 237.0,
+          "estimate": 18.620613096499394
+        }
+      ]
+    },
+    "right": {
+      "x": [
+        531,
+        603
+      ],
+      "glyphPixels": 262,
+      "surroundPixels": 888,
+      "at2702": {
+        "f": 2702,
+        "glyph": 249.0,
+        "background": 146.0,
+        "delta": 103.0,
+        "estimate": 2.955500417351072
+      },
+      "windowMedian": 2.984018103563497,
+      "from2716": 18.300618365467685,
+      "allRows": [
+        {
+          "f": 2702,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2703,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2704,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2705,
+          "glyph": 249.0,
+          "background": 145.0,
+          "delta": 104.0,
+          "estimate": 2.9935773896247824
+        },
+        {
+          "f": 2706,
+          "glyph": 249.0,
+          "background": 145.0,
+          "delta": 104.0,
+          "estimate": 2.9935773896247824
+        },
+        {
+          "f": 2707,
+          "glyph": 249.0,
+          "background": 145.5,
+          "delta": 103.5,
+          "estimate": 2.9744588175022115
+        },
+        {
+          "f": 2708,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2709,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2710,
+          "glyph": 249.0,
+          "background": 146.0,
+          "delta": 103.0,
+          "estimate": 2.955500417351072
+        },
+        {
+          "f": 2711,
+          "glyph": 249.0,
+          "background": 142.0,
+          "delta": 107.0,
+          "estimate": 3.111742310550098
+        },
+        {
+          "f": 2712,
+          "glyph": 249.0,
+          "background": 145.0,
+          "delta": 104.0,
+          "estimate": 2.9935773896247824
+        },
+        {
+          "f": 2713,
+          "glyph": 249.0,
+          "background": 145.0,
+          "delta": 104.0,
+          "estimate": 2.9935773896247824
+        },
+        {
+          "f": 2714,
+          "glyph": 249.0,
+          "background": 145.0,
+          "delta": 104.0,
+          "estimate": 2.9935773896247824
+        },
+        {
+          "f": 2715,
+          "glyph": 249.0,
+          "background": 144.0,
+          "delta": 105.0,
+          "estimate": 3.0323014034676765
+        },
+        {
+          "f": 2716,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2717,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2718,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2719,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2720,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2721,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2722,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2723,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2724,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2725,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2726,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2727,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2728,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2729,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2730,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2731,
+          "glyph": 249.0,
+          "background": 66.0,
+          "delta": 183.0,
+          "estimate": 9.545404842823237
+        },
+        {
+          "f": 2732,
+          "glyph": 249.0,
+          "background": 65.0,
+          "delta": 184.0,
+          "estimate": 9.695705457777755
+        },
+        {
+          "f": 2733,
+          "glyph": 249.0,
+          "background": 64.0,
+          "delta": 185.0,
+          "estimate": 9.848048491082118
+        },
+        {
+          "f": 2734,
+          "glyph": 248.0,
+          "background": 62.0,
+          "delta": 186.0,
+          "estimate": 10.070972361406783
+        },
+        {
+          "f": 2735,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2736,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2737,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2738,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2739,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2740,
+          "glyph": 248.5,
+          "background": 13.0,
+          "delta": 235.5,
+          "estimate": 18.380297773697226
+        },
+        {
+          "f": 2741,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2742,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2743,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2744,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2745,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2746,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2747,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2748,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2749,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2750,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2751,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2752,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2753,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2754,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2755,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        }
+      ]
+    }
+  },
+  "reading": {
+    "sha256": "3deec053e7a0c1bed7865a410e366b04c9044c0d16ee251b183b937a0fae1961",
+    "aac": "6ee7cf71e5941d6996b29230511138e2f09c553b357441a9bedc480c323c100c",
+    "pcm": "07f725c4667c98d6a9da83046066aa6c5a040b6af659e3898f917316a249653b",
+    "frames": 189,
+    "unique": 189,
+    "ptsStep": 2000,
+    "decodedPerChannel": 378880,
+    "subtitles": {
+      "active": [
+        [
+          2621,
+          2681
+        ],
+        [
+          2702,
+          2755
+        ]
+      ],
+      "blankHelmets": [
+        0,
+        0
+      ],
+      "baselineComparison": "count of Y > 172 and positive difference from unlettered image > 34 in 430x22 subtitle strip",
+      "windowOn": [
+        828,
+        889
+      ]
+    },
+    "left": {
+      "x": [
+        337,
+        454
+      ],
+      "glyphPixels": 397,
+      "surroundPixels": 1469,
+      "at2702": {
+        "f": 2702,
+        "glyph": 247.0,
+        "background": 20.0,
+        "delta": 227.0,
+        "estimate": 17.196312039077352
+      },
+      "windowMedian": 17.196312039077352,
+      "from2716": 17.984024903724283,
+      "allRows": [
+        {
+          "f": 2702,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2703,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2704,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2705,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2706,
+          "glyph": 248.0,
+          "background": 20.0,
+          "delta": 228.0,
+          "estimate": 17.34676047087722
+        },
+        {
+          "f": 2707,
+          "glyph": 248.0,
+          "background": 20.0,
+          "delta": 228.0,
+          "estimate": 17.34676047087722
+        },
+        {
+          "f": 2708,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2709,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2710,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2711,
+          "glyph": 248.0,
+          "background": 21.0,
+          "delta": 227.0,
+          "estimate": 17.19482386615868
+        },
+        {
+          "f": 2712,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2713,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2714,
+          "glyph": 247.0,
+          "background": 20.0,
+          "delta": 227.0,
+          "estimate": 17.196312039077352
+        },
+        {
+          "f": 2715,
+          "glyph": 247.0,
+          "background": 19.0,
+          "delta": 228.0,
+          "estimate": 17.343383418117323
+        },
+        {
+          "f": 2716,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2717,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2718,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2719,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2720,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2721,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2722,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2723,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2724,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2725,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2726,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2727,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2728,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2729,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2730,
+          "glyph": 247.0,
+          "background": 66.0,
+          "delta": 181.0,
+          "estimate": 9.380821833060153
+        },
+        {
+          "f": 2731,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2732,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2733,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2734,
+          "glyph": 248.0,
+          "background": 66.0,
+          "delta": 182.0,
+          "estimate": 9.462893496482561
+        },
+        {
+          "f": 2735,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2736,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2737,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2738,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2739,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2740,
+          "glyph": 247.0,
+          "background": 14.0,
+          "delta": 233.0,
+          "estimate": 18.019578478932512
+        },
+        {
+          "f": 2741,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2742,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2743,
+          "glyph": 248.0,
+          "background": 14.0,
+          "delta": 234.0,
+          "estimate": 18.177229568171267
+        },
+        {
+          "f": 2744,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2745,
+          "glyph": 248.0,
+          "background": 13.0,
+          "delta": 235.0,
+          "estimate": 18.300618365467685
+        },
+        {
+          "f": 2746,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2747,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2748,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2749,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2750,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2751,
+          "glyph": 247.0,
+          "background": 13.0,
+          "delta": 234.0,
+          "estimate": 18.141897125344787
+        },
+        {
+          "f": 2752,
+          "glyph": 246.0,
+          "background": 13.0,
+          "delta": 233.0,
+          "estimate": 17.984024903724283
+        },
+        {
+          "f": 2753,
+          "glyph": 246.0,
+          "background": 13.0,
+          "delta": 233.0,
+          "estimate": 17.984024903724283
+        },
+        {
+          "f": 2754,
+          "glyph": 246.0,
+          "background": 13.0,
+          "delta": 233.0,
+          "estimate": 17.984024903724283
+        },
+        {
+          "f": 2755,
+          "glyph": 246.0,
+          "background": 13.0,
+          "delta": 233.0,
+          "estimate": 17.984024903724283
+        }
+      ]
+    },
+    "right": {
+      "x": [
+        531,
+        603
+      ],
+      "glyphPixels": 261,
+      "surroundPixels": 839,
+      "at2702": {
+        "f": 2702,
+        "glyph": 242.0,
+        "background": 144.0,
+        "delta": 98.0,
+        "estimate": 2.8517466615774443
+      },
+      "windowMedian": 2.8517466615774443,
+      "from2716": 16.939560428735888,
+      "allRows": [
+        {
+          "f": 2702,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2703,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2704,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2705,
+          "glyph": 243.0,
+          "background": 144.0,
+          "delta": 99.0,
+          "estimate": 2.877123314256242
+        },
+        {
+          "f": 2706,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2707,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2708,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2709,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2710,
+          "glyph": 242.0,
+          "background": 144.0,
+          "delta": 98.0,
+          "estimate": 2.8517466615774443
+        },
+        {
+          "f": 2711,
+          "glyph": 242.0,
+          "background": 141.0,
+          "delta": 101.0,
+          "estimate": 2.9647747776317566
+        },
+        {
+          "f": 2712,
+          "glyph": 242.0,
+          "background": 143.0,
+          "delta": 99.0,
+          "estimate": 2.8887855203985677
+        },
+        {
+          "f": 2713,
+          "glyph": 242.0,
+          "background": 143.0,
+          "delta": 99.0,
+          "estimate": 2.8887855203985677
+        },
+        {
+          "f": 2714,
+          "glyph": 242.0,
+          "background": 143.0,
+          "delta": 99.0,
+          "estimate": 2.8887855203985677
+        },
+        {
+          "f": 2715,
+          "glyph": 242.0,
+          "background": 142.0,
+          "delta": 100.0,
+          "estimate": 2.9264573553448607
+        },
+        {
+          "f": 2716,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2717,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2718,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2719,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2720,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2721,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2722,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2723,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2724,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2725,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2726,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2727,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2728,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2729,
+          "glyph": 240.0,
+          "background": 68.0,
+          "delta": 172.0,
+          "estimate": 8.546574301181554
+        },
+        {
+          "f": 2730,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2731,
+          "glyph": 240.0,
+          "background": 67.0,
+          "delta": 173.0,
+          "estimate": 8.681619033382912
+        },
+        {
+          "f": 2732,
+          "glyph": 240.0,
+          "background": 66.0,
+          "delta": 174.0,
+          "estimate": 8.818574668553575
+        },
+        {
+          "f": 2733,
+          "glyph": 240.0,
+          "background": 64.0,
+          "delta": 176.0,
+          "estimate": 9.098173664518741
+        },
+        {
+          "f": 2734,
+          "glyph": 240.0,
+          "background": 62.0,
+          "delta": 178.0,
+          "estimate": 9.385250059827587
+        },
+        {
+          "f": 2735,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2736,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2737,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2738,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2739,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2740,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2741,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2742,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2743,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2744,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2745,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2746,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2747,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2748,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2749,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2750,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2751,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2752,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2753,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2754,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        },
+        {
+          "f": 2755,
+          "glyph": 240.0,
+          "background": 14.0,
+          "delta": 226.0,
+          "estimate": 16.939560428735888
+        }
+      ]
+    }
+  },
+  "method": "Luminance proxy only. 8-bit decoded grayscale, same-glyph mask over cargo opening, compared to low-mask surrounding pixels in same rectangle, median Y inverse transfer curve, relative plus 0.05. Not a display conformance test.",
+  "signedIndexUnchanged": "b9ab95f864f4607c8c7fbf3f74c2f13d45dc2fccc986f8a1ad5907577bea9606"
+}

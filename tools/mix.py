@@ -540,6 +540,28 @@ if receipt:
     for j,pt in enumerate(r['shoes']):
         hit(r['seat']/FPS,'foot',.088,0,pt,'E15 shoe '+str(j+1),1.33,'D02')
     hit(r['lock']/FPS,'clamp',.281,0,r['jaw'],'E15 jaw',1.09,'D02')
+permit=json.loads((args.conform/'permit.json').read_text())
+if permit:
+    # The panel is an indicator, not 32 tiny motors. One linear actuator,
+    # one contact, one mechanical transient from the verified fixed pole.
+    start,end=permit['stop'],permit['exit']
+    assert start==landings['E16']['stop'] and permit['event']=='E16'
+    u=[p for p in permit['path'] if start<=p['f']<=end]
+    q=np.arange((end-start)*spf)/spf
+    a=np.arange(len(u))
+    gap=np.interp(q,a,[p['gap'] for p in u])
+    speed=-np.gradient(gap)*SR
+    mixrate=speed/np.max(speed)
+    move=osc(np.cumsum(134+205*speed)/SR)+.34*noise(len(q),520,3640,'exit servo',start)
+    tissue=mixrate*ramp(q/.45)*ramp((q[-1]-q)/.78)
+    loc=[location(rows[p['f']],p['tip'])[1:] for p in u]
+    az=np.clip(np.interp(q,a,[k[1] for k in loc])*1.5,-.86,.86)
+    dt=np.interp(q,a,[k[0]/240 for k in loc])
+    dry=.023*tissue*move
+    retarded=np.interp(q-dt*FPS,q,filt(dry,80,4900),left=0,right=0)
+    for ch,s in enumerate([-1,1]):
+        fx[start*spf:end*spf,ch]+=(.68*dry+.42*retarded)*np.sqrt(1+s*az)
+    hit(end/FPS,'relay',.293,0,permit['contact'],'E16 exit permit',1.22,'D02')
 if frames==3456:
     for j in range(8):
         node=['I07','B04','H08','T01','G08','P03','P06','P10'][j]

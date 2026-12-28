@@ -1,0 +1,27 @@
+{
+  "UTC": "2026-12-28T14:29:25.540Z",
+  "from": 800,
+  "through": 900,
+  "oldSha256": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+  "reparsedPrefixIdentical": true,
+  "prefixRegeneratedSha256": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+  "newSha256": "29b595989e47076f18965ca44aa7b8885885f8337ac43edcb6b334a7c2048cfe",
+  "unchangedCsvPrefixes": {
+    "ledger.csv": {
+      "bytes": 515125,
+      "sha256": "4d77ec8dacef7621e090771b90ed9a7dca928d7c1c88ed016d70f07f5c41e1c5"
+    },
+    "crew.csv": {
+      "bytes": 1747,
+      "sha256": "640708ce1bc75972c5be68da795a2c98b5e64224df7924ea435bff082ca4cf1a"
+    },
+    "modules.csv": {
+      "bytes": 1132,
+      "sha256": "0b759687d5a0a02b7488bf0ec853886390d2abad07b04ece07ef94b9140c8b35"
+    },
+    "events.csv": {
+      "bytes": 2224,
+      "sha256": "ffc0ff29d6ca5a89253c1b6de526aeeba529b8add23a7eded9eb7bb5b24ac00d"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "29b595989e47076f18965ca44aa7b8885885f8337ac43edcb6b334a7c2048cfe",
+    "film/timeline.js": "65c09ae50c41c84a2137967bf23ec418631cfb73fb5ed9012899b2324faa1d15",
+    "film/camera.js": "4110eb4ed8902b4da7f7c0866fbec34d7bdeaa24cb879f8fe6ae243fee078e3a",
+    "scene/layout.js": "e21380130ea4a599f3444e4bf53bec9a7a65495a40b44ac05767c6a9525adb4c",
+    "scene/index.js": "9841f9b3f80e4adc502646debf92204944244cbc6a9e276f87c4209e2404add1",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/crew.js": "b9e8eec6187386d0b4c73664cca95ae2f29c180652bc2117b08b6f31ad174856",
+    "scene/pad.js": "a668f8bfeaec2041e7b3437345b191d3337bb3a3bf5ba273709b1221fbd5de92",
+    "scene/cabin.js": "7558458bc813a2d888cae31ae3be81e699ce2a81050aeefe08ccbea162b9ff2e",
+    "scene/receipt.js": "69f9fbc4ae7da2a954847fe4523f74361aedb67700f7fbcaa225875f9124b81d",
+    "scene/restraints.js": "4076286b6248815f6aeab855a069443ef8eee23911ab14baa2cd0a123aa2e888",
+    "scene/helmet.js": "d56a8646ee31a6303428038fa5c78f9ad6c70a3465f70390656a40ca480bab49",
+    "scene/permit.js": "d7233630dc272f9818df8ff5c404c64e92d1e3e3ef35136e2e7834c55a7e3fac",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c"
+  },
+  "aggregate": [
+    {
+      "testObject": "D01 legacy deck + its liner, mounted on external test jig",
+      "westSols": [
+        [
+          88,
+          8
+        ],
+        [
+          177,
+          12
+        ],
+        [
+          264,
+          12
+        ],
+        [
+          377,
+          12
+        ],
+        [
+          466,
+          12
+        ]
+      ],
+      "westLinerTriangles": 13260,
+      "eastLinerTriangles": 13428,
+      "label": "westMinimum",
+      "dims": [
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93,
+        0.93
+      ],
+      "result": "PASS",
+      "sol": 872,
+      "event": "E16",
+      "first": 2682,
+      "last": 2769,
+      "stats": {
+        "frames": 88,
+        "personFrames": 1408,
+        "staticPairs": 10187,
+        "animatedPairs": 339084,
+        "edgeTests": 2095626,
+        "personPairs": 10560,
+        "closePairs": 0,
+        "vertexPoses": 7569408
+      },
+      "support": {
+        "rays": 1136,
+        "deck": 5.3759144691412075e-8,
+        "bow": 1.4901218037266517e-9,
+        "plate": 3.743171816950053e-8,
+        "pad": 3.743171816950053e-8,
+        "shoulder": 3.166189088688043e-9,
+        "slatMinGap": 0.1474138263809266
+      },
+      "hits": {},
+      "errors": [],
+      "issueFrames": 0
+    }
+  ]
+}

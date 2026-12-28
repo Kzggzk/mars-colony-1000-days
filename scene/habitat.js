@@ -1,6 +1,7 @@
 import {C,Q,PI,TWO,clamp,smooth} from './kit.js';
 import {steps,tentLight} from './footing.js';
 import {fitLatch} from './latch.js';
+import {waterLab} from './lab-water.js';
 import {labBench} from './lab.js';
 
 export function casing(b,x,y,z,w,h,d,accent=C.orange){
@@ -328,6 +329,7 @@ function residence(k,rec,root,lab){
   let dish,section,closed,labCut;
   if(lab){
     if(rec.id==='L04')labCut=labBench(k,root,s);
+    if(rec.id==='L06')labCut=waterLab(k,root);
     for(const x of [-5.5,-3.25,3.25,5.5]){
       if(!labCut){
         casing(b,x,1.89,-1.19,1.94,1.77,1.5,C.mint);

@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "media": {
+    "paired": {
+      "file": "d13eb88f5b4dd35bafe6a59cf4b33d91c7d867c91494f9b619edb51e0e24dc6c",
+      "aac": "6ee7cf71e5941d6996b29230511138e2f09c553b357441a9bedc480c323c100c",
+      "pcm": "07f725c4667c98d6a9da83046066aa6c5a040b6af659e3898f917316a249653b",
+      "frames": 189,
+      "unique": 189,
+      "ptsStep": 2000,
+      "decodedPerChannel": 378880
+    },
+    "unlabelled": {
+      "file": "124077de9ab84779aa69cd50b6bdb471bf98dd5be3a0f784c1f3c16d369e3a4a",
+      "aac": "6ee7cf71e5941d6996b29230511138e2f09c553b357441a9bedc480c323c100c",
+      "pcm": "07f725c4667c98d6a9da83046066aa6c5a040b6af659e3898f917316a249653b",
+      "frames": 189,
+      "unique": 189,
+      "ptsStep": 2000,
+      "decodedPerChannel": 378880
+    }
+  },
+  "card": [
+    2635,
+    2681
+  ],
+  "samples": 47,
+  "cardMaskMinIoU": 0.9921397379912664,
+  "weakestLabelContrast": 161.0,
+  "subtitle": [
+    2621,
+    2755
+  ],
+  "subtitleCount": 135,
+  "missingSubtitles": [],
+  "maxMeanAbsDifferenceCore": 1.0936222118959107
+}

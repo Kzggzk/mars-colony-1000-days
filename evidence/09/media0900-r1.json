@@ -1,0 +1,309 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "29b595989e47076f18965ca44aa7b8885885f8337ac43edcb6b334a7c2048cfe",
+    ".cache/conform/frames.csv": "4d5f9a8fe3ce436682a991c16b887cccb9a5062bfe16d7eb1b217bd1007e2e0d",
+    ".cache/conform/landings.json": "96a9d81cca65b7847675b3a29b78aefe34a6587d18f788c0474d556a30d2f783",
+    ".cache/conform/permit.json": "d3ebc92e60c0f5f3956e559385c5a0f7d054f5b3fb1858dfc3c99a249f5e3efe",
+    ".cache/sound/sound-cues.json": "74b1d6efff46e1beb9c8005b2bbc3df9ef8eb9856c92ee3e7cddff75ce0e6268",
+    ".cache/sound/mix.json": "5a379aec64af6edea8a15f2d3ef5e56ab955a369e5e793a577c8293b69ef45e3",
+    "film/camera.js": "4110eb4ed8902b4da7f7c0866fbec34d7bdeaa24cb879f8fe6ae243fee078e3a",
+    "film/timeline.js": "d31440a8c77644fe64dec68e5b6d9234e9ca88519bef4b8fc2197634962e1155"
+  },
+  "clockRows": 2780,
+  "signedClock": "13bbe8ba64b33eb7b394cf6c85b1dacdab4f015f1f202607c6ba026674d997d5",
+  "prefix": {
+    "dialogue": {
+      "prior": "8d00ff7ec91c22e1dfea8e5e0863f62d928e1e68c8959582d168590e47b807ba",
+      "now": "90f7da0f350f09226d24c45d666c7353bfa6b5a4ed6a81da27137601e8582c11",
+      "changed": [],
+      "shared": "4ca3046437075fd847b23d4f42fbb120570015e512746e1558b930359f47fb2e"
+    },
+    "foley": {
+      "prior": "7d6ee01e503219263be1e8513d53a940a7f7e122309a5cc4974c38adfc8e47d0",
+      "now": "8bbf452f69a62520483bb2e0a0d9769d3bb002b9c8f040ce80cc8a59f8fa0f11",
+      "changed": [
+        [
+          2605,
+          2610
+        ]
+      ],
+      "shared": "930b592944daf232b8e4ba8aee069a28ab41e3defa7365bdb7e16dbeeaee76b0"
+    },
+    "score": {
+      "prior": "14fb95762c2493bb2240b90a9984f0ad52ccb027d10f66b3f9c80246e5654952",
+      "now": "0d3dc019dad1bd87172a79181879df356ca19a92bffab96f0341b73904c768eb",
+      "changed": [
+        [
+          2605,
+          2610
+        ]
+      ],
+      "shared": "0a79b4db983a9d0bab7a7c37583396daaf52647b059bbafa4e4dedf249a05f1f"
+    },
+    "ambience": {
+      "prior": "499cfc843cb9a1f57821fba041583e019a1af70ea6587e2d6454d6240caf49de",
+      "now": "fbff4fbc51df78442a43efbf06cdc886684b287a73d2ceff1e34d1e3f7b95222",
+      "changed": [
+        [
+          2605,
+          2610
+        ]
+      ],
+      "shared": "807cf4a04a0d6c9b92fde89830dda3b87d87621d879e71593b478d982ffc9c0b"
+    },
+    "mix": {
+      "prior": "20a2bf6c40037ed8fbfe369297947358247cd276913e27f8a6563bf2d17d90e8",
+      "now": "9b5e48c19e1d228fc4970741cbaa22b08413bb23b1aaa8731b2631cb7a8c6b21",
+      "changed": [
+        [
+          2605,
+          2610
+        ]
+      ],
+      "shared": "ef760652c6107147d3f778e4ac9945748453f8d273342fc91617d497af684047"
+    }
+  },
+  "review": {
+    "stock": {
+      "name": "events-09-stock/E16/review.mp4",
+      "mp4": "ddaf15746c138b3b8d49c3a41ce0941079859de54ced18cf099fa8914c1bbae1",
+      "manifest": "b1f4f4c8250853deacb3ae7c8130b01238dccffcdbb6ee2a31efb9315fd3a0d7",
+      "frames": 96,
+      "first": 2658,
+      "last": 2753,
+      "distinct": 96,
+      "jpegs": 18,
+      "monoCorr": 0.9996836922908385,
+      "offset": 0,
+      "extraSamples": 512,
+      "peakDbfs": -4.201828479766846,
+      "monoDb": -19.24227523803711,
+      "stereoDb": -19.24245834350586
+    },
+    "r1": {
+      "name": "events-09/E16/review.mp4",
+      "mp4": "09d467960122ed303758a0180ae2ca76560988c3513cddca670ba6978b588410",
+      "manifest": "33200c881e39409dc001edcf8e5ac19acbeb55b74b3898db91f292e630caae4c",
+      "frames": 169,
+      "first": 2611,
+      "last": 2779,
+      "distinct": 169,
+      "jpegs": 35,
+      "monoCorr": 0.9997810748396666,
+      "offset": 0,
+      "extraSamples": 944,
+      "peakDbfs": -4.198635101318359,
+      "monoDb": -18.623247146606445,
+      "stereoDb": -18.62314796447754
+    }
+  },
+  "sourceDifferences": [],
+  "cues": [
+    {
+      "name": "H10 commissioned",
+      "frame": 2615,
+      "dist": 176.38980959927704,
+      "pan": 0.4967354064409255,
+      "ms": 734.9575399969877,
+      "prior5": -111.65601618338692,
+      "next5": -37.115143625766265,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -41.26101741720147
+    },
+    {
+      "name": "P09 commissioned",
+      "frame": 2628,
+      "dist": 249.43138746076187,
+      "pan": 0.86,
+      "ms": 1039.2974477531745,
+      "prior5": -180.0,
+      "next5": -43.94751431285438,
+      "voiceFrameDb": -13.802282696707744,
+      "foleyFrameDb": -48.18166705143817
+    },
+    {
+      "name": "G11 commissioned",
+      "frame": 2642,
+      "dist": 181.36180398140434,
+      "pan": -0.2816485322215395,
+      "ms": 755.6741832558514,
+      "prior5": -140.93998206484645,
+      "next5": -41.185773188347206,
+      "voiceFrameDb": -32.234080441040554,
+      "foleyFrameDb": -45.2777536672548
+    },
+    {
+      "name": "O06 commissioned",
+      "frame": 2656,
+      "dist": 82.76593327832994,
+      "pan": 0.86,
+      "ms": 344.85805532637477,
+      "prior5": -87.35332783701453,
+      "next5": -41.220024110921884,
+      "voiceFrameDb": -15.272702790884496,
+      "foleyFrameDb": -44.17521323647527
+    },
+    {
+      "name": "B05 commissioned",
+      "frame": 2678,
+      "dist": 115.27481848497187,
+      "pan": 0.86,
+      "ms": 480.31174368738283,
+      "prior5": -28.0008261436032,
+      "next5": -30.883515803758424,
+      "voiceFrameDb": -73.35555409557458,
+      "foleyFrameDb": -26.86637488318217
+    },
+    {
+      "name": "E16 strut 1",
+      "frame": 2710,
+      "dist": 6.751709297270793,
+      "pan": -0.2600736152239364,
+      "ms": 28.13212207196164,
+      "prior5": -37.03479720915209,
+      "next5": -14.635088888769038,
+      "voiceFrameDb": -18.126665047455276,
+      "foleyFrameDb": -19.149921018734815
+    },
+    {
+      "name": "E16 strut 2",
+      "frame": 2710,
+      "dist": 8.23514211482089,
+      "pan": -0.757363990845385,
+      "ms": 34.31309214508705,
+      "prior5": -37.03479720915209,
+      "next5": -14.635088888769038,
+      "voiceFrameDb": -18.126665047455276,
+      "foleyFrameDb": -19.149921018734815
+    },
+    {
+      "name": "E16 strut 3",
+      "frame": 2710,
+      "dist": 9.473214480265352,
+      "pan": 0.42276888721640077,
+      "ms": 39.471727001105634,
+      "prior5": -37.03479720915209,
+      "next5": -14.635088888769038,
+      "voiceFrameDb": -18.126665047455276,
+      "foleyFrameDb": -19.149921018734815
+    },
+    {
+      "name": "E16 strut 4",
+      "frame": 2710,
+      "dist": 8.216435076884945,
+      "pan": 0.86,
+      "ms": 34.235146153687275,
+      "prior5": -37.03479720915209,
+      "next5": -14.635088888769038,
+      "voiceFrameDb": -18.126665047455276,
+      "foleyFrameDb": -19.149921018734815
+    },
+    {
+      "name": "E16 peak compression",
+      "frame": 2711,
+      "dist": 5.067043851728768,
+      "pan": 0.21634798870756902,
+      "ms": 21.112682715536536,
+      "prior5": -21.833424025619767,
+      "next5": -20.778049586554218,
+      "voiceFrameDb": -18.16703411508175,
+      "foleyFrameDb": -20.77878709338632
+    },
+    {
+      "name": "E16 suspension settled",
+      "frame": 2718,
+      "dist": 20.23307643686056,
+      "pan": -0.13241239303357175,
+      "ms": 84.30448515358567,
+      "prior5": -32.55074293173626,
+      "next5": -26.385207516181374,
+      "voiceFrameDb": -25.706108149771172,
+      "foleyFrameDb": -28.229421437582207
+    },
+    {
+      "name": "E16 ramp",
+      "frame": 2718,
+      "dist": 15.318820684642064,
+      "pan": 0.18154143525613453,
+      "ms": 63.828419519341935,
+      "prior5": -32.55074293173626,
+      "next5": -26.385207516181374,
+      "voiceFrameDb": -25.706108149771172,
+      "foleyFrameDb": -28.229421437582207
+    },
+    {
+      "name": "E16 front wheels",
+      "frame": 2729,
+      "dist": 14.469723168093134,
+      "pan": 0.04904320395703664,
+      "ms": 60.29051320038806,
+      "prior5": -40.833281469937404,
+      "next5": -30.263856240223195,
+      "voiceFrameDb": -15.394172563791532,
+      "foleyFrameDb": -33.00257838065433
+    },
+    {
+      "name": "E16 rear wheels",
+      "frame": 2731,
+      "dist": 14.313565527575117,
+      "pan": 0.04838203456077603,
+      "ms": 59.639856364896325,
+      "prior5": -30.88412728973319,
+      "next5": -23.474927260572333,
+      "voiceFrameDb": -33.32974136501685,
+      "foleyFrameDb": -28.720354304705072
+    },
+    {
+      "name": "E16 pallet",
+      "frame": 2735,
+      "dist": 6.03683965332855,
+      "pan": -0.30905547231269864,
+      "ms": 25.153498555535627,
+      "prior5": -39.53853548409137,
+      "next5": -30.25513275569611,
+      "voiceFrameDb": -15.395325153615405,
+      "foleyFrameDb": -32.139792525714626
+    },
+    {
+      "name": "E16 exit permit",
+      "frame": 2745,
+      "dist": 5.867098356090344,
+      "pan": 0.011669993647699715,
+      "ms": 24.446243150376436,
+      "prior5": -53.717438955969456,
+      "next5": -23.208404123710803,
+      "voiceFrameDb": -59.304976198886436,
+      "foleyFrameDb": -26.543536305978627
+    },
+    {
+      "name": "L06 commissioned",
+      "frame": 2767,
+      "dist": 9.44839668938598,
+      "pan": -0.1515695081913931,
+      "ms": 39.36831953910825,
+      "prior5": -112.29523529548699,
+      "next5": -29.08260482260479,
+      "voiceFrameDb": -180.0,
+      "foleyFrameDb": -32.548539701831004
+    }
+  ],
+  "voiceRanges": [
+    [
+      2622,
+      2648
+    ],
+    [
+      2652,
+      2676
+    ],
+    [
+      2696,
+      2744
+    ],
+    [
+      2747,
+      2750
+    ]
+  ]
+}

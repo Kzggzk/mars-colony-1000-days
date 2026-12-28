@@ -138,11 +138,11 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    const feed=feeds?.[i]
    if(feed)kind=feed.kind
    const target=feed?feed.target:kind==='film'?clock.shot.target:id
-   const member=kind==='pov'&&opt.member&&world.crewObjects.has(opt.member)?opt.member:null
+   const member=feed?.member??(kind==='pov'&&opt.member&&world.crewObjects.has(opt.member)?opt.member:null)
    const slot=member?current.arrivals.indexOf(member):-1
    const aboard=slot>=0&&target.startsWith('D')
    let preset=feed?feed.preset:kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
-   if(aboard)preset=cabinView(target,clock.phase,slot,member)
+   if(aboard)preset=cabinView(target,clock.phase,slot,member,clock.sol>=872?clock.seconds:undefined)
    else if(member){
     // Sample the actual neck and ground orientation before masking the visor.
     world.update(current,clock.seconds,{...options,selected:target})

@@ -19,7 +19,10 @@ test('reversible subshots leave landing pose and arrival day continuous',()=>{
   for(let k=s.first;k<=s.last;k++){
     const t=atFrame(k)
     assert.equal(frameOf(t.sol,t.phase),k)
-    assert.deepEqual(directed(t),cabinView(s.target,t.phase,s.slot,s.crewId))
+    const expected=cabinView(s.target,t.phase,s.slot,s.crewId,t.sol>=872?t.seconds:undefined)
+    assert.deepEqual(directed(t),expected)
+    if(t.sol<872)assert.deepEqual(expected,cabinView(s.target,t.phase,s.slot,s.crewId))
+    else assert.notDeepEqual(expected.eye,cabinView(s.target,t.phase,s.slot,s.crewId).eye)
   }
   const after=atFrame(s.last+1),prev=atFrame(s.last)
   assert.equal(after.sol,day.sol)
@@ -31,13 +34,15 @@ test('ride-along tracks prove membership, local optics and end-exclusive handoff
  for(const e of data.events.filter(e=>e.kind==='supply')){
    const day=data.days[e.start-1],frame=frameOf(e.start),target=e.targets[0]
    for(const [slot,member] of day.arrivals.entries()){
-    const preset=cabinView(target,0,slot,member)
+    const preset=cabinView(target,0,slot,member,e.start>=872?atFrame(frame).seconds:undefined)
     const rec={sol:day.sol,frame,views:[{target,preset,member,aboard:true}]}
     const tr=trackFromView(data,rec,'cabin',6)
     assert.equal(tr.last,frameOf(e.start,1))
     assert.deepEqual(validateTrack(data,JSON.parse(JSON.stringify(tr))),tr)
     for(const f of [frame,frameOf(e.start,.58),tr.last]){
-      assert.deepEqual(clipAt(tr,f),cabinView(target,atFrame(f).phase,slot,member))
+      const c=atFrame(f)
+      assert.deepEqual(clipAt(tr,f),cabinView(target,c.phase,slot,member,c.sol>=872?c.seconds:undefined))
+      if(c.sol<872)assert.deepEqual(clipAt(tr,f),cabinView(target,c.phase,slot,member))
     }
     assert.throws(()=>clipAt(tr,tr.last+1))
     for(const invalid of [{crewId:'C001'},{last:tr.last+1},{tc:'99:00:00:99'},{origin:{...preset,eye:[0,0,0]}},{id:'T01'}]){

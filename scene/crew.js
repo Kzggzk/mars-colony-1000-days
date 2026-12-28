@@ -1,5 +1,6 @@
-import {C,Q,PI,TWO,smooth,clamp} from './kit.js';
+import {C,Q,PI,TWO} from './kit.js';
 import {landingPose,cabinSpec,cabinStation,crewScale} from './motion.js';
+import {helmetPose} from './helmet.js';
 import {layout} from './layout.js';
 
 function astronaut(k,accent){
@@ -144,14 +145,8 @@ export function makeCrew(k,scene,state,support){
       if(landing&&entry.start>=670){
         // The upper body is braced by the yokes. Small differences in
         // anticipation and impact response remain at the neck joint.
-        const phase=clamp(opt.phase);
-        const approach=smooth((phase-.155-(i%4)*.019)/.30);
-        const dt=Math.max(0,phase-.58);
-        const response=Math.sin(76*dt)*Math.exp(-25*dt);
-        const brace=approach*(1-smooth(dt/.17));
-        head.rotation.x=.051+.052*Math.cos(t*.798+2.321*i)+.103*brace+.149*response;
-        head.rotation.y=(.285-.143*brace)*Math.sin(t*.91+4.738*i);
-        head.rotation.z=.025*Math.sin(2.81*i)*brace+.021*Math.cos(i*.43)*response;
+        const angles=helmetPose(i,t,opt.phase);
+        head.rotation.x=angles.x;head.rotation.y=angles.y;head.rotation.z=angles.z;
       }
       // An eye inside its own helmet must see through the visor. Only this
       // child is masked. The same condition serves surface and flight shots.

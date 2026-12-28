@@ -93,3 +93,11 @@
 - A20 · [W3C WebCodecs](https://www.w3.org/TR/webcodecs/)，VideoEncoder、AudioEncoder、VideoFrame 与 AudioData 的构造、时间戳、刷新与释放。浏览器可用性用 isConfigSupported 与实际导出分开验证。
 - A21 · [mp4-muxer 源码和许可](https://github.com/Vanilagy/mp4-muxer)，npm 5.2.2 的 LICENSE、build/mp4-muxer.d.ts 及容器时间轴代码核对。库已被维护者列为弃用，固定小版本及 SHA-512 完整性。只用于离线封装自产片段，终版母版和批量编码由 FFmpeg 完成。
 - A22 · [Apple 的 AAC 同步说明](https://developer.apple.com/documentation/quicktime-file-format/the_timing_and_synchronization_problem)，前滚与同步小节。具体延迟以本机导出样本的相关峰为准，不能从文档直接推断每台机器必有 2,112 个样本。
+
+## 扩展复核 · 遮光、积尘和生产
+
+[D1–D7 的逐项链接、时间、图号、单位和适用边界](docs/DUST.md)补足了 S06–S09 与 W08、W09。涉及好奇号、勇气号、机遇号、洞察号的实测及 2 组地球温室研究。环境尘埃的光学厚度、积尘损失、面板电量和温室收获须分别测量。风暴系数用于压力情景，不能用温室论文倒算火星收成。
+
+## 字体
+
+[Noto Sans CJK SC 2.004](https://github.com/notofonts/noto-cjk/tree/Sans2.004/Sans/OTF/SimplifiedChinese) 的 Regular 与 Bold。2026-12-28 UTC 核对字库内版权、版本及 SIL OFL 1.1。[源文件散列和直接链接](film/type/type.json)。以工具选取所需字符，子集另名 Sol Sans 并保留[许可](film/type/OFL.txt)和 Adobe 版权声明。

@@ -1,5 +1,6 @@
 import {cropCard,foodPanel,lockCard} from './facility.js'
 import {outageView} from './electrical.js'
+import {storesCard} from './stores.js'
 import {padReadout} from './pad.js'
 import {waterFrontier,missingPrimary} from './margin.js'
 import {layout} from '../scene/layout.js'
@@ -88,7 +89,7 @@ function daily(d,key){
  ${key==='energy'&&state.days.length>=638?'<div class="gridlink"><button data-grid="636">看电池最低点 · E13</button></div>':''}
  <p>全期库存，竖线指向当前日。${why}</p><h3>日末结算</h3>${fields.map(([t,k])=>row(t,num(r[k],4),k==='close'?'total':'')).join('')}
  ${row('库容',r.cap===null?'随船配给':num(r.cap,1))}<h3>生产条件</h3>${more.map(([k,v])=>row(k,v)).join('')}
- ${key==='food'?foodPanel(d):''}
+ ${key==='food'?foodPanel(d)+storesCard(state,d):''}
  <h3>上游设施</h3>${chips(available(d,inputs))}${key==='water'?'<button class="link" data-tab="test">试改废水回收率</button>':''}
  <div class="hint">收支按未舍入值求和。逐日明细可从这里导出。</div>
  <button class="ghost" data-act="csv">${icons('download')} 导出所有日账</button>`
@@ -130,6 +131,10 @@ function object(d,id,member,frame){
  ${m.type==='D'&&!member?padReadout(d,id,frame):''}
  ${m.type==='P'?outageView(d,frame):''}
  ${id==='I06'?waterBoard(d):''}
+ ${id==='L06'?`<div id="labWater" class="instruments"><div class="group"><b>水样室</b><small>H₂O</small></div>
+ ${row('样品位','2 柜 × 12 位')}${row('全站当日实采',num(d.ledger.water.produced,1)+' kg')}
+ <p>样品柜演示水样留存。模型没有检测水质，也没有给出饮用安全结论。</p>
+ <div class="gridlink"><button data-scope="${frameOf(889)}">看样品柜</button><button data-id="I06">查全站水表</button></div></div>`:''}
  ${id==='T01'?lockCard(d,frame):m.type==='G'?cropCard(d,id):''}
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
@@ -168,6 +173,11 @@ function test(d,b,rate){
  <div class="group"><small>80%</small><small>99%</small></div>
  <div id="rateResults">${threshold(d,b)}<div class="tableline"><span>Sol ${d.sol}</span><span>基准 A</span><span class="green">试验 B</span></div>
  ${[['取冰 kg',x=>x.ledger.water.produced],['回收 kg',x=>x.ledger.water.recycled],['存水 kg',x=>x.ledger.water.close],['取冰电 kWh',x=>x.powerLoads.water],['储电 kWh',x=>x.ledger.energy.close],['水欠供 kg',x=>x.ledger.water.shortfall],['累欠水 kg',x=>x.cumulativeShortfall.water],['累欠电 kWh',x=>x.cumulativeShortfall.energy]].map(([k,fn])=>f(k,fn(d),fn(other))).join('')}
+ <div class="instruments" id="waterNet"><div class="group"><b>净补水</b><small>kg / sol</small></div>
+ ${f('计划净需',d.ledger.water.demand-20*d.population*.93,other.ledger.water.demand-20*other.population*b.recovery)}
+ ${f('表上 NET',d.ledger.water.demand-d.ledger.water.recycled,other.ledger.water.demand-other.ledger.water.recycled)}
+ ${f('净缺口',missingPrimary(d,.93),missingPrimary(other,b.recovery))}
+ <p>计划净需按用水全部满足计算。欠供时回收量也会下降，表上 NET 按实际回收扣减。GAP 是未供应的毛用水量，净缺口只计应补的新水。</p></div>
  <div class="effect"><p>截至第 ${d.sol} 日，试验相比基准</p>
  ${row('累计采冰',signed(B.ice-A.ice,2)+' kg')}
  ${row('累计取冰耗电',signed(B.load-A.load,2)+' kWh')}

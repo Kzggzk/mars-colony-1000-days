@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {lockTable} from '../film/lock.js'
 import {latchPose} from '../scene/latch.js'
+import {permitTable} from '../film/permit.js'
 import {receiptTable} from '../film/receipt.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
@@ -58,6 +59,21 @@ for(const [eid,r] of Object.entries(table)){
  }
  match(eid+' pallet',r.stop,r.id,r.pallet)
  assert.equal(cues.filter(c=>c.name.startsWith(eid+' strut ')).length,4)
+}
+const permit=permitTable(load('data/state.json'))
+assert.deepEqual(load(dir+'/conform/permit.json'),permit)
+if(permit){
+ const {id,stop,exit,contact,crew,path}=permit
+ assert.deepEqual([id,stop,exit,crew[0],crew.at(-1),crew.length],['D02',2735,2753,'C097','C112',16])
+ assert.equal(path.length,88)
+ assert.equal(path.filter(p=>p.permitted).length,17)
+ assert.equal(path.find(q=>q.gap===0).phase,.9997428571428572)
+ assert.ok(path.find(q=>q.f===2745).gap>0)
+ assert.ok(path.every(q=>q.permitted===(q.f>=2753) && q.parked===(q.f>=2735)))
+ assert.equal(stop,table.E16.stop)
+ assert.equal(path.find(q=>q.permitted).f,exit)
+ match('E16 exit permit',exit,id,contact)
+ assert.equal(cues.filter(c=>c.name==='E16 exit permit').length,1)
 }
 const receipt=receiptTable(load('data/state.json'))
 assert.deepEqual(load(dir+'/conform/receipt.json'),receipt)

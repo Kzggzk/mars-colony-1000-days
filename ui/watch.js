@@ -5,6 +5,8 @@ import {busPose} from '../scene/bus.js'
 import {terminalPose} from '../scene/terminal.js'
 import {landingPose,cargoKinematics,cabinSpec} from '../scene/motion.js'
 import {compressorPose} from '../scene/oxygen.js'
+import {permitPose,permitSpec} from '../scene/permit.js'
+import {cabinView} from '../scene/cabin.js'
 import {FPS} from '../film/timeline.js'
 const add=(a,b)=>a.map((x,i)=>x+b[i])
 const pct=x=>(100*x).toFixed(0)+'%'
@@ -38,6 +40,16 @@ export function quartet(state,d,id,c,aspect){
    const a=layout[id],o=[a.x,0,a.z],pos=v=>add(o,v)
    const s=landingPose(c.phase),q=cargoKinematics(c.phase)
    const ride=s.altitude+s.suspension
+   if(id===permitSpec.pad&&d.eventIds.includes(permitSpec.event)){
+    const slot=d.arrivals.length-1,member=d.arrivals[slot]
+    const z=permitPose(c.phase),face=add(permitSpec.face,[0,ride,0])
+    return [
+      stationary(id,'卸货区',z.parked?'首车停稳':s.altitude>0?'离地 '+s.altitude.toFixed(2)+' m':'首车 '+pct(q.progress),pos([-7,4.1,19.8]),pos([0,3.7+ride*.74,4.4]),28),
+      stationary(id,'舱内剖视',d.arrivals.length+' / '+cabinSpec.capacity+' 席',pos([-1.78,ride+14.3,3.44]),pos([0,ride+5.86,.05]),31,true),
+      {kind:'monitor',target:id,member,title:member,value:'头盔视点',preset:cabinView(id,c.phase,slot,member,c.seconds)},
+      stationary(id,'出舱许可',z.permitted?'EXIT · 触极':'HOLD · '+(z.gap*1000).toFixed(2)+' mm',add(face,[.26,.2,5.71]),face,36)
+    ]
+   }
    return [
      stationary(id,'空域',d.arrivals.length+' 人本日到达',pos([27,22,38]),pos([0,10,0]),28),
      stationary(id,'舱内剖视',d.arrivals.length+' / '+cabinSpec.capacity+' 席',pos([0,ride+16.25,3.88]),pos([0,ride+5.39,.16]),33,true),

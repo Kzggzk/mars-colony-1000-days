@@ -17,9 +17,9 @@ try{
  for(const e of events){
   const dir=path.join(out,e.id)
   fs.mkdirSync(dir,{recursive:true})
-  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:e.id==='E13'?44:e.id==='E15'?47:24))
+  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:e.id==='E13'?44:e.id==='E15'?47:e.id==='E16'?71:24))
   const end=frameOf(e.id==='E11'?572:e.id==='E13'?669:e.id==='E01'?75:e.end,1)
-  const last=Math.min(frameOf(data.days.length,1),end+(e.id==='E11'?12:24))
+  const last=Math.min(frameOf(data.days.length,1),end+(e.id==='E11'?12:e.id==='E16'?48:24))
   const n=last-first+1
   const cut=path.join(dir,'review.mp4')
   const args=['-v','error','-y','-f','image2pipe','-framerate','24','-c:v','mjpeg','-i','pipe:0','-ss',String(first/FPS),'-i',audio,'-t',String(n/FPS),'-c:v','libx264','-preset','fast','-crf','15','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movie_timescale','48000','-video_track_timescale','48000','-movflags','+faststart',cut]
@@ -27,6 +27,7 @@ try{
   const done=once(proc,'close')
   const frameLog=[]
   const key=new Set([first,frameOf(e.start-1,1),frameOf(e.start),frameOf(e.start,.36),frameOf(e.start,.58),frameOf(e.start,.8),frameOf(e.end,1),frameOf(e.peak,.6),frameOf(e.end+1),last])
+  if(e.id==='E16')for(const frame of [2611,2615,2622,2634,2635,2654,2678,2681,2682,2701,2702,2709,2710,2711,2715,2716,2718,2728,2734,2735,2744,2745,2749,2752,2753,2759,2769,2770,2786,2787])key.add(frame)
   if(e.id==='E15')for(const f of [2478,2479,2484,2488,2492,2496,2497,2513,2541,2542,2549,2550,2561,2562,2574,2575,2584,2585,2589,2590,2597,2598,2610])key.add(f)
   if(e.id==='E01')for(const d of [42,65,74,75,76])key.add(frameOf(d,.7))
   if(e.kind==='fault'||e.kind==='storm')for(let k=e.start;k<=e.end+1;k+=2)key.add(frameOf(k,.65))
