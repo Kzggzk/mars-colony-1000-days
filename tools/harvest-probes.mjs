@@ -13,8 +13,8 @@ const T=createRequire(src('package.json'))('three'),v=(...a)=>new T.Vector3(...a
 const {createWorld}=await mod('scene/index.js'),{atFrame,frameOf}=await mod('film/timeline.js'),{directed}=await mod('film/camera.js')
 const w=createWorld(T,state),meshes=g=>g.children.filter(m=>m.isMesh),report={}
 const cast=(g,p,dir,far)=>new T.Raycaster(p,dir,0,far).intersectObjects(meshes(g),false)[0]?.point
-for(const name of ['first harvest','fourth harvest']){
- const cue=cues.find(c=>c.name===name),id=name.startsWith('first')?'G01':'G04',day=state.modules.find(m=>m.id===id)?.sol+35
+for(const name of ['first harvest','fourth harvest','ninth harvest']){
+ const cue=cues.find(c=>c.name===name),id=name.startsWith('first')?'G01':name.startsWith('fourth')?'G04':'G09',day=state.modules.find(m=>m.id===id)?.sol+35
  if(!day||day>+end)continue
  fail(cue&&cue.emitter===id&&cue.sol===day&&cue.id===id,'harvest emitter '+name)
  const g=w.objects.get(id),deck=g.getObjectByName('Harvest • extraction deck')

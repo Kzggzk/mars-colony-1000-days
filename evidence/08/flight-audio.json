@@ -1,0 +1,285 @@
+{
+  "result": "PASS",
+  "frames": 528,
+  "bounds": 0.000001,
+  "byEvent": {
+    "E02": {
+      "pad": "D01",
+      "from": 552,
+      "to": 623,
+      "frames": 72,
+      "nozzleErrorM": 3.3378615427182012e-9,
+      "maxDistanceErrorM": 6.224115551844989e-7,
+      "maxPanError": 0,
+      "maxAirErrorS": 2.5933814817857836e-9,
+      "maxSlopeError": 7.87624884423209e-8,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 594,
+      "firstJetOff": 594,
+      "cuts": [
+        {
+          "f": 552,
+          "rig": "landing",
+          "dist": 40.22752808707783,
+          "delayS": 0.16761470036299853,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E04": {
+      "pad": "D01",
+      "from": 816,
+      "to": 863,
+      "frames": 48,
+      "nozzleErrorM": 3.3378606545397815e-9,
+      "maxDistanceErrorM": 6.114530819445463e-7,
+      "maxPanError": 0,
+      "maxAirErrorS": 2.547721172918571e-9,
+      "maxSlopeError": 6.517119572897311e-8,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 844,
+      "firstJetOff": 844,
+      "cuts": [
+        {
+          "f": 816,
+          "rig": "dock",
+          "dist": 36.678140846694134,
+          "delayS": 0.15282558686293338,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E06": {
+      "pad": "D01",
+      "from": 1164,
+      "to": 1223,
+      "frames": 60,
+      "nozzleErrorM": 3.3378615427182012e-9,
+      "maxDistanceErrorM": 6.447291980293812e-7,
+      "maxPanError": 5.925271794049447e-9,
+      "maxAirErrorS": 2.68637165290464e-9,
+      "maxSlopeError": 1.1481267989652856e-7,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 1199,
+      "firstJetOff": 1199,
+      "cuts": [
+        {
+          "f": 1164,
+          "rig": "cabin",
+          "dist": 5.500933610107549,
+          "delayS": 0.022920555374110307,
+          "pathSlope": 0,
+          "occlusion": 1
+        },
+        {
+          "f": 1188,
+          "rig": "tower",
+          "dist": 38.87544592300999,
+          "delayS": 0.16198102466843825,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 24
+    },
+    "E08": {
+      "pad": "D01",
+      "from": 1464,
+      "to": 1525,
+      "frames": 62,
+      "nozzleErrorM": 3.3378606545397815e-9,
+      "maxDistanceErrorM": 5.912411733532963e-7,
+      "maxPanError": 9.283985069608036e-8,
+      "maxAirErrorS": 2.4635048931354042e-9,
+      "maxSlopeError": 8.200019863124908e-8,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 1492,
+      "firstJetOff": 1492,
+      "cuts": [
+        {
+          "f": 1464,
+          "rig": "approach",
+          "dist": 36.63655027340711,
+          "delayS": 0.15265229280950876,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 1497,
+          "rig": "freight",
+          "dist": 14.286635794932156,
+          "delayS": 0.059527649143655034,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E10": {
+      "pad": "D01",
+      "from": 1728,
+      "to": 1795,
+      "frames": 68,
+      "nozzleErrorM": 3.3378606545397815e-9,
+      "maxDistanceErrorM": 6.037308803996666e-7,
+      "maxPanError": 2.4928146383045025e-9,
+      "maxAirErrorS": 2.515545334536018e-9,
+      "maxSlopeError": 9.960696694191751e-8,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 1756,
+      "firstJetOff": 1756,
+      "cuts": [
+        {
+          "f": 1728,
+          "rig": "manifest",
+          "dist": 14.98717788927505,
+          "delayS": 0.06244657452686167,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 1763,
+          "rig": "waybill",
+          "dist": 9.025505028374683,
+          "delayS": 0.037606270947587096,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E12": {
+      "pad": "D02",
+      "from": 1968,
+      "to": 2053,
+      "frames": 86,
+      "nozzleErrorM": 3.3378602104505717e-9,
+      "maxDistanceErrorM": 6.501613469822587e-7,
+      "maxPanError": 1.1830979040894363e-7,
+      "maxAirErrorS": 2.7090056101131132e-9,
+      "maxSlopeError": 1.1137607085470042e-7,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 1996,
+      "firstJetOff": 1996,
+      "cuts": [
+        {
+          "f": 1968,
+          "rig": "padShadow",
+          "dist": 43.25682855011754,
+          "delayS": 0.1802367856151704,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 1988,
+          "rig": "shoe",
+          "dist": 11.045674009413126,
+          "delayS": 0.04602364170756432,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 2020,
+          "rig": "billSide",
+          "dist": 7.999913855270546,
+          "delayS": 0.033332974790389366,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E14": {
+      "pad": "D02",
+      "from": 2328,
+      "to": 2383,
+      "frames": 56,
+      "nozzleErrorM": 3.3378602104505717e-9,
+      "maxDistanceErrorM": 5.711141248809781e-7,
+      "maxPanError": 3.373043100385331e-8,
+      "maxAirErrorS": 2.3796421916300048e-9,
+      "maxSlopeError": 1.0072298373131616e-7,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 2360,
+      "firstJetOff": 2360,
+      "cuts": [
+        {
+          "f": 2328,
+          "rig": "roster",
+          "dist": 15.304601304816629,
+          "delayS": 0.06376917208987255,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 2351,
+          "rig": "verge",
+          "dist": 22.01847598309947,
+          "delayS": 0.09174364992943275,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    },
+    "E15": {
+      "pad": "D02",
+      "from": 2514,
+      "to": 2589,
+      "frames": 76,
+      "nozzleErrorM": 3.3378606545397815e-9,
+      "maxDistanceErrorM": 5.545390440175879e-7,
+      "maxPanError": 9.754896745928221e-8,
+      "maxAirErrorS": 2.3105793459099466e-9,
+      "maxSlopeError": 8.762334449121875e-8,
+      "maxFootErrorM": 4.075307548269272e-8,
+      "firstGround": 2542,
+      "firstJetOff": 2542,
+      "cuts": [
+        {
+          "f": 2514,
+          "rig": "shoeSide",
+          "dist": 23.478339292090574,
+          "delayS": 0.0978264137246287,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 2549,
+          "rig": "offload",
+          "dist": 12.079101829551393,
+          "delayS": 0.05032959095496848,
+          "pathSlope": 0,
+          "occlusion": 0
+        },
+        {
+          "f": 2562,
+          "rig": "coupler",
+          "dist": 9.27876505795505,
+          "delayS": 0.03866152107464933,
+          "pathSlope": 0,
+          "occlusion": 0
+        }
+      ],
+      "framesInside": 0
+    }
+  },
+  "sha256": {
+    ".cache/conform/plume.json": "70a1730332ae51072495415e6c438c17638c2610be8a9651074da8d005f1515a",
+    ".cache/conform/landings.json": "a10ac04a23570f4dcbc37b434776c74a3637c8f799f1099db68cf330a03e9830",
+    ".cache/sound/flight.json": "7da1748de56b376a6bffaefd8ce979a9ece46a41deb0c528b004e55c4aae34d6",
+    ".cache/sound/sound-cues.json": "bb8b0eeb3893a51eda031e607cfd22414c24dccc4d1da432ee5fd0e7e55b758b",
+    "data/state.json": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+    "scene/pad.js": "b6ec554a3714ba44e997cc019c79c25a946c760f5671b52849b848ccbff336d4",
+    "scene/crew.js": "cd3de2539aa6df586965593ad4f58b058eb7833df7ca49bda2cf2d44ff08c11b",
+    "scene/cabin.js": "416e945f7b9f5c26d6822d21802ebeae2ffae4cec694cdc4b0fa149333444511",
+    "film/timeline.js": "ec1ac8d4b313ab229c7149d84468950add720eca20bcfe4763a17a64919d02d6",
+    "film/camera.js": "6bc59f4fefaf29ebbd4adf64346e4bc771650d84cfe0e4e9ab733b633075dedc",
+    "ui/render.js": "4da88df02dbeda246bf40d0cc851b33e9e73229882bede75a2621461f34c4dd2",
+    "tools/mix.py": "3c03b94b14998369a3c918da802ddd6e1c14643e306461fd90cb72bcd74ada34"
+  }
+}

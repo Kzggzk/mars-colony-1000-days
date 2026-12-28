@@ -1,0 +1,64 @@
+{
+  "result": "PASS",
+  "epsilonM": 0.000001,
+  "report": {
+    "G01": {
+      "day": 75,
+      "first": 447,
+      "last": 499,
+      "rays": 1696,
+      "firstContact": 493,
+      "impact": 493,
+      "maxRailGapM": 0,
+      "lowestStopGapM": 0,
+      "maxAfterContactGapM": 0,
+      "minGapBeforeContactM": 0.0005638715383931014,
+      "contacts": 4,
+      "positionErrorM": 6.866455048992748e-8,
+      "distanceM": 3.8647252956481895,
+      "panError": 0.000004900023997223002,
+      "airErrorS": 0.000003022065200791041
+    },
+    "G04": {
+      "day": 367,
+      "first": 1422,
+      "last": 1453,
+      "rays": 1024,
+      "firstContact": 1451,
+      "impact": 1451,
+      "maxRailGapM": 0,
+      "lowestStopGapM": 0,
+      "maxAfterContactGapM": 0,
+      "minGapBeforeContactM": 0.000033825516212004914,
+      "contacts": 4,
+      "positionErrorM": 6.86645513781059e-8,
+      "distanceM": 4.024517701495036,
+      "panError": 0.0000034860601300645833,
+      "airErrorS": 0.0000011762437706862305
+    },
+    "G09": {
+      "day": 763,
+      "first": 2478,
+      "last": 2498,
+      "rays": 672,
+      "firstContact": 2497,
+      "impact": 2497,
+      "maxRailGapM": 0,
+      "lowestStopGapM": 0,
+      "maxAfterContactGapM": 0,
+      "minGapBeforeContactM": 0.00116634999812959,
+      "contacts": 4,
+      "positionErrorM": 6.866454782539222e-8,
+      "distanceM": 4.108458098705201,
+      "panError": 0.0000023657898995388393,
+      "airErrorS": 0.0000014245887283298453
+    }
+  },
+  "sha256": {
+    "scene/industry.js": "6993dd4dde36addeabe856cadec995b0bf49efa463fc16b0d0af2755b00e5967",
+    "film/timeline.js": "ec1ac8d4b313ab229c7149d84468950add720eca20bcfe4763a17a64919d02d6",
+    "film/camera.js": "6bc59f4fefaf29ebbd4adf64346e4bc771650d84cfe0e4e9ab733b633075dedc",
+    "data/state.json": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+    ".cache/sound/sound-cues.json": "bb8b0eeb3893a51eda031e607cfd22414c24dccc4d1da432ee5fd0e7e55b758b"
+  }
+}

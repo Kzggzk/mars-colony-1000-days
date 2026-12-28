@@ -3,8 +3,16 @@ import {landingPose,cargoKinematics} from '../scene/motion.js'
 import {terminalPose,terminalSpec} from '../scene/terminal.js'
 import {atFrame,tc} from '../film/timeline.js'
 import {landingTable} from '../film/contact.js'
+import {receiptPose} from '../scene/receipt.js'
+import {receiptTable} from '../film/receipt.js'
+import {deliveryCard} from './delivery.js'
 import state from '../data/state.json'
-const landings=landingTable(state)
+const landings=landingTable(state),receiver=receiptTable(state)
+const cards=new Map()
+function distribution(d){
+ if(!cards.has(d.sol))cards.set(d.sol,deliveryCard(state,d))
+ return cards.get(d.sol)
+}
 const cargo=state.events.filter(e=>e.kind==='supply')
 const mark=(frame,name)=>`<button data-scope="${frame}" title="取景于 ${tc(frame)}">${name}</button>`
 const number=x=>Number(x).toLocaleString('en-US')
@@ -24,13 +32,21 @@ export function padReadout(d,id,frame){
    row('坡板转角',(ship.gate*180/Math.PI).toFixed(1)+'°'),row('首车行程比例',(100*p.progress).toFixed(1)+'%'),
    links([[event.touch,'触地'],[event.compress,'减震'],[event.ramp,'接地轨'],[event.stop,current.id==='E12'?'看运单':'首车停稳']]),
    `<p>${current.people} 人，${number(current.food)} kg 干粮。整批按当日日账一次记入。镜头展示首车。</p>`)
+   if(current.id===receiver?.event){
+    const k=receiptPose(phase)
+    body.push(row('托架行程',(k.lift*1000).toFixed(1)+' / 176 mm'),row('夹持',
+      k.locked?'已锁定':k.engaged?'托架承重':'待承重'),
+      links([[receiver.seat-1,'承重前'],[receiver.seat,'四托接触'],[receiver.lock-1,'合位前'],[receiver.lock,'夹爪锁定']]))
+  }
  }else if(east){
   const t=terminalPose(sol,phase,seconds)
   body.push(row('接头行程',Math.round(t.travel*1000)+' / 660 mm'),row('接电',t.armed?'已通电':t.locked?'已闭锁':t.engaged?'已接触':'推进中'),
    row('导航灯',t.pairs+' / '+terminalSpec.beacons.length+' 对'))
  }else body.push(row('着陆区','净空'))
  if(east)body.push(links([[terminalSpec.contactFrame,'插接'],[terminalSpec.detentFrame,'闭锁'],[terminalSpec.beacons.at(-1).frame,'灯列']]))
- body.push(`</div><h3>到货记录 · 截至第 ${d.sol} 日</h3>`)
+ body.push('</div>')
+ if(current)body.push(distribution(d))
+ body.push(`<h3>到货记录 · 截至第 ${d.sol} 日</h3>`)
  if(h.length){
   body.push(row('入站合计',arrival+' 人　'+number(food)+' kg'))
   for(const e of [...h].reverse())body.push(`<button class="flightRow" data-scope="${landings[e.id].stop}"><b>${e.id}</b><span>Sol ${e.start}</span><span>${e.people} 人</span><span>${number(e.food)} kg</span></button>`)

@@ -46,10 +46,10 @@ const rows=[
  ['29',94,637,669,'tripBank','P07',36.2,'重新充电','固定角度追踪恢复，电池随后回填。'],
  ['30',97,670,670,'tower','D02',33,'第 84 位居民','从已恢复的电站引向新着陆。'],
  ['31',2384/24,671,779,'homes','H06',34,'生活区向南扩展','沿居住区侧向移动，让同规格舱体成为尺子。'],
- ['32',104,780,780,'dock','D02',32,'接驳频率','在舷侧核对货重。'],
- ['33',106,781,871,'water','I05',31,'水的去向','回到采水区，在扩建之间显示净补水。'],
- ['34',111,872,872,'tower','D02',34,'单次增员 16 人','俯视着陆姿态与本批名单。'],
- ['35',113,873,927,'garden','G09',34,'温室的代价','从供水接到日光下的种床。'],
+ ['32',2514/24,780,780,'dock','D02',32,'接驳频率','在舷侧核对货重。'],
+ ['33',2590/24,781,871,'water','I06',31,'水的去向','回到第 6 座取冰站，看已经收回的水能省下多少新冰。'],
+ ['34',2682/24,872,872,'tower','D02',34,'单次增员 16 人','俯视着陆姿态与本批名单。'],
+ ['35',2730/24,873,927,'garden','G09',34,'温室的代价','从供水接到日光下的种床。'],
  ['36',117,928,936,'storm','P10',34,'第 2 次尘锋','保留近处框架，远处对比度消退。'],
  ['37',121,937,945,'inside','G10',25,'热控仍在耗电','切入温室，从内部看风暴退去。'],
  ['38',125,946,966,'pad','D02',35,'等候最后一艘船','留出空坪和无乐时间。'],
@@ -99,7 +99,15 @@ export const shots=spans.flatMap(s=>s.id==='15'?[
 ]:s.id==='31'?[
   {...s,hi:705,last:2419,end:2420/FPS,title:'旧住区的边界',why:'沿 H06 向南看，保留旧驻地的排列和下一处空地。'},
   {...s,id:'31B',lo:706,hi:727,first:2420,last:2442,start:2420/FPS,end:2443/FPS,target:'H09',rig:'newBerth',mm:33,title:'第 112 张床',why:'投运日切到新增 H09 的双排铺位，参照上期的常住舱。'},
-  {...s,id:'31C',lo:728,first:2443,start:2443/FPS,target:'G09',rig:'nursery',mm:33,title:'要再等 35 日',why:'从一排新床切到一排新苗，试种期已经开始用电，追到第一批庄稼成熟。'}
+  {...s,id:'31C',lo:728,hi:762,last:2478,end:2479/FPS,first:2443,start:2443/FPS,target:'G09',rig:'nursery',mm:33,title:'要再等 35 日',why:'从一排新床切到一排新苗，试种期已经开始用电，追到第一批庄稼成熟。'},
+  {...s,id:'31D',lo:763,first:2479,start:2479/FPS,target:'G09',rig:'harvest',mm:23.4,title:'又一座温室开始供粮',why:'复现第一座温室的开门、滑行和抵达，接入仍需落地的大宗干粮。'}
+]:s.id==='32'?[
+  {...s,id:'32A',last:2548,end:2549/FPS,rig:'shoeSide',mm:33,title:'班次 E15',why:'从东侧看飞船与接收架对准，保留足垫受力、回弹与坡板。'},
+  {...s,id:'32B',first:2549,start:2549/FPS,last:2561,end:2562/FPS,rig:'offload',mm:31,title:'首车进站',why:'坡板接地前切低，视线沿坡道抵达首车终点。'},
+  {...s,id:'32C',first:2562,start:2562/FPS,rig:'coupler',mm:33,title:'一车与一船',why:'跟进运单。托架先升，翼板被夹住后才亮灯。整批 5600 kg 随当日到货入账。'}
+]:s.id==='33'?[
+  {...s,id:'33A',hi:824,last:2634,end:2635/FPS,rig:'balance',mm:34,title:'每天要补多少水',why:'由运单匹配到全站用水总表。实采与净需相等，新增温室接通时再增加 1.5 kg。'},
+  {...s,id:'33B',lo:825,first:2635,start:2635/FPS,mm:31,title:'少回收 3 个百分点',why:'留出第 6 口井与邻站，核对 90% 与基准的采水上限和损失。'}
 ]:s.id==='09'?[
   {...s,id:'09A',hi:105,last:650,end:651/FPS,rig:'residents',target:'H01',mm:33,title:'12 人在地面',why:'第一批新成员在 H01 门廊聚齐，装货声延续至场内。'},
   {...s,id:'09B',lo:106,hi:134,first:651,last:695,start:651/FPS,end:696/FPS,rig:'bunks',target:'H02',mm:36,title:'空出的 12 张床',why:'剖开 H02，左右各两列三层铺位。先有床位，人员随后抵达。'},
@@ -113,6 +121,8 @@ function boundary(s,day){
  if(n===1)return s.last+1
  // Preserve the signed prefix to Sol 250. Finish the spoken water balance
  // before switching to the arriving crew, without skipping the intervening sols.
+ // Extend the first harvest of G09, preserving every day before Sol 763.
+ if(s.id==='31')return s.first+Math.ceil(k*112/109-1e-8)+(day>763?18:0)
  if(s.id==='14B')return s.first+(k<=5?Math.ceil(k*24/18-1e-8):7+Math.ceil((k-5)*(f-7)/13-1e-8))
  if(hold)return s.first+hold+Math.ceil((k-1)*(f-hold)/(n-1)-1e-8)
  return s.first+Math.ceil(k*f/n-1e-8)
@@ -120,7 +130,7 @@ function boundary(s,day){
 // Retime the cut to the unloaded pallet. This is a strictly increasing
 // bijection, including the parked interval, so every frame has its own phase.
 // Piecewise points are (relative frame, kinematic phase).
-const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]],573:[[0,0],[28,.58],[36,36/47],[56,.9991],[85,1]],670:[[0,0],[32,.58],[55,1]]}
+const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]],573:[[0,0],[28,.58],[36,36/47],[56,.9991],[85,1]],670:[[0,0],[32,.58],[55,1]],780:[[0,0],[46,46/47],[47,.99910],[61,.99955],[71,.9998714285714286],[75,1]]}
 function mapTime(knots,t,inv=false){
  const a=inv?1:0,b=1-a
  if(t<=knots[0][a])return knots[0][b]
@@ -151,4 +161,4 @@ export function tc(f) {
  let a=Math.floor(f/FPS);
  return [Math.floor(a/3600),Math.floor(a/60)%60,a%60,Math.floor(f)%FPS].map(i=>String(i).padStart(2,'0')).join(':')
 }
-export const chapterList=[[0,'第一顶帐篷'],[16,'先耗电的温室'],[30,'熔岩管与水罐'],[51,'失去阳光'],[63,'制氧冗余'],[78,'第二发射坪'],[89,'六天储电试验'],[106,'水回收率'],[117,'第二次尘暴'],[127,'最后一船']]
+export const chapterList=[[0,'第一顶帐篷'],[16,'先耗电的温室'],[30,'熔岩管与水罐'],[51,'失去阳光'],[63,'制氧冗余'],[78,'第二发射坪'],[89,'六天储电试验'],[2590/24,'水回收率'],[117,'第二次尘暴'],[127,'最后一船']]

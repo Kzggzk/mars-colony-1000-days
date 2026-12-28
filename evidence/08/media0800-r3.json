@@ -1,0 +1,310 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+    ".cache/conform/frames.csv": "13bbe8ba64b33eb7b394cf6c85b1dacdab4f015f1f202607c6ba026674d997d5",
+    ".cache/conform/landings.json": "a10ac04a23570f4dcbc37b434776c74a3637c8f799f1099db68cf330a03e9830",
+    ".cache/conform/receipt.json": "4e6b8b5562389b673df34f279d71066965ff11ef855d4a0c24da77b5688ae975",
+    ".cache/sound/sound-cues.json": "bb8b0eeb3893a51eda031e607cfd22414c24dccc4d1da432ee5fd0e7e55b758b",
+    ".cache/sound/mix.json": "37b281fbc4ddc6e895a674db76a4770fad39de11909b7bc4d717436ab8b50112",
+    "film/camera.js": "6bc59f4fefaf29ebbd4adf64346e4bc771650d84cfe0e4e9ab733b633075dedc",
+    "film/timeline.js": "ec1ac8d4b313ab229c7149d84468950add720eca20bcfe4763a17a64919d02d6"
+  },
+  "clockRows": 2611,
+  "signedClock": "2b7734a9a594208a0332b03875f18556f0b6989864153e33516991c6969f1a09",
+  "prefix": {
+    "dialogue": {
+      "prior": "f36841133c79607a7673692d103fb1236b5b6c47eb0c9a6ae2f13d1b07f19c6f",
+      "now": "8d00ff7ec91c22e1dfea8e5e0863f62d928e1e68c8959582d168590e47b807ba",
+      "changed": [],
+      "shared": "b1184f550f380d7cd8a8b332ef8cd9ce6f6b8fd7047114e220004c27176005e1"
+    },
+    "foley": {
+      "prior": "9bfe4f0d154db08ebd267df020a715ec19e273fc5cf3c94c2c7f08ece4790974",
+      "now": "7d6ee01e503219263be1e8513d53a940a7f7e122309a5cc4974c38adfc8e47d0",
+      "changed": [
+        [
+          2461,
+          2466
+        ]
+      ],
+      "shared": "4d4f0593203ecbcfdf33ac568f20bd41f361387bdb07eeff4f33dec9a127e6b7"
+    },
+    "score": {
+      "prior": "02351efeb20cf5618fb2a468d65cc5e70ecfd088986c7f61e017334fe9893ea2",
+      "now": "14fb95762c2493bb2240b90a9984f0ad52ccb027d10f66b3f9c80246e5654952",
+      "changed": [
+        [
+          2461,
+          2466
+        ]
+      ],
+      "shared": "74f6548085935a6e65f95998dbd9cf320e8bcd655f04251e70f71b07aa438110"
+    },
+    "ambience": {
+      "prior": "df2a6d8d152c6d0fe3bea029efa90bbb47a2438c422ec61568da06398c875a9c",
+      "now": "499cfc843cb9a1f57821fba041583e019a1af70ea6587e2d6454d6240caf49de",
+      "changed": [
+        [
+          2461,
+          2466
+        ]
+      ],
+      "shared": "a3a0d161b27b371a22482bf5d92349d4b73aeb22621499ea7db3db6b7b73d87e"
+    },
+    "mix": {
+      "prior": "7e1b421cf3ffc55b7ce0f4856a886562cdad77801889965b71530f62822ae63e",
+      "now": "20a2bf6c40037ed8fbfe369297947358247cd276913e27f8a6563bf2d17d90e8",
+      "changed": [
+        [
+          2461,
+          2466
+        ]
+      ],
+      "shared": "15436321f7236ef820c61ac2d836a91cd983773ffa7e9c9332e1e7bb35ac841d"
+    }
+  },
+  "review": {
+    "stock": {
+      "name": "events-08-stock/E15/review.mp4",
+      "mp4": "28bae66cfacefdfaee022bf0fc94223982df3a4b07c97a01c8d0a6c64243a3d2",
+      "manifest": "52788ad794f4f5d6bab891386957da64242665339c9fc15697d5af5b302b802f",
+      "frames": 96,
+      "first": 2472,
+      "last": 2567,
+      "distinct": 96,
+      "jpegs": 18,
+      "monoCorr": 0.9999582246167172,
+      "offset": 0,
+      "extraSamples": 512,
+      "peakDbfs": -4.3739166259765625,
+      "monoDb": -19.186643600463867,
+      "stereoDb": -19.173233032226562
+    },
+    "r1": {
+      "name": "events-08/E15/review.mp4",
+      "mp4": "2e3cc1033d047b414c0c387840ea392807b5633843e6df0a9677bbb1b07afc9e",
+      "manifest": "751959640d09c1a71455f60524262510f200b08e366484a2d3909ae0edad0fd1",
+      "frames": 121,
+      "first": 2490,
+      "last": 2610,
+      "distinct": 121,
+      "jpegs": 18,
+      "monoCorr": 0.9996454648585167,
+      "offset": 0,
+      "extraSamples": 688,
+      "peakDbfs": -3.7556962966918945,
+      "monoDb": -24.3984317779541,
+      "stereoDb": -24.326618194580078
+    },
+    "r2": {
+      "name": "events-08-r2/E15/review.mp4",
+      "mp4": "d6454db416b2217d71a25d8adbf4e80525470ca33468dc240be52a0827f75449",
+      "manifest": "20a5c539b56b82d880f9721d5cbf063afbcf9b1d8b8f887412c1bca45e9c82fa",
+      "frames": 144,
+      "first": 2467,
+      "last": 2610,
+      "distinct": 144,
+      "jpegs": 34,
+      "monoCorr": 0.9996755495582742,
+      "offset": 0,
+      "extraSamples": 768,
+      "peakDbfs": -3.6759514808654785,
+      "monoDb": -24.77447509765625,
+      "stereoDb": -24.676231384277344
+    },
+    "r3": {
+      "name": "events-08-r3/E15/review.mp4",
+      "mp4": "3151ac9c1db730db52a0604a53c6ed8863e694374f306a3187aa1ee59b444099",
+      "manifest": "605ea41ca22054d9fef9c0e4f59919a10b2ec02237c07b07e57384d65ff026aa",
+      "frames": 144,
+      "first": 2467,
+      "last": 2610,
+      "distinct": 144,
+      "jpegs": 34,
+      "monoCorr": 0.9996755495582742,
+      "offset": 0,
+      "extraSamples": 768,
+      "peakDbfs": -3.6759514808654785,
+      "monoDb": -24.77447509765625,
+      "stereoDb": -24.676231384277344
+    }
+  },
+  "r1ToR2SharedRangeDiff": [
+    [
+      2590,
+      2610
+    ]
+  ],
+  "r2ToR3Diff": [
+    [
+      2479,
+      2513
+    ]
+  ],
+  "sharedAAC": "926d12d8be705acfa573486f2ee168aeef6f86664b78cd566d9637fae982bb85",
+  "cues": [
+    {
+      "name": "ninth harvest",
+      "frame": 2497,
+      "dist": 4.108457982132231,
+      "pan": -0.4807323620689069,
+      "ms": 17.118574925550963,
+      "prior5": -79.60455593001808,
+      "next5": -25.383188060190133
+    },
+    {
+      "name": "I06 commissioned",
+      "frame": 2499,
+      "dist": 155.7689636266976,
+      "pan": -0.86,
+      "ms": 649.0373484445734,
+      "prior5": -28.13482014091065,
+      "next5": -27.606456393799732
+    },
+    {
+      "name": "E15 strut 1",
+      "frame": 2542,
+      "dist": 13.707497314777678,
+      "pan": 0.22982975801691907,
+      "ms": 57.114572144906994,
+      "prior5": -27.050996762522974,
+      "next5": -8.45201832548426
+    },
+    {
+      "name": "E15 strut 2",
+      "frame": 2542,
+      "dist": 20.147154730628078,
+      "pan": 0.5522612265360675,
+      "ms": 83.94647804428367,
+      "prior5": -27.050996762522974,
+      "next5": -8.45201832548426
+    },
+    {
+      "name": "E15 strut 3",
+      "frame": 2542,
+      "dist": 24.128903157878103,
+      "pan": 0.13648524791871194,
+      "ms": 100.53709649115876,
+      "prior5": -27.050996762522974,
+      "next5": -8.45201832548426
+    },
+    {
+      "name": "E15 strut 4",
+      "frame": 2542,
+      "dist": 19.08380482233634,
+      "pan": -0.24538409955257492,
+      "ms": 79.51585342640142,
+      "prior5": -27.050996762522974,
+      "next5": -8.45201832548426
+    },
+    {
+      "name": "E15 peak compression",
+      "frame": 2542,
+      "dist": 18.819185006296546,
+      "pan": 0.17119843707967655,
+      "ms": 78.41327085956894,
+      "prior5": -27.050996762522974,
+      "next5": -8.45201832548426
+    },
+    {
+      "name": "E15 suspension settled",
+      "frame": 2549,
+      "dist": 12.018559980297141,
+      "pan": 0.41067325187278536,
+      "ms": 50.07733325123809,
+      "prior5": -38.26245982790594,
+      "next5": -29.81932429245015
+    },
+    {
+      "name": "E15 ramp",
+      "frame": 2550,
+      "dist": 7.815167442326676,
+      "pan": -0.023531077275427276,
+      "ms": 32.563197676361156,
+      "prior5": -33.013127505234905,
+      "next5": -21.142338385107536
+    },
+    {
+      "name": "E15 front wheels",
+      "frame": 2557,
+      "dist": 7.474162103562246,
+      "pan": 0.008831204793351028,
+      "ms": 31.142342098176023,
+      "prior5": -37.03391107834293,
+      "next5": -24.341444401839915
+    },
+    {
+      "name": "E15 rear wheels",
+      "frame": 2558,
+      "dist": 7.484238955290123,
+      "pan": 0.048542449873678145,
+      "ms": 31.184328980375515,
+      "prior5": -24.967904429692737,
+      "next5": -20.333225578570083
+    },
+    {
+      "name": "E15 pallet",
+      "frame": 2561,
+      "dist": 6.6402137013804055,
+      "pan": -0.3440384817661957,
+      "ms": 27.667557089085022,
+      "prior5": -31.508260536088414,
+      "next5": -25.721533216648197
+    },
+    {
+      "name": "E15 shoe 1",
+      "frame": 2575,
+      "dist": 4.094899474743927,
+      "pan": -0.19046909210585589,
+      "ms": 17.062081144766363,
+      "prior5": -57.43228986727306,
+      "next5": -14.535185957740133
+    },
+    {
+      "name": "E15 shoe 2",
+      "frame": 2575,
+      "dist": 3.7381071504517007,
+      "pan": -0.4943878133119044,
+      "ms": 15.57544646021542,
+      "prior5": -57.43228986727306,
+      "next5": -14.535185957740133
+    },
+    {
+      "name": "E15 shoe 3",
+      "frame": 2575,
+      "dist": 2.9147487288371883,
+      "pan": 0.184982804794982,
+      "ms": 12.144786370154952,
+      "prior5": -57.43228986727306,
+      "next5": -14.535185957740133
+    },
+    {
+      "name": "E15 shoe 4",
+      "frame": 2575,
+      "dist": 2.387677430529101,
+      "pan": -0.22153094589835975,
+      "ms": 9.94865596053792,
+      "prior5": -57.43228986727306,
+      "next5": -14.535185957740133
+    },
+    {
+      "name": "E15 jaw",
+      "frame": 2585,
+      "dist": 2.2488836593165566,
+      "pan": -0.23066324684214742,
+      "ms": 9.370348580485652,
+      "prior5": -52.18930041100322,
+      "next5": -20.966504960372333
+    },
+    {
+      "name": "G10 commissioned",
+      "frame": 2598,
+      "dist": 93.46739641796364,
+      "pan": 0.86,
+      "ms": 389.44748507484854,
+      "prior5": -62.537238852377506,
+      "next5": -34.109125914876245
+    }
+  ]
+}

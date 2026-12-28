@@ -41,7 +41,7 @@ tools/world-audit.mjs tools/audit.py tools/challenge.py tools/challenge-all.py t
 tests/clock.test.mjs tests/motion.test.mjs tests/engine.test.mjs'''.split()
 SOUND_POINTS = dict(machine='macro',latch='macro',switch='macro',clutch='drive',
                     cut='collar',reserve='waterColumn',rotor='axis',oxygenGrid='oxygenGrid',
-                    oxygenLine='axis',connect='macro',tripBank='trip',busBank='bus',storage='store')
+                    oxygenLine='axis',balance='waterGrid',connect='macro',tripBank='trip',busBank='bus',storage='store')
 # esbuild resolves the actual browser-side dependency graph in memory. The
 # timeline returns data only through the last frame of the supplied prefix.
 NODE = r"""
@@ -90,6 +90,8 @@ def rows(path):
 
 
 def stamp(frame):
+    need(math.isfinite(frame) and int(frame)==frame and frame>=0,'timecode must fall on an integer frame')
+    frame=int(frame)
     return f'{frame//86400:02}:{frame//1440%60:02}:{frame//24%60:02}:{frame%24:02}'
 
 
@@ -344,6 +346,7 @@ def conform(folder,graph,state,voice):
                   str(min(s['hi'],len(state['days']))),s['target'],s['rig'],str(s['mm']),s['title'],s['why'])
         need(tuple(r.values())==expected,'shots.csv '+s['id'])
     chapters=(folder/'chapters.txt').read_text(encoding='utf-8').strip().splitlines()
+    need(all(a[0]<b[0] for a,b in zip(graph['chapters'],graph['chapters'][1:])), 'chapters must advance')
     need(chapters==[stamp(t*FPS)+'  '+label for t,label in graph['chapters']],'chapters.txt stale')
     ffmeta=(folder/'chapters.ffmeta').read_text(encoding='utf-8')
     starts=[int(t*FPS) for t,_ in graph['chapters']]

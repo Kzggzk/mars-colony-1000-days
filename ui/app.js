@@ -450,6 +450,11 @@ document.addEventListener('click',e=>{
    if(!person||!eventById[person.event])return
    pause();ui.shot=null;ui.frame=frameOf(person.sol);pick(person.id);mode('pov')
  }
+ else if(a.reclaim){
+   pause();adjustRate(a.reclaim)
+   if(!isTest())showTab('test')
+   if(ui.day.active.includes('I06')){ui.id='I06';ui.locked=true;mode('macro')}
+ }
  else if(a.rate)adjustRate(a.rate)
  else if(b.hasAttribute('data-firstcrop')){mode('film');day(74,0);play()}
 })

@@ -1,6 +1,7 @@
 // Meter-scale visualization of a drive interruption. Only the daily ledger
 // determines production or inventory. The coast / run-up is illustrative.
 import {C,Q,TWO,clamp,smooth,seeded} from './kit.js';
+import {fitDistribution} from './distribution.js';
 import {casing,pedestal,plaque} from './habitat.js';
 
 export const driveSpec=Object.freeze({
@@ -206,6 +207,7 @@ export function ice(k,rec,root,events){
   b.cube(-4.96,.986,3.782,2.1,1.462,.74,C.ceramic);
   plaque(b,rec.id,-4.96,1.172,4.172,1.53,C.mint);
   const drive=contactor(k,root,rec.id,b),gauge=reserveGauge(k,root,b,rec.id);
+  const distribution=rec.id==='I06'?fitDistribution(k,root):null;
   const fault=events.find(e=>e.kind==='fault'&&e.targets.includes(rec.id));
   const lamps=[C.warn,C.ok].map(col=>{
     const g=k.group(root,x,9.912,0),q=k.batch(g);
@@ -215,14 +217,14 @@ export function ice(k,rec,root,events){
   b.flush();s.flush();
   const update=(day,t,opt)=>{
     const pose=drivePose(rec,fault,day,t,opt);
-    gauge(day);drive(pose);
+    gauge(day);drive(pose);distribution?.(day);
     shaft.rotation.y=pose.rotation;
     shaft.position.y=.602+pose.vibration;
     canopy.visible=!opt.cut;
     lamps[0].visible=!opt.cut&&!pose.closed;lamps[1].visible=!opt.cut&&pose.closed;
     root.userData.drive=pose;
   };
-  update.reset=()=>{delete root.userData.waterGauge;delete root.userData.drive};
+  update.reset=()=>{delete root.userData.waterGauge;delete root.userData.drive;delete root.userData.waterDistribution};
   return update;
 }
 

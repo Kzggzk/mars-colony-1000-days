@@ -17,7 +17,7 @@ try{
  for(const e of events){
   const dir=path.join(out,e.id)
   fs.mkdirSync(dir,{recursive:true})
-  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:e.id==='E13'?44:24))
+  const first=Math.max(0,frameOf(e.start)-(e.id==='E11'?38:e.id==='E13'?44:e.id==='E15'?47:24))
   const end=frameOf(e.id==='E11'?572:e.id==='E13'?669:e.id==='E01'?75:e.end,1)
   const last=Math.min(frameOf(data.days.length,1),end+(e.id==='E11'?12:24))
   const n=last-first+1
@@ -27,6 +27,7 @@ try{
   const done=once(proc,'close')
   const frameLog=[]
   const key=new Set([first,frameOf(e.start-1,1),frameOf(e.start),frameOf(e.start,.36),frameOf(e.start,.58),frameOf(e.start,.8),frameOf(e.end,1),frameOf(e.peak,.6),frameOf(e.end+1),last])
+  if(e.id==='E15')for(const f of [2478,2479,2484,2488,2492,2496,2497,2513,2541,2542,2549,2550,2561,2562,2574,2575,2584,2585,2589,2590,2597,2598,2610])key.add(f)
   if(e.id==='E01')for(const d of [42,65,74,75,76])key.add(frameOf(d,.7))
   if(e.kind==='fault'||e.kind==='storm')for(let k=e.start;k<=e.end+1;k+=2)key.add(frameOf(k,.65))
   if(e.kind==='supply')for(let t of [.11,.26,.45,.56,.60,.65,.76,.89,.96])key.add(frameOf(e.start,t))

@@ -10,19 +10,21 @@ const [dest,width,height,...items]=process.argv.slice(2)
 const w=+width,h=+height,sha=x=>createHash('sha256').update(x).digest('hex')
 const state=JSON.parse(readFileSync('data/state.json'))
 const keys=state.modules.concat(state.crew).map(z=>z.id)
+for(const ev of state.events.filter(e=>e.kind==='supply'))keys.push(ev.id+'-SHIP',ev.id+'-CART')
 assert.equal(keys.length,new Set(keys).size);assert.ok(keys.length<=253)
 assert.ok(items.length&&w>=320&&h>=180)
 const codes=Object.fromEntries(keys.map((id,j)=>[id,[j+1,(37*j+71)%253+1,(151*j+17)%251+1]]))
 mkdirSync(dest,{recursive:true})
 const s=await studio({w,h,cinema:true,samples:2})
-const manifest={end:state.days.length,w,h,codes,hashes:{},frames:[]}
-for(const k of ['data/state.json','tools/identity.mjs','ui/render.js','ui/studio.js','film/camera.js','film/timeline.js','scene/index.js'])
+const manifest={schema:2,end:state.days.length,w,h,codes,hashes:{},frames:[]}
+for(const k of ['data/state.json','tools/identity.mjs','ui/render.js','ui/studio.js','film/camera.js','film/timeline.js','scene/index.js','scene/pad.js','scene/cabin.js','scene/crew.js','scene/layout.js','tools/label-check.py'])
  manifest.hashes[k]=sha(readFileSync(k))
 try{
  for(const term of items){
    const [raw,mode,id='T01']=term.split(':')
    const f=mode==='film'?+raw:frameOf(+raw,1),sol=atFrame(f).sol,d=state.days[sol-1]
    assert.ok(d)
+   assert.match(term,/^\d+:(whole|film)$/)
    const name=term.replaceAll(':','-')
    const {img,rec,report}=await s.grab(f,mode,id,'image/png')
    assert.equal(report.width,w);assert.equal(report.height,h)
@@ -51,6 +53,12 @@ try{
        lib.set(uid,mat)
        return mat
      }
+     const transit=new Map()
+     for(const ship of world.vehicles.values())if(ship.visible){
+       const event=ship.userData.eventId,cart=ship.getObjectByName('Cargo pallet')
+       if(!codes[event+'-SHIP']||!cart)throw Error('Missing transportation owner')
+       transit.set(ship,event+'-SHIP');transit.set(cart,event+'-CART')
+     }
      const masks=[]
      scene.traverseVisible(o=>{
        if(!o.isMesh&&!o.isLine&&!o.isPoints&&!o.isSprite)return
@@ -61,7 +69,7 @@ try{
        let owner=''
        for(let q=o;q;q=q.parent){
          if(q.name.endsWith(' • umbilical'))break
-         const id=q.userData.moduleId||q.userData.crewId
+         const id=transit.get(q)||q.userData.moduleId||q.userData.crewId
          if(id){owner=id;break}
        }
        undo.push([o,old])

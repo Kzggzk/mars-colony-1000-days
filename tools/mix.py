@@ -27,7 +27,7 @@ def site(id,x,y,z):
     r=sites[id]
     return [r['x']+x,r['y']+y,r['z']+z]
 def emit(row,id,anchor):
-    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','tripBank':'trip','busBank':'bus','storage':'store','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','connect':'macro','tripBank':'trip','busBank':'bus','storage':'store','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid','balance':'waterGrid'}
     anchor=anchor or keys.get(row['rig'],'center')
     return anchors[id][anchor] if isinstance(anchor,str) else anchor
 def location(row,source):
@@ -508,6 +508,38 @@ hit(493/FPS,"clamp",.121,-.17,anchor=site("G01",5.02,.159,7.3595),tag="first har
 if frames>1451:
     servo(1430/FPS,1450/FPS,.021,-.3,215)
     hit(1451/FPS,"clamp",.132,-.17,anchor=site("G04",5.02,.159,7.3595),tag="fourth harvest",emitter="G04")
+receipt=json.loads((args.conform/'receipt.json').read_text())
+if receipt:
+    # End stops in the G09 vestibule replace the single-frame dispatch.
+    servo(2479/FPS,2487/FPS,.015,-.17,243)
+    servo(2487/FPS,2497/FPS,.022,-.11,179)
+    hit(2497/FPS,'clamp',.152,-.17,site('G09',5.02,.159,7.3595),'ninth harvest',.96,'G09')
+    # Separate rolling, lifting, gripping and confirmation. Unit pitch is a
+    # design reference, not the declared mass of the entire delivery.
+    r=receipt
+    assert landings['E15']['stop']==r['stop'] and r['id']=='D02'
+    for channel,begin,finish,place,fr,gain in [
+        ('lift',r['stop'],r['seat'],r['shoes'][-1],98,.037),
+        ('angle',r['seat'],r['lock'],r['pivot'],205,.029)]:
+        v=[a for a in r['path'] if begin<=a['f']<=finish]
+        n=(finish-begin)*spf
+        q=np.arange(n)/spf
+        p=np.arange(len(v))
+        rate=np.abs(np.gradient(np.interp(q,p,[a[channel] for a in v])))*SR
+        speed=rate/np.max(rate)
+        ear=[location(rows[a['f']],place)[1:] for a in v]
+        pan=np.interp(q,p,[np.clip(x[1]*1.5,-.86,.86) for x in ear])
+        delay=np.interp(q,p,[x[0]/240 for x in ear])
+        phase=np.cumsum(fr*(1+.75*speed))/SR
+        tone=.59*osc(phase)+.26*osc(phase*2.43)+.26*noise(n,265,3140,'coupling motor',channel,begin)
+        dry=tone*speed*ramp(q/.65)*ramp((q[-1]-q)/.84)
+        airpath=np.interp(q-delay*FPS,q,filt(dry,70,5600),left=0,right=0)
+        src=gain*(.62*dry+.42*airpath)
+        for ch,sign in enumerate([-1,1]):
+            fx[begin*spf:finish*spf,ch]+=src*np.sqrt(1+sign*pan)
+    for j,pt in enumerate(r['shoes']):
+        hit(r['seat']/FPS,'foot',.088,0,pt,'E15 shoe '+str(j+1),1.33,'D02')
+    hit(r['lock']/FPS,'clamp',.281,0,r['jaw'],'E15 jaw',1.09,'D02')
 if frames==3456:
     for j in range(8):
         node=['I07','B04','H08','T01','G08','P03','P06','P10'][j]

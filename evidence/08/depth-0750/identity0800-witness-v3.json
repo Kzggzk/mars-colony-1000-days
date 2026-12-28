@@ -1,0 +1,87 @@
+{
+  "result": "PASS",
+  "checker": "f1f2188f6ac7b370050668e179f5c80b30bb72c1feabbd6750b0b6c325763fc6",
+  "before": "10cce0a4ab1bdbf34a38fc2937ce89d3da90eed8748af462d886799869ab9099",
+  "after": "2fc523b2c7b56ac548e736c5b066140216dbe1c0aa5de7e54a0e98d76ffff2f7",
+  "normalImagesUnchanged": 4,
+  "unchangedLabelMasks": {
+    "1-whole": true,
+    "750-whole": true,
+    "2383-film": false,
+    "2443-film": true
+  },
+  "counts": {
+    "D02": 2389728,
+    "E14-SHIP": 1504901,
+    "E14-CART": 108254
+  },
+  "witness": {
+    "E14-SHIP": {
+      "point": [
+        2168,
+        224
+      ],
+      "before": [
+        36,
+        102,
+        32
+      ],
+      "after": [
+        145,
+        87,
+        176
+      ]
+    },
+    "E14-CART": {
+      "point": [
+        1115,
+        1433
+      ],
+      "before": [
+        36,
+        102,
+        32
+      ],
+      "after": [
+        146,
+        124,
+        76
+      ]
+    },
+    "D02": {
+      "point": [
+        530,
+        1247
+      ],
+      "before": [
+        36,
+        102,
+        32
+      ],
+      "after": [
+        36,
+        102,
+        32
+      ]
+    }
+  },
+  "rejected": [
+    "empty list",
+    "duplicate request",
+    "wrong mask palette",
+    "missing dependency",
+    "wrong clock",
+    "wrong sol",
+    "missing resident",
+    "wrong actor array",
+    "damaged digest",
+    "wrong camera target",
+    "wrong lens",
+    "empty camera coordinates",
+    "first mask with updated digest",
+    "wrong witness E14-SHIP",
+    "wrong witness E14-CART",
+    "wrong witness D02"
+  ],
+  "survived": []
+}

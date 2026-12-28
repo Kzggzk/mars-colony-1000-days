@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 import {lockTable} from '../film/lock.js'
 import {latchPose} from '../scene/latch.js'
+import {receiptTable} from '../film/receipt.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
@@ -57,6 +58,18 @@ for(const [eid,r] of Object.entries(table)){
  }
  match(eid+' pallet',r.stop,r.id,r.pallet)
  assert.equal(cues.filter(c=>c.name.startsWith(eid+' strut ')).length,4)
+}
+const receipt=receiptTable(load('data/state.json'))
+assert.deepEqual(load(dir+'/conform/receipt.json'),receipt)
+if(receipt){
+ const {seat,lock,stop,id,jaw,shoes}=receipt
+ assert.deepEqual([seat,lock,stop,shoes.length],[2575,2585,2561,4])
+ assert.equal(stop,table.E15.stop)
+ assert.equal(cues.filter(c=>c.name.startsWith('E15 shoe')).length,4)
+ for(const [i,p] of shoes.entries())match('E15 shoe '+(i+1),seat,id,p)
+ match('E15 jaw',lock,id,jaw)
+ const g=layout.G09
+ match('ninth harvest',2497,'G09',[g.x+5.02,.159,g.z+7.3595])
 }
 if(load('data/state.json').days.length>=236){
  for(const [n,f] of [['isolation',961],['brake',967],['live',1060]])match('I02 '+n,f,'I02')

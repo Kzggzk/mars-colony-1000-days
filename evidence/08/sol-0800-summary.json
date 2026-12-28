@@ -1,0 +1,261 @@
+{
+  "stage": "08B",
+  "through": 800,
+  "kind": "场景工种自测",
+  "accounting": 0,
+  "inventoryMatches": [
+    1,
+    100,
+    250,
+    500,
+    750
+  ],
+  "structures": {
+    "I06": {
+      "x": -72,
+      "z": -72,
+      "width": 13.82,
+      "depth": 8.9,
+      "lowest": -0.010472269728779793,
+      "highest": 0.009161503054201603,
+      "belowSlab": 10,
+      "supportSamples": 18,
+      "nearestGap": 4,
+      "highestRock": 0.024928015947967376,
+      "rockCount": 19
+    },
+    "G10": {
+      "x": 24,
+      "z": -72,
+      "width": 15.84,
+      "depth": 10.54,
+      "lowest": -0.01590733788907528,
+      "highest": 0.003486800938844681,
+      "belowSlab": 21,
+      "supportSamples": 19,
+      "nearestGap": 2,
+      "highestRock": 0.0466569654990279,
+      "rockCount": 22
+    }
+  },
+  "flight": {
+    "id": "E15",
+    "passengers": [
+      "C085",
+      "C086",
+      "C087",
+      "C088",
+      "C089",
+      "C090",
+      "C091",
+      "C092",
+      "C093",
+      "C094",
+      "C095",
+      "C096"
+    ],
+    "foodKg": 5600,
+    "first": 2514,
+    "last": 2589,
+    "landed": 2542,
+    "settled": 2549,
+    "unload": {
+      "start": 2514,
+      "count": 76,
+      "sol": 780,
+      "seated": 2550,
+      "moving": 2551,
+      "stopped": 2561
+    },
+    "contacts": [
+      {
+        "f": 2575,
+        "source": "E15 • shoe 1",
+        "xyz": [
+          125.267,
+          0.5170000001043081,
+          101.72800000000001
+        ]
+      },
+      {
+        "f": 2575,
+        "source": "E15 • shoe 2",
+        "xyz": [
+          125.267,
+          0.5170000001043081,
+          102.618
+        ]
+      },
+      {
+        "f": 2575,
+        "source": "E15 • shoe 3",
+        "xyz": [
+          126.733,
+          0.5170000001043081,
+          101.72800000000001
+        ]
+      },
+      {
+        "f": 2575,
+        "source": "E15 • shoe 4",
+        "xyz": [
+          126.733,
+          0.5170000001043081,
+          102.618
+        ]
+      },
+      {
+        "f": 2585,
+        "source": "E15 • jaw",
+        "xyz": [
+          126.741,
+          0.547,
+          102.618
+        ]
+      }
+    ],
+    "actualRays": 19202,
+    "maxContactError": 5.155797566756217e-9,
+    "hingeClearance": 0.00048152784290562967,
+    "tagSamples": [
+      560,
+      560
+    ],
+    "jaw": 28,
+    "lamp": 28,
+    "seatRays": 124032,
+    "shoulderError": 3.4351366196005984e-9,
+    "soleError": 5.378916156928426e-8
+  },
+  "water": {
+    "samples": 72,
+    "segments": 11592,
+    "rows": [
+      {
+        "sol": 765,
+        "G": 9,
+        "I": 6,
+        "net": 131.1,
+        "mine": 192,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 2800,
+        "waterClose": 2860.8999999999996
+      },
+      {
+        "sol": 779,
+        "G": 9,
+        "I": 6,
+        "net": 131.1,
+        "mine": 131.1,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 3200,
+        "waterClose": 3200
+      },
+      {
+        "sol": 780,
+        "G": 9,
+        "I": 6,
+        "net": 147.9,
+        "mine": 147.9,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 3200,
+        "waterClose": 3200
+      },
+      {
+        "sol": 787,
+        "G": 9,
+        "I": 6,
+        "net": 147.9,
+        "mine": 147.9,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 3200,
+        "waterClose": 3200
+      },
+      {
+        "sol": 788,
+        "G": 10,
+        "I": 6,
+        "net": 149.4,
+        "mine": 149.4,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 3200,
+        "waterClose": 3200
+      },
+      {
+        "sol": 800,
+        "G": 10,
+        "I": 6,
+        "net": 149.4,
+        "mine": 149.4,
+        "max": 192,
+        "shortfall": 0,
+        "waterOpen": 3200,
+        "waterClose": 3200
+      }
+    ],
+    "probes": 644,
+    "commonEdgeMisses": 5,
+    "clearSegments": 161,
+    "minDigitHeight1280": 32.39674427690327
+  },
+  "crew": {
+    "checked": 96,
+    "frames": 2611,
+    "corners": 771264,
+    "maxGap": 3.8339961067057615e-10
+  },
+  "notes": [
+    "E15 两箱为整船货运的示例，运单标注的重量表示整批干粮。4 处顶托和锁爪核对的是几何接触，不据此推算实际压强、载荷或独立称重。",
+    "水表为站网日账。G、I 数的是已建温室和矿站。对照图使用相同机位与真实日状态，未调用第 801 日以后数据。",
+    "显示段正中心位于两个三角形的共享对角线上，5 条中心射线落至段后方。每段另验 4 条严格面内射线，644 条首击均为对应显示段。",
+    "镜头通过性为独立几何筛查，不替代导演审片与批评复验。"
+  ],
+  "sources": {
+    "data/state.json": "9ee25b7434db3f917031b07f7a8ea30dd2b99557c469beb906241249f4a32232",
+    "scene/ice.js": "3ea331ee51a7ef7750e887e8174e3ecbdcd17fba9f6dd16fd621e34ad699bbfa",
+    "scene/layout.js": "89bc235c03a3c548b8c2c7febafa6797f354855c4f06e17e919a11fafcd66e86",
+    "scene/distribution.js": "b606609efb75a744367844bfc8d7207c749fd21a6459d77bb82b3d296e786385",
+    "scene/receipt.js": "69f9fbc4ae7da2a954847fe4523f74361aedb67700f7fbcaa225875f9124b81d",
+    "scene/pad.js": "b6ec554a3714ba44e997cc019c79c25a946c760f5671b52849b848ccbff336d4",
+    "film/timeline.js": "a66d0d411eeac6c7bcca233e3da47928a931118f18bf7b1d44c1d2da367c4b61",
+    "film/camera.js": "214e5b1c814c2af6fa33ffc941b234d87250c631954837f62f5139b529cd3ecc"
+  },
+  "evidence": {
+    "sol-0800-crew.json": "f9a89eadc5deae500520c90caa2239ee5421995d827467aab6d3e3d464323364",
+    "sol-0800-flight-D01.json": "3f06b0bb3fae97e6529b5fa3f2cc4fd9bd1f3e90438787c9eb4d208eca0ab2fe",
+    "sol-0800-flight-D02.json": "3900b11b9cef2d67a246b3f71ca4c242d555cca0694b88fc62f1d9e8ef05cd40",
+    "sol-0800-flight.mjs": "b2756d82a488593cb8cf6386dcfbefd910411318a858aa08032e8d9bee0eecdf",
+    "sol-0800-grade.json": "6705947dbe838b02c7f0ad2b4773c960df3d29e85b33de77cf4f768d26a0b2be",
+    "sol-0800-load.mjs": "2652900d5ffc00c536d350bcf107e8c3eebb0972f0533aaef369348322551327",
+    "sol-0800-pallet.json": "6569278d9f2b54b3346bfb9e2d85286b335bcc2845dfdc0e08fb7da51d37ab50",
+    "sol-0800-pallet.mjs": "4f4680eae39bfe3f328531e917f2f12221209996c2235975550247d61bbed2fa",
+    "sol-0800-phase02-D01.json": "160833fbb458aaf204205ffb8b0fa95ba503b2612a238086d115f8c82efd32d9",
+    "sol-0800-phase02-D02.json": "0dc70ed3aa0921ee2418f177f474d71a0c8f7320511dbdbceef7da97fd0c64fb",
+    "sol-0800-phase03-D01.json": "d6e88d32ac349a13e4c8583724523a07ddf418768031f699a9d2afe81138ae52",
+    "sol-0800-phase03-D02.json": "63cc09eea0e6d84da768c00aaee7bcb3efeea1c8d9fb0173b1e3f6226f4236cd",
+    "sol-0800-prefix.json": "99d2b143b477ec112bb23cdaee32a1366478e7d8a52825cf2e375408f7d6cedf",
+    "sol-0800-restraints.json": "ca9b46ca7357dc69209804cf5db214f189d432bdc6c8d81133a27b8214269583",
+    "sol-0800-restraints.mjs": "c72c3b60f362275ced2c1893c118c24e912ae47c5015a75980334576322da775",
+    "sol-0800-routes.json": "1894e4e1a20ae5ba6ab799831a967c1d8af93e35770aa5a1d21deae34f34af8a",
+    "sol-0800-stack-D01.json": "0e2aaf3e8bf7d1a871eb411315c56e554b938a9033bd5a15578cd3439db58ae5",
+    "sol-0800-stack-D02.json": "4ecfc8beb49d914b288b8622ff6bfac7b620a9013fb76292bcaf6be5d325581e",
+    "sol-0800-tray-after.jpg": "fc494a4e5d76a9047d50db8aad4e178f7453c1ace8e8a4b100132a55be524359",
+    "sol-0800-tray-before.jpg": "8e13f649e1ff8b9eedafd7a68ec00bdeadf3365a366f19939303e640827891c6",
+    "sol-0800-tray-contact.jpg": "c745adeed3568b96fe330fc424c1e063b4af750812c5702322c3bea4dcadcce1",
+    "sol-0800-water-765.jpg": "bcd8780c107153743a28c722722fa24a1e7080d979261040e577c31e8b75415a",
+    "sol-0800-water-779.jpg": "998c1284b19d995fb5ecf189b746055320023b733db0c3053d4694f113b73f2c",
+    "sol-0800-water-780.jpg": "efe6a1b1f61125e1dafe4f86bbdd040a91f50288795838f84c3f268ea6795a45",
+    "sol-0800-water-787.jpg": "dc489c69c20ea628f07bf385347b9de4f814dd1d551c717dd1829a8a219c10e3",
+    "sol-0800-water-788.jpg": "0b9b7a46f6d8be9184ec1f08bf6187c7dd088ed0efef4c4415c6e94127af6475",
+    "sol-0800-water-800.jpg": "6f27136f17c8568be6c90e2509c9b6e82a62bb3ea6843240f66faeaaf8d792d6",
+    "sol-0800-water.json": "b21e96cc135de0f298ddd84e17a25d8ab8aac7f97c238e8cafec245682b7ba0b",
+    "sol-0800-water.mjs": "c6047ddef9867a07ddb154b2eb1dd7700ca47f94192651cd9a7181b07a9b2666",
+    "sol-0800-wedge-D01.json": "74d2d867329842ea055a08313c2552d9d33c349a3cc053aaf2a0accfacb27989",
+    "sol-0800-wedge-D02.json": "1b2573a7ef9b5ef28e18acafa992528458d3c008b631b67570f9bca4fd59088c"
+  }
+}

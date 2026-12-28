@@ -38,7 +38,9 @@ export function directed(clock){
   }
   case 'harvest':{
     const o=[layout[id].x-24,0,layout[id].z]
-    return move(add(o,[32.25,2.38,9.50]),add(o,[31.67,1.42,9.87]),add(o,[29.02,.76,5.98]),6.3)
+    const p=move(add(o,[32.25,2.38,9.50]),add(o,[31.67,1.42,9.87]),add(o,[29.02,.76,5.98]),6.3)
+    if(id==='G09')p.shiftX=-3.24
+    return p
   }
   case 'power':return move(add(a.powerEye,[.6,.18,.3]),a.powerEye,a.power,6.3)
   case 'switch':return move(add(a.close,[1.18,.3,.51]),add(a.close,[.35,.2,.24]),a.macro,6.3)
@@ -140,12 +142,22 @@ export function directed(clock){
   case 'bunks':return move([-24.55,7.9,40.5],[-24,7.35,39.6],[-24,2.76,23.55],8,true)
   case 'twoHomes':return move([-14,15,63],[-10,16.6,64],[-12,2.3,23.5],9)
   case 'camp':return move([48,48,82],[21,55,90],[6,1,4],10)
-  case 'water':return rel([-9,6,22],[11,7.5,23],add(c,[0,-.6,0]))
+  case 'shoeSide':{
+    const o=[layout[id].x,0,layout[id].z],{altitude}=landingPose(clock.phase)
+    return move(add(o,[12.5,3.1,15.2]),add(o,[11.75,1.96,14.56]),add(o,[.48,4.1+altitude*.876,1.15+2.6*s]),9)
+  }
+  case 'offload':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[5.97,2.04,10.42]),add(o,[5.55,1.68,10.57]),add(o,[.27,1.64-.73*s,4.86+1.83*s]),8.5)
+  }
+  case 'coupler':return move([128.94,.85,103.80],[128.69,.72,103.68],[126.79,.862,102.22],8)
+  case 'water':return rel([18.5,8.9,26.6],[22.25,11.78,28.42],add(c,[5.35,-.61,0]))
+  case 'balance':return move(add(a.waterEye,[.32,.22,.63]),add(a.waterEye,[-.12,.17,.1]),a.waterGrid,7.1)
   case 'laboratory':return point(lerp(add(c,[18,5,15]),add(c,[7,9,19]),pace((clock.frame-1796)/75)),c,5)
   case 'earthwork':return move([57,59,101],[60,58.8,98],[132,0,64],9)
   case 'homes':return point(lerp([46,18,101],[46,24,62],pace((clock.frame-2384)/111)),[1,5,57],9)
   case 'newBerth':return point(lerp(add(c,[4.3,5.6,16.5]),add(c,[2.28,5.32,15.7]),s),add(c,[0,.25,-.25]),8,true)
-  case 'nursery':return point(lerp(add(c,[4.7,8.34,17.9]),add(c,[-4.2,8.95,17.3]),s),add(c,[.4,-1.66,1.76]),8,true)
+  case 'nursery':return point(lerp(add(c,[4.7,8.34,17.9]),add(c,[-4.2,8.95,17.3]),pace((clock.frame-2443)/52)),add(c,[.4,-1.66,1.76]),8,true)
   case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
   case 'reveal':return move([102,135,282],[-7,161,318],[14,0,11],11)
   default:throw Error('Unknown rig '+rig)
@@ -157,6 +169,7 @@ export function inspection(kind,id,day,aspect=1.6){
    const {eye,at,mm}=overviewFit(day,aspect)
    return camera(eye,at,mm,11)
  }
+ if(id==='I06'&&kind==='macro')return camera(a.waterEye,a.waterGrid,Math.min(46,44*aspect,68/aspect),8)
  if(id==='P07'&&kind==='macro')return camera(a.tripEye,a.trip,34*Math.min(1,aspect,1.82/aspect),8)
  if(id==='P07'&&kind==='pov')return camera([139.55,1.68,39.41],a.store,34*Math.min(1,aspect,1.82/aspect),7)
  if(kind==='macro')return camera(a.close,a.macro,44,5)

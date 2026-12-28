@@ -129,6 +129,7 @@ function object(d,id,member,frame){
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
  ${m.type==='D'&&!member?padReadout(d,id,frame):''}
  ${m.type==='P'?outageView(d,frame):''}
+ ${id==='I06'?waterBoard(d):''}
  ${id==='T01'?lockCard(d,frame):m.type==='G'?cropCard(d,id):''}
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
@@ -137,6 +138,17 @@ function object(d,id,member,frame){
  ${[['上游',r[1]],['下游',r[2]]].map(([k,t])=>t?' <h3>'+k+' · 系统关联</h3>'+chips(available(d,t)):'').join('')}
  <p class="lead">按共享母线和集中仓储关联，单站间没有虚构的独占管路。</p>
  <details><summary>全站编号 · ${d.moduleCount}</summary>${chips(d.active)}</details>`
+}
+function waterBoard(d){
+ const w=d.ledger.water,ice=d.active.filter(id=>id.startsWith('I')&&!d.offline.includes(id))
+ return `<div class="instruments" id="waterBoard">
+ <div class="group"><b>供水总表 · GRID</b><small>kg / sol</small></div>
+ ${row('净需 · NET',num(w.demand-w.recycled,1))}
+ ${row('实采 · MINE',num(w.produced,1))}
+ ${row('产能 · MAX',num(d.waterCapacity,1))}
+ ${row('欠供 · GAP',num(w.shortfall,1))}
+ <p>这里显示 ${ice.length} 座在役冰矿的合计。单井上限 32 kg/sol。净需取毛需求减去实际回收，欠供按尚未满足的用水量计。</p>
+ <div class="gridlink"><button data-mode="macro">对照表盘</button><button data-reclaim="90">并排试 90%</button></div></div>`
 }
 const runningTotals=new WeakMap()
 function cumulative(data,sol){
@@ -162,7 +174,7 @@ function test(d,b,rate){
  <p>“累欠水”为未满足的总用水需求，与净补水缺口不同。</p></div>
  <h3>全期水库存 · kg</h3>${plot(b.days.map(q=>q.ledger.water.close),d.sol-1,'#7addc3',true,stockSeries.water)}
  <p>灰线为基准，绿线为试验，重合时只见绿线。</p><div class="hint">${first?'试验组在 Sol '+first.sol+' 首次欠供。此后只追踪缺口，不代表可生存。':'在本时段的日级假设下没有欠供。瞬时功率和夜间负载未求解。'}</div>
- <div class="gridlink">${first?`<button data-day="${first.sol}">首个缺口</button>`:''}<button data-day="${n}">看期末</button><button data-rate="90">90%</button><button data-rate="93">同基准</button></div>
+ <div class="gridlink">${first?`<button data-day="${first.sol}">首个缺口</button>`:''}<button data-day="${n}">看期末</button><button data-rate="90">90%</button><button data-rate="93">同基准</button>${d.active.includes('I06')?'<button data-reclaim="'+rate+'">对照实体总表</button>':''}</div>
  <button class="ghost" data-act="variant">${icons('download')} 导出试验日账</button></div>`
 }
 export function panelContent({day,tab,loop,id,member,runningEvent,variant,rate,frame}){

@@ -37,6 +37,7 @@ for (const [key,list] of Object.entries(sites)) list.forEach(([x,z],n)=>{
   const id = key + String(n+1).padStart(2,'0'), {radius,...points} = views[key];
   layout[id]=Object.freeze({x,z,y:0,yaw:0,radius});
   const target = {...points,eye:points.eye||[-3.25,1.68,radius+.5],pov:points.pov||points.center,section:points.section||[8,11,13]};
+  if(id==='I06')Object.assign(target,{waterGrid:[3.625,2.026,4.292],waterEye:[4.015,2.39,11.10]});
   if(id==='P07')Object.assign(target,{busEye:[0,2.48,19.36],bus:[0,1.91,9.20],
     tripEye:[-.95,2.34,14.25],trip:[-.90,1.99,9.22],storeEye:[3.5,2.07,16.02],store:[3.56,1.86,9.22]});
   if(id==='D02')Object.assign(target,{close:[-12.18,2.02,12.37],macro:[-12.5,1.62,7.98],contact:[-12.26,1.62,7.98],detent:[-12.62,1.92,7.98]});

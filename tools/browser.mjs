@@ -199,6 +199,53 @@ try{
    log('Seeds before harvest, direct costs, lock and harvest drilldown',[74,75,750])
    await search('C005')
  }
+ if(limit>=800){
+   await search('E15');await check(780)
+   await click('#panel .eventInfo [data-id="D02"]')
+   const pad=await check(780)
+   assert.equal(pad.tab,'object');assert.equal(pad.id,'D02')
+   const cells=()=>p.evaluate(()=>Object.fromEntries(Array.from(document.querySelectorAll('#deliveryCard [data-field]'),el=>[el.dataset.source+'-'+el.dataset.field,[+el.dataset.value,+el.dataset.change]])))
+   const pairs=await cells()
+   assert.equal(Object.keys(pairs).length,31)
+   const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-6,'numerical mismatch '+a+' v '+b)
+   close(pairs['base93-minedKg'][1],16.8)
+   close(pairs['base93-demandKWh'][1],555.7657542)
+   close(pairs['comparison90-closingKg'][0],144)
+   close(pairs['comparison90-minedKg'][1],0)
+   const read=()=>p.evaluate(()=>sol1000.app.world.objects.get('D02').getObjectByName('D02 • E15 receiver').userData.pose)
+   for(const [f,engaged,locked] of [[2574,false,false],[2575,true,false],[2584,true,false],[2585,true,true],[2574,false,false],[2585,true,true]]){
+     await click('#padReadout [data-scope="'+f+'"]');const r=await check(780)
+     assert.equal(r.frame,f)
+     const k=await read();assert.equal(k.engaged,engaged);assert.equal(k.locked,locked)
+     assert.deepEqual(await cells(),pairs)
+   }
+   await shot('04-handoff')
+   await click('#deliveryCard [data-reclaim="90"]')
+   a=await check(780);assert.equal(a.tab,'test');assert.equal(a.id,'I06')
+   assert.equal(a.mode,'macro');assert.equal(a.views,2)
+   const meters=()=>p.evaluate(()=>sol1000.app.world.objects.get('I06').userData.waterDistribution)
+   assert.deepEqual((await meters()).display,['205.5','192.0','192.0','0.0'])
+   await shot('04-mines')
+   await click('#panel [data-rate="93"]')
+   assert.deepEqual((await meters()).display,['147.9','147.9','192.0','0.0'])
+   await click('#panel [data-rate="90"]');assert.equal((await check(780)).rate,90)
+   await click('#tabs [data-tab="object"]');await search('I06')
+   await click('#waterBoard [data-mode=macro]')
+   for(const [f,sol,net] of [[2597,787,'147.9'],[2598,788,'149.4'],[2597,787,'147.9']]){
+     await p.evaluate(f=>sol1000.seek(f),f);await check(sol)
+     assert.equal((await meters()).display[0],net)
+     assert((await control('#waterBoard')).includes(net))
+   }
+   await p.evaluate(()=>sol1000.seek(2610))
+   for(const id of ['I01','G01','T01','P01','B01','D01','L01','O01','H01']){
+     await search(id);a=await check(800)
+     assert.equal(a.id,id);assert.equal(a.frame,2610);assert.equal(a.mode,'inspection')
+   }
+   log('E15 readings, 4-point lift and restraint, synchronized 90/93% I06 board, G10 step and first installation of each family',pairs)
+   await search('C096');assert.equal((await check(800)).id,'H08')
+   await p.evaluate(()=>sol1000.seek(2466));await check(750)
+   await search('C005');await check(750)
+ }
  await search(baseline.crew.at(-1).id)
  const member=await check(baseline.crew.at(-1).sol)
  assert.equal(member.member,baseline.crew.at(-1).id)

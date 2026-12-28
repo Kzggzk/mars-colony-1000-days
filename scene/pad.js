@@ -3,6 +3,7 @@ import {rampSpec,cargoKinematics,landingPose,cabinSpec,cabinStation} from './mot
 import {casing,plaque} from './habitat.js';
 import {fitCabin} from './cabin.js';
 import {layout} from './layout.js';
+import {receiver,manifest} from './receipt.js';
 import {fitTerminal} from './terminal.js';
 
 // Local +Y follows the track, +Z points into the leaf. At full deployment
@@ -92,6 +93,9 @@ function palletDocument(k,cargo,flights){
     const tag=k.group(cargo,.736,.975,0),b=k.batch(tag);
     tag.name='D02 • batch '+event.id;tag.rotation.y=Q;
     tag.userData={eventId:event.id,flightTotalKg:event.food,flightPassengers:event.people};
+    if(event.id==='E15'){
+      tag.visible=false;return {event,tag,register:manifest(k,tag,event)};
+    }
     b.cube(0,0,-.014,.736,.690,.028,C.steel,null,'rubber');
     b.cube(0,0,.0005,.703,.655,.001,C.ink);
     b.cube(0,.153,.0015,.657,.009,.001,C.mint);
@@ -111,7 +115,10 @@ function palletDocument(k,cargo,flights){
     for(let i=0;i<18;i++)b.cube(-.265+i*.031,-.255,.002,.014,.05,.002,i%3?C.steel:C.mint,[0,0,-.31]);
     tag.visible=false;b.flush();return {event,tag};
   });
-  return flight=>{for(const {event,tag} of entries)tag.visible=flight===event};
+  return (flight,arrivals)=>{for(const {event,tag,register} of entries){
+    tag.visible=flight===event;
+    if(tag.visible)register?.(arrivals);
+  }};
 }
 export function pad(k,rec,root,vehicles,events){
   const b=k.batch(root),east=rec.id==='D02';
@@ -336,13 +343,15 @@ export function pad(k,rec,root,vehicles,events){
   const relevant=events.filter(e=>e.kind==='supply'&&e.targets.includes(rec.id));
   const cabin=fitCabin(k,body,layout[rec.id],relevant);
   const batch=east?palletDocument(k,cargo,relevant):null;
+  const intake=relevant.find(e=>e.id==='E15');
+  const receive=intake?receiver(k,root,intake):null;
   const reset=()=>{
-    batch?.(null);cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
+    receive?.(null);batch?.(null);cabin(null,[],0,{});cloud.visible=plume.visible=frame.visible=false;
     cover.visible=true;pips.forEach(p=>p.visible=false);
   };
   const update=(day,time,opt)=>{
     const flight=relevant.find(e=>e.start===day.sol);
-    terminal?.(day,time,opt,flight);batch?.(flight);
+    terminal?.(day,time,opt,flight);batch?.(flight,day.arrivals);receive?.(flight,opt.phase);
     ship.visible=!!flight;cloud.visible=false;
     ship.userData.eventId=flight?.id||null;ship.userData.food=flight?.food||0;ship.userData.people=flight?.people||0;
     if(!flight){reset();return}
