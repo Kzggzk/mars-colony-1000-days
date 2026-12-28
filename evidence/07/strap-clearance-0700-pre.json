@@ -1,0 +1,93 @@
+{
+  "hashes": {
+    "data/state.json": "21ece096170e09fd692e31d0ed828ecdbe5c5aeaafda5c1d4798127a137a2231",
+    "film/timeline.js": "58eda6c109376b8dbb3700e8f00ee0c23671f1b8e88562beef091dd147bcb87f",
+    "film/camera.js": "fc7b69a238e3426772a83eeda8bca0efea1f756cce25b6bfdaad75503b764649",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07",
+    "scene/index.js": "2b545b78c700bb369e68d0165eac939cc7e7662c0d819de00783488c072be697",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/crew.js": "1d0db3146ff93f69e5c4d914bea265816574457c2eb1f09cee173d3df1bdc7db",
+    "scene/pad.js": "c56ee44e20a321eb813975f7ea022dc0fb9a31f3833b4269c4d28b0de0a6b665",
+    "scene/cabin.js": "f073acc1275df9fc7384a0e3feb1ba2d36e882eb3b33fa6d49c8b4808c3f38e1",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c"
+  },
+  "sol": 670,
+  "f": 2328,
+  "report": [
+    {
+      "id": "C073",
+      "minBackClearanceM": 0.03197079646633938,
+      "suitRearM": 0.3996741412867948,
+      "footY": 19.885956243866232
+    },
+    {
+      "id": "C074",
+      "minBackClearanceM": 0.03712031637293478,
+      "suitRearM": 0.39415679829333783,
+      "footY": 19.88606728472918
+    },
+    {
+      "id": "C075",
+      "minBackClearanceM": 0.044698435340180254,
+      "suitRearM": 0.386037384766297,
+      "footY": 19.886230694306168
+    },
+    {
+      "id": "C076",
+      "minBackClearanceM": 0.030058883779659595,
+      "suitRearM": 0.37772204955300026,
+      "footY": 19.886398046961034
+    },
+    {
+      "id": "C077",
+      "minBackClearanceM": 0.03472754881478579,
+      "suitRearM": 0.37167500194289005,
+      "footY": 19.886519748545602
+    },
+    {
+      "id": "C078",
+      "minBackClearanceM": 0.03670679836011459,
+      "suitRearM": 0.3696882551877252,
+      "footY": 19.886559733385116
+    },
+    {
+      "id": "C079",
+      "minBackClearanceM": 0.03405452803720266,
+      "suitRearM": 0.372350572059446,
+      "footY": 19.88650615216618
+    },
+    {
+      "id": "C080",
+      "minBackClearanceM": 0.05138522028499892,
+      "suitRearM": 0.3788729878562691,
+      "footY": 19.88637488342334
+    },
+    {
+      "id": "C081",
+      "minBackClearanceM": 0.04349890810308921,
+      "suitRearM": 0.3873226162682357,
+      "footY": 19.886204828012332
+    },
+    {
+      "id": "C082",
+      "minBackClearanceM": 0.0361509294587421,
+      "suitRearM": 0.3951954508673339,
+      "footY": 19.886046381030013
+    },
+    {
+      "id": "C083",
+      "minBackClearanceM": 0.031518829542022786,
+      "suitRearM": 0.4001584152764366,
+      "footY": 19.88594649747168
+    },
+    {
+      "id": "C084",
+      "minBackClearanceM": 0.030975308713351524,
+      "suitRearM": 0.4007407590463856,
+      "footY": 19.885934777345735
+    }
+  ],
+  "min": 0.030058883779659595,
+  "max": 0.05138522028499892,
+  "scope": "9 x 50 parallel sight lines below the shoulder on each suit, to the front of the back plate only"
+}

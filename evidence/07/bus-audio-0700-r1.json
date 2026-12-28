@@ -1,0 +1,43 @@
+{
+  "scope": "R1 source, audible overlap and mono readback of the review MP4. Full stem checks reserved for signed edition.",
+  "hashes": {
+    "mix.json": "e43db2f84dc8894e184ab8bfcdfa4c56cfa86c8bc2d937df9160b7d227697b24",
+    "mix.wav": "a4d83c8e520857315b3ab9ac508923bbfc04de9cd55d1ff23235f2ebabb75f55",
+    "voice.json": "d80f174053c1a23f8840e39b9796f4ce31ed38c11c442e34c83d6d3fceea519f",
+    "E13/review.json": "6d8821a53f29a1d5999884030a243bb280f6ab716f84275b7aab5f9483425163",
+    "E13/review.mp4": "2877a9798d851103677fcb3401e83e85786957313d965e158d6b24bf6f9e34db",
+    "E14/review.json": "500ce8dfed8d441223e4e0b57912ad3ce6b28ae5d72981ba313d1fa4862fc5a7",
+    "E14/review.mp4": "51f33c4cd578a4436b127f7cdbc2efee1b90c0ea99f97c74fa2f0df8987652bc"
+  },
+  "voice": [
+    64.9,
+    69.6,
+    95.0,
+    "Power is back. The batteries still need time to charge.",
+    "供电恢复了，电池还要一段时间才能充满。"
+  ],
+  "startF": 2280,
+  "endF": 2393,
+  "fullF": 2288,
+  "cutF": 2328,
+  "decoded": {
+    "E13": {
+      "frames": 260,
+      "offset": 0,
+      "corr": 0.9997990201103315,
+      "samples": 520000,
+      "integrated": -15.5,
+      "truePeak": -4.2
+    },
+    "E14": {
+      "frames": 96,
+      "offset": 0,
+      "corr": 0.9996358719338704,
+      "samples": 192000,
+      "integrated": -15.5,
+      "truePeak": -4.2
+    }
+  },
+  "result": "FAIL",
+  "finding": "VO13 describes remaining battery charge after visual saturation and into the following landing."
+}

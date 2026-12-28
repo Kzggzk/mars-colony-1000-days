@@ -1,0 +1,47 @@
+{
+  "result": "PASS",
+  "epsilonM": 0.000001,
+  "report": {
+    "G01": {
+      "day": 75,
+      "first": 447,
+      "last": 499,
+      "rays": 1696,
+      "firstContact": 493,
+      "impact": 493,
+      "maxRailGapM": 0,
+      "lowestStopGapM": 0,
+      "maxAfterContactGapM": 0,
+      "minGapBeforeContactM": 0.0005638715383931014,
+      "contacts": 4,
+      "positionErrorM": 6.866455048992748e-8,
+      "distanceM": 3.8647252956481895,
+      "panError": 0.000004900023997223002,
+      "airErrorS": 0.000003022065200791041
+    },
+    "G04": {
+      "day": 367,
+      "first": 1422,
+      "last": 1453,
+      "rays": 1024,
+      "firstContact": 1451,
+      "impact": 1451,
+      "maxRailGapM": 0,
+      "lowestStopGapM": 0,
+      "maxAfterContactGapM": 0,
+      "minGapBeforeContactM": 0.000033825516212004914,
+      "contacts": 4,
+      "positionErrorM": 6.86645513781059e-8,
+      "distanceM": 4.024517701495036,
+      "panError": 0.0000034860601300645833,
+      "airErrorS": 0.0000011762437706862305
+    }
+  },
+  "sha256": {
+    "scene/industry.js": "6993dd4dde36addeabe856cadec995b0bf49efa463fc16b0d0af2755b00e5967",
+    "film/timeline.js": "58eda6c109376b8dbb3700e8f00ee0c23671f1b8e88562beef091dd147bcb87f",
+    "film/camera.js": "f710d6d0bd14eb2089a229d02b95fe8c3b554ff5014631cb6722426fc7ab635b",
+    "data/state.json": "21ece096170e09fd692e31d0ed828ecdbe5c5aeaafda5c1d4798127a137a2231",
+    ".cache/sound/sound-cues.json": "0eec9e0f5c8da32a944f388c74a85e48f58ceba2bfb5468e35acde2498c0337b"
+  }
+}

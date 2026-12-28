@@ -1,0 +1,1727 @@
+{
+  "result": "FAIL",
+  "hashes": {
+    "data/state.json": "21ece096170e09fd692e31d0ed828ecdbe5c5aeaafda5c1d4798127a137a2231",
+    "film/timeline.js": "bd0f6550dd6598aa777599a2e2d1eec75ee32f5223c1eb177487ee6bdf894a56",
+    "film/camera.js": "557282eb5e84118dc77360c4989e1f7a3e086290dd299b15f3df1e877bef9fd3",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07",
+    "scene/index.js": "2b545b78c700bb369e68d0165eac939cc7e7662c0d819de00783488c072be697",
+    "scene/power.js": "8e90eaeb2d1adf52d9f1ce92a2b208a890c3024f5befa66b1f79ff851a4211e1",
+    "scene/bus.js": "00259c40a14f5d208331c150be3b3f7f4383154e088ea88383e29938170439ea",
+    "scene/industry.js": "06279d3f2a20bb78517ebdeb482c2db9e784e03a5966107e87b388768d7324f7"
+  },
+  "errors": [
+    {
+      "f": 2137,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2137,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2137,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2265,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2265,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2265,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    }
+  ],
+  "reports": [
+    {
+      "f": 2135,
+      "id": "P04",
+      "sol": 630,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2135,
+      "id": "P05",
+      "sol": 630,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2135,
+      "id": "P06",
+      "sol": 630,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2136,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2136,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2136,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2137,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2137,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2137,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": false
+    },
+    {
+      "f": 2138,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.049920000000000186,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2138,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.049920000000000186,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2138,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.049920000000000186,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2139,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.10367999999999977,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2139,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.10367999999999977,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2139,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.10367999999999977,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2140,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2140,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2140,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2141,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2141,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2141,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2142,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2142,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2142,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2143,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2143,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2143,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2144,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2144,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2144,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2145,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2145,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2145,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2146,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2146,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2146,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2147,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2147,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2147,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2148,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2148,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2148,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2149,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2149,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2149,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2150,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2150,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2150,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2151,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2151,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2151,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2152,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2152,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2152,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2153,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2153,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2153,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2154,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2154,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2154,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2155,
+      "id": "P04",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2155,
+      "id": "P05",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2155,
+      "id": "P06",
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": false
+    },
+    {
+      "f": 2256,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2256,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2256,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.48,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2257,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2257,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2257,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.46655999999999986,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2258,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2258,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2258,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.43008,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2259,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2259,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2259,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.37632,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2260,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2260,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2260,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.31104,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2261,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2261,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2261,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.24,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2262,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2262,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2262,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.16896,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2263,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.10368000000000022,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2263,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.10368000000000022,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2263,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.10368000000000022,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2264,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.04991999999999974,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2264,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.04991999999999974,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2264,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.04991999999999974,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": false,
+      "circuitGreen": true
+    },
+    {
+      "f": 2265,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2265,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2265,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0.013440000000000119,
+      "closed": false,
+      "bankGreen": false,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2266,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2266,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2266,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2267,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2267,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2267,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2268,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2268,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2268,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2269,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2269,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2269,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2270,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2270,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2270,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2271,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2271,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2271,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2272,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2272,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2272,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2273,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2273,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2273,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2274,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2274,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2274,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2275,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2275,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2275,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2276,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2276,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2276,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2277,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2277,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2277,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2278,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2278,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2278,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2279,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2279,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2279,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2280,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2280,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2280,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2281,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2281,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2281,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2282,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2282,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2282,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2283,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2283,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2283,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2284,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2284,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2284,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2285,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2285,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2285,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2286,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2286,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2286,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2287,
+      "id": "P04",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2287,
+      "id": "P05",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2287,
+      "id": "P06",
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2288,
+      "id": "P04",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2288,
+      "id": "P05",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2288,
+      "id": "P06",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2289,
+      "id": "P04",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2289,
+      "id": "P05",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    },
+    {
+      "f": 2289,
+      "id": "P06",
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "bankGreen": true,
+      "localGreen": true,
+      "circuitGreen": true
+    }
+  ]
+}
