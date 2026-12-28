@@ -32,7 +32,14 @@ export function directed(clock){
   case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'tower':return rel([6,39,-28],[-4,36,-29],add(c,[0,1.4,0]))
-  case 'cut':return move(add(a.section,[3,4,1]),add(a.section,[-3,1,5]),add(c,[0,-3,0]),6,true)
+  case 'cut':{
+    const k=clock.frame-shot.first
+    const travel=pace(Math.min(1,k/41))
+    const exit=pace(Math.min(1,Math.max(0,(k-44)/51)))
+    const eye=lerp(add(a.section,[2,.6,2]),add(a.collar,[1.23,3.13,10.8]),travel)
+    const end=lerp(add(a.shaft,[2.4,.62,0]),add(a.collar,[-.64,.14,0]),travel)
+    return point(add(eye,[exit*3.8,-exit*1.5,exit*.52]),lerp(end,add(a.refuge,[-1,0,0]),exit),6.3,k>=7)
+  }
   case 'pad':return rel([-30,22,26],[-21,14,33],add(c,[0,-.6,0]))
   case 'rack':return rel([17,10,21],[1,8,25],add(c,[0,.25,0]))
   case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
@@ -59,7 +66,7 @@ export function inspection(kind,id,day,aspect=1.6){
  }
  if(kind==='macro')return camera(a.close,a.macro,44,5)
  if(kind==='pov')return camera(a.eye,a.pov,21,4.5)
- if(kind==='section')return camera(a.section,add(a.center,[0,id[0]==='B'?-3:-.8,0]),24,8,true)
+ if(kind==='section')return camera(a.section,add(a.center,[0,id[0]==='B'?-3.8:-.8,0]),24,8,true)
  if(kind==='bird')return camera(add(a.center,[0,44,.15]),a.center,30,7)
  if(kind==='inspection'&&id[0]==='D')return camera(a.front,add(a.center,[0,2.5,0]),26)
  return camera(a.front,a.center,28)

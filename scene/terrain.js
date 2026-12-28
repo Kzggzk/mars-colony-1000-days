@@ -76,9 +76,14 @@ function buildLand(T,scene){
   const mesh=new T.Mesh(geo,mat);mesh.receiveShadow=true;mesh.name='Arcadia • procedural basalt / regolith';scene.add(mesh);
   return {cavity,dispose(){geo.dispose();mat.dispose();tex.dispose();height.dispose()}};
 }
-function stones(T,scene){
+function stones(T,scene,cavity){
   const meshes=[],rnd=seeded(576294),d=new T.Object3D(),c=new T.Color(),lo=new T.Color(0x493833),hi=new T.Color(0xa7775a);
   const mat=new T.MeshStandardMaterial({roughness:.91,metalness:.04});
+  mat.onBeforeCompile=s=>{
+    s.uniforms.cavity=cavity;
+    s.vertexShader='varying vec2 pebbleXZ;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n pebbleXZ=(instanceMatrix*vec4(position,1.)).xz;');
+    s.fragmentShader='varying vec2 pebbleXZ; uniform vec3 cavity;\n'+s.fragmentShader.replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\n if(distance(pebbleXZ,cavity.xy)<cavity.z)discard;');
+  };
   for(let family=0;family<4;family++){
     const geo=family===3?new T.DodecahedronGeometry(1,0):new T.IcosahedronGeometry(1,0);
     const a=geo.getAttribute('position');
@@ -133,7 +138,7 @@ function reflection(T){
   t.mapping=T.EquirectangularReflectionMapping;t.magFilter=t.minFilter=T.LinearFilter;t.needsUpdate=true;return t;
 }
 export function makeTerrain(T,scene){
-  const land=buildLand(T,scene),rocksDispose=stones(T,scene);
+  const land=buildLand(T,scene),rocksDispose=stones(T,scene,land.cavity);
   const sun=new T.DirectionalLight(0xffefd7,2.92),ambient=new T.HemisphereLight(0xffe7ca,0xc38364,1.1);
   const atlas=sun.shadow;atlas.mapSize.set(2048,2048);atlas.bias=-.00018;atlas.normalBias=.024;atlas.radius=2;
   sun.castShadow=true;scene.add(sun,ambient,sun.target);

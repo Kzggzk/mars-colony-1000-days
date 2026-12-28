@@ -87,3 +87,9 @@
 | W14 · [Three.js r180](https://github.com/mrdoob/three.js/releases/tag/r180) · [package.json](https://github.com/mrdoob/three.js/blob/r180/package.json) · [LICENSE](https://github.com/mrdoob/three.js/blob/r180/LICENSE) | 版本文件 version 为 0.180.0，许可为 MIT，保留原版权与许可文本。此处为选型核查，最终安装与版本以工程锁文件为准。 | 通过本地打包在同一场景中支持离线交互、任意帧及机位重放。制作机器或浏览器的实际吞吐量须另测。 |
 | W15 · [r180 WebGLRenderer](https://github.com/mrdoob/three.js/blob/r180/src/renderers/WebGLRenderer.js#L58) · [InstancedMesh](https://github.com/mrdoob/three.js/blob/r180/src/objects/InstancedMesh.js#L15-L23) · [MeshStandardMaterial](https://github.com/mrdoob/three.js/blob/r180/src/materials/MeshStandardMaterial.js#L7-L12) | 类说明。渲染器使用 WebGL 2，重复几何体可共享实例，标准材质使用金属度和粗糙度。 | 外围碎石、肋骨和板片适合实例化。模块与人口的稳定标识需独立于 draw call、LOD 和镜头。 |
 | W16 · [NASA Images and Media](https://www.nasa.gov/nasa-brand-center/images-and-media/) · 访问 2026-12-28 | NASA 内容使用说明及第三方权利、标识限制。 | 项目只引用对照材料的链接与事实。所有参考图保持在原发布方，机构未为本模拟背书。 |
+
+### 离线导出 · 核对 2026-12-28 UTC
+
+- A20 · [W3C WebCodecs](https://www.w3.org/TR/webcodecs/)，VideoEncoder、AudioEncoder、VideoFrame 与 AudioData 的构造、时间戳、刷新与释放。浏览器可用性用 isConfigSupported 与实际导出分开验证。
+- A21 · [mp4-muxer 源码和许可](https://github.com/Vanilagy/mp4-muxer)，npm 5.2.2 的 LICENSE、build/mp4-muxer.d.ts 及容器时间轴代码核对。库已被维护者列为弃用，固定小版本及 SHA-512 完整性。只用于离线封装自产片段，终版母版和批量编码由 FFmpeg 完成。
+- A22 · [Apple 的 AAC 同步说明](https://developer.apple.com/documentation/quicktime-file-format/the_timing_and_synchronization_problem)，前滚与同步小节。具体延迟以本机导出样本的相关峰为准，不能从文档直接推断每台机器必有 2,112 个样本。

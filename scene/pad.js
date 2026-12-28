@@ -1,5 +1,5 @@
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
-import {rampSpec,cargoKinematics,landingPose} from './motion.js';
+import {rampSpec,cargoKinematics,landingPose,cabinSpec,cabinStation} from './motion.js';
 import {casing,plaque} from './habitat.js';
 export function pad(k,rec,root,vehicles,events){
   const b=k.batch(root);
@@ -43,10 +43,12 @@ export function pad(k,rec,root,vehicles,events){
   b.flush();
   const ship=k.group(root),body=k.group(ship),cover=k.group(body),h=k.batch(cover),legs=k.group(ship),l=k.batch(legs);
   ship.visible=false;ship.name='Orbital courier • '+rec.id;vehicles.set(rec.id,ship);
+  body.name='D • sprung cabin';cover.name='D • pressure shell';
   h.shape(k.primitive('D:outer',()=>new k.T.CylinderGeometry(.921,1,1,32,1,true,.386,TWO-.772)),0,3.99,0,2.984,4.672,2.984,C.ivory);
   h.drum(0,1.71,0,3.006,.594,C.dark,null,'metal',32);
   h.drum(0,2.058,0,2.976,.262,C.orange,null,'paint',32);
-  h.drum(0,6.696,0,2.78,.807,C.dark,null,'window',32,.88);
+  // Side glazing only. No opaque disk at the transition across head height.
+  h.shape(k.primitive('D:portholes',()=>new k.T.CylinderGeometry(.88,1,1,32,1,true)),0,6.696,0,2.78,.807,2.78,C.dark,null,'window');
   h.drum(0,7.817,0,2.512,1.615,C.ceramic,null,'paint',32,.442);
   h.drum(0,8.684,0,1.18,.24,C.orange,null,'paint',24);
   h.drum(0,8.887,0,.904,.21,C.steel,null,'metal',20);
@@ -56,12 +58,12 @@ export function pad(k,rec,root,vehicles,events){
     if(i!==0)h.cube(x*2.912,4.127,z*2.912,.089,4.113,.063,C.rim,[-.048,a,0,'YXZ']);
   }
   h.cube(0,5.535,2.639,2.334,1.72,.342,C.ivory);
-  h.cube(0,4.754,2.377,2.271,.378,1.442,C.dark);
+  h.cube(0,4.754,2.589,2.271,.378,1.018,C.dark);
   h.cube(0,rampSpec.floorY-.171,2.18,2.241,.342,1.96,C.steel);
   for(const sign of [-1,1])h.cube(sign*rampSpec.track/2,rampSpec.floorY-.01,2.18,.21,.02,1.96,C.rim);
-  h.cube(0,3.442,1.354,2.284,2.632,.311,C.dark);
+  h.cube(0,3.283,1.354,2.284,2.314,.311,C.dark);
   for(const s of [-1,1]){
-    h.cube(s*1.126,3.662,2.342,.197,3.096,1.515,C.dark);
+    h.cube(s*1.126,3.662,2.538,.197,3.096,1.123,C.dark);
     h.cube(s*.911,4.408,2.333,.083,.188,1.391,C.hot,null,'light');
     h.cube(s*.894,3.418,1.706,.076,1.893,.039,C.ochre);
     h.cube(s*.937,2.337,2.21,.067,.073,1.86,C.ochre);
@@ -88,11 +90,11 @@ export function pad(k,rec,root,vehicles,events){
   }
   f.flush();
   const deck=k.batch(body);deck.drum(0,4.547,0,2.818,.265,C.dark,null,'paint',32);
-  for(let i=0;i<16;i++){
-    const side=i%2?1:-1,x=(i%4-1.5)*.95,z=(Math.floor(i/4)-1.5)*.95;
-    deck.cube(x,4.705,z,.812,.052,.753,C.rim);
-    deck.cube(x,5.157,z-.384,.764,.974,.08,C.deep);
-    deck.cube(x,5.674,z-.384,.638,.146,.116,C.orange);
+  for(let i=0;i<cabinSpec.capacity;i++){
+    const side=i%2?1:-1,{x,z}=cabinStation(i);
+    deck.cube(x,cabinSpec.footY-.026,z,.812,.052,.753,C.rim);
+    deck.cube(x,5.157,z-cabinSpec.backZ,.764,.974,.08,C.deep);
+    deck.cube(x,5.674,z-cabinSpec.backZ,.638,.146,.116,C.orange);
     const theta=side*(.53+Math.floor((i%8)/2)*.127),dy=5.85-Math.floor(i/8)*.377;
     const dx=Math.sin(theta),dz=Math.cos(theta);
     h.cube(dx*2.879,dy,dz*2.879,.347,.366,.227,C.dark,[0,theta,0]);

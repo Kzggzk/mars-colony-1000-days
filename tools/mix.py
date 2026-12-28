@@ -183,7 +183,14 @@ for ev in days['events']:
         for j in range(4):hit(hi+.18+j*.5,'foot',.128,.35,tag='load returns')
     if ev['kind']=='storm':
         jet(lo,hi,.008)
-    if ev['kind']=='expansion':
+    if ev['id']=='E03':
+        m=(b-a)/FPS
+        servo(lo+.072*m,lo+.561*m,.022,-.23,110)
+        hit(lo+.561*m,'foot',.214,-.23,tag='B01 lift seat',mass=1.9)
+        servo(lo+.512*m,lo+.809*m,.017,.23,244)
+        hit(lo+.809*m,'clamp',.189,.19,tag='B01 pressure door')
+        hit(lo+.934*m,'relay',.116,.48,tag='B01 interlock')
+    elif ev['kind']=='expansion':
         servo(lo,lo+.71,.018,.31,327)
         hit(lo+.71,'clamp',.171,.2,tag=ev['id']+' connected')
 for s in [7.1,7.55,8.,8.45,8.9,9.4]:

@@ -13,6 +13,15 @@ const lowerJoin=toeZ+radius*Math.tan(angle/2);
 export const rampSpec=Object.freeze({
   floorY,padY,hingeZ,length,angle,toeZ,radius,base,track,initialZ,finishZ
 });
+// Four-by-four standing restraints share a single pitch with the crew models.
+// The footplate is level with the lowest boot vertex, accounting for stature.
+export const cabinSpec=Object.freeze({
+  capacity:16,pitch:.978,footY:4.731,heel:.008,backZ:.463
+});
+export function cabinStation(i){
+  if(!Number.isInteger(i)||i<0||i>=cabinSpec.capacity)throw Error('Cabin station '+i);
+  return {x:(i%4-1.5)*cabinSpec.pitch,z:(Math.floor(i/4)-1.5)*cabinSpec.pitch};
+}
 export function landingPose(phase){
   const t=clamp(phase),s=1-clamp(t/.58),bounce=Math.max(0,t-.58);
   const settle=1-smooth((bounce-.124)/.04);

@@ -84,7 +84,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    const target=kind==='film'?clock.shot.target:id
    world.update(current,clock.seconds,{...options,selected:target,section:!!preset.section,eye:preset.eye})
    const matrix=viewMatrix(T,cam,preset,aspect)
-   const view={x,y,w:cw,h:ch,kind,preset,target,camera:cam.clone()}
+   const view={x,y,w:cw,h:ch,kind,preset,target,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
    views.push(view)
    if(post&&list.length===1){
     const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
@@ -101,9 +101,10 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
  function pick(x,y) {
   const px=x*w,py=(1-y)*h, v=views.find(t=>px>=t.x&&px<t.x+t.w&&py>=t.y&&py<t.y+t.h)
   if(!v)return null
+  if(views.length>1)world.update(v.current,last.seconds,v.options)
   ray.setFromCamera({x:2*(px-v.x)/v.w-1,y:2*(py-v.y)/v.h-1},v.camera)
   const selectable=[]
-  world.scene.traverseVisible(o=>{ if(o.isMesh&&!o.isSkinnedMesh&&!o.isInstancedMesh&&o.material?.opacity!==0){
+  world.scene.traverseVisible(o=>{ if(o.isMesh&&!o.isSkinnedMesh&&o.material?.opacity!==0){
     let p=o;while(p&&!(p.userData.moduleId||p.userData.crewId))p=p.parent
     if(p)selectable.push(o)
   }})
@@ -119,7 +120,8 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   return null
  }
  function project(id,idx=0){
-  const a=anchors[id]?.center,v=views[idx]
+  const member=world.crewObjects.get(id)
+  const a=member?.visible?[member.position.x,member.position.y+2.13,member.position.z]:anchors[id]?.center,v=views[idx]
   if(!a||!v)return null
   const p=new T.Vector3(...a).project(v.camera)
   return [(v.x+(p.x*.5+.5)*v.w)/w,1-(v.y+(p.y*.5+.5)*v.h)/h,p.z]

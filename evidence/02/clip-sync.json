@@ -1,0 +1,9 @@
+{
+  "measuredBy": "FFmpeg decode + SciPy direct comparison to 48 kHz mix",
+  "frameIn": 756,
+  "frames": 48,
+  "decodedSamples": 96192,
+  "referenceSamples": 96000,
+  "lagSamples": 0,
+  "correlation": 0.9992997050285339
+}

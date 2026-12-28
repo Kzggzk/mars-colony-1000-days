@@ -96,13 +96,37 @@ function ice(k,rec,root){
   plaque(b,rec.id,-4.96,1.172,4.172,1.53,C.mint);
   const lever=latch(k,root,b,.39,1.056,3.925);
   b.cube(.39,.918,3.45,1.052,1.343,.736,C.ivory);
-  b.flush();s.flush();drill.flush();
-  return (day,t,opt)=>{
+  // Remote reserve indicator. Every station reads the colony ledger. Its
+  // position on one drum does not assign that drum the entire stored mass.
+  const bottom=2.253,span=1.719;
+  b.cube(4.75,3.113,.511,.687,2.041,.205,C.dark);
+  b.cube(4.75,3.113,.628,.422,1.837,.053,C.black);
+  for(const side of [-1,1]){
+    b.cube(4.75+side*.318,3.113,.63,.058,2.076,.132,C.steel);
+    for(let j=0;j<=10;j++){
+      const h=bottom+span*j*.1,w=j%5===0?.146:.083;
+      b.cube(4.75+side*(.29-.5*w),h,.674,w,.027,.041,j<3?C.ochre:C.ceramic);
+    }
+  }
+  for(const h of [bottom-.058,bottom+span+.058]){
+    b.drum(4.75,h,.711,.147,.112,C.rim,null,'metal',12);
+    b.pipe([4.75,h,.72],[4.75,h,.432],.069,C.deep);
+  }
+  const column=k.group(root,4.75,bottom,.716),gauge=k.batch(column);
+  column.name='I • colony water reserve';
+  gauge.drum(0,span*.5,0,.098,span,0x28cbd0,null,'light',14);
+  gauge.flush();b.flush();s.flush();drill.flush();
+  const update=(day,t,opt)=>{
     const work=day.ledger?.water?.produced||0;
+    const {close=0,cap=0}=day.ledger?.water||{},fraction=cap>0?clamp(close/cap):0;
+    column.visible=fraction>0;column.scale.y=fraction;
+    root.userData.waterGauge={scope:'colony',kg:close,capacity:cap,fraction};
     shaft.rotation.y=opt.offline||!work?0:-t*3.941;
     shaft.position.y=.597+(opt.offline?.42:.131*Math.sin(1.8*t));canopy.visible=!opt.cut;
     lever(opt.offline?0:opt.activation);
   };
+  update.reset=()=>{delete root.userData.waterGauge};
+  return update;
 }
 function oxygen(k,rec,root){
   const b=k.batch(root),cap=k.group(root),s=k.batch(cap);pedestal(b,14.43,8.71,C.mint);

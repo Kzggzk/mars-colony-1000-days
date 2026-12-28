@@ -48,7 +48,7 @@ const rows=[
 ];
 export const shots=rows.map(([id,start,lo,hi,rig,target,mm,title,why],i)=>({id,start,lo,hi,rig,target,mm,title,why,end:rows[i+1]?.[1]??DURATION,first:start*FPS,last:(rows[i+1]?.[1]??DURATION)*FPS-1}))
 // Dwell on an actuator cue while still reserving >=1 frame for every other sol.
-const holdFrames={74:9,151:26,236:10,455:16,535:35,637:13,946:13}
+const holdFrames={74:9,151:56,236:10,455:16,535:35,637:13,946:13}
 function boundary(s,day){
  const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
  if(!k)return s.first

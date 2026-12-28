@@ -15,12 +15,12 @@ const views = {
   T: {radius:8,center:[0,2.6,0],macro:[.83,1.69,7.115],close:[1.26,1.803,8.08],eye:[-1.86,1.67,10],pov:[.2,1.7,6.2],front:[10,5.5,17],section:[6,9,13]},
   H: {radius:10,center:[0,2.7,0],macro:[.83,1.69,5.85],close:[1.3,1.86,6.85],front:[12,6,20]},
   G: {radius:11,center:[0,2.5,0],macro:[1.55,1.43,5.6],close:[2.4,1.95,7.2],eye:[-6,1.75,.02],pov:[6,1.35,0],front:[13,7,20],section:[-8,8,12]},
-  I: {radius:10,center:[0,3.9,0],macro:[-2.3,2.5,.1],close:[-.25,3,3.95],eye:[-3.25,1.67,5.6],pov:[-2.3,3.15,0],front:[13,8,17]},
+  I: {radius:10,center:[0,3.9,0],macro:[-2.3,2.5,.1],close:[-.25,3,3.95],eye:[-3.25,1.67,5.6],pov:[-2.3,3.15,0],front:[13,8,17],waterColumn:[4.75,3.113,.716],gaugeEye:[5.81,3.43,4.38]},
   O: {radius:10,center:[0,3,0],macro:[0,1.94,3.66],close:[1.2,2.48,5.9],front:[11,6.75,15]},
   P: {radius:13.2,center:[0,1.8,0],macro:[0,1.5,6.65],close:[1.19,2.25,8.44],eye:[7,1.65,8.2],pov:[-4,1.1,2.2],front:[16,11,20]},
   D: {radius:19,center:[0,2.4,0],macro:[0,1.45,3.35],close:[1.7,2.55,6.31],eye:[-8,1.65,11],pov:[0,4,0],front:[23,12,33],section:[19,25,28]},
   L: {radius:10,center:[0,3,0],macro:[3.2,7.1,0],close:[5.8,8.8,4],front:[14,8,17]},
-  B: {radius:15,center:[0,2.5,0],macro:[.83,1.69,6.9],close:[1.7,2,8.6],front:[16,8,24],section:[13,14,16]}
+  B: {radius:15,center:[0,1.7,0],macro:[.83,1.69,6.9],close:[1.47,1.87,8.37],eye:[-2.8,1.68,10.8],pov:[0,1.964,5.11],front:[16,8,24],section:[10,16.7,19],shaft:[-3.07,.075,.63],lower:[-3.07,-7.47,.63],collar:[.397,-5.91,.63],refuge:[4.87,-5.91,.63]}
 };
 export const layout = {}, anchors = {};
 for (const [key,list] of Object.entries(sites)) list.forEach(([x,z],n)=>{

@@ -1,0 +1,20 @@
+✔ mapping is onto, consecutive, bounded and reversible (4.38625ms)
+✔ no shot points to a future module across the verified prefix (0.12275ms)
+✔ input bounds and a complete exported day index (0.990542ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (8.6945ms)
+✔ no future state leaks into prefixes and no run or day aliases another (14.996958ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (0.799042ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (1.730333ms)
+✔ independent rate, maturation, weather, storage and energy calculations (0.672166ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.088708ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (9.894375ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.201708ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (19.529917ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.28225

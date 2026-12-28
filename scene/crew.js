@@ -1,5 +1,5 @@
 import {C,Q,PI,TWO,smooth,clamp} from './kit.js';
-import {landingPose} from './motion.js';
+import {landingPose,cabinSpec,cabinStation} from './motion.js';
 import {layout} from './layout.js';
 
 function astronaut(k,accent){
@@ -71,21 +71,23 @@ export function makeCrew(k,scene,state){
       const {rec,x,z,yaw,r,entry}=g.userData.station;
       const i=index++;
       g.visible=i<day.population;
-      if(!g.visible)continue;
+      if(!g.visible){g.userData.onBoard=false;continue}
       const landing=entry?.start===day.sol,pad=landing?layout[entry.targets[0]]:null;
       if(landing){
         // The ledger is a sol-end roll. No 2-second mass boarding animation.
         // Keep each member in the same indexed restraint as the courier settles.
         const {altitude,suspension}=landingPose(opt.phase),y=altitude+suspension;
-        g.position.set(pad.x+(r%4-1.5)*.95,4.728+y,pad.z+(Math.floor(r/4)-1.5)*.95);
+        const pos=cabinStation(r);
+        g.position.set(pad.x+pos.x,cabinSpec.footY-cabinSpec.heel*g.scale.y+y,pad.z+pos.z);
         g.rotation.y=0;
         g.userData.onBoard=true;
       }else{g.position.set(x,.018,z);g.rotation.y=yaw;g.userData.onBoard=false}
       // Clone child order follows build order. Stable across seeks and lighting changes.
       const head=g.children[1],left=g.children[2],right=g.children[3];
       head.rotation.y=.36*Math.sin(t*.82+4.37*i);head.rotation.x=.104+.139*Math.cos(t*.567+3.17*i);
-      left.rotation.x=-.446-.29*Math.sin(t*.687+2.34*i);
-      right.rotation.x=-(i%4===0?1.584:.719)-.246*Math.sin(t*.768+2.53*i);
+      // Keep forearms tucked into the restraint footprint while aboard.
+      left.rotation.x=landing?-.591-.097*Math.sin(t*.687+2.34*i):-.446-.29*Math.sin(t*.687+2.34*i);
+      right.rotation.x=landing?-.696-.106*Math.sin(t*.768+2.53*i):-(i%4===0?1.584:.719)-.246*Math.sin(t*.768+2.53*i);
     }
   }
   return {people,update};

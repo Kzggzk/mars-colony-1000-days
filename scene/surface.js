@@ -70,10 +70,11 @@ export function makeContacts(T,scene,people){
     temp.position.set(x,y,z);temp.scale.set(sx,1,sz);temp.updateMatrix();mesh.setMatrixAt(mesh.count++,temp.matrix);
   }
   const footprint={T:[7.62,7.61,0],G:[9.96,6.91,1],O:[9.114,5.631,1],H:[9.164,4.577,1],L:[9.164,4.577,1],I:[8.634,5.692,1],D:[20.2,20.2,0],B:[10.7,10.7,0]};
-  function update(day){
+  function update(day,options){
     for(const m of patches)m.count=0;
     for(const id of day.active){
       const {x,z}=layout[id],key=id[0];
+      if(key==='B'&&options.section&&options.selected===id)continue;
       if(key==='P'){
         set(x,z+5.08,10.486,2.244,1);
         for(const dx of [-9.27,-5.27,-1.27,1.27,5.27,9.27])for(const dz of [-4.922,.285])set(x+dx,z+dz,.895,.863);

@@ -218,3 +218,30 @@ test('single-knob experiments keep the schedule, ration and oxygen fixed and exp
     if (end >= 100 && r === 0) assert.ok(missing > 0 && !alternate.days.at(-1).feasible);
   }
 });
+
+if (end >= 200) test('02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once', () => {
+  assert.deepEqual(sol(151).commissioned, ['B01']);
+  assert.deepEqual(sol(151).eventIds, ['E03']);
+  assert.equal(sol(151).moduleCount, sol(150).moduleCount + 1);
+  assert.equal(sol(151).beds, 28);
+  assert.equal(sol(151).beds, sol(150).beds);
+  assert.equal(sol(151).population, sol(150).population);
+  assert.ok(!state.crew.some(c => c.home.startsWith('B')));
+  const functions = new Set(sol(200).active.map(id => id[0] === 'T' ? 'H' : id[0]));
+  assert.deepEqual([...functions].sort(), ['B','D','G','H','I','L','O','P']);
+  const transfer = state.events.find(e => e.id === 'E04');
+  assert.deepEqual([transfer.start,transfer.end,transfer.targets,transfer.people,transfer.food],
+                   [177,177,['D01'],12,1450]);
+  assert.equal(sol(176).population,12);
+  assert.equal(sol(177).population,24);
+  assert.equal(sol(178).population,24);
+  assert.equal(sol(177).beds-sol(177).population,4);
+  assert.deepEqual([176,177,178].map(i => sol(i).ledger.food.delivered),[0,1450,0]);
+  const arrivals = state.crew.filter(c => c.event === 'E04');
+  assert.deepEqual(arrivals.map(c => c.id), Array.from({length:12},(_,i) => 'C0' + (13+i)));
+  assert.deepEqual(arrivals.map(c => c.home),[...Array(4).fill('H01'), ...Array(8).fill('H02')]);
+  assert.equal(sol(166).mature,1);
+  assert.equal(sol(167).mature,2);
+  closeTo(sol(200).ledger.food.close,
+          sol(100).ledger.food.close + 1450 - (76*12 + 24*24 - 100*2 - 34*2) * .62 * DAY);
+});

@@ -23,3 +23,91 @@ body.wide main{grid-template-columns:1fr}body.wide aside{display:none}body.filmi
 @media(max-width:370px){#take{display:none}.metric svg.plot{display:none}#transport{gap:0}.field{max-width:62px}.brand h1{font-size:12px}.search{flex-basis:28px}}
 @media(max-height:540px) and (orientation:landscape){#shell{min-height:320px;grid-template-rows:47px minmax(0,1fr) 78px}header .brand p,#sky,#cameraTools,#inspect{display:none}header .brand .mark{height:31px}#ruler{height:36px;transform:translateY(-6px)}#transport{min-height:40px;padding-bottom:3px}#transport .circle{height:30px;width:30px}#ticks b{display:none}#viewbar{top:8px;bottom:auto}#readout{top:55px}#readout .solar strong{font-size:29px}#sceneMessage{top:119px}.sceneFoot{bottom:9px}}
 
+/* The single track must be allowed to shrink below control min-content on phones. */
+#shell{grid-template-columns:minmax(0,1fr)}
+main,footer,header,#stage,#transport,.clock,.metric,aside,#panel{min-width:0}
+#transport .icon{flex-shrink:1}
+#transport .icon svg{pointer-events:none}
+#tabs button,.field input,.metric{touch-action:manipulation}
+#panel button svg.ico{width:15px;height:15px}
+#panel button.metric .metricHead svg.ico:first-child{width:18px;height:18px}
+#panel button.metric .metricHead svg.ico:last-child{width:12px}
+#panel summary{cursor:pointer;color:#bac7c7;padding-top:12px}
+#panel .eventInfo{padding:10px 10px 13px;background:#1e2529;border-bottom:1px solid #394347}
+#panel .eventInfo p{color:#d1d4d3}
+#panel .eventInfo .gridlink{margin-bottom:0}
+#panel .tableline b{overflow-wrap:anywhere}
+#tabs button{font-weight:500}
+#panel .metric .amounts>span{white-space:nowrap}
+#panel input[type="range"]{touch-action:none}
+#panel .quick{margin-top:14px}
+#panel .btnBack{gap:4px}
+.takeForm,.takeForm label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.takeForm{margin:18px 0;gap:22px}.takeForm label{font-size:13px;color:#bac7c7}
+.takeForm select{padding:8px 12px;color:#f1f5f4;border:1px solid #536269;background:#252f34}
+.linkrow .ghost{margin-top:0}
+#dialogBody progress{width:100%;accent-color:var(--mint)}
+#dialogBody .linkrow{margin-top:14px}
+#stage .quad:nth-child(2n) span{float:right}
+#stage .quad:nth-child(2n){text-align:right}
+#stage .quad:nth-child(3) span,#stage .quad:nth-child(4) span{margin-top:5px}
+#stage .split b{margin-top:4px}
+body.comparing #viewbar button[data-mode=multi]{display:none}
+body.comparing #viewbar{bottom:15px;top:auto}
+body.comparing #viewbar button.on:before,body.multiple #viewbar button.on:before{display:none}
+body.filming #meta{gap:10px}
+#readout .solar,#cameraStat,#timecode,#ticks{font-variant-numeric:tabular-nums}
+#dialogBody button,#dialogBody select{min-height:34px}
+#marks button{min-height:14px}
+#marks button:focus-visible,#marks button:hover{outline:1px solid var(--tint)}
+#maplabels .person{pointer-events:none;position:absolute;display:inline-block;transform:translate(-50%,-100%);background:#152125e8;color:var(--mint);border:1px solid var(--mint);border-radius:5px;font:600 12px var(--mono);padding:4px 8px}
+#maplabels .person:after{content:'';display:block;width:1px;height:10px;position:absolute;left:50%;bottom:-10px;background:var(--mint)}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ main{grid-template-columns:minmax(0,1fr)}
+ #stage .quad{padding:6px}#stage .quad span{font-size:10px;line-height:1.35;white-space:normal;display:inline-block;max-width:98%}
+ #stage .split{padding:11px}
+ #stage .split span,#stage .split b{display:block;width:max-content;max-width:100%;white-space:normal;font-size:11px}
+ #stage .split b{font-size:12px}
+ #transport .clock{font-size:10px}
+ .metricHead{min-width:0}
+ #panel .metric .metricHead svg.ico{width:14px!important;height:14px!important}
+ #panel .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panel .metric .amounts{gap:1px}
+ #panel .metric .amounts svg{max-width:32%;min-width:0}
+ #panel .metric .amounts strong{font-size:clamp(14px,4.1vw,17px)}
+ #panel .metric .amounts small{margin-left:4px}
+ #panel .metricHead .delta{font-size:10.5px}
+ #transport button#take{padding:4px;width:28px}
+ #transport .step{width:17px;min-width:17px;padding:0}
+ .caption{bottom:20%}
+ body.filming .caption{bottom:8%}
+}
+@media(max-width:486px){
+ #transport{gap:0}
+ #transport .step{display:none}
+ #transport .clock{flex:0 0 78px;text-align:center}
+ #transport #collapse{padding:4px;width:22px}
+ #transport .field{flex:0 0 59px}
+ #transport .field label{font-size:9px}
+}
+@media(max-width:350px){
+ #screening{font-size:11px;padding:7px 8px}
+ .brand h1{font-size:12px}
+ #transport #collapse{display:none}
+ #viewbar button{padding:6px 5px;font-size:11px}
+ #transport select{width:41px}#timecode{letter-spacing:-.6px}
+}
+@media(min-width:721px) and (max-width:925px) and (min-aspect-ratio:4/5){
+ #transport .step,.location{display:none}
+ #viewbar{top:auto;left:50%;right:auto;bottom:11px;transform:translateX(-50%)}
+ .sceneFoot{bottom:61px}
+ #inspect{bottom:103px}
+ #cameraTools{bottom:71px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ main{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) min(35vw,300px)}
+ body.wide main{grid-template-columns:1fr}
+ #viewbar{bottom:10px;top:auto}#cameraTools,#inspect,.sceneFoot #cameraStat{display:none}
+ .sceneFoot{bottom:54px}body.filming .caption{bottom:5%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,0 +1,740 @@
+[
+  {
+    "name": "101_0-whole.jpg",
+    "ms": 100,
+    "tc": "00:00:26:19",
+    "camera": {
+      "sol": 101,
+      "frame": 643,
+      "seconds": 26.791666666666668,
+      "mode": "whole",
+      "selected": "T01",
+      "phase": 0,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              114.6591356,
+              132.46726619999998,
+              121.96236972
+            ],
+            "at": [
+              36.5,
+              1.2,
+              -6.899999999999999
+            ],
+            "mm": 28,
+            "aperture": 11,
+            "section": false,
+            "focus": 199.8635934411638
+          },
+          "kind": "whole",
+          "target": "T01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 643,
+      "sol": 101,
+      "selected": "T01",
+      "mode": "whole",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 146,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "200_1-whole.jpg",
+    "ms": 30,
+    "tc": "00:00:37:20",
+    "camera": {
+      "sol": 200,
+      "frame": 908,
+      "seconds": 37.833333333333336,
+      "mode": "whole",
+      "selected": "I02",
+      "phase": 1,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              111.90325800000002,
+              168.98624100000004,
+              174.21229460000004
+            ],
+            "at": [
+              12,
+              1.2,
+              9.5
+            ],
+            "mm": 28,
+            "aperture": 11,
+            "section": false,
+            "focus": 255.4662866609249
+          },
+          "kind": "whole",
+          "target": "I02"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 908,
+      "sol": 200,
+      "selected": "I02",
+      "mode": "whole",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01",
+        "I02",
+        "O02"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 237,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "f643.jpg",
+    "ms": 27,
+    "tc": "00:00:26:19",
+    "camera": {
+      "sol": 101,
+      "frame": 643,
+      "seconds": 26.791666666666668,
+      "mode": "film",
+      "selected": "T01",
+      "phase": 0,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              44.62176,
+              48.875840000000004,
+              83.00096
+            ],
+            "at": [
+              6,
+              1,
+              4
+            ],
+            "mm": 36,
+            "aperture": 10,
+            "section": false,
+            "focus": 100.12436307974598
+          },
+          "kind": "film",
+          "target": "T01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 643,
+      "sol": 101,
+      "selected": "T01",
+      "mode": "film",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 237,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "f908.jpg",
+    "ms": 22,
+    "tc": "00:00:37:20",
+    "camera": {
+      "sol": 200,
+      "frame": 908,
+      "seconds": 37.833333333333336,
+      "mode": "film",
+      "selected": "I02",
+      "phase": 1,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              -58.893204910336785,
+              8.367604784370899,
+              -6.522168712640327
+            ],
+            "at": [
+              -72,
+              3.9,
+              -24
+            ],
+            "mm": 32,
+            "aperture": 7,
+            "section": false,
+            "focus": 22.298478794329498
+          },
+          "kind": "film",
+          "target": "I02"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 908,
+      "sol": 200,
+      "selected": "I02",
+      "mode": "film",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01",
+        "I02",
+        "O02"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 237,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "151_0-inspection-B01.jpg",
+    "ms": 22,
+    "tc": "00:00:30:00",
+    "camera": {
+      "sol": 151,
+      "frame": 720,
+      "seconds": 30,
+      "mode": "inspection",
+      "selected": "B01",
+      "phase": 0,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              -76,
+              8,
+              79
+            ],
+            "at": [
+              -92,
+              1.7,
+              55
+            ],
+            "mm": 28,
+            "aperture": 6,
+            "section": false,
+            "focus": 29.524396691549853
+          },
+          "kind": "inspection",
+          "target": "B01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 720,
+      "sol": 151,
+      "selected": "B01",
+      "mode": "inspection",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 240,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "151_0.34-section-B01.jpg",
+    "ms": 25,
+    "tc": "00:00:30:19",
+    "camera": {
+      "sol": 151,
+      "frame": 739,
+      "seconds": 30.791666666666668,
+      "mode": "section",
+      "selected": "B01",
+      "phase": 0.34545454545454546,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              -82,
+              16.7,
+              74
+            ],
+            "at": [
+              -92,
+              -2.0999999999999996,
+              55
+            ],
+            "mm": 24,
+            "aperture": 8,
+            "section": true,
+            "focus": 28.538395189638816
+          },
+          "kind": "section",
+          "target": "B01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 739,
+      "sol": 151,
+      "selected": "B01",
+      "mode": "section",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 268,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "f751.jpg",
+    "ms": 21,
+    "tc": "00:00:31:07",
+    "camera": {
+      "sol": 151,
+      "frame": 751,
+      "seconds": 31.291666666666668,
+      "mode": "film",
+      "selected": "B01",
+      "phase": 0.5636363636363636,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              -88.60723759666864,
+              0.6381537702587003,
+              68.05907029787728
+            ],
+            "at": [
+              -92.31568683565241,
+              -4.669483858330554,
+              55.63
+            ],
+            "mm": 29,
+            "aperture": 6.3,
+            "section": true,
+            "focus": 14.014471143218753
+          },
+          "kind": "film",
+          "target": "B01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 751,
+      "sol": 151,
+      "selected": "B01",
+      "mode": "film",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 270,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "f765.jpg",
+    "ms": 21,
+    "tc": "00:00:31:21",
+    "camera": {
+      "sol": 151,
+      "frame": 765,
+      "seconds": 31.875,
+      "mode": "film",
+      "selected": "B01",
+      "phase": 0.8181818181818182,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              -90.35323384671054,
+              -2.7878024289300507,
+              66.4327048420291
+            ],
+            "at": [
+              -92.2216057398738,
+              -5.770728226700139,
+              55.63
+            ],
+            "mm": 29,
+            "aperture": 6.3,
+            "section": true,
+            "focus": 11.361650045225103
+          },
+          "kind": "film",
+          "target": "B01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 765,
+      "sol": 151,
+      "selected": "B01",
+      "mode": "film",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012"
+      ],
+      "ships": [],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 272,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "name": "177_0.9-section-D01.jpg",
+    "ms": 25,
+    "tc": "00:00:35:18",
+    "camera": {
+      "sol": 177,
+      "frame": 858,
+      "seconds": 35.75,
+      "mode": "section",
+      "selected": "D01",
+      "phase": 0.8936170212765957,
+      "views": [
+        {
+          "preset": {
+            "eye": [
+              131,
+              25,
+              -4
+            ],
+            "at": [
+              112,
+              1.5999999999999999,
+              -32
+            ],
+            "mm": 24,
+            "aperture": 8,
+            "section": true,
+            "focus": 41.14073407220635
+          },
+          "kind": "section",
+          "target": "D01"
+        }
+      ],
+      "width": 1920,
+      "height": 1080
+    },
+    "report": {
+      "frame": 858,
+      "sol": 177,
+      "selected": "D01",
+      "mode": "section",
+      "visible": [
+        "T01",
+        "P01",
+        "I01",
+        "O01",
+        "H01",
+        "G01",
+        "D01",
+        "L01",
+        "H02",
+        "P02",
+        "G02",
+        "B01",
+        "I02",
+        "O02"
+      ],
+      "crew": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C007",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C015",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024"
+      ],
+      "ships": [
+        "D01"
+      ],
+      "drawCalls": 1,
+      "triangles": 2,
+      "geometries": 286,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "width": 1920,
+      "height": 1080
+    }
+  }
+]

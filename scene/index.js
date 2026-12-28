@@ -4,6 +4,7 @@ import {makeKit,clamp,smooth} from './kit.js';
 import {makeTerrain} from './terrain.js';
 import {habitat} from './habitat.js';
 import {industry} from './industry.js';
+import {shelter} from './shelter.js';
 import {pad} from './pad.js';
 import {makeCrew} from './crew.js';
 import {service,makeHighlight} from './service.js';
@@ -24,6 +25,7 @@ export function createWorld(THREE,state){
     let apply;
     if('THL'.includes(type))apply=habitat(kit,rec,g);
     else if('GIPO'.includes(type))apply=industry(kit,rec,g);
+    else if(type==='B')apply=shelter(kit,rec,g,land.cavity);
     else if(type==='D')apply=pad(kit,rec,g,vehicles,state?.events||[]);
     else throw Error('Pending installation '+id);
     builders.set(id,apply);
@@ -38,6 +40,7 @@ export function createWorld(THREE,state){
     for(const [id,g] of objects){
       g.visible=active.has(id);g.userData.offline=offline.has(id);g.userData.active=g.visible;
       if(!g.visible){
+        builders.get(id).reset?.();
         const ship=vehicles.get(id);
         if(ship){ship.visible=false;ship.userData.eventId=null;ship.userData.people=ship.userData.food=0}
         continue;
@@ -51,7 +54,7 @@ export function createWorld(THREE,state){
     const selected=layout[options.selected];marker.visible=!!selected&&active.has(options.selected)&&options.quality!=='film'&&!options.section;
     if(marker.visible){marker.position.set(selected.x,0,selected.z);marker.scale.set(selected.radius,1,selected.radius)}
     updateCrew(day,seconds,{...options,phase});
-    contacts.update(day);
+    contacts.update(day,options);
     land.update(day,seconds,options,{cx:(x0+x1)*.5,cz:(z0+z1)*.5,r:Math.max(18,.55*Math.hypot(x1-x0,z1-z0)+4)});
     scene.userData.sol=day.sol;scene.userData.absoluteSeconds=seconds;
     scene.updateMatrixWorld(true);
