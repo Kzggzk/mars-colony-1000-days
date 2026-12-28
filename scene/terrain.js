@@ -190,34 +190,23 @@ export function makeTerrain(T,scene){
     }`
   });
   const sky=new T.Mesh(new T.SphereGeometry(1,40,24),skyMat);sky.frustumCulled=false;sky.renderOrder=998;sky.name='Dust-scattering sky';scene.add(sky);
-  const warm=new T.Color(0xd9aa85),hazy=new T.Color(0xb36d47),zenith=new T.Color(0x946754);
-  const rnd=seeded(498111),grainPos=new Float32Array(4800);
-  for(let i=0;i<grainPos.length;i+=3){grainPos[i]=(rnd()-.5)*390;grainPos[i+1]=.08+rnd()**2*15;grainPos[i+2]=(rnd()-.5)*310}
-  const moteGeo=new T.BufferGeometry();
-  moteGeo.setAttribute('position',new T.Float32BufferAttribute(grainPos,3));
-  const moteMat=new T.PointsMaterial({color:0xe2b080,size:.125,transparent:true,opacity:.45,depthWrite:false});
-  const motes=new T.Points(moteGeo,moteMat);motes.frustumCulled=false;scene.add(motes);
-  function update(day,time,options,extent){
-    const d=clamp(day.dust||0),ls=(day.ls||0)*PI/180;
+  const rose=new T.Color(0xffc9a4),warm=new T.Color(0xd9aa85),hazy=new T.Color(0x986143),zenith=new T.Color(0x946754);
+  function update(day,time,options,extent,dust){
+    const d=clamp(dust),ls=(day.ls||0)*PI/180;
     uniforms.sunDir.value.set(-.77,.66+.19*Math.sin(ls),.45+.24*Math.cos(ls)).normalize();
     uniforms.dust.value=d;mist.copy(warm).lerp(hazy,d);uniforms.top.value.copy(zenith).lerp(hazy,d);
-    scene.fog.color.copy(mist);scene.fog.density=.0019+.0124*d;
-    ambient.intensity=1.03+.44*d;sun.intensity=3.02*(1-.91*d);sun.color.setRGB(1,.876-.31*d,.706-.36*d);
+    scene.fog.color.copy(mist);scene.fog.density=.00139+.0086*d*d;
+    ambient.intensity=1.03-.23*d;
+    ambient.color.set(0xffe7ca).lerp(rose,d);
+    sun.intensity=3.02*(1-.966*d);sun.color.setRGB(1,.876-.34*d,.706-.4*d);
+    scene.environmentIntensity=.33*(1-.52*d);
+    scene.userData.atmosphere={dust:d,ledgerDust:day.dust,ambient:ambient.intensity,direct:sun.intensity,extinction:scene.fog.density};
     const {cx,cz,r}=extent;
     sun.target.position.set(cx,0,cz);sun.position.copy(sun.target.position).addScaledVector(uniforms.sunDir.value,420);
     const cam=atlas.camera;
     if(cam.right!==r){cam.left=cam.bottom=-r;cam.right=cam.top=r;cam.near=50;cam.far=835;cam.updateProjectionMatrix()}
     const resolution=options.quality==='film'?4096:2048;
     if(atlas.mapSize.x!==resolution){atlas.mapSize.set(resolution,resolution);atlas.map?.dispose();atlas.map=null}
-    motes.visible=d>.014;
-    if(motes.visible){
-      const v=moteGeo.attributes.position;
-      for(let i=0;i<grainPos.length;i+=3){
-        const speed=.6+(i%13)/13;
-        v.setXYZ(i/3,((grainPos[i]+195+time*7.8*speed)%390)-195,grainPos[i+1]+.14*Math.sin(i+time*2),grainPos[i+2]);
-      }
-      v.needsUpdate=true;moteMat.opacity=.45*d;
-    }
   }
-  return {update,cavity:land.cavity,support:land.support,dispose(){land.dispose();rocksDispose();env.dispose();skyMat.dispose();sky.geometry.dispose();moteGeo.dispose();moteMat.dispose();atlas.dispose()}};
+  return {update,sky:uniforms,cavity:land.cavity,support:land.support,dispose(){land.dispose();rocksDispose();env.dispose();skyMat.dispose();sky.geometry.dispose();atlas.dispose()}};
 }

@@ -324,3 +324,83 @@ if (end >= 300) test('03b | D01 books C025–036 and 2500 kg once, G03 starts ha
           sol(250).ledger.food.close+2500-(13*24+37*36-20*4-30*6)*DAY*.62);
   assert.deepEqual(simulate(300,.93).days,state.days.slice(0,300));
 });
+
+if (end >= 400) test('04 | E07 dims every array, reduces the three mature harvests and raises heat demand', () => {
+  const e = state.events.find(ev => ev.id === 'E07');
+  assert.deepEqual([e.kind,e.start,e.peak,e.end,e.targets,e.peakDust],['storm',348,355,365,['P04'],.9]);
+  const storm = state.days.slice(347,365);
+  assert.equal(storm.length,18);
+  assert.deepEqual(state.days.filter(d => d.eventIds.includes('E07')),storm);
+  const harvest = 6 * .62 * DAY;
+  for (let n=347; n<=366; n++) {
+    const d=sol(n);
+    const strength = n<=355 ? .9*(n-347)/8 : .9*(366-n)/11;
+    closeTo(d.dust,strength);
+    assert.equal(d.population,36);
+    assert.equal(d.mature,3);
+    assert.equal(d.moduleCount,24);
+    assert.deepEqual(d.active.filter(id=>id.startsWith('P')),['P01','P02','P03','P04']);
+    assert.deepEqual(d.offline,[]);
+    closeTo(d.solar,457.6*(1-strength));
+    closeTo(d.basePower,3393.187104);
+    closeTo(d.ledger.food.produced,harvest*(1-.45*strength));
+    closeTo(d.powerLoads.residents,1188+468*strength);
+    closeTo(d.ledger.energy.produced,d.basePower+d.solar);
+    closeTo(d.ledger.energy.close,6000);
+    assert.ok(d.ledger.energy.spill>0);
+  }
+  const peak=sol(355);
+  closeTo(peak.solar,45.76);
+  closeTo(peak.ledger.food.produced,2.27424913275);
+  closeTo(peak.powerLoads.residents,1609.2);
+  closeTo(peak.ledger.energy.demand,2725.6972626);
+  closeTo(peak.ledger.energy.spill,713.2498414);
+  const sum = term => storm.reduce((s,d) => s+term(d),0);
+  closeTo(sum(d=>d.dust),8.55);
+  closeTo(sum(d=>457.6-d.solar),3912.48);
+  closeTo(sum(d=>harvest-d.ledger.food.produced),14.706174013875);
+  closeTo(sum(d=>d.powerLoads.residents-1188),4001.4);
+  closeTo(sol(347).ledger.food.produced,sol(366).ledger.food.produced);
+  assert.deepEqual(sol(332).commissioned,['G04']);
+  assert.equal(sol(367).mature,4);
+  closeTo(sol(367).ledger.food.produced,8*.62*DAY);
+  // The water tank filled mid-storm. A raw load difference also contains
+  // the fall in extraction energy, so separate it from crew heating.
+  closeTo(sol(350).ledger.water.close,1996);
+  closeTo(sol(351).ledger.water.close,2000);
+  closeTo(sol(351).ledger.water.produced,60.4);
+  closeTo(sol(352).ledger.water.produced,56.4);
+  closeTo(sol(347).ledger.energy.demand-sol(366).ledger.energy.demand,2.2*(96-56.4));
+  closeTo(peak.ledger.energy.demand-sol(366).ledger.energy.demand,421.2);
+});
+
+if (end >= 400) test('04 | E08 puts C037–048 on the D01 manifest once and preserves the pre-storm balance', () => {
+  const section=state.days.slice(300,400);
+  const transfer=state.events.find(e=>e.id==='E08');
+  assert.deepEqual([transfer.kind,transfer.start,transfer.end,transfer.targets,transfer.people,transfer.food],
+                   ['supply',377,377,['D01'],12,2700]);
+  assert.deepEqual(section.flatMap(d=>d.commissioned),['H04','P04','G04','I03','L03','G05']);
+  assert.deepEqual([376,377,378].map(n=>sol(n).ledger.food.delivered),[0,2700,0]);
+  assert.equal(section.reduce((sum,d)=>sum+d.ledger.food.delivered,0),2700);
+  assert.deepEqual([376,377,378].map(n=>sol(n).population),[36,48,48]);
+  assert.equal(sol(377).beds,52);
+  const ids=Array.from({length:12},(_,i)=>'C0'+(37+i));
+  assert.deepEqual(sol(377).arrivals,ids);
+  assert.deepEqual(section.flatMap(d=>d.arrivals),ids);
+  assert.deepEqual(state.crew.filter(c=>c.event==='E08'),
+    ids.map((id,i)=>({id,sol:377,home:i<4?'H03':'H04',event:'E08'})));
+  closeTo(sol(377).ledger.food.close,sol(376).ledger.food.close+2700-40*.62*DAY);
+  closeTo(sol(400).ledger.food.close,sol(300).ledger.food.close+2700-
+    (76*36+24*48-66*6-34*8)*.62*DAY-14.706174013875);
+  const trial=simulate(400,.90);
+  for (let n=341;n<=400;n++) {
+    const d=trial.days[n-1];
+    const after340=Math.min(n,376)-340;
+    const after376=Math.min(15,Math.max(0,n-376));
+    const after391=Math.max(0,n-391);
+    closeTo(d.ledger.water.close,624+18*after340-6*after376-7.5*after391);
+    closeTo(d.ledger.water.produced,96);
+    assert.equal(d.feasible,true);
+  }
+  assert.deepEqual(simulate(400,.93).days,state.days.slice(0,400));
+});

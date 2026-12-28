@@ -22,11 +22,16 @@ const rows=[
  ['14A',44,236,245,'clutch','I02',40,'井泵复机','返回断电机位，接点重新接合。'],
  ['14B',45,246,263,'wells','I02',35,'两座井再度工作','带着运行声移到双井上方，再接入一批船员。'],
  ['15',48.5,264,264,'tower','D01',34,'第 3 批接驳','从塔台看 12 人与干粮进入基地。'],
- ['16',51,265,347,'rack','P03',32,'靠光，也靠基荷','沿阵列斜向掠过固定基座。'],
- ['17',55,348,355,'storm','P04',36,'九成光伏消失','锁定阵列与远山，画面先失去远方。'],
- ['18',58,356,376,'storm','P04',36,'远山重新出现','同轴看尘雾散尽，基荷端继续运行。'],
+ ['16A',51,265,315,'rack','P03',32,'靠光，也靠基荷','沿阵列斜向掠过固定基座。'],
+ ['16B',1283/24,316,347,'storm','P04',36,'看清远山','拿阵列与山脊作两把尺，钉住同一视点。'],
+ ['17A',55,348,350,'storm','P04',36,'失去远方','远山被遮蔽，固定基座尚能看清。'],
+ ['17B',1347/24,351,354,'power','P04',28,'还在转的是哪一路','沿电柜同时看光伏与基荷，两个量各有刻度。'],
+ ['17C',1383/24,355,355,'storm','P04',36,'九成光伏消失','返回原位看尘锋峰值，给最近的管线留轮廓。'],
+ ['18A',58,356,365,'storm','P04',36,'远山重新出现','同轴看尘雾散尽，基荷端继续运行。'],
+ ['18B',1422/24,366,366,'storm','P04',36,'晴天的代价','与峰日比，采水量、人口和成熟温室数相同。'],
+ ['18C',1430/24,367,376,'harvest','G04',31,'第 4 座温室交粮','同一种出库声从另一座温室传来，切到另一种补给。'],
  ['19',61,377,377,'landing','D01',33,'风暴后的着陆','接地声替代恢复的稳定节拍。'],
- ['20',63,378,445,'front','O02',32,'产能与实产','先见压缩机工作。'],
+ ['20',1526/24,378,445,'front','O02',32,'产能与实产','先见压缩机工作。'],
  ['21',67,446,454,'machine','O02',39,'压缩机隔离','压缩机停机，其他设备填上流量缺口。'],
  ['22',70,455,465,'front','O02',32,'备用量回来','回到同机位，分清储备与产量。'],
  ['23',72,466,466,'dock','D01',32,'第 60 位居民','落货后从居住区回认地面人数。'],
@@ -55,9 +60,12 @@ const spans=rows.map(([id,start,lo,hi,rig,target,mm,title,why],i)=>({id,start,lo
 export const shots=spans.flatMap(s=>s.id==='15'?[
   {...s,id:'15A',last:1187,end:1188/FPS,rig:'cabin',mm:17,slot:9,crewId:'C034',title:'舷窗外的温室',why:'从 C034 的约束位看地平线上升，临近触地时转到塔台。'},
   {...s,id:'15B',first:1188,start:1188/FPS,mm:37,title:'第 3 批接驳',why:'高位保留 4 条支腿和舱门，紧跟接地、停稳与下货。'}
+]:s.id==='19'?[
+  {...s,id:'19A',last:1496,end:1497/FPS,rig:'approach',mm:30,title:'货舱对准接驳位',why:'沿卸载方向的右前方接近，保留足垫与地面的间距。'},
+  {...s,id:'19B',first:1497,start:1497/FPS,rig:'freight',mm:32,title:'从轨道到车轮',why:'坡板展开时下切，保留每个车轴越过坡脚和刹停后的动作。'}
 ]:[s])
 // Dwell on an actuator cue while still reserving >=1 frame for every other sol.
-const holdFrames={74:9,151:56,236:10,455:16,535:35,637:13,946:13}
+const holdFrames={74:9,151:56,236:10,367:22,455:16,535:35,637:13,946:13}
 function boundary(s,day){
  const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
  if(!k)return s.first
@@ -67,10 +75,25 @@ function boundary(s,day){
  if(hold)return s.first+hold+Math.ceil((k-1)*(f-hold)/(n-1)-1e-8)
  return s.first+Math.ceil(k*f/n-1e-8)
 }
+// Retime the cut to the unloaded pallet. This is a strictly increasing
+// bijection, including the parked interval, so every frame has its own phase.
+// Piecewise points are (relative frame, kinematic phase).
+const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]]}
+function mapTime(knots,t,inv=false){
+ const a=inv?1:0,b=1-a
+ if(t<=knots[0][a])return knots[0][b]
+ for(let i=1;i<knots.length;i++){
+   const p=knots[i-1],q=knots[i]
+   if(t<=q[a])return mixTime(p[b],q[b],(t-p[a])/(q[a]-p[a]))
+ }
+ return knots.at(-1)[b]
+}
+const mixTime=(a,b,u)=>a+(b-a)*u
 export const frameOf=(sol,phase=0)=>{
   const s=spans.find(s=>s.lo<=sol&&sol<=s.hi)
   if(!s)throw RangeError('Sol outside the film')
   const a=boundary(s,sol),b=boundary(s,sol+1)-1
+  if(tempo[sol])return a+Math.round(mapTime(tempo[sol],phase,true))
   return a+Math.round((b-a)*Math.max(0,Math.min(1,phase)))
 }
 export function atFrame(value) {
@@ -80,7 +103,7 @@ export function atFrame(value) {
  let sol=span.lo
  while(sol<span.hi&&frame>=boundary(span,sol+1))sol++
  const a=frameOf(sol),b=frameOf(sol,1)
- return {frame,shot,sol,seconds:frame/FPS,phase:a===b?0.8:(frame-a)/(b-a),u:(frame-shot.first)/(shot.last-shot.first)}
+ return {frame,shot,sol,seconds:frame/FPS,phase:tempo[sol]?mapTime(tempo[sol],frame-a):a===b?0.8:(frame-a)/(b-a),u:(frame-shot.first)/(shot.last-shot.first)}
 }
 export function tc(f) {
  let a=Math.floor(f/FPS);

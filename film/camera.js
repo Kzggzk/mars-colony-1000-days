@@ -20,7 +20,11 @@ export function directed(clock){
  switch(rig){
   case 'latch':return move(add(a.close,[.04,.055,.31]),add(a.close,[-.18,.043,.11]),add(a.macro,[.085,.057,.01]),5.6)
   case 'machine':return move(add(a.close,[-.55,.13,.66]),add(a.close,[.52,-.18,.12]),a.macro,4.5)
-  case 'harvest':return move([32.25,2.38,9.50],[31.67,1.42,9.87],[29.02,.76,5.98],6.3)
+  case 'harvest':{
+    const o=[layout[id].x-24,0,layout[id].z]
+    return move(add(o,[32.25,2.38,9.50]),add(o,[31.67,1.42,9.87]),add(o,[29.02,.76,5.98]),6.3)
+  }
+  case 'power':return move(add(a.powerEye,[.6,.18,.3]),a.powerEye,a.power,6.3)
   case 'switch':return move(add(a.close,[1.18,.3,.51]),add(a.close,[.35,.2,.24]),a.macro,6.3)
   case 'street':return rel([14,2.4,17],[8,.2,17],add(c,[0,-.45,0]),7)
   case 'aisle':
@@ -39,6 +43,15 @@ export function directed(clock){
   case 'front':if(id==='I01')return move(add(a.front,[3.5,2,4]),add(a.front,[-1.71,.4,2.1]),add(c,[0,.92,0]),7)
     return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
   case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
+  case 'approach':{
+    const o=[layout[id].x,0,layout[id].z]
+    const rise=14.35*Math.pow(Math.max(0,1-clock.phase/.61),2)
+    return move(add(o,[17,6.3,31]),add(o,[13.6,3.85,27]),add(o,[0,4.86+rise,0]),8)
+  }
+  case 'freight':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[6.75,2.68,12.44]),add(o,[5.42,1.08,11.43]),add(o,lerp([0,1.85,4.69],[0,1.07,6.41],s)),7.1)
+  }
   case 'landing':return rel([23,13,33],[19,6,34],add(c,[0,1.7+9.5*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'cabin':return cabinView(id,clock.phase,shot.slot,shot.crewId)
   case 'tower':{

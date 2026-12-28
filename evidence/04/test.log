@@ -1,0 +1,32 @@
+✔ mapping is onto, consecutive, bounded and reversible (7.089625ms)
+✔ no shot points to a future module across the verified prefix (0.159333ms)
+✔ E02 contact, compression, rebound, ramp and wheels (0.517333ms)
+✔ E04 contact, compression, rebound, ramp and wheels (0.148542ms)
+✔ E06 contact, compression, rebound, ramp and wheels (0.135417ms)
+✔ E08 contact, compression, rebound, ramp and wheels (0.260875ms)
+✔ WebCodecs offset is measured from samples, including 0 and 2112 (60.58ms)
+✔ input bounds and a complete exported day index (1.418292ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (17.438667ms)
+✔ no future state leaks into prefixes and no run or day aliases another (46.282416ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (2.176917ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (4.538792ms)
+✔ independent rate, maturation, weather, storage and energy calculations (1.707958ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.162416ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (24.84425ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.391291ms)
+✔ 03a | eight days without I02, then recovery with a newly connected G03 (1.970333ms)
+✔ 03b | D01 books C025–036 and 2500 kg once, G03 starts harvest on 271 (2.543958ms)
+✔ 04 | E07 dims every array, reduces the three mature harvests and raises heat demand (0.383375ms)
+✔ 04 | E08 puts C037–048 on the D01 manifest once and preserves the pre-storm balance (3.082625ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (25.678333ms)
+✔ reversible subshots leave landing pose and arrival day continuous (1.711917ms)
+✔ ride-along tracks prove membership, local optics and end-exclusive handoff (7.472417ms)
+✔ a free rig can orbit, lock or return to the current shot with true clock (0.302208ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.283542

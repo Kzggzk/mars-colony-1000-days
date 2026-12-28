@@ -15,7 +15,11 @@ export function service(k){
   const sizes={T:[6,9],H:[8,6],G:[8,6],D:[16,16],L:[8,6],B:[12,13],I:[7,4.8],P:[11,8],O:[7,4.8]};
   for(const [id,{x,z}] of Object.entries(layout)){
     const [w,d]=sizes[id[0]];
-    for(let i=Math.ceil((x-w)/2);i<=(x+w)/2;i++)for(let j=Math.ceil((z-d)/2);j<=(z+d)/2;j++){
+    // Reserve the southern EVA apron at every habitat. The most southerly
+    // footing is 8.31 m from the centre. Allow for boots plus 1.23 m of
+    // trench cover, using two grid rows. Keep the north tie-in unchanged.
+    const south=d+(id[0]==='H'?4:0);
+    for(let i=Math.ceil((x-w)/2);i<=(x+w)/2;i++)for(let j=Math.ceil((z-d)/2);j<=(z+south)/2;j++){
       if(id[0]==='D'&&Math.hypot(i*2-x,j*2-z)>16.65)continue;
       blocked.add(gridKey(i,j));
     }

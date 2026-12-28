@@ -191,6 +191,13 @@ def registers(data):
             if kind == 'expansion':
                 eq(MODULES[t],first,k+'.commissioning')
         if kind == 'storm':
+            # An event must agree with the recorded peak day as well as
+            # with the frozen independent calendar below.
+            level=real(e.get('peakDust'),k+'.peakDust')
+            check(0 < level <= 1 and first < peak < last,k+'.peakDust','outside storm envelope')
+            if peak<=end:
+                measured=real(data['days'][peak-1].get('dust'),f'sol {peak}.dust')
+                check(level==measured,k+'.peakDust',f'contradicts sol {peak}.dust')
             check(real(e.get('peakDust'),k+'.peakDust') == D(EVENTS[k][-1]),k,'incorrect peak dust')
         else:
             eq(e.get('peakDust'),None,k+'.peakDust')

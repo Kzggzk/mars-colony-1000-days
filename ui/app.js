@@ -187,25 +187,38 @@ function pause(){
  by('play').innerHTML=icons('play')
  by('play').title='播放（空格）'
 }
+function shuttle(speed){
+ pause();ui.speed=speed;by('speed').value=String(speed)
+ play()
+}
+function forward(){
+ if(ui.speed<0){ui.speed=1;by('speed').value='1'}
+ play()
+}
 function play(){
  pause()
- if(ui.frame===max)ui.frame=0
+ const back=ui.speed<0
+ if(!back&&ui.frame===max)seek(0)
+ else if(back&&ui.frame===0)seek(max)
  ui.playing=true;audioClock=false
  const rev=generation
  startFrame=ui.frame;startMs=performance.now()
+ if(back)notice('倒放中 · 声轨暂停',1200)
+ else{
  audio.playbackRate=ui.speed;audio.muted=ui.muted
  if(audio.readyState>=1)audio.currentTime=ui.frame/FPS
  audio.play().then(()=>{if(rev===generation){audioClock=true;if(Math.abs(audio.currentTime-ui.frame/FPS)>.2)audio.currentTime=ui.frame/FPS}}).catch(()=>{if(rev===generation)notice('浏览器未播放音轨，画面按本地时钟运行。')})
+ }
  by('play').innerHTML=icons('pause');by('play').title='暂停（空格）'
  const tick=()=>{
   if(!ui.playing||rev!==generation)return
-  const f=audioClock?Math.floor(audio.currentTime*FPS+.0001):Math.floor(startFrame+(performance.now()-startMs)*FPS*ui.speed/1000)
-  if(f>=max+1||audioClock&&audio.ended){
-    ui.frame=max;pause();draw();return
+  const f=audioClock?Math.floor(audio.currentTime*FPS+.0001):startFrame+Math.trunc((performance.now()-startMs)*FPS*ui.speed/1000)
+  if(f<0||f>=max+1||audioClock&&audio.ended){
+    seek(f<0?0:max);return
   }
   if(f!==ui.frame){
    ui.frame=f
-   if(ui.shot&&f>ui.shot.last){ui.shot=null;ui.mode='film';ui.locked=false}
+   if(ui.shot&&(f<ui.shot.start||f>ui.shot.last)){ui.shot=null;ui.mode='film';ui.locked=false}
    draw()
   }
   animation=requestAnimationFrame(tick)
@@ -237,7 +250,7 @@ function revealEvent(id,replay=false){
  panel(false,true)
  const el=$('#panel [data-event="'+id+'"]')
  if(el)by('panel').scrollTop=Math.max(0,el.offsetTop-by('panel').offsetTop-40)
- if(replay)play()
+ if(replay)forward()
 }
 function rejoin(autoplay=false){
  const stopped=!ui.playing
@@ -285,7 +298,7 @@ function preview(t){
  if(dialog.open)dialog.close()
  if(isTest())showTab('life',{keep:true})
  ui.member=null;ui.shot=t;ui.frame=t.start;ui.id=t.id;ui.locked=true;ui.mode='free'
- draw();if(t.last>t.start)play()
+ draw();if(t.last>t.start)forward()
 }
 async function takeAction(act){
  try{
@@ -322,7 +335,7 @@ async function takeAction(act){
 function help(){
  modal('使用与查证',`<h3>一座可倒放的火星场站</h3>
  <p>这是模拟重建。第 1 个火星日只有 4 人和 1 顶帐篷。已装入 ${bounds} 个连续日账、${state.events.length} 起重大事件。模型假设浅冰、加固洞段和预置近火船队可用。</p>
- <h3>看电影，或自己找答案</h3><p>“观看正片”从头开始。空格播放或暂停，← → 精确移 1 帧，↑ ↓ 移 1 天。按 / 找模块、成员或事件。按 R 从当前时码接回原镜头。字幕可切换中文、英文和关闭。</p>
+ <h3>看电影，或自己找答案</h3><p>“观看正片”从头开始。空格播放或暂停，J / K / L 分别倒放、暂停、正放，倒放时声轨暂停。速度菜单可选慢放。← → 精确移 1 帧，↑ ↓ 移 1 天。按 / 找模块、成员或事件。按 R 从当前时码接回原镜头。字幕可切换中文、英文和关闭。</p>
  <p>拖动环绕，右键或 Shift 拖动平移，滚轮或双指缩放。按 1–6 切换视角。停在任意位置导出相机轨迹、PNG 或有声短片。自由相机允许穿过结构，标准机位用于核验。</p>
  <h3>怎样读账</h3><p>点选 4 环查看计算明细，日账均为当日结清后的读数。影片为 24 帧/秒的压缩重演，帧内运动按日内相位编排。抵达日成员留在船内，常住名册已记入。温度来自季节与尘量代理。</p>
  <p>水回收率试验只改 1 个参数。库存、回收、取冰和电耗重新逐日计算。出现欠供后保留原人口计划以便量出缺口，不作生存承诺。</p>
@@ -335,7 +348,7 @@ dialog.addEventListener('cancel',e=>{if(ui.recording){e.preventDefault();cancele
 dialog.addEventListener('click',e=>{if(e.target===dialog&&!ui.recording)dialog.close()})
 function toggleAudio(){
  ui.muted=!ui.muted;audio.muted=ui.muted;by('audio').innerHTML=icons(ui.muted?'mute':'sound')
- by('audio').setAttribute('aria-pressed',ui.muted);notice(ui.muted?'已静音':'播放时开启声音',1250)
+ by('audio').setAttribute('aria-pressed',ui.muted);notice(ui.muted?'已静音':'正放时开启声音',1250)
 }
 function cycleCC(){
  ui.cc=ui.cc===4?3:ui.cc===3?0:4
@@ -345,7 +358,7 @@ function cycleCC(){
 }
 function screening(){
  if(isFilm()){pause();ui.mode='whole';ui.shot=null;draw()}
- else{pause();if(isTest()||ui.tab==='events')showTab('life');mode('film');seek(0);play()}
+ else{pause();if(isTest()||ui.tab==='events')showTab('life');mode('film');seek(0);forward()}
 }
 function triggerPlay(){
  if(ui.playing)pause()
@@ -446,6 +459,9 @@ document.addEventListener('keydown',e=>{
  if(e.key===' '){e.preventDefault();triggerPlay();return}
  if(e.key==='/'){e.preventDefault();find.focus();find.select();return}
  const lower=e.key.toLowerCase()
+ if(lower==='j')return shuttle(-1)
+ if(lower==='k')return pause()
+ if(lower==='l')return shuttle(1)
  if(lower==='r')return rejoin()
  if(lower==='c')return cycleCC()
  if(lower==='m')return toggleAudio()

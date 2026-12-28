@@ -37,10 +37,21 @@ def sha(file):
     return hashlib.sha256(file.read_bytes()).hexdigest()
 
 
+
+# D27. Freeze the former checker byte-for-byte, plus the stricter one.
+# Both signatures are required. Removing, adding or editing a line fails.
+PEAK_GUARD=b"            # An event must agree with the recorded peak day as well as\n            # with the frozen independent calendar below.\n            level=real(e.get('peakDust'),k+'.peakDust')\n            check(0 < level <= 1 and first < peak < last,k+'.peakDust','outside storm envelope')\n            if peak<=end:\n                measured=real(data['days'][peak-1].get('dust'),f'sol {peak}.dust')\n                check(level==measured,k+'.peakDust',f'contradicts sol {peak}.dust')\n"
+STRICT={**FROZEN,'audit.py':'455d219540c10f3d36b654b16217a4e52f9ee9239c7fd292796bcca0f267a5da'}
+
 def run(root, end=None):
     for module in (audit,challenge):
         source = Path(module.__file__).resolve()
-        require(sha(source)==FROZEN[source.name],f'changed control {source.name}')
+        require(sha(source)==STRICT[source.name],f'changed control {source.name}')
+        legacy=source.read_bytes()
+        if source.name=='audit.py':
+            require(legacy.count(PEAK_GUARD)==1,'peak guard absent or duplicated')
+            legacy=legacy.replace(PEAK_GUARD,b'')
+        require(hashlib.sha256(legacy).hexdigest()==FROZEN[source.name],f'changed original control {source.name}')
     statefile = root/'data/state.json'
     digest = sha(statefile)
     state = audit.read(statefile)
@@ -186,6 +197,13 @@ def run(root, end=None):
                 day(group,k+'-one-branch-still-live',start,lambda r:r['offline'].pop(),'offline')
         elif kind == 'storm':
             change(group,k+'-wrong-peak','events',i,lambda a:a.update(peakDust=Decimal(level)/2),k+'.peakDust')
+            change(group,k+'-above-unity','events',i,lambda a:a.update(peakDust=Decimal('1.01')),k+'.peakDust')
+            change(group,k+'-zero-peak','events',i,lambda a:a.update(peakDust=Decimal('0')),k+'.peakDust')
+            event_edit=deepcopy(data['events'][i]);day_edit=deepcopy(data['days'][peak-1])
+            event_edit['peakDust']=day_edit['dust']=Decimal(level)/2
+            double={**data,'events':data['events'][:i]+[event_edit]+data['events'][i+1:],
+                    'days':data['days'][:peak-1]+[day_edit]+data['days'][peak:]}
+            must_reject(group,k+'-coordinated-false-peak',k+': incorrect peak dust',lambda:audit.registers(double))
             for s,label in ((start,'onset'),(peak,'maximum'),(last,'tail')):
                 day(group,k+'-clear-'+label,s,lambda r:r.update(dust=0),'dust')
             day(group,k+'-false-photovoltaic',peak,lambda r:r.update(solar=r['solar']+1),'solar')
@@ -235,7 +253,7 @@ def run(root, end=None):
                 original25=original['rejected'],additionalByClass=dict(group_counts),
                 caught=len(results)+25,coveredEvents=[e['id'] for e in data['events']],
                 prefixes=records,rejected=results,inputSha256=base['inputSha256'],
-                codeSha256={**FROZEN,'challenge-all.py':sha(Path(__file__))})
+                frozenBeforePeakGuard=FROZEN, codeSha256={**STRICT,'challenge-all.py':sha(Path(__file__))})
 
 
 if __name__=='__main__':

@@ -1,4 +1,5 @@
 import {ice} from './ice.js';
+import {powerMeters} from './power.js';
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
 import {casing,pedestal,plaque} from './habitat.js';
 
@@ -43,15 +44,23 @@ function power(k,rec,root){
   for(const x of [-7.33,-4.71,-2.09,2.09,4.71,7.33])casing(b,x,1.32,5.075,2.36,1.98,2.44,C.ochre);
   b.cube(0,1.28,5.3,1.571,2.36,2.21,C.ivory);
   const lever=latch(k,root,b,0,1.5,6.65);plaque(b,rec.id,0,2.164,6.424,1.045,C.ochre);
+  const readMeters=powerMeters(k,b,root);
   for(const s of [-1,1]){
     b.cube(s*8.91,1.89,4.224,.218,3.746,.258,C.steel);
+    b.drum(s*8.91,.062,4.224,.267,.162,C.deep,null,'paint',10);
     b.cube(s*8.91,3.425,4.224,.241,.291,.274,C.ochre);
     b.cube(s*8.91,3.698,4.224,.266,.144,.278,C.bright,null,'light');
     b.pipe([s*9.29,.338,-5.65],[s*9.29,.338,5.2],.106,C.dark);
     b.pipe([s*9.28,.338,5.2],[s*8.19,.338,5.2],.106,C.dark);
   }
   b.flush();solar.flush();
-  return (day,t,opt)=>{lid.visible=!opt.cut;lever(opt.offline?0:opt.activation)};
+  const update=(day,t,opt)=>{
+    lid.visible=!opt.cut;
+    lever(opt.offline?0:opt.activation);
+    readMeters(day,opt.offline);
+  };
+  update.reset=()=>{delete root.userData.power;lid.visible=true};
+  return update;
 }
 function oxygen(k,rec,root){
   const b=k.batch(root),cap=k.group(root),s=k.batch(cap);pedestal(b,14.43,8.71,C.mint);
@@ -90,6 +99,34 @@ function oxygen(k,rec,root){
   const lever=latch(k,root,b,1.555,1.521,3.624);
   b.flush();s.flush();blades.flush();
   return (day,t,opt)=>{cap.visible=!opt.cut;rotor.rotation.z=opt.offline||!day.ledger?.oxygen?.produced?0:-t*5.073;lever(opt.offline?0:opt.activation)};
+}
+const yieldGlyphs=new WeakMap();
+function dailyYield(k,b,root){
+  // A per-house scale, not accumulated inventory. All mature houses have
+  // equal nominal area under the ledger model. This readout rounds to grams.
+  if(!yieldGlyphs.has(k)){
+    const shapes=Array.from({length:10},(_,i)=>{
+      const proto=k.group(),ink=k.batch(proto);
+      ink.text(String(i),0,0,0,.238,C.ok,'light');ink.flush();
+      return proto.children[0];
+    });
+    yieldGlyphs.set(k,shapes);
+  }
+  const x=-1.043,y=.746,z=5.959;
+  b.cube(x,y,5.852,1.681,.548,.114,C.steel);
+  b.cube(x,y,5.93,1.568,.437,.05,C.ink);
+  for(const s of [-1,1])for(const u of [-1,1])b.drum(x+s*.801,y+u*.202,5.91,.024,.024,C.rim,[Q,0,0],'metal',6);
+  b.drum(x-.429,y-.093,z,.023,.013,C.ok,[Q,0,0],'light',8);
+  b.text('KG',x+.529,y,z,.187,C.bright,'light');
+  const glyphs=yieldGlyphs.get(k),digits=[-.567,-.295,-.067,.161].map(u=>{
+    const glyph=glyphs[0].clone();glyph.position.set(x+u,y,z);root.add(glyph);return glyph;
+  });
+  return (day,open)=>{
+    const kg=open&&day.mature?day.ledger.food.produced/day.mature:0;
+    const grams=String(Math.round(1000*kg)).padStart(4,'0');
+    for(let i=0;i<4;i++)digits[i].geometry=glyphs[Number(grams[i])].geometry;
+    root.userData.yieldKg=kg;
+  };
 }
 function greenhouse(k,rec,root){
   const b=k.batch(root),shell=k.group(root),s=k.batch(shell),T=k.T;
@@ -174,6 +211,7 @@ function greenhouse(k,rec,root){
   for(const x of [1.37,1.73])b.pipe([x,.65,5.45],[x,.101,5.938],.088,C.deep);
   const lever=latch(k,root,b,1.55,1.43,5.6);
   plaque(b,rec.id,-1.061,1.35,5.842,1.344,C.mint);
+  const weigh=dailyYield(k,b,root);
   const channels=[];
   for(let j=0;j<4;j++){
     const g=k.group(root);const a=k.batch(g);
@@ -184,6 +222,9 @@ function greenhouse(k,rec,root){
   // telescoping guides; no cargo mesh is spawned when the ledger first credits food.
   const tray=k.group(root),boxes=k.batch(tray),slats=[];
   const centerX=5.02,doorZ=6.328,rollY=1.405,rollR=.132,initialZ=5.607;
+  // Reference the two actual Float32 contact faces, avoiding even the
+  // sub-micrometre overlap caused by rounding the fully extended deck.
+  const travel=Math.fround(7.3595)-Math.fround(initialZ+1.129/2);
   tray.name='Harvest • extraction deck';
   b.cube(centerX,.044,6.121,3.021,.087,2.704,C.dark);
   for(const dx of [-1.611,1.611]){
@@ -221,6 +262,9 @@ function greenhouse(k,rec,root){
       const rx=x+sign*.457;
       b.cube(rx,.053,6.083,.131,.107,2.697,C.rim);
       b.cube(rx,.108,7.426,.136,.218,.064,C.ochre);
+      // 34.5 mm replaceable bumper between the steel stop and the leading
+      // edge of the platform. Four contacts share the end-of-travel load.
+      b.cube(rx,.159,7.37675,.115,.105,.0345,C.black,null,'rubber');
     }
     boxes.cube(x,.159,initialZ,1.388,.105,1.129,C.dark);
     casing(boxes,x,.735756,initialZ,1.344,1.016,1.031,C.ochre);
@@ -230,11 +274,12 @@ function greenhouse(k,rec,root){
     for(let j=0;j<7;j++)boxes.cube(x-.123+j*.042,1.151,initialZ+.531,.013+.012*(j%2),.092,.011,C.dark);
   }
   boxes.flush();b.flush();s.flush();leaves.flush();fruit.flush();
-  return (day,t,opt)=>{
+  const update=(day,t,opt)=>{
     const age=day.sol-rec.sol,active=opt.activation;
     shell.visible=!opt.cut;
     const growth=smooth(clamp(age/35));
-    rows.scale.y=.133+growth*(1-(day.dust||0)*.22);produce.visible=age>=31;
+    rows.scale.y=.133+growth;produce.visible=age>=31;
+    weigh(day,age>=35&&!opt.offline);
     const dispatch=age<35?0:age===35?opt.phase:1;
     const lift=1.409*smooth((dispatch-.026)/.404);
     slats.forEach((g,i)=>{
@@ -243,12 +288,14 @@ function greenhouse(k,rec,root){
       g.position.set(centerX,Math.min(y,rollY)+rollR*Math.sin(angle),doorZ-rollR*(1-Math.cos(angle))-Math.max(0,bend-Q*rollR));
     });
     permit[0].visible=dispatch<.425;permit[1].visible=!permit[0].visible;
-    tray.position.z=1.188*smooth((dispatch-.429)/.525);
+    tray.position.z=travel*smooth((dispatch-.429)/.525);
     tray.userData.interlockOpen=dispatch>=.425;
     tray.userData.dispatched=dispatch>=.954;
 
     lever(active);channels.forEach((g,i)=>g.visible=active>=.84&&(age>0||opt.phase>.46+i*.117));
   };
+  update.reset=()=>{delete root.userData.yieldKg;shell.visible=true};
+  return update;
 }
 export function industry(k,rec,root,events=[]){
   return ({P:power,I:ice,O:oxygen,G:greenhouse})[rec.type](k,rec,root,events);

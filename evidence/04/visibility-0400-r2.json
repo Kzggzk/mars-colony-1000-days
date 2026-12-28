@@ -1,0 +1,563 @@
+{
+  "result": "PASS",
+  "event": "E07",
+  "source": "7a92aeffc743cadf79e820ff7e42b49d996119af67997b23fd57ceacc6001dcd",
+  "boxes": {
+    "ridge": [
+      672,
+      39,
+      844,
+      114
+    ],
+    "greenhouse": [
+      465,
+      131,
+      669,
+      164
+    ],
+    "home": [
+      60,
+      131,
+      187,
+      179
+    ],
+    "cabinet": [
+      675,
+      343,
+      767,
+      426
+    ],
+    "sunlitTop": [
+      712,
+      325,
+      763,
+      334
+    ],
+    "emissive": [
+      462,
+      358,
+      494,
+      360
+    ]
+  },
+  "controlFrames": [
+    1319,
+    1391,
+    1429
+  ],
+  "frameTests": 75,
+  "matchedView": {
+    "eye": [
+      93,
+      6.5,
+      76
+    ],
+    "at": [
+      78,
+      2.05,
+      52
+    ],
+    "mm": 36,
+    "aperture": 8,
+    "section": false,
+    "focus": 28.649650957734195
+  },
+  "rows": {
+    "347": {
+      "f": 1319,
+      "visibleDust": 0,
+      "mainLight": 3.02,
+      "boxes": {
+        "ridge": {
+          "mean": 168.1766,
+          "spread90_10": 25
+        },
+        "greenhouse": {
+          "mean": 150.9856,
+          "spread90_10": 44
+        },
+        "home": {
+          "mean": 147.1247,
+          "spread90_10": 151
+        },
+        "cabinet": {
+          "mean": 138.4024,
+          "spread90_10": 153
+        },
+        "sunlitTop": {
+          "mean": 210.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 194.25,
+          "spread90_10": 40
+        }
+      }
+    },
+    "348": {
+      "f": 1328,
+      "visibleDust": 0.1125,
+      "mainLight": 2.6918015,
+      "boxes": {
+        "ridge": {
+          "mean": 171.4575,
+          "spread90_10": 9
+        },
+        "greenhouse": {
+          "mean": 150.7188,
+          "spread90_10": 39
+        },
+        "home": {
+          "mean": 147.8707,
+          "spread90_10": 136
+        },
+        "cabinet": {
+          "mean": 134.8125,
+          "spread90_10": 142
+        },
+        "sunlitTop": {
+          "mean": 205.1307,
+          "spread90_10": 1
+        },
+        "emissive": {
+          "mean": 195.25,
+          "spread90_10": 39
+        }
+      }
+    },
+    "349": {
+      "f": 1337,
+      "visibleDust": 0.225,
+      "mainLight": 2.3636030000000003,
+      "boxes": {
+        "ridge": {
+          "mean": 171.524,
+          "spread90_10": 9
+        },
+        "greenhouse": {
+          "mean": 151.604,
+          "spread90_10": 32
+        },
+        "home": {
+          "mean": 148.8348,
+          "spread90_10": 116
+        },
+        "cabinet": {
+          "mean": 132.4267,
+          "spread90_10": 129
+        },
+        "sunlitTop": {
+          "mean": 200.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 196.0625,
+          "spread90_10": 35
+        }
+      }
+    },
+    "350": {
+      "f": 1346,
+      "visibleDust": 0.3375,
+      "mainLight": 2.0354045,
+      "boxes": {
+        "ridge": {
+          "mean": 167.6829,
+          "spread90_10": 10
+        },
+        "greenhouse": {
+          "mean": 151.4327,
+          "spread90_10": 28
+        },
+        "home": {
+          "mean": 148.9349,
+          "spread90_10": 96
+        },
+        "cabinet": {
+          "mean": 129.351,
+          "spread90_10": 115
+        },
+        "sunlitTop": {
+          "mean": 193.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.6875,
+          "spread90_10": 35
+        }
+      }
+    },
+    "355": {
+      "f": 1391,
+      "visibleDust": 0.9,
+      "mainLight": 0.39441200000000015,
+      "boxes": {
+        "ridge": {
+          "mean": 124.7288,
+          "spread90_10": 6
+        },
+        "greenhouse": {
+          "mean": 125.6037,
+          "spread90_10": 6
+        },
+        "home": {
+          "mean": 121.3783,
+          "spread90_10": 11
+        },
+        "cabinet": {
+          "mean": 116.5516,
+          "spread90_10": 37
+        },
+        "sunlitTop": {
+          "mean": 143.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 184.2969,
+          "spread90_10": 26
+        }
+      }
+    },
+    "356": {
+      "f": 1394,
+      "visibleDust": 0.8181818181818181,
+      "mainLight": 0.6331018181818184,
+      "boxes": {
+        "ridge": {
+          "mean": 133.0053,
+          "spread90_10": 7
+        },
+        "greenhouse": {
+          "mean": 133.0667,
+          "spread90_10": 7
+        },
+        "home": {
+          "mean": 128.9692,
+          "spread90_10": 18
+        },
+        "cabinet": {
+          "mean": 120.5361,
+          "spread90_10": 35
+        },
+        "sunlitTop": {
+          "mean": 152.7908,
+          "spread90_10": 1
+        },
+        "emissive": {
+          "mean": 186.9375,
+          "spread90_10": 27
+        }
+      }
+    },
+    "357": {
+      "f": 1397,
+      "visibleDust": 0.7363636363636364,
+      "mainLight": 0.8717916363636361,
+      "boxes": {
+        "ridge": {
+          "mean": 140.6195,
+          "spread90_10": 8
+        },
+        "greenhouse": {
+          "mean": 139.1707,
+          "spread90_10": 9
+        },
+        "home": {
+          "mean": 135.1127,
+          "spread90_10": 26
+        },
+        "cabinet": {
+          "mean": 123.1994,
+          "spread90_10": 41
+        },
+        "sunlitTop": {
+          "mean": 161.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 189.7812,
+          "spread90_10": 30
+        }
+      }
+    },
+    "358": {
+      "f": 1400,
+      "visibleDust": 0.6545454545454545,
+      "mainLight": 1.1104814545454549,
+      "boxes": {
+        "ridge": {
+          "mean": 147.4042,
+          "spread90_10": 9
+        },
+        "greenhouse": {
+          "mean": 144.109,
+          "spread90_10": 13
+        },
+        "home": {
+          "mean": 140.3853,
+          "spread90_10": 38
+        },
+        "cabinet": {
+          "mean": 125.3079,
+          "spread90_10": 52
+        },
+        "sunlitTop": {
+          "mean": 169.3246,
+          "spread90_10": 1
+        },
+        "emissive": {
+          "mean": 192.3125,
+          "spread90_10": 32
+        }
+      }
+    },
+    "359": {
+      "f": 1403,
+      "visibleDust": 0.5727272727272728,
+      "mainLight": 1.3491712727272727,
+      "boxes": {
+        "ridge": {
+          "mean": 153.6672,
+          "spread90_10": 10
+        },
+        "greenhouse": {
+          "mean": 147.79,
+          "spread90_10": 17
+        },
+        "home": {
+          "mean": 144.3502,
+          "spread90_10": 49
+        },
+        "cabinet": {
+          "mean": 126.8583,
+          "spread90_10": 63
+        },
+        "sunlitTop": {
+          "mean": 175.9913,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 193.3281,
+          "spread90_10": 31
+        }
+      }
+    },
+    "360": {
+      "f": 1406,
+      "visibleDust": 0.4909090909090909,
+      "mainLight": 1.5878610909090907,
+      "boxes": {
+        "ridge": {
+          "mean": 159.2435,
+          "spread90_10": 11
+        },
+        "greenhouse": {
+          "mean": 150.3592,
+          "spread90_10": 20
+        },
+        "home": {
+          "mean": 147.2771,
+          "spread90_10": 63
+        },
+        "cabinet": {
+          "mean": 129.1331,
+          "spread90_10": 77
+        },
+        "sunlitTop": {
+          "mean": 182.0087,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 194.5469,
+          "spread90_10": 31
+        }
+      }
+    },
+    "361": {
+      "f": 1409,
+      "visibleDust": 0.40909090909090906,
+      "mainLight": 1.8265509090909093,
+      "boxes": {
+        "ridge": {
+          "mean": 164.2937,
+          "spread90_10": 12
+        },
+        "greenhouse": {
+          "mean": 151.8831,
+          "spread90_10": 24
+        },
+        "home": {
+          "mean": 149.2119,
+          "spread90_10": 78
+        },
+        "cabinet": {
+          "mean": 131.148,
+          "spread90_10": 90
+        },
+        "sunlitTop": {
+          "mean": 188.0087,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.2031,
+          "spread90_10": 33
+        }
+      }
+    },
+    "362": {
+      "f": 1412,
+      "visibleDust": 0.32727272727272727,
+      "mainLight": 2.0652407272727276,
+      "boxes": {
+        "ridge": {
+          "mean": 168.071,
+          "spread90_10": 10
+        },
+        "greenhouse": {
+          "mean": 152.3985,
+          "spread90_10": 27
+        },
+        "home": {
+          "mean": 150.1558,
+          "spread90_10": 93
+        },
+        "cabinet": {
+          "mean": 132.8273,
+          "spread90_10": 106
+        },
+        "sunlitTop": {
+          "mean": 193.0523,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.1562,
+          "spread90_10": 34
+        }
+      }
+    },
+    "363": {
+      "f": 1415,
+      "visibleDust": 0.24545454545454545,
+      "mainLight": 2.3039305454545453,
+      "boxes": {
+        "ridge": {
+          "mean": 171.1202,
+          "spread90_10": 10
+        },
+        "greenhouse": {
+          "mean": 152.246,
+          "spread90_10": 30
+        },
+        "home": {
+          "mean": 150.0331,
+          "spread90_10": 109
+        },
+        "cabinet": {
+          "mean": 135.3609,
+          "spread90_10": 119
+        },
+        "sunlitTop": {
+          "mean": 198.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.9844,
+          "spread90_10": 36
+        }
+      }
+    },
+    "364": {
+      "f": 1418,
+      "visibleDust": 0.16363636363636364,
+      "mainLight": 2.5426203636363636,
+      "boxes": {
+        "ridge": {
+          "mean": 171.9181,
+          "spread90_10": 7
+        },
+        "greenhouse": {
+          "mean": 151.6539,
+          "spread90_10": 35
+        },
+        "home": {
+          "mean": 149.4719,
+          "spread90_10": 125
+        },
+        "cabinet": {
+          "mean": 137.3594,
+          "spread90_10": 132
+        },
+        "sunlitTop": {
+          "mean": 202.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.9219,
+          "spread90_10": 39
+        }
+      }
+    },
+    "365": {
+      "f": 1421,
+      "visibleDust": 0.08181818181818182,
+      "mainLight": 2.7813101818181822,
+      "boxes": {
+        "ridge": {
+          "mean": 170.7395,
+          "spread90_10": 13
+        },
+        "greenhouse": {
+          "mean": 151.0801,
+          "spread90_10": 40
+        },
+        "home": {
+          "mean": 148.3847,
+          "spread90_10": 139
+        },
+        "cabinet": {
+          "mean": 138.9675,
+          "spread90_10": 142
+        },
+        "sunlitTop": {
+          "mean": 206.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 195.5469,
+          "spread90_10": 39
+        }
+      }
+    },
+    "366": {
+      "f": 1429,
+      "visibleDust": 0,
+      "mainLight": 3.02,
+      "boxes": {
+        "ridge": {
+          "mean": 168.0433,
+          "spread90_10": 25
+        },
+        "greenhouse": {
+          "mean": 151.134,
+          "spread90_10": 43
+        },
+        "home": {
+          "mean": 147.2758,
+          "spread90_10": 150
+        },
+        "cabinet": {
+          "mean": 141.126,
+          "spread90_10": 154
+        },
+        "sunlitTop": {
+          "mean": 209.0,
+          "spread90_10": 0
+        },
+        "emissive": {
+          "mean": 194.7656,
+          "spread90_10": 40
+        }
+      }
+    }
+  }
+}

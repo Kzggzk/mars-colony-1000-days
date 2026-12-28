@@ -112,8 +112,13 @@ distance=interpolate('source_m')
 dust=interpolate('dust')
 count=interpolate('modules')
 motor=np.interp(t,np.arange(frames)/FPS,[float(days['days'][int(q['sol'])-1]['ledger']['energy']['produced']) for q in rows])
-outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut') else 1.0 for q in rows])
-vel=np.clip(np.gradient(distance)*SR,-12.,12.)
+outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut','cabin') else 1.0 for q in rows])
+# A cut changes the listening position, not the velocity of a motor.
+vframe=np.zeros(frames)
+for i in range(1,frames):
+    if rows[i-1]['shot']==rows[i]['shot']:
+        vframe[i]=(float(rows[i]['source_m'])-float(rows[i-1]['source_m']))*FPS
+vel=np.repeat(np.clip(vframe,-12.,12.),spf)
 doppler=240/(240+vel)
 load=0.28+.72*np.clip(motor/9500.,0.,1.)
 phase=np.cumsum((49.6+.45*load+.045*osc(t*.434))*doppler)/SR
@@ -166,13 +171,21 @@ def servo(start,end,gain,pan=.0,fr=255):
     rotor=osc(np.cumsum((fr*(.29+.71*w)+.8*osc(a*39)))/SR)
     x=(.45*rotor+.17*osc(a*fr*2.08)+.45*noise(len(a),520,1890))*.8*w
     add(fx,start,x,pan,gain)
-def jet(start,end,amp):
+def wind_burst(start,end,amp):
     a=local(end-start)
     g=ramp(a/.16)*ramp((end-start-a)/.125)
-    core=noise(len(a),36,204)+.14*noise(len(a),260,4100)
-    add(fx,start,g*(core+.47*osc(46*a+2.8*a**2)),.03,amp)
-    for side in [-.55,.55]:
-        add(fx,start+.01,g*noise(len(a),49,310),side,.21*amp)
+    j=round(start*SR)
+    d=dust[j:j+len(a)]
+    cover=outside[j:j+len(a)]
+    # Dust flux and gusts drive the radiator and the left-to-right grit.
+    # No independent pseudo-landing rumble beneath the storm.
+    g*=d*cover*(.72+.18*osc(.72*a)+.10*osc(1.35*a))
+    core=noise(len(a),43,245)+.15*noise(len(a),385,2380)
+    add(fx,start,g*(core+.39*osc(87*a+1.2*osc(2.75*a))),.03,amp)
+    for side in [-.69,.69]:
+        add(fx,start+.010+.044*(side+1),g*noise(len(a),70,410),side,.35*amp)
+        rasp=noise(len(a),1420,6320)*np.power(np.abs(noise(len(a),28,55)),2)
+        add(fx,start+.003+.041*(side+1),rasp*g,side,.07*amp)
 # A continuous source follows the centroid of the four engine bells. Keep
 # its structure channel sync-locked. Interpolating the airborne path delay
 # yields Doppler within each cut; never infer velocity across a picture cut.
@@ -259,8 +272,14 @@ for ev in days['events']:
             hit(ground,'foot',[.227,.204,.198,.209][j],0,foot,ev['id']+' strut '+str(j+1),2.66+.04*j,pad)
         hit(contact['compress']/FPS,'steel',.133,0,site(pad,0,1.562-contact['travel_m'],0),ev['id']+' peak compression',2.14,pad)
         hit(contact['rebound']/FPS,'relay',.075,0,site(pad,0,1.562,0),ev['id']+' suspension settled',1.19,pad)
-        servo(lo+(b-a)/FPS*.60,contact['ramp']/FPS,.025,.16,143)
+        servo((contact['opening']-1)/FPS,contact['ramp']/FPS,.025,.16,143)
         hit(contact['ramp']/FPS,'clamp',.192,.12,contact['toe'],ev['id']+' ramp',1.44,pad)
+        if ev['start']>=377:
+            # One rigid axle crosses the lower guide at a time. Its sound
+            # originates between the simultaneous left/right contacts.
+            servo(contact['roll']/FPS,contact['stop']/FPS,.019,.03,91)
+            for axle in contact['axles']:
+                hit(axle['f']/FPS,'foot',.134,0,axle['xyz'],ev['id']+' '+axle['key']+' wheels',.865,pad)
         hit(contact['stop']/FPS,'steel',.104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
     if ev['kind']=='fault':
         for index,t0 in enumerate(np.arange(lo-3.,lo-.11,.5)):
@@ -278,7 +297,7 @@ for ev in days['events']:
         servo(hi,hi+1.38,.018,-.24,171)
         for j in range(4):hit(hi+.18+j*.5,'foot',.128,.35,tag='load returns')
     if ev['kind']=='storm':
-        jet(lo,hi,.008)
+        wind_burst(lo,hi,.023)
     if ev['id']=='E03':
         m=(b-a)/FPS
         servo(lo+.072*m,lo+.561*m,.022,-.23,110)
@@ -295,7 +314,10 @@ servo(9.015,11.91,.014,-.055,164)
 for s in [20.71,21.27,21.83,22.39,22.95]:
     hit(s,'foot',.064,.21*math.cos(5.61*s),tag='walkway transducer')
 servo(19,20.52,.019,-.3,215)
-hit(20.55,"clamp",.121,-.17,anchor=site("G01",5.1,.7,7),tag="first harvest",emitter="G01")
+hit(493/FPS,"clamp",.121,-.17,anchor=site("G01",5.02,.159,7.3595),tag="first harvest",emitter="G01")
+if frames>1451:
+    servo(1430/FPS,1450/FPS,.021,-.3,215)
+    hit(1451/FPS,"clamp",.132,-.17,anchor=site("G04",5.02,.159,7.3595),tag="fourth harvest",emitter="G04")
 if frames==3456:
     for j in range(8):
         node=['I07','B04','H08','T01','G08','P03','P06','P10'][j]
@@ -308,7 +330,9 @@ fx*=(1-.32*duck)[:,None]
 tracks={'dialogue':speech,'foley':fx,'ambience':air,'score':music}
 master=sum(tracks.values())
 window=(ramp(t/.025)*ramp((length/SR-t)/.24)).astype('f4')
-peak=np.max(np.abs(master),axis=1)
+# Keep both a conventional (L+R)/2 downmix and equal-power summation
+# below full scale, including the short high-crest togetherness of the latch.
+peak=np.maximum(np.max(np.abs(master),axis=1),np.abs(master.sum(axis=1))*.616)
 ceil=ndimage.maximum_filter1d(peak,size=4801,mode='nearest')
 g=ndimage.uniform_filter1d(np.minimum(1.64,.74/np.maximum(ceil,.001)),size=1921)
 g*=window

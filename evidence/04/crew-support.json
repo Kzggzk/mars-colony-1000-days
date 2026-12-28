@@ -1,0 +1,99 @@
+{
+  "result": "PASS",
+  "end": 400,
+  "range": [
+    0,
+    1553
+  ],
+  "frames": 1554,
+  "crew": 48,
+  "pads": [
+    "D01"
+  ],
+  "epsilonM": 0.000001,
+  "terrain": {
+    "ids": 48,
+    "personFrames": 26232,
+    "corners": 209856,
+    "staticRays": 384,
+    "solidRays": 1675,
+    "maxAbsGapM": 3.8339961067057615e-10,
+    "maxDriftM": 0
+  },
+  "cabin": {
+    "personFrames": 2616,
+    "corners": 20928,
+    "plateRays": 62784,
+    "maxAbsGapM": 5.378915979292742e-8,
+    "minPlateSlabGapM": -0.0005002021789550781,
+    "maxPlateSlabGapM": -0.0005002021789550781,
+    "maxDriftM": 4.440892098500626e-15
+  },
+  "flights": {
+    "E02": {
+      "sol": 88,
+      "pad": "D01",
+      "first": 552,
+      "last": 623,
+      "frames": 72,
+      "people": 8,
+      "foodKg": 850,
+      "passengerFrames": 576,
+      "firstId": "C005",
+      "lastId": "C012"
+    },
+    "E04": {
+      "sol": 177,
+      "pad": "D01",
+      "first": 816,
+      "last": 863,
+      "frames": 48,
+      "people": 12,
+      "foodKg": 1450,
+      "passengerFrames": 576,
+      "firstId": "C013",
+      "lastId": "C024"
+    },
+    "E06": {
+      "sol": 264,
+      "pad": "D01",
+      "first": 1164,
+      "last": 1223,
+      "frames": 60,
+      "people": 12,
+      "foodKg": 2500,
+      "passengerFrames": 720,
+      "firstId": "C025",
+      "lastId": "C036"
+    },
+    "E08": {
+      "sol": 377,
+      "pad": "D01",
+      "first": 1464,
+      "last": 1525,
+      "frames": 62,
+      "people": 12,
+      "foodKg": 2700,
+      "passengerFrames": 744,
+      "firstId": "C037",
+      "lastId": "C048"
+    }
+  },
+  "sha256": {
+    "data/state.json": "15b0d474afd2e46ed87013a027f0bdbb6ea703d4e02e947c3b6e8a19136ea831",
+    "data/crew.csv": "be60da8ac1b6af77a4227b7845aac8e3c5ef9e45d08492452d2eb8ee0300adf0",
+    "data/ledger.csv": "6525636778f6ca6110a7cc89e6292c846ea753c49bfb88e14c496de5d0c9b437",
+    "data/events.csv": "dbe724dc157e9c146d7fd0cd4523168c20dc66a05aea4283417d34210ed8d9c3",
+    "film/timeline.js": "fc0ffb023154ad7439202a73d884b8934ac37e1c37f00e9c0153a8cf4ae0d46b",
+    "film/camera.js": "698aeebf36f2b4212648c6c8a1f1dd39711593e031b94fb1597dfd7e406a863d",
+    "scene/index.js": "2b545b78c700bb369e68d0165eac939cc7e7662c0d819de00783488c072be697",
+    "scene/terrain.js": "327dd231f80f80fc7cc3ef1d70094c3c8667d281293b05145321d1debdf910d9",
+    "scene/pad.js": "3221ed4277dad75321467381d9070d9531ae955e374fbc0adc064dc2fc8b5a38",
+    "scene/crew.js": "1d0db3146ff93f69e5c4d914bea265816574457c2eb1f09cee173d3df1bdc7db",
+    "scene/kit.js": "eeef1e1c4aed59c84c37679a8ad2b4760ee824e149d2f70c78ba67f956688b7d",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/cabin.js": "ff80c35654d3869a57e23551b6abc8f914c86ceafed9507b0806e378e7aa6bc1",
+    "scene/layout.js": "7e5362e21fb9705375b886de3cd29b1e7bb5db1f0440f10cc2cb4edd1486c646",
+    "checker": "44afa5383a9a8f37e9f7e3f33d0b90d580f7853fcd7bcb450b9a654b41de23d6"
+  }
+}

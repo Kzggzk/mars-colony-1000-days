@@ -1,0 +1,47 @@
+{
+  "through": 400,
+  "sourceSha256": "15b0d474afd2e46ed87013a027f0bdbb6ea703d4e02e947c3b6e8a19136ea831",
+  "unexplainedAnomalies": [],
+  "earlierRowsIdentical": 300,
+  "earlierDailyFieldsIdentical": 48,
+  "stormEffects": {
+    "sameDaySolarReductionKWh": 3912.4800000000005,
+    "sameDayHarvestReductionKg": 14.706174013875,
+    "addedThermalDemandKWh": 4001.4
+  },
+  "eventRange": [
+    348,
+    365
+  ],
+  "daysAtFullBattery": 18,
+  "energyContext": {
+    "peakMinusPriorTotalKWh": 334.0799999999999,
+    "addedHeatingKWh": 421.20000000000005,
+    "lowerMiningCostKWh": 87.12000000000009,
+    "peakMinusFirstClearTotalKWh": 421.1999999999998,
+    "note": "Sol 351 水仓回满，采水负载降低。峰日与 347 的总负载差为热控增耗扣除采水降耗。与 366 比，采水负载相同。"
+  },
+  "harvestContext": "Sol 366 仅恢复 3 座成熟温室晴天水平，367 才有 G04 首收。",
+  "water90Risk": "Sol 392 至 400 每日净补需 103.5 kg，采水上限 96 kg，消耗库存 7.5 kg/sol。未据此推算以后的天数。",
+  "negativeControlsInMemory": [
+    {
+      "sol": 355,
+      "change": "solar",
+      "testValue": 457.6,
+      "rejected": "Sol 355 solar exceeds SPEC tolerance, received 2288/5, wanted 1144/25"
+    },
+    {
+      "sol": 355,
+      "change": "ledger.food.produced",
+      "testValue": 3.82226745,
+      "rejected": "Sol 355 food.produced exceeds SPEC tolerance, received 76445349/20000000, wanted 9096996531/4000000000"
+    },
+    {
+      "sol": 378,
+      "change": "ledger.food.delivered",
+      "testValue": 2700,
+      "rejected": "Sol 378 food.delivered exceeds SPEC tolerance, received 2700, wanted 0"
+    }
+  ],
+  "sourceUnchanged": true
+}

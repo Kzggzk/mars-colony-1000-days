@@ -27,6 +27,10 @@ for(const [eid,r] of Object.entries(table)){
  match(eid+' peak compression',r.compress,r.id,[x,1.562-r.travel_m,z])
  match(eid+' suspension settled',r.rebound,r.id,[x,1.562,z])
  match(eid+' ramp',r.ramp,r.id,r.toe)
+ if(r.sol>=377){
+  assert.ok(r.opening<r.ramp&&r.ramp<r.roll&&r.roll<r.axles[0].f&&r.axles[0].f<=r.axles[1].f&&r.axles[1].f<=r.stop)
+  for(const a of r.axles)match(eid+' '+a.key+' wheels',a.f,r.id,a.xyz)
+ }
  match(eid+' pallet',r.stop,r.id,r.pallet)
  assert.equal(cues.filter(c=>c.name.startsWith(eid+' strut ')).length,4)
 }
@@ -35,5 +39,11 @@ if(load('data/state.json').days.length>=236){
  const pulses=cues.filter(c=>c.frame>=967&&c.frame<1060&&c.name==='I01 pulse')
  assert.deepEqual(pulses.map(c=>[c.frame,c.emitter]),Array.from({length:8},(_,i)=>[968+12*i,'I01']))
  assert.equal(cues.filter(c=>c.frame>967&&c.frame<1060&&c.emitter==='I02'&&/pulse|load/.test(c.name)).length,0)
+}
+for(const [name,id,frame] of [['first harvest','G01',493],['fourth harvest','G04',1451]]){
+ if(load('data/state.json').days.length<atFrame(frame).sol)continue
+ const {x,y,z}=layout[id]
+ assert.ok(atFrame(frame-1).phase<.954&&atFrame(frame).phase>=.954)
+ match(name,frame,id,[x+5.02,y+.159,z+7.3595])
 }
 console.log(JSON.stringify({result:'PASS',cueSha256:createHash('sha256').update(fs.readFileSync(path)).digest('hex'),contacts:exact.length,exact},null,2))
