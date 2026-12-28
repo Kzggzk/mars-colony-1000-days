@@ -1,0 +1,1193 @@
+{
+  "schema": "decision-offline-qa-v1",
+  "htmlSha256": "7c5cee8723e2d7acb28ce7f20f3a15be705ca3d6b71f2e9922138c4b7246f685",
+  "htmlBytes": 2734789,
+  "testSha256": "5cf15488f6d84a74ce5c9e47b0b5ce033ee7690ca29a3e78842b74fe1aabb677",
+  "proofSha256": "6d6326d93833bd4cff123f9b96081c5091174fdc4e88fba0efea391ef91992d6",
+  "browser": "159.0.8154.113",
+  "offline": true,
+  "transport": "file:",
+  "unexpectedNetwork": [],
+  "uncaught": [],
+  "captures": {
+    "desktop": {
+      "sha256": "a5b541612a75b1a4a579cbd1e22f7d82f63ceb5f12d0b6335a07c900ce7dc8af",
+      "width": 1360,
+      "height": 930
+    },
+    "first-gap": {
+      "sha256": "068821b3ca46cd284dad23a07c0cd1f59f136f8fc89b204ff70637b7d3fc1660",
+      "width": 1360,
+      "height": 930
+    },
+    "food-after-gap": {
+      "sha256": "05198e1b53036f72b0c0cacbd4f622d756f541e2c9a972f742bdbcc88f2f74ef",
+      "width": 1360,
+      "height": 930
+    },
+    "layout-390": {
+      "sha256": "7ee196186675aa737e6988060af38ef35ae1e19b8967425c2e7b35f39201d3b5",
+      "width": 390,
+      "height": 844
+    },
+    "layout-740": {
+      "sha256": "a8bf12ce8793d6f75a95882f19c74b63ac00e0706531732ae40df29233e53b60",
+      "width": 740,
+      "height": 950
+    },
+    "layout-1024": {
+      "sha256": "865987f500277107607aa1228e9ceeb40e8a166cb6b83da414f53c70b465990a",
+      "width": 1024,
+      "height": 820
+    },
+    "touch": {
+      "sha256": "f437db2a2337fd65434c80f8382f59514fa6052163f02f2f49cdc8542ebcca03",
+      "width": 780,
+      "height": 1688
+    }
+  },
+  "pdf": [
+    {
+      "kind": "E13",
+      "v": 644,
+      "s": 643,
+      "pages": 1,
+      "bytes": 488653,
+      "sha256": "9b7914eb8c3d6eeac24aa59d81ae12811c54ca245ea2e7507c34286a9d6fb15a"
+    },
+    {
+      "kind": "E13",
+      "v": 645,
+      "s": 700,
+      "pages": 1,
+      "bytes": 495032,
+      "sha256": "5a22bbf1ee5ad34303769bbc3933c472ba695f47adbb8ba92d2fa134c69d3b5f"
+    },
+    {
+      "kind": "W",
+      "v": 91012,
+      "s": 1000,
+      "pages": 1,
+      "bytes": 490619,
+      "sha256": "156b6e6644ad4c0d55ab5c023f8dd71b6b5b77632eba36d9201294e49426f041"
+    },
+    {
+      "kind": "E16",
+      "v": 475,
+      "s": 966,
+      "pages": 1,
+      "bytes": 482520,
+      "sha256": "3e4d22236521e1443a1ac3d76ac997316206c0d24662b8cf141525b41ec9497a"
+    },
+    {
+      "kind": "E18",
+      "v": 0,
+      "s": 1000,
+      "pages": 1,
+      "bytes": 477427,
+      "sha256": "eb54caee2870449c0f04a203639d4b4d7e5ed92586f588350901871f84e99d92"
+    }
+  ],
+  "viewportChecks": [
+    {
+      "width": 320,
+      "height": 740,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 360,
+      "height": 760,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 420,
+      "height": 890,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 480,
+      "height": 850,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 640,
+      "height": 850,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 651,
+      "height": 870,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 740,
+      "height": 950,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 800,
+      "height": 930,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 810,
+      "height": 910,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 900,
+      "height": 930,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 1024,
+      "height": 820,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 1360,
+      "height": 930,
+      "scenarios": 9,
+      "overflow": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scenarios": 9,
+      "overflow": 0
+    }
+  ],
+  "routes": [
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      645,
+      644,
+      644
+    ],
+    [
+      "E13",
+      645,
+      645,
+      644
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      645,
+      644,
+      644
+    ],
+    [
+      "E13",
+      632,
+      631,
+      null
+    ],
+    [
+      "E13",
+      1000,
+      644,
+      644
+    ],
+    [
+      "E13",
+      644,
+      637,
+      null
+    ],
+    [
+      "E13",
+      644,
+      1,
+      null
+    ],
+    [
+      "E13",
+      644,
+      640,
+      null
+    ],
+    [
+      "W",
+      91013,
+      1000,
+      null
+    ],
+    [
+      "W",
+      91012,
+      1000,
+      1000
+    ],
+    [
+      "W",
+      91013,
+      1000,
+      null
+    ],
+    [
+      "W",
+      90000,
+      498,
+      498
+    ],
+    [
+      "E16",
+      476,
+      966,
+      null
+    ],
+    [
+      "E16",
+      475,
+      966,
+      966
+    ],
+    [
+      "E16",
+      0,
+      958,
+      958
+    ],
+    [
+      "E16",
+      0,
+      967,
+      958
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E18",
+      0,
+      1000,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      645,
+      700,
+      644
+    ],
+    [
+      "W",
+      91012,
+      1000,
+      1000
+    ],
+    [
+      "E16",
+      475,
+      966,
+      966
+    ],
+    [
+      "E18",
+      0,
+      1000,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "E13",
+      645,
+      644,
+      644
+    ],
+    [
+      "E13",
+      632,
+      631,
+      null
+    ],
+    [
+      "E13",
+      1000,
+      1000,
+      644
+    ],
+    [
+      "W",
+      0,
+      2,
+      6
+    ],
+    [
+      "W",
+      82750,
+      204,
+      205
+    ],
+    [
+      "W",
+      88750,
+      335,
+      336
+    ],
+    [
+      "W",
+      90000,
+      498,
+      498
+    ],
+    [
+      "W",
+      91012,
+      1000,
+      1000
+    ],
+    [
+      "W",
+      91013,
+      1000,
+      null
+    ],
+    [
+      "W",
+      99999,
+      932,
+      null
+    ],
+    [
+      "E02",
+      0,
+      157,
+      157
+    ],
+    [
+      "E16",
+      476,
+      966,
+      null
+    ],
+    [
+      "E16",
+      475,
+      966,
+      966
+    ],
+    [
+      "E16",
+      0,
+      1000,
+      958
+    ],
+    [
+      "E18",
+      0,
+      1000,
+      null
+    ],
+    [
+      "E13",
+      644,
+      638,
+      null
+    ],
+    [
+      "W",
+      91013,
+      1000,
+      null
+    ],
+    [
+      "W",
+      91012,
+      1000,
+      1000
+    ],
+    [
+      "E16",
+      476,
+      966,
+      null
+    ],
+    [
+      "E13",
+      644,
+      643,
+      null
+    ],
+    [
+      "W",
+      91012,
+      1000,
+      1000
+    ],
+    [
+      "E16",
+      475,
+      966,
+      966
+    ]
+  ],
+  "saved": [
+    {
+      "name": "E13-644",
+      "bytes": 2734858,
+      "sha256": "2bb74e83e32f6fe5ed8a5c107a7a9352c377c3e7aa850c7c0e35abf20a3636e4",
+      "anchor": "#E13=644&sol=643&span=focus"
+    },
+    {
+      "name": "W-91012",
+      "bytes": 2734860,
+      "sha256": "a82da5a766b08f4054c09e40210611422418fd7544762b3ab9aae476a213b36b",
+      "anchor": "#W=91.012&sol=1000&span=focus"
+    },
+    {
+      "name": "E16-475",
+      "bytes": 2734856,
+      "sha256": "e0e4f3f2e50bbdf5e2f927d6d654aa16bcbb67a64c149d89f59ed6acc2f89c64",
+      "anchor": "#E16=475&sol=966&span=all"
+    }
+  ],
+  "copies": [
+    {
+      "name": "E13-644",
+      "bytes": 688,
+      "sha256": "1512f20ba0cd7cd9b588fafe4c14b17fd08e39cc3443659ae22137c623d6e516"
+    },
+    {
+      "name": "W-91012",
+      "bytes": 670,
+      "sha256": "23e009b47bd248f1f57d1e4fb5155dfef579ccf89b01f2d7c6b8744f8468b868"
+    },
+    {
+      "name": "E16-475",
+      "bytes": 679,
+      "sha256": "59f8a7ee08e4c5db6ed92becfe88ed97dcbb5a98e2869894d11cd91536d2ac7f"
+    }
+  ],
+  "faults": [
+    "输入拦截 E13 631",
+    "输入拦截 E13 1001",
+    "输入拦截 E13 1e3",
+    "输入拦截 E13 -1",
+    "输入拦截 E13 6.8",
+    "输入拦截 E13 空白",
+    "输入拦截 W -1",
+    "输入拦截 W 100",
+    "输入拦截 W 91.0123",
+    "输入拦截 W 90%",
+    "输入拦截 E18 超原运量",
+    "无效入口 W=90&E16=7",
+    "无效入口 E13=640&sol=1001",
+    "无效入口 E13=644&E13=645",
+    "无效入口 W=1e3",
+    "无效入口 E01=0",
+    "无效入口 __proto__=3",
+    "无效入口 E16=20&rate=1",
+    "无效入口 E18=%3Csvg%3E",
+    "原始输入载荷损坏，浏览器不显示结论"
+  ],
+  "engineCrossCheck": true,
+  "referenceRows": 9644,
+  "clipboard": "使用隔离页面的 Clipboard API 测试替身，核复制内容及权限被拒时的手动复制框。没有写入系统剪贴板。",
+  "touch": {
+    "width": 390,
+    "height": 844,
+    "dpr": 2,
+    "actions": [
+      "plus",
+      "minus",
+      "curve",
+      "next",
+      "water",
+      "water-fault",
+      "food"
+    ]
+  },
+  "sibling": {
+    "tested": true,
+    "sha256": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+    "hits": [
+      {
+        "s": 643,
+        "base": 0.93,
+        "tab": "life",
+        "closes": [
+          980,
+          2494.3999999999996,
+          4162.335563736062,
+          9600
+        ],
+        "hash": "#sol=643&tab=life"
+      },
+      {
+        "s": 1000,
+        "base": 0.93,
+        "tab": "life",
+        "closes": [
+          1520,
+          3600,
+          6371.70277374839,
+          13200
+        ],
+        "hash": "#sol=1000&tab=life"
+      },
+      {
+        "s": 966,
+        "base": 0.93,
+        "tab": "life",
+        "closes": [
+          1520,
+          3600,
+          5624.292390948386,
+          13200
+        ],
+        "hash": "#sol=966&tab=life"
+      }
+    ]
+  },
+  "sweep": {
+    "power": {
+      "inputs": 369,
+      "pass": 13,
+      "fail": 356,
+      "latest": 644,
+      "checked": [
+        "first",
+        "through",
+        "shortfall",
+        "minimum",
+        "minimumSol",
+        "firstFull",
+        "closing"
+      ]
+    },
+    "water": {
+      "inputs": 100000,
+      "minPercent": 0,
+      "maxPercent": 99.999,
+      "stepPoints": 0.001,
+      "pass": 8987,
+      "fail": 91013,
+      "checked": [
+        "first",
+        "through",
+        "grossShortfall",
+        "netMakeupGap",
+        "closing",
+        "daysShort"
+      ]
+    },
+    "food": {
+      "inputs": 35810,
+      "pass": 28397,
+      "fail": 7413,
+      "checked": [
+        "first",
+        "through",
+        "cumulativeUnserved",
+        "closing"
+      ]
+    },
+    "foodLots": [
+      {
+        "id": "E02",
+        "minKg": 110,
+        "inputs": 851,
+        "pass": 741,
+        "fail": 110
+      },
+      {
+        "id": "E04",
+        "minKg": 368,
+        "inputs": 1451,
+        "pass": 1083,
+        "fail": 368
+      },
+      {
+        "id": "E06",
+        "minKg": 1089,
+        "inputs": 2501,
+        "pass": 1412,
+        "fail": 1089
+      },
+      {
+        "id": "E08",
+        "minKg": 807,
+        "inputs": 2701,
+        "pass": 1894,
+        "fail": 807
+      },
+      {
+        "id": "E10",
+        "minKg": 1365,
+        "inputs": 3851,
+        "pass": 2486,
+        "fail": 1365
+      },
+      {
+        "id": "E12",
+        "minKg": 1086,
+        "inputs": 4301,
+        "pass": 3215,
+        "fail": 1086
+      },
+      {
+        "id": "E14",
+        "minKg": 1530,
+        "inputs": 5451,
+        "pass": 3921,
+        "fail": 1530
+      },
+      {
+        "id": "E15",
+        "minKg": 582,
+        "inputs": 5601,
+        "pass": 5019,
+        "fail": 582
+      },
+      {
+        "id": "E16",
+        "minKg": 476,
+        "inputs": 6101,
+        "pass": 5625,
+        "fail": 476
+      },
+      {
+        "id": "E18",
+        "minKg": 0,
+        "inputs": 3001,
+        "pass": 3001,
+        "fail": 0
+      }
+    ],
+    "total": 136179
+  },
+  "zipTests": [
+    {
+      "k": "E13",
+      "v": 644,
+      "sol": 643,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "0f6cd770e06d2900de7f8af8537120c6dc825f1d6b73b96c7f189d8d95d1c505",
+      "tableSha256": "5170923f8472d36f15add2115974d50fbf9db56bdb168f4126a710265d6e41ef",
+      "independent": {
+        "kind": "E13",
+        "value": 644,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E13",
+      "v": 645,
+      "sol": 644,
+      "first": 644,
+      "through": 644,
+      "zipSha256": "43871b5dc4d216615148a3e8481281ad6195d50797c3dc9e558c42a7e0e997cd",
+      "tableSha256": "6f18b10f6074e41c685191b15f17c68b35a83a558d194c70bbc58184d14896a4",
+      "independent": {
+        "kind": "E13",
+        "value": 645,
+        "first": 644,
+        "through": 644,
+        "passed": false,
+        "shortfallExact": "945529871/1250000",
+        "shortfall": 756.4238968,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E13",
+      "v": 632,
+      "sol": 631,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "b0ad1cf71ba255adddf096ce14543bcf2ccd8757187456cb3097880ed839782d",
+      "tableSha256": "eb4d9506b627c66d2574940988ea88de7d48ddf46a471682fa05bd42e3d1d528",
+      "independent": {
+        "kind": "E13",
+        "value": 632,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E13",
+      "v": 1000,
+      "sol": 1000,
+      "first": 644,
+      "through": 644,
+      "zipSha256": "2fe9025d4d624dc57d42be7fec8d591ed2300c5660263c9fdcb805d76f2c6fc5",
+      "tableSha256": "6f18b10f6074e41c685191b15f17c68b35a83a558d194c70bbc58184d14896a4",
+      "independent": {
+        "kind": "E13",
+        "value": 1000,
+        "first": 644,
+        "through": 644,
+        "passed": false,
+        "shortfallExact": "945529871/1250000",
+        "shortfall": 756.4238968,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 0,
+      "sol": 2,
+      "first": 6,
+      "through": 1000,
+      "zipSha256": "462010a34c0e04e0b7d38e89c82fd7190c9682877f4a8b95ba85113d2e2c7151",
+      "tableSha256": "9fae8f43d751eefa10fb0ed37b6b59fe94a92018e96b02a317aff22e24274e75",
+      "independent": {
+        "kind": "W",
+        "value": 0,
+        "first": 6,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "2115671/2",
+        "shortfall": 1057835.5,
+        "netWaterGap": 1057835.5,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 82750,
+      "sol": 204,
+      "first": 205,
+      "through": 1000,
+      "zipSha256": "75eaf2bbab1991ddc46f050ec9fb4fee81f3014d6d3c205aca703707a6fd8e8b",
+      "tableSha256": "5058a77a306b3e37ce12f462cdf6494052440fdadeb97acbe0ddde7bf4f74cf2",
+      "independent": {
+        "kind": "W",
+        "value": 82750,
+        "first": 205,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "12441240/23",
+        "shortfall": 540923.4782608695,
+        "netWaterGap": 93309.3,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 88750,
+      "sol": 335,
+      "first": 336,
+      "through": 1000,
+      "zipSha256": "8e5f58edb9595b2bc426b1ef32f05b90ecaee4191ff6144fd7745c75ab3740e2",
+      "tableSha256": "7bf7dbfc36c3f5d47201da6789f8c7e79e347b5956ac5a8192cf834a840b46f8",
+      "independent": {
+        "kind": "W",
+        "value": 88750,
+        "first": 336,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "1952120/9",
+        "shortfall": 216902.22222222222,
+        "netWaterGap": 24401.5,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 90000,
+      "sol": 498,
+      "first": 498,
+      "through": 1000,
+      "zipSha256": "095a1a936a09f8cc323feeed6d1aafc007cc70cd7ed61af3a6acdb7982097f62",
+      "tableSha256": "c171d3bab608d8ae5fce8769952b979f4b33b65af3a423bf6415861baddb3e21",
+      "independent": {
+        "kind": "W",
+        "value": 90000,
+        "first": 498,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "106535",
+        "shortfall": 106535,
+        "netWaterGap": 10653.5,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 91012,
+      "sol": 1000,
+      "first": 1000,
+      "through": 1000,
+      "zipSha256": "ca6a4f3d4ff271f3dcece97eb73a2f9cd20c51e34c461547c496ee7d8eb954d8",
+      "tableSha256": "0e9ff03990e4e413ae34f26dbb4bb79f5ea2c43806456ec65b462c54b4397162",
+      "independent": {
+        "kind": "W",
+        "value": 91012,
+        "first": 1000,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "2720/107",
+        "shortfall": 25.42056074766355,
+        "netWaterGap": 2.2848,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 91013,
+      "sol": 1000,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "3ad4fea6ac266723a7a6665936d3b8c9d2eed73b6ef2ff85874f227e035de7ea",
+      "tableSha256": "48814d5768820fd5b688136f7d150324a4c7857a7510646e2dedcdf8c05495c8",
+      "independent": {
+        "kind": "W",
+        "value": 91013,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "W",
+      "v": 99999,
+      "sol": 932,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "a71f55f81c130673daa2714f3deab1cd5925144bb7a0227481bfe71f35354e6e",
+      "tableSha256": "1ab655c86de43993f0446db2aea3665128fa7c0d1423b1bc34b353087a3140a6",
+      "independent": {
+        "kind": "W",
+        "value": 99999,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E02",
+      "v": 0,
+      "sol": 157,
+      "first": 157,
+      "through": 1000,
+      "zipSha256": "b8cce913f4369806a9acd9dfeb78f75965d814633e88a834a319b30f36734c0c",
+      "tableSha256": "2d04f4df85357bd2d32091f95cd75766d7d80067cadc3c938c6182165ac1a06c",
+      "independent": {
+        "kind": "E02",
+        "value": 0,
+        "first": 157,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "546785667/5000000",
+        "shortfall": 109.3571334,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E16",
+      "v": 476,
+      "sol": 966,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "a1fe0823881785624d1fd1761128097b8e02c988598aecb7143421356042f716",
+      "tableSha256": "869e181e4ec6ec8a7a98a4958469565742cfac3e91cac8bea9f5ef3223bf253a",
+      "independent": {
+        "kind": "E16",
+        "value": 476,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E16",
+      "v": 475,
+      "sol": 966,
+      "first": 966,
+      "through": 1000,
+      "zipSha256": "ddbd875f4a8921f0a7a952b00d2b275ef3f9afd39ebc9e8fbe5f4960abcbfc50",
+      "tableSha256": "c232137ae2f361c8ce16339a3423974f98f5cc95548daeaada22b523f5c3b07e",
+      "independent": {
+        "kind": "E16",
+        "value": 475,
+        "first": 966,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "28304362059/40000000000",
+        "shortfall": 0.707609051475,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E16",
+      "v": 0,
+      "sol": 1000,
+      "first": 958,
+      "through": 1000,
+      "zipSha256": "cb8ba4a94bf67d145a01d449270d43bec069d2a49e35a7ab1db4de7b5eb6cd32",
+      "tableSha256": "ade4cead038ff99d705175d0d4b0c9cb6f647da9d30dad9b76c58486d799aa7d",
+      "independent": {
+        "kind": "E16",
+        "value": 0,
+        "first": 958,
+        "through": 1000,
+        "passed": false,
+        "shortfallExact": "19028304362059/40000000000",
+        "shortfall": 475.707609051475,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    },
+    {
+      "k": "E18",
+      "v": 0,
+      "sol": 1000,
+      "first": null,
+      "through": 1000,
+      "zipSha256": "6c5231a5fce196a63c4919eba985010f1be40ab30470510ee5d21e7380f82a40",
+      "tableSha256": "75aba79cbedc13dfc05bf348c6267aa9a637dec38e4af417cb87d767ba6f5e8d",
+      "independent": {
+        "kind": "E18",
+        "value": 0,
+        "first": null,
+        "through": 1000,
+        "passed": true,
+        "shortfallExact": "0",
+        "shortfall": 0,
+        "netWaterGap": 0,
+        "baseCells": 44000,
+        "tsvCells": 59000
+      }
+    }
+  ],
+  "fileTamper": [
+    {
+      "cause": "原始账改字节",
+      "detected": "文件指纹改变 data/ledger.csv"
+    },
+    {
+      "cause": "改日历并改文件哈希",
+      "detected": "原版指纹不符 data/events.csv"
+    },
+    {
+      "cause": "改原状态并改文件哈希",
+      "detected": "原版指纹不符 data/state.json"
+    },
+    {
+      "cause": "日报没有重签",
+      "detected": "文件指纹改变 daily.tsv"
+    },
+    {
+      "cause": "改变核验器",
+      "detected": "文件指纹改变 verify-decision.py"
+    },
+    {
+      "cause": "伪装达标",
+      "detected": "结论与分数复算不一致"
+    },
+    {
+      "cause": "隐藏首次欠供",
+      "detected": "结论与分数复算不一致"
+    },
+    {
+      "cause": "改变截止日",
+      "detected": "结论与分数复算不一致"
+    },
+    {
+      "cause": "多条件入口",
+      "detected": "分享定位与试验输入不符"
+    },
+    {
+      "cause": "参数越界",
+      "detected": "恢复日超界"
+    },
+    {
+      "cause": "把未算误记为零",
+      "detected": "Sol 645 · 试验日末 不符"
+    },
+    {
+      "cause": "把缺电当日制氧记为成功",
+      "detected": "Sol 644 · 试验氧气生产_kg 不符"
+    },
+    {
+      "cause": "篡改供电差额",
+      "detected": "Sol 644 · 日末差额 不符"
+    },
+    {
+      "cause": "零短缺改为极小正数",
+      "detected": "Sol 643 · 当日未供 不符"
+    },
+    {
+      "cause": "漏记回收率的净缺口",
+      "detected": "Sol 1000 · 净补水缺口_kg 不符"
+    },
+    {
+      "cause": "混淆毛缺与净缺",
+      "detected": "Sol 498 · 试验水未供_kg 不符"
+    },
+    {
+      "cause": "新粮抵销旧缺",
+      "detected": "Sol 967 · 累计未供 不符"
+    },
+    {
+      "cause": "改干粮到货日",
+      "detected": "Sol 872 · 试验干粮送达_kg 不符"
+    }
+  ],
+  "accepted": true
+}

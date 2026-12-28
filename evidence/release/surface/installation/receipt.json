@@ -1,0 +1,464 @@
+{
+  "schema": "P05-consolidated-receipt-v1",
+  "state": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+  "industry": "f058c1c607d2224febbffab08b294658dd8913a7b2995725db5f4fb9f5e7dd36",
+  "renderer": "6756aa2a03b78e76467ca7809742667dc1e4796f2e7cffc36016238076cd3362",
+  "verifiedSourceFiles": 56,
+  "P05": "c53a33074ab815ac174abc64a68425ad7ba234b65bb7b6c730073da9f242a340",
+  "primary": "2ca52562863b774e0e103658aee44681bd250e0ab8bfe538be3fbfda57e5ace7",
+  "archives": {
+    "surface-four-P05.zip": {
+      "sha256": "269d31694f8642769a17d51ab2a693f4150b892891747769d7fce6cab493974f",
+      "files": 153,
+      "bytes": 93312217,
+      "crc": true,
+      "allMembersVerified": true
+    },
+    "surface-evidence-P05.zip": {
+      "sha256": "e6eb3093c637154325d7b7ca82b4e329ee61e78eeedc31a65a8939cb96df09e5",
+      "files": 453,
+      "bytes": 545504727,
+      "crc": true,
+      "allMembersVerified": true
+    }
+  },
+  "changedFaceWitness": {
+    "L-boot": {
+      "pixels": 119748,
+      "newLocalFaces": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "spansBothAxialLevels": true
+    },
+    "R-boot": {
+      "pixels": 119748,
+      "newLocalFaces": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "spansBothAxialLevels": true
+    }
+  },
+  "isolatedClone": "MATCH",
+  "isolatedGate": [
+    "P04 FAIL as expected",
+    "P05 PASS"
+  ],
+  "negative": "A one-bit flip in the upper face PNG was rejected",
+  "script": "5078679113053685c126189405b282911cfbea7048cc17f8ef0fbf8c9b3b54da",
+  "result": "PASS_WITH_DISCLOSED_DIFFERENCES",
+  "summary": "1e4f7cba8d62dda3117f3b766ccc71210531a8c0ee73cf24eb353e64ce4bc0be",
+  "native": {
+    "nativeFullSet": true,
+    "resolution": [
+      3840,
+      2160
+    ],
+    "pixelsVerified": 33177600,
+    "ownerPixelDifferences": 0,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+    "browser": "159.0.8154.113",
+    "three": "180",
+    "networkRequests": [],
+    "rays": {
+      "total": 401,
+      "ownersMatched": 401,
+      "slotsMatched": 400,
+      "stable3by3Matched": 142
+    }
+  },
+  "evidence": {
+    "upper": {
+      "result": "PASS",
+      "leads": 24,
+      "triangles": 960,
+      "tubeMinCabinetMarginMm": 45.12834549,
+      "bootMinCabinetMarginMm": 31.94713593,
+      "tubeMinBootMarginMm": 16.1593677,
+      "outsideHousingRim": {
+        "tube": 0,
+        "boot": 0
+      },
+      "completeSideWallIntersections": 48,
+      "upperCapsFullyInCabinet": 48,
+      "tubesFullyInBoot": 24
+    },
+    "lower": {
+      "assemblies": 12,
+      "bolts": 48,
+      "leads": 24,
+      "oldMinimumNominalHeightMm": 42.53598303,
+      "oldMinimumActualGapMm": 28.44741777,
+      "oldMaximumActualGapMm": 168.78334612,
+      "minTubeMarginMm": 36.69199347,
+      "minBootMarginMm": 14.10362124,
+      "trayMinimumUnderGradeMm": 53.43162571,
+      "trayMinimumOverGradeMm": 123.79387184,
+      "upstreamSeatCentresInside": 48,
+      "upstreamRimPointsOutside": {
+        "top-tube": 0,
+        "top-inlet-boot": 0
+      }
+    },
+    "coverage": {
+      "allOwnerPixelsVsEarlier": 107827200,
+      "allCloseOwnerPixelsVsP04": 99532800,
+      "physicalPairs": 24,
+      "componentsPerAssembly": 29,
+      "upperCapTriangles": 960,
+      "lowerCapTriangles": 960,
+      "topDirectedRays": 40
+    },
+    "cameraRays": {
+      "operator": {
+        "L-boot": {
+          "pastEnd": 0,
+          "sameBootBody": 0,
+          "distinctNewSlots": 0
+        },
+        "R-boot": {
+          "pastEnd": 0,
+          "sameBootBody": 0,
+          "distinctNewSlots": 0
+        }
+      },
+      "upper": {
+        "L-boot": {
+          "pastEnd": 119748,
+          "sameBootBody": 119748,
+          "distinctNewSlots": 10
+        },
+        "R-boot": {
+          "pastEnd": 119748,
+          "sameBootBody": 119748,
+          "distinctNewSlots": 10
+        }
+      },
+      "p04": {
+        "operator": 4,
+        "upper": 16
+      },
+      "p05": {
+        "operator": 4,
+        "upper": 16
+      }
+    },
+    "assignedPixelChangesVsP04": 0,
+    "assignedPixelChangesVsOriginal": 949,
+    "p04AndCurrentFaceReadback": {
+      "1-whole": {
+        "formerVisible": 17802,
+        "currentVisible": 17802,
+        "formerFacility": 5405,
+        "currentFacility": 5405,
+        "changedSlotPixels": 0,
+        "changedColourPixels": 0,
+        "maxChannelDelta": 0,
+        "above8": 0,
+        "above16": 0
+      },
+      "1000-whole": {
+        "formerVisible": 205103,
+        "currentVisible": 205120,
+        "formerFacility": 77798,
+        "currentFacility": 77815,
+        "changedSlotPixels": 44,
+        "changedColourPixels": 46,
+        "maxChannelDelta": 79,
+        "above8": 31,
+        "above16": 31
+      },
+      "3264-film": {
+        "formerVisible": 227063,
+        "currentVisible": 227067,
+        "formerFacility": 86937,
+        "currentFacility": 86941,
+        "changedSlotPixels": 53,
+        "changedColourPixels": 62,
+        "maxChannelDelta": 106,
+        "above8": 39,
+        "above16": 39
+      },
+      "3417-film": {
+        "formerVisible": 11078,
+        "currentVisible": 11078,
+        "formerFacility": 11078,
+        "currentFacility": 11078,
+        "changedSlotPixels": 0,
+        "changedColourPixels": 0,
+        "maxChannelDelta": 0,
+        "above8": 0,
+        "above16": 0
+      },
+      "3347-film": {
+        "formerVisible": 212277,
+        "currentVisible": 212273,
+        "formerFacility": 88942,
+        "currentFacility": 88938,
+        "changedSlotPixels": 58,
+        "changedColourPixels": 66,
+        "maxChannelDelta": 106,
+        "above8": 48,
+        "above16": 48
+      }
+    }
+  },
+  "primaryFrame3264": {
+    "name": "3264-film",
+    "f": 3264,
+    "sol": 1000,
+    "mode": "film",
+    "sameArchiveMask": true,
+    "sameArchiveBeauty": true,
+    "repeatBeauty": true,
+    "pixels": 8294400,
+    "ownerPixelMismatches": 0,
+    "meshInventoryChanges": {
+      "all": {
+        "meshNodes": 2,
+        "instancedNodes": 1,
+        "gpuInstances": 7200,
+        "placements": 7201,
+        "geometryObjects": 2,
+        "geometryContents": 2,
+        "geometryObjectTriangles": 170030,
+        "dedupTriangles": 170030,
+        "uniqueLocalFaces": 170030,
+        "expandedTriangles": 429194,
+        "expandedIslands": 7230
+      },
+      "built": {}
+    },
+    "allGenerated": {
+      "expandedTriangles": 3905922,
+      "geometryObjectTriangles": 2812556,
+      "dedupTriangles": 2018836,
+      "uniqueLocalFaces": 1496772,
+      "expandedDegenerates": 192,
+      "meshNodes": 2270,
+      "placements": 29260,
+      "gpuInstances": 26998,
+      "expandedIslands": 95797,
+      "modules": 62,
+      "crew": 128,
+      "namedAssemblyRoots": 228
+    },
+    "identityEligible": 3904566,
+    "submitted": 3904566,
+    "inFrustum": 3531726,
+    "visible": {
+      "expandedTriangles": 227067,
+      "geometryObjectTriangles": 192228,
+      "dedupTriangles": 159393,
+      "uniqueLocalFaces": 138187,
+      "expandedDegenerates": 0,
+      "meshNodes": 1872,
+      "placements": 8321,
+      "gpuInstances": 6455,
+      "expandedIslands": 24670,
+      "modules": 62,
+      "crew": 128,
+      "namedAssemblyRoots": 210
+    },
+    "facilityFrustum": 2283096,
+    "facilityVisible": {
+      "expandedTriangles": 86941,
+      "geometryObjectTriangles": 86907,
+      "dedupTriangles": 55767,
+      "uniqueLocalFaces": 34561,
+      "expandedDegenerates": 0,
+      "expandedIslands": 13381,
+      "meshNodes": 1131,
+      "placements": 1131,
+      "geometryObjects": 1100,
+      "geometryContents": 329,
+      "instancedNodes": 0,
+      "gpuInstances": 0,
+      "modules": 62,
+      "namedAssemblyRoots": 210,
+      "namedAssemblyLabels": 210,
+      "crew": 0,
+      "transport": 0,
+      "pixels": 942417,
+      "atLeastPixelsPerTriangle": {
+        "1": 86941,
+        "4": 27553,
+        "9": 10896,
+        "16": 6455,
+        "64": 2343
+      },
+      "meshNodesWithAtLeast9Pixels": 702,
+      "fractionOfFrustumSlots": 0.038080308493379164,
+      "ownersAtLeastPixels": {
+        "1": 62,
+        "4": 62,
+        "9": 62,
+        "16": 62,
+        "64": 62,
+        "256": 62
+      }
+    },
+    "directCrew": {
+      "expandedTriangles": 11402,
+      "geometryObjectTriangles": 2860,
+      "dedupTriangles": 1199,
+      "uniqueLocalFaces": 1199,
+      "expandedDegenerates": 0,
+      "expandedIslands": 3676,
+      "meshNodes": 617,
+      "placements": 617,
+      "geometryObjects": 20,
+      "geometryContents": 4,
+      "instancedNodes": 0,
+      "gpuInstances": 0,
+      "modules": 0,
+      "namedAssemblyRoots": 0,
+      "namedAssemblyLabels": 0,
+      "crew": 128,
+      "transport": 0,
+      "pixels": 13012,
+      "atLeastPixelsPerTriangle": {
+        "1": 11402,
+        "4": 115,
+        "9": 0,
+        "16": 0,
+        "64": 0
+      },
+      "meshNodesWithAtLeast9Pixels": 331,
+      "fractionOfFrustumSlots": 0.025894803779069768,
+      "ownersAtLeastPixels": {
+        "1": 128,
+        "4": 128,
+        "9": 128,
+        "16": 128,
+        "64": 123,
+        "256": 0
+      }
+    },
+    "reflection": {
+      "probe": null,
+      "shutterSamples": 1,
+      "measuredShutterEndpointOnly": true,
+      "directMirrorPixels": 2,
+      "directMirrorTriangles": 2,
+      "indirectObjectsCounted": 0
+    },
+    "cpuRays": {
+      "total": 195,
+      "ownerMatches": 195,
+      "slotMatches": 194,
+      "inside3by3": 66
+    }
+  },
+  "disclosures": {
+    "faceDisagreements": {
+      "measured": [
+        {
+          "owner": "C061",
+          "x": 1223,
+          "y": 1356,
+          "gpu": 788713,
+          "cpu": 788081,
+          "sameMesh": true,
+          "idealDepthResolutionUnits": 0.8814344774821681
+        }
+      ],
+      "auxiliary": [
+        {
+          "owner": "C063",
+          "x": 1256,
+          "y": 1423,
+          "gpu": 795593,
+          "cpu": 794946,
+          "sameMesh": true,
+          "idealDepthResolutionUnits": 1.4437781661732045
+        }
+      ],
+      "close": [],
+      "sample": [
+        {
+          "owner": "C042",
+          "x": 260,
+          "y": 225,
+          "gpu": 723899,
+          "cpu": 723877,
+          "sameMesh": true,
+          "idealDepthResolutionUnits": -0.09552448791119494
+        },
+        {
+          "owner": "C060",
+          "x": 217,
+          "y": 226,
+          "gpu": 784978,
+          "cpu": 784412,
+          "sameMesh": true,
+          "idealDepthResolutionUnits": -186.03284956132705
+        },
+        {
+          "owner": "H07",
+          "x": 242,
+          "y": 241,
+          "gpu": 2459852,
+          "cpu": 2459851,
+          "sameMesh": true,
+          "idealDepthResolutionUnits": -1.8626450382086546e-09
+        }
+      ]
+    },
+    "supplementaryColourDifferences": [
+      {
+        "group": "auxiliary",
+        "frame": "3347-film",
+        "differentPixels": 93,
+        "maxChannelDifference": 1,
+        "scale": 255,
+        "rawRGB": "54b9ee51ef22381dd2d80cb461ae7723848d060f2969a4fcdffaad28fa7db442",
+        "referenceRGB": "1c44a1b5b6e102b17e7c5c2b7a114692b09afee666e063df271f2e66607623a6"
+      },
+      {
+        "group": "control-3347",
+        "frame": "3347-film",
+        "differentPixels": 93,
+        "maxChannelDifference": 1,
+        "scale": 255,
+        "rawRGB": "b25b7b55ee4780345e9171367db40f66431d1bc964e5103667ecc74e0ccac0b9",
+        "referenceRGB": "cfb22aebd42fb4456d962393ba54ed1843cea36bde477db7a72cdb5f934484b6"
+      }
+    ]
+  },
+  "verification": {
+    "archive": "两种 ZIP 每项 CRC 和解压后 SHA-256 复核通过。",
+    "full": "完整包 6 组 PNG 回读通过。",
+    "four": "四幅包原生读图、几何门、P04 反例和 40 条两视角配对射线通过。"
+  },
+  "limits": "仅适用于列出的几何与原生直视取样，不推断整片每帧、压缩后画质、气密性和连接强度。",
+  "logs": {
+    "compact.log": "ceacf7142ad0640e278fa3b75a9d64195d5db647c22ac33209c73388816d9ce3",
+    "limits.log": "ecdee36024c563ebf5c2e92c82b8581fe228cc52fd8f5a435ccd737c0331d110",
+    "pack.log": "a2e7fbebf1c5be70709ac4af4e405fa2f751d94f32fc783f5917bcf5457259b5",
+    "pipeline.log": "f3d7633036d55e222b1f93797159b584ed68be610c1f85a540ac6b5a8f08a92a",
+    "post-pack.log": "15915af74e5f6b2be2d5f6f49eca8102c495403beeaadfc1da4432042cab7e38",
+    "readback.log": "87af7235f9ec855148587796cc7b1e568ebf0c9d1e673e6800d8406858306287",
+    "study.log": "03f6ab94ace33cf9bc6f202d371e1295b7b269f12856f08529d16179ffc8a7eb",
+    "top-rays.log": "90615d60bca2ac187552cd2fd21cd2dbc90ed33c849c90506c2637916abe7628",
+    "top.log": "b49c59ef809ac87d0290088705686f31af689e3ee1080a61c9fee466b5897223",
+    "zip.log": "00994038da11fcb577ca8f2a5ad94d7b4ff99d2c1d67b8a82998dadb8496582a"
+  }
+}

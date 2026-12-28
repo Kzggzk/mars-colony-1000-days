@@ -1,0 +1,4470 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "width": 3840,
+  "height": 2160,
+  "errors": [],
+  "sha": {
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5",
+    "ui/render.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "scene/terrain.js": "d55a6b8efcf671a86a119ea1e16336ae16fdf0c1cb141835eec9123769293fbd",
+    "scene/crew.js": "8d56d58e3b59347da8a478f887df88e4b3a83e0baef8c6d47fa01a5081cbcefd",
+    "scene/apron.js": "47f28ebaecfe8924634a5e704e77553b7708a5466a30c3e37465e7d8474e022f",
+    "scene/surface.js": "82f51d51d4d8b38d3ba601a408517fc5e2721f1b6b3dfe5c94d8e88abfa50ffb",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330"
+  },
+  "source": "e7354779f8ed183113c71ecbded9b841437fd3487390b9e6f91b43438b9f28f0",
+  "results": {
+    "flow-A-71-0": {
+      "f": 71,
+      "variant": "A",
+      "ms": 23.6,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 15,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309628338537672,
+            1.74,
+            7.907004858319769
+          ],
+          "at": [
+            0.8509628338537673,
+            1.702,
+            7.295004858319769
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4562583085544,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 13
+    },
+    "flow-A-71-1": {
+      "f": 71,
+      "variant": "A",
+      "ms": 20.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 15,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309999999999999,
+            1.74,
+            7.907
+          ],
+          "at": [
+            0.851,
+            1.702,
+            7.295
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4521363943911,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 13
+    },
+    "flow-A-71-2": {
+      "f": 71,
+      "variant": "A",
+      "ms": 17,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 15,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9310371661462327,
+            1.74,
+            7.906995141680231
+          ],
+          "at": [
+            0.8510371661462327,
+            1.702,
+            7.294995141680231
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4480076168159,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 13
+    },
+    "flow-B-71-0": {
+      "f": 71,
+      "variant": "B",
+      "ms": 17.8,
+      "timing": [],
+      "install": 64.80000001192093,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309628338537672,
+            1.74,
+            7.907004858319769
+          ],
+          "at": [
+            0.8509628338537673,
+            1.702,
+            7.295004858319769
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4562583085544,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-71-1": {
+      "f": 71,
+      "variant": "B",
+      "ms": 9.6,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309999999999999,
+            1.74,
+            7.907
+          ],
+          "at": [
+            0.851,
+            1.702,
+            7.295
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4521363943911,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-71-2": {
+      "f": 71,
+      "variant": "B",
+      "ms": 17.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9310371661462327,
+            1.74,
+            7.906995141680231
+          ],
+          "at": [
+            0.8510371661462327,
+            1.702,
+            7.294995141680231
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4480076168159,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-71-0": {
+      "f": 71,
+      "variant": "C",
+      "ms": 13.7,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309628338537672,
+            1.74,
+            7.907004858319769
+          ],
+          "at": [
+            0.8509628338537673,
+            1.702,
+            7.295004858319769
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4562583085544,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-71-1": {
+      "f": 71,
+      "variant": "C",
+      "ms": 17.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309999999999999,
+            1.74,
+            7.907
+          ],
+          "at": [
+            0.851,
+            1.702,
+            7.295
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4521363943911,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-71-2": {
+      "f": 71,
+      "variant": "C",
+      "ms": 10.5,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9310371661462327,
+            1.74,
+            7.906995141680231
+          ],
+          "at": [
+            0.8510371661462327,
+            1.702,
+            7.294995141680231
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4480076168159,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-71-back": {
+      "f": 71,
+      "variant": "A",
+      "ms": 16.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309999999999999,
+            1.74,
+            7.907
+          ],
+          "at": [
+            0.851,
+            1.702,
+            7.295
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4521363943911,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-71-back": {
+      "f": 71,
+      "variant": "B",
+      "ms": 11.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 38,
+      "triangles": 623924,
+      "geometry": 76,
+      "sol": 1,
+      "crew": 4,
+      "visible": 1,
+      "shader": 18,
+      "view": {
+        "preset": {
+          "eye": [
+            0.9309999999999999,
+            1.74,
+            7.907
+          ],
+          "at": [
+            0.851,
+            1.702,
+            7.295
+          ],
+          "mm": 58,
+          "aperture": 7.1,
+          "section": false,
+          "focus": 0.6183752905800813,
+          "shiftX": 0
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 71,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 1825.4521363943911,
+          "weight": 1
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-329-0": {
+      "f": 329,
+      "variant": "A",
+      "ms": 16.7,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 20,
+      "view": {
+        "preset": {
+          "eye": [
+            11.565563278769943,
+            4.208132278174661,
+            41.00140867045164
+          ],
+          "at": [
+            -0.0020702071609510968,
+            2.25,
+            24.00140867045164
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705548018997463,
+          "weight": 0.10969071546463706
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-329-1": {
+      "f": 329,
+      "variant": "A",
+      "ms": 16.7,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 20,
+      "view": {
+        "preset": {
+          "eye": [
+            11.567633485930894,
+            4.208132278174661,
+            41
+          ],
+          "at": [
+            0,
+            2.25,
+            24
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705863366348197,
+          "weight": 0.10970790074279997
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-329-2": {
+      "f": 329,
+      "variant": "A",
+      "ms": 15.8,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 20,
+      "view": {
+        "preset": {
+          "eye": [
+            11.569703693091846,
+            4.208132278174661,
+            40.99859132954836
+          ],
+          "at": [
+            0.0020702071609510968,
+            2.25,
+            23.99859132954836
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.706178654336108,
+          "weight": 0.10972508386887148
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-329-0": {
+      "f": 329,
+      "variant": "B",
+      "ms": 23,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.565563278769943,
+            4.208132278174661,
+            41.00140867045164
+          ],
+          "at": [
+            -0.0020702071609510968,
+            2.25,
+            24.00140867045164
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705548018997463,
+          "weight": 0.10969071546463706
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-329-1": {
+      "f": 329,
+      "variant": "B",
+      "ms": 18.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.567633485930894,
+            4.208132278174661,
+            41
+          ],
+          "at": [
+            0,
+            2.25,
+            24
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705863366348197,
+          "weight": 0.10970790074279997
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-329-2": {
+      "f": 329,
+      "variant": "B",
+      "ms": 18.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.569703693091846,
+            4.208132278174661,
+            40.99859132954836
+          ],
+          "at": [
+            0.0020702071609510968,
+            2.25,
+            23.99859132954836
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.706178654336108,
+          "weight": 0.10972508386887148
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-329-0": {
+      "f": 329,
+      "variant": "C",
+      "ms": 17.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.565563278769943,
+            4.208132278174661,
+            41.00140867045164
+          ],
+          "at": [
+            -0.0020702071609510968,
+            2.25,
+            24.00140867045164
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705548018997463,
+          "weight": 0.10969071546463706
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-329-1": {
+      "f": 329,
+      "variant": "C",
+      "ms": 18.2,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.567633485930894,
+            4.208132278174661,
+            41
+          ],
+          "at": [
+            0,
+            2.25,
+            24
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705863366348197,
+          "weight": 0.10970790074279997
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-329-2": {
+      "f": 329,
+      "variant": "C",
+      "ms": 18.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.569703693091846,
+            4.208132278174661,
+            40.99859132954836
+          ],
+          "at": [
+            0.0020702071609510968,
+            2.25,
+            23.99859132954836
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.706178654336108,
+          "weight": 0.10972508386887148
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-329-back": {
+      "f": 329,
+      "variant": "A",
+      "ms": 16.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.567633485930894,
+            4.208132278174661,
+            41
+          ],
+          "at": [
+            0,
+            2.25,
+            24
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705863366348197,
+          "weight": 0.10970790074279997
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-329-back": {
+      "f": 329,
+      "variant": "B",
+      "ms": 18.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 141,
+      "triangles": 750764,
+      "geometry": 165,
+      "sol": 30,
+      "crew": 4,
+      "visible": 5,
+      "shader": 21,
+      "view": {
+        "preset": {
+          "eye": [
+            11.567633485930894,
+            4.208132278174661,
+            41
+          ],
+          "at": [
+            0,
+            2.25,
+            24
+          ],
+          "mm": 29,
+          "aperture": 7,
+          "section": false,
+          "focus": 20.65537282364226
+        },
+        "kind": "free",
+        "target": "H01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": {
+          "frame": 329,
+          "site": "T01",
+          "at": [
+            0.83,
+            1.69,
+            7.307459684909246
+          ],
+          "width": 768,
+          "faces": 6,
+          "diameterPx": 15.705863366348197,
+          "weight": 0.10970790074279997
+        },
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-2006-0": {
+      "f": 2006,
+      "variant": "A",
+      "ms": 21.8,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 23,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47762247694934,
+            1.208322030143332,
+            104.69507811809095
+          ],
+          "at": [
+            126.78462197344155,
+            1.393917357591219,
+            99.44730117874686
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-2006-1": {
+      "f": 2006,
+      "variant": "A",
+      "ms": 18.7,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 23,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47821778389448,
+            1.208322030143332,
+            104.69443230505857
+          ],
+          "at": [
+            126.78521728038669,
+            1.393917357591219,
+            99.44665536571448
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-2006-2": {
+      "f": 2006,
+      "variant": "A",
+      "ms": 18.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 23,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47881309083962,
+            1.208322030143332,
+            104.69378649202619
+          ],
+          "at": [
+            126.78581258733183,
+            1.393917357591219,
+            99.4460095526821
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-2006-0": {
+      "f": 2006,
+      "variant": "B",
+      "ms": 27.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47762247694934,
+            1.208322030143332,
+            104.69507811809095
+          ],
+          "at": [
+            126.78462197344155,
+            1.393917357591219,
+            99.44730117874686
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-2006-1": {
+      "f": 2006,
+      "variant": "B",
+      "ms": 19.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47821778389448,
+            1.208322030143332,
+            104.69443230505857
+          ],
+          "at": [
+            126.78521728038669,
+            1.393917357591219,
+            99.44665536571448
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-2006-2": {
+      "f": 2006,
+      "variant": "B",
+      "ms": 19,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47881309083962,
+            1.208322030143332,
+            104.69378649202619
+          ],
+          "at": [
+            126.78581258733183,
+            1.393917357591219,
+            99.4460095526821
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-2006-0": {
+      "f": 2006,
+      "variant": "C",
+      "ms": 18.1,
+      "timing": [],
+      "install": 0.09999996423721313,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47762247694934,
+            1.208322030143332,
+            104.69507811809095
+          ],
+          "at": [
+            126.78462197344155,
+            1.393917357591219,
+            99.44730117874686
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-2006-1": {
+      "f": 2006,
+      "variant": "C",
+      "ms": 18.8,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47821778389448,
+            1.208322030143332,
+            104.69443230505857
+          ],
+          "at": [
+            126.78521728038669,
+            1.393917357591219,
+            99.44665536571448
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-2006-2": {
+      "f": 2006,
+      "variant": "C",
+      "ms": 19.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47881309083962,
+            1.208322030143332,
+            104.69378649202619
+          ],
+          "at": [
+            126.78581258733183,
+            1.393917357591219,
+            99.4460095526821
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-2006-back": {
+      "f": 2006,
+      "variant": "A",
+      "ms": 17.7,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47821778389448,
+            1.208322030143332,
+            104.69443230505857
+          ],
+          "at": [
+            126.78521728038669,
+            1.393917357591219,
+            99.44665536571448
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-2006-back": {
+      "f": 2006,
+      "variant": "B",
+      "ms": 18.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1194,
+      "triangles": 2196192,
+      "geometry": 900,
+      "sol": 573,
+      "crew": 72,
+      "visible": 37,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            132.47821778389448,
+            1.208322030143332,
+            104.69443230505857
+          ],
+          "at": [
+            126.78521728038669,
+            1.393917357591219,
+            99.44665536571448
+          ],
+          "mm": 31,
+          "aperture": 8,
+          "section": false,
+          "focus": 7.7449249940604386
+        },
+        "kind": "free",
+        "target": "D02",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3168-0": {
+      "f": 3168,
+      "variant": "A",
+      "ms": 22.2,
+      "timing": [],
+      "install": 0.10000002384185791,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.875059447742997,
+            11.094345604808415,
+            131.91654317574896
+          ],
+          "at": [
+            -12.004800995451488,
+            2.06,
+            98.71001875801792
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3168-1": {
+      "f": 3168,
+      "variant": "A",
+      "ms": 20.5,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.870258452291509,
+            11.094345604808415,
+            131.91652441773104
+          ],
+          "at": [
+            -12,
+            2.06,
+            98.71
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3168-2": {
+      "f": 3168,
+      "variant": "A",
+      "ms": 22.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.865457456840021,
+            11.094345604808415,
+            131.91650565971312
+          ],
+          "at": [
+            -11.995199004548512,
+            2.06,
+            98.70998124198206
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3168-0": {
+      "f": 3168,
+      "variant": "B",
+      "ms": 23.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.875059447742997,
+            11.094345604808415,
+            131.91654317574896
+          ],
+          "at": [
+            -12.004800995451488,
+            2.06,
+            98.71001875801792
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3168-1": {
+      "f": 3168,
+      "variant": "B",
+      "ms": 23.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.870258452291509,
+            11.094345604808415,
+            131.91652441773104
+          ],
+          "at": [
+            -12,
+            2.06,
+            98.71
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3168-2": {
+      "f": 3168,
+      "variant": "B",
+      "ms": 23.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.865457456840021,
+            11.094345604808415,
+            131.91650565971312
+          ],
+          "at": [
+            -11.995199004548512,
+            2.06,
+            98.70998124198206
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3168-0": {
+      "f": 3168,
+      "variant": "C",
+      "ms": 23.9,
+      "timing": [],
+      "install": 0.09999996423721313,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.875059447742997,
+            11.094345604808415,
+            131.91654317574896
+          ],
+          "at": [
+            -12.004800995451488,
+            2.06,
+            98.71001875801792
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3168-1": {
+      "f": 3168,
+      "variant": "C",
+      "ms": 23.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.870258452291509,
+            11.094345604808415,
+            131.91652441773104
+          ],
+          "at": [
+            -12,
+            2.06,
+            98.71
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3168-2": {
+      "f": 3168,
+      "variant": "C",
+      "ms": 22.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.865457456840021,
+            11.094345604808415,
+            131.91650565971312
+          ],
+          "at": [
+            -11.995199004548512,
+            2.06,
+            98.70998124198206
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3168-back": {
+      "f": 3168,
+      "variant": "A",
+      "ms": 20.2,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.870258452291509,
+            11.094345604808415,
+            131.91652441773104
+          ],
+          "at": [
+            -12,
+            2.06,
+            98.71
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3168-back": {
+      "f": 3168,
+      "variant": "B",
+      "ms": 23.6,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 1781,
+      "triangles": 3007688,
+      "geometry": 1452,
+      "sol": 974,
+      "crew": 128,
+      "visible": 61,
+      "shader": 25,
+      "view": {
+        "preset": {
+          "eye": [
+            -11.870258452291509,
+            11.094345604808415,
+            131.91652441773104
+          ],
+          "at": [
+            -12,
+            2.06,
+            98.71
+          ],
+          "mm": 25.2,
+          "aperture": 8,
+          "section": false,
+          "focus": 34.41379806533553
+        },
+        "kind": "free",
+        "target": "H10",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3358-0": {
+      "f": 3358,
+      "variant": "A",
+      "ms": 24.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.739831670939772,
+            231.1690158118841,
+            317.44018967067564
+          ],
+          "at": [
+            32.96078399458112,
+            1,
+            1.9987293207390513
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3358-1": {
+      "f": 3358,
+      "variant": "A",
+      "ms": 23.2,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.779047676358655,
+            231.1690158118841,
+            317.44146034993656
+          ],
+          "at": [
+            33,
+            1,
+            2
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3358-2": {
+      "f": 3358,
+      "variant": "A",
+      "ms": 23.3,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.818263681777537,
+            231.1690158118841,
+            317.4427310291975
+          ],
+          "at": [
+            33.03921600541888,
+            1,
+            2.0012706792609487
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3358-0": {
+      "f": 3358,
+      "variant": "B",
+      "ms": 25.2,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.739831670939772,
+            231.1690158118841,
+            317.44018967067564
+          ],
+          "at": [
+            32.96078399458112,
+            1,
+            1.9987293207390513
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3358-1": {
+      "f": 3358,
+      "variant": "B",
+      "ms": 25.5,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.779047676358655,
+            231.1690158118841,
+            317.44146034993656
+          ],
+          "at": [
+            33,
+            1,
+            2
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3358-2": {
+      "f": 3358,
+      "variant": "B",
+      "ms": 23.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.818263681777537,
+            231.1690158118841,
+            317.4427310291975
+          ],
+          "at": [
+            33.03921600541888,
+            1,
+            2.0012706792609487
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3358-0": {
+      "f": 3358,
+      "variant": "C",
+      "ms": 24.9,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.739831670939772,
+            231.1690158118841,
+            317.44018967067564
+          ],
+          "at": [
+            32.96078399458112,
+            1,
+            1.9987293207390513
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3358-1": {
+      "f": 3358,
+      "variant": "C",
+      "ms": 23.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.779047676358655,
+            231.1690158118841,
+            317.44146034993656
+          ],
+          "at": [
+            33,
+            1,
+            2
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-C-3358-2": {
+      "f": 3358,
+      "variant": "C",
+      "ms": 25.2,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.818263681777537,
+            231.1690158118841,
+            317.4427310291975
+          ],
+          "at": [
+            33.03921600541888,
+            1,
+            2.0012706792609487
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 1.51,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-A-3358-back": {
+      "f": 3358,
+      "variant": "A",
+      "ms": 23.4,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.779047676358655,
+            231.1690158118841,
+            317.44146034993656
+          ],
+          "at": [
+            33,
+            1,
+            2
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    },
+    "flow-B-3358-back": {
+      "f": 3358,
+      "variant": "B",
+      "ms": 25.1,
+      "timing": [],
+      "install": 0,
+      "drawCalls": 2262,
+      "triangles": 3896970,
+      "geometry": 1624,
+      "sol": 1000,
+      "crew": 128,
+      "visible": 62,
+      "shader": 31,
+      "view": {
+        "preset": {
+          "eye": [
+            22.779047676358655,
+            231.1690158118841,
+            317.44146034993656
+          ],
+          "at": [
+            33,
+            1,
+            2
+          ],
+          "mm": 35,
+          "aperture": 11,
+          "section": false,
+          "focus": 390.62201501440506
+        },
+        "kind": "free",
+        "target": "T01",
+        "member": null,
+        "aboard": false,
+        "caption": null,
+        "reflection": null,
+        "exposures": 1
+      },
+      "textures": 15,
+      "finish": {
+        "strength": 0.88,
+        "programVariants": 7,
+        "textureMipBytes": 5603328,
+        "totals": {
+          "canopy": {
+            "meshes": 1,
+            "eligibleFaces": 4288,
+            "bytes": 12266
+          },
+          "fixed": {
+            "meshes": 230,
+            "eligibleFaces": 93628,
+            "bytes": 757342
+          },
+          "wall": {
+            "meshes": 12,
+            "eligibleFaces": 21264,
+            "bytes": 67968
+          },
+          "pad": {
+            "meshes": 2,
+            "eligibleFaces": 960,
+            "bytes": 1944
+          },
+          "lab": {
+            "meshes": 6,
+            "eligibleFaces": 8736,
+            "bytes": 23478
+          },
+          "land": {
+            "meshes": 1,
+            "eligibleFaces": 175232,
+            "bytes": 0
+          }
+        },
+        "sites": 62
+      }
+    }
+  }
+}

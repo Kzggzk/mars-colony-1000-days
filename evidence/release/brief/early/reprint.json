@@ -1,0 +1,146 @@
+{
+  "result": "PASS",
+  "reprintSHA256": "daaa83f98f727db514a78c2f72a50c376392e917be24542c2cf7450852c784fb",
+  "videoTracks": {
+    "default": {
+      "codec": "AVC High 4.1 · Rec.709 · yuv420p · AAC LC 48 kHz stereo",
+      "frames": 720,
+      "seconds": 30,
+      "raster": [
+        1920,
+        1080
+      ],
+      "firstPTS": 0,
+      "lastPTS": 719,
+      "ptsRate": 24,
+      "atoms": {
+        "vide": {
+          "sampleCount": 720,
+          "timebase": 12288,
+          "mediaDuration": 368640,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              720,
+              512
+            ]
+          ]
+        },
+        "soun": {
+          "sampleCount": 1408,
+          "timebase": 48000,
+          "mediaDuration": 1441024,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              1407,
+              1024
+            ],
+            [
+              1,
+              256
+            ]
+          ]
+        }
+      },
+      "chapters": [
+        [
+          0,
+          168
+        ],
+        [
+          168,
+          357
+        ],
+        [
+          357,
+          528
+        ],
+        [
+          528,
+          720
+        ]
+      ]
+    },
+    "noTitlesNoScore": {
+      "codec": "AVC High 4.1 · Rec.709 · yuv420p · AAC LC 48 kHz stereo",
+      "frames": 720,
+      "seconds": 30,
+      "raster": [
+        1920,
+        1080
+      ],
+      "firstPTS": 0,
+      "lastPTS": 719,
+      "ptsRate": 24,
+      "atoms": {
+        "vide": {
+          "sampleCount": 720,
+          "timebase": 12288,
+          "mediaDuration": 368640,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              720,
+              512
+            ]
+          ]
+        },
+        "soun": {
+          "sampleCount": 1408,
+          "timebase": 48000,
+          "mediaDuration": 1441024,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              1407,
+              1024
+            ],
+            [
+              1,
+              256
+            ]
+          ]
+        }
+      },
+      "chapters": [
+        [
+          0,
+          168
+        ],
+        [
+          168,
+          357
+        ],
+        [
+          357,
+          528
+        ],
+        [
+          528,
+          720
+        ]
+      ]
+    }
+  },
+  "defaultVsViewingCopy160x90": {
+    "meanAbsolute8bit": 0.358943,
+    "maxFrameMean": 0.594606,
+    "worstFrame": 522,
+    "rms8bit": 0.653184
+  },
+  "cleanH264PacketsSHA256": "bb0f5666043e1e1631dfa33060a42c2d689c68f60cd702cf850496303f519946",
+  "defaultMinCorrelationPerSecond": 0.9998132,
+  "alternateMinCorrelationPerSecond": 0.9998131,
+  "alternateOptions": [
+    "--no-titles",
+    "--omit",
+    "score",
+    "--dialogue-db",
+    "-1"
+  ]
+}

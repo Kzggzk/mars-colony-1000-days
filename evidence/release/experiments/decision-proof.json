@@ -1,0 +1,269 @@
+{
+  "baselineNumericAndNullFields": 44000,
+  "baselineSources": [
+    "data/ledger.csv",
+    "data/state.json"
+  ],
+  "batches": {
+    "E02": {
+      "binding": 176,
+      "count": 8,
+      "exact": "546785667/5000000",
+      "floor": 110,
+      "mass": 109.3571334,
+      "nominal": 850,
+      "sol": 88,
+      "zeroFirst": 157
+    },
+    "E04": {
+      "binding": 263,
+      "count": 12,
+      "exact": "3678146939/10000000",
+      "floor": 368,
+      "mass": 367.8146939,
+      "nominal": 1450,
+      "sol": 177,
+      "zeroFirst": 235
+    },
+    "E06": {
+      "binding": 376,
+      "count": 12,
+      "exact": "8706237677711/8000000000",
+      "floor": 1089,
+      "mass": 1088.279709713875,
+      "nominal": 2500,
+      "sol": 264,
+      "zeroFirst": 320
+    },
+    "E08": {
+      "binding": 465,
+      "count": 12,
+      "exact": "6451751358911/8000000000",
+      "floor": 807,
+      "mass": 806.468919863875,
+      "nominal": 2700,
+      "sol": 377,
+      "zeroFirst": 432
+    },
+    "E10": {
+      "binding": 572,
+      "count": 12,
+      "exact": "10914519011311/8000000000",
+      "floor": 1365,
+      "mass": 1364.314876413875,
+      "nominal": 3850,
+      "sol": 466,
+      "zeroFirst": 527
+    },
+    "E12": {
+      "binding": 669,
+      "count": 12,
+      "exact": "8684694110911/8000000000",
+      "floor": 1086,
+      "mass": 1085.586763863875,
+      "nominal": 4300,
+      "sol": 573,
+      "zeroFirst": 640
+    },
+    "E14": {
+      "binding": 779,
+      "count": 12,
+      "exact": "12232165354511/8000000000",
+      "floor": 1530,
+      "mass": 1529.020669313875,
+      "nominal": 5450,
+      "sol": 670,
+      "zeroFirst": 744
+    },
+    "E15": {
+      "binding": 871,
+      "count": 12,
+      "exact": "4653213803311/8000000000",
+      "floor": 582,
+      "mass": 581.651725413875,
+      "nominal": 5600,
+      "sol": 780,
+      "zeroFirst": 859
+    },
+    "E16": {
+      "binding": 966,
+      "count": 16,
+      "exact": "19028304362059/40000000000",
+      "floor": 476,
+      "mass": 475.707609051475,
+      "nominal": 6100,
+      "sol": 872,
+      "zeroFirst": 958
+    },
+    "E18": {
+      "binding": 1000,
+      "count": 16,
+      "exact": "0",
+      "floor": 0,
+      "mass": 0.0,
+      "nominal": 3000,
+      "sol": 967,
+      "zeroFirst": null
+    }
+  },
+  "bytes": 2734789,
+  "check": "Python 分数独立重算全部原始日账。按日输入重算每个恢复日、连续供水区间和每批整千克减载边界。",
+  "checkedAgainstGuideRows": 9644,
+  "clientSha256": "b52ba5f03469dbcfaea2343525ceb3e0df6ed39cc7f8bf6e413364294715c010",
+  "engineCrossCheck": true,
+  "guideSha256": "ab23538b9d1c26e455c9199aae48ebca02b17061d72f521feee6a3650e49440a",
+  "html": "赤昼-决策实验台.html",
+  "inputSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "verify-decision.py": "73d134de600c391db3f7e639978855c1721f68085d75727d0830b8195cd33e95",
+    "说明.md": "2a647f5c9968e9127e93f0048d3374c0b5c12bce1a9f7ab22935de2e5c3021df"
+  },
+  "modelSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "analysis/cargo.py": "5137075bf3b8527cd19d2a05c373ac0b47e01a3f592b91f2f51d8b3041f58d09",
+    "analysis/intervals.py": "0dc28b14c5374b3040d464871fd8138245ecd0174841eeaec1f68e7b0cc22546",
+    "analysis/power.py": "b0f9d9069f3d2eb47a535b13f231860303f8d42ebb80ae1051df1192ad0b5c35",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "engine/calendar.js": "0472a0b2fcd971458b45ecb88d6aec6f8319b05cb88563f850b1b5f61a7a506c",
+    "engine/index.js": "5b15e7da5ebcc43d66b474d35b4463842694b5b3bcdc86ea6a104577f17f4ad0",
+    "engine/water-boundary.js": "d5f318d60d59ec090c10a1835ad8de2442879e864c4c98cd3733fcc0d112038d"
+  },
+  "payloadSha256": "a1aaf916d4d717b9e195c9aac6d0c9c0da8b283fcb7045cf0e18f5bfa552d584",
+  "power": {
+    "failCount": 356,
+    "first": 632,
+    "last": 1000,
+    "latest": 644,
+    "oneDayOver": {
+      "first": 644,
+      "short": 756.4238968
+    },
+    "original": 637,
+    "passCount": 13,
+    "start": 631,
+    "tested": 369
+  },
+  "references": [
+    {
+      "close": 13200.0,
+      "daysPassed": 1000,
+      "first": null,
+      "gap": 0.0,
+      "kind": "E13",
+      "net": 0.0,
+      "through": 1000,
+      "value": 637
+    },
+    {
+      "close": 13200.0,
+      "daysPassed": 1000,
+      "first": null,
+      "gap": 0.0,
+      "kind": "E13",
+      "net": 0.0,
+      "through": 1000,
+      "value": 644
+    },
+    {
+      "close": 0.0,
+      "daysPassed": 643,
+      "first": 644,
+      "gap": 756.4238968,
+      "kind": "E13",
+      "net": 0.0,
+      "through": 644,
+      "value": 645
+    },
+    {
+      "close": 5.7248,
+      "daysPassed": 1000,
+      "first": null,
+      "gap": 0.0,
+      "kind": "W",
+      "net": 0.0,
+      "through": 1000,
+      "value": 91013
+    },
+    {
+      "close": 0.0,
+      "daysPassed": 999,
+      "first": 1000,
+      "gap": 25.42056074766355,
+      "kind": "W",
+      "net": 2.2848,
+      "through": 1000,
+      "value": 91012
+    },
+    {
+      "close": 0.0,
+      "daysPassed": 497,
+      "first": 498,
+      "gap": 106535.0,
+      "kind": "W",
+      "net": 10653.5,
+      "through": 1000,
+      "value": 90000
+    },
+    {
+      "close": 747.702773748525,
+      "daysPassed": 1000,
+      "first": null,
+      "gap": 0.0,
+      "kind": "E16",
+      "net": 0.0,
+      "through": 1000,
+      "value": 476
+    },
+    {
+      "close": 747.4103828,
+      "daysPassed": 965,
+      "first": 966,
+      "gap": 0.707609051475,
+      "kind": "E16",
+      "net": 0.0,
+      "through": 1000,
+      "value": 475
+    },
+    {
+      "close": 747.4103828,
+      "daysPassed": 957,
+      "first": 958,
+      "gap": 475.707609051475,
+      "kind": "E16",
+      "net": 0.0,
+      "through": 1000,
+      "value": 0
+    },
+    {
+      "close": 3371.702773748525,
+      "daysPassed": 1000,
+      "first": null,
+      "gap": 0.0,
+      "kind": "E18",
+      "net": 0.0,
+      "through": 1000,
+      "value": 0
+    }
+  ],
+  "schema": "chizhou-decision-1",
+  "scriptSha256": "8cb42dfc29375186af479e420c1f794a99b3a9b50073f873c628f7f0c17802a8",
+  "sha256": "7c5cee8723e2d7acb28ce7f20f3a15be705ca3d6b71f2e9922138c4b7246f685",
+  "water": {
+    "end": 1000,
+    "exact": "182243/200240",
+    "intervals": 500500,
+    "minValue": 91013,
+    "netSupply": 71988,
+    "residentGross": 800960,
+    "start": 573
+  }
+}

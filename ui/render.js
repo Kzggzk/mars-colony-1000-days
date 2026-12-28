@@ -3,9 +3,53 @@ import {createWorld,layout,cabinView} from '../scene/index.js'
 import {livePolish} from './polish.js'
 import {quartet} from './watch.js'
 import {anchors} from '../scene/layout.js'
-import {atFrame,frameOf} from '../film/timeline.js'
-import {landingPose,cargoKinematics} from '../scene/motion.js'
-import {directed,viewMatrix,inspection,cameraAt} from '../film/camera.js'
+import {compressorPose} from '../scene/oxygen.js'
+import {atFrame,frameOf,FPS} from '../film/timeline.js'
+import {landingPose,cargoKinematics,cabinStation,cabinSpec} from '../scene/motion.js'
+import {directed,viewMatrix,inspection} from '../film/camera.js'
+
+// A full-exposure shutter for the compressor shots. Keep the film clock,
+// contactors, displays, camera and other rigs at the original end pose.
+const oxygenShots={'04':['O01'],'20A':['O02','O03'],'20B':['O02'],'21A':['O02'],
+                   '21B':['O03'],'21C':['O03'],'22A':['O02'],'22B':['O03']}
+function impellerExposure(world,state,clock,day,pv,w,h){
+ const ids=oxygenShots[clock.shot.id]
+ if(!ids||!day.ledger.oxygen.produced)return null
+ const prior=atFrame(clock.frame-1),before=state.days[prior.sol-1]
+ const frustum=new T.Frustum().setFromProjectionMatrix(pv),rigs=[]
+ for(const id of ids){
+  const root=world.objects.get(id),drive=root?.userData.compressor
+  if(!root?.visible||!drive)continue
+  const rotors=['O • main rotor','O • auxiliary rotor'].map(name=>root.getObjectByName(name))
+  if(!rotors.some(rotor=>{
+    rotor.updateWorldMatrix(true,false)
+    return frustum.intersectsSphere(new T.Sphere(new T.Vector3(),.97).applyMatrix4(rotor.matrixWorld))
+  }))continue
+  const rec=state.modules.find(m=>m.id===id)
+  const event=state.events.find(e=>e.kind==='fault'&&e.targets.includes(id))
+  // A trip on the first frame still exposes the previous running sol.
+  // Commissioning starts with an already spinning compressor in shot 04.
+  const previous=before?.active.includes(id)?before:day
+  if(!previous.ledger.oxygen.produced)continue
+  const angleAt=offset=>{
+    if(!offset)return drive.angle
+    const phase=prior.sol===clock.sol?clock.phase+offset*(clock.phase-prior.phase):prior.phase
+    return compressorPose(rec,event,previous,(clock.frame+offset)/FPS,
+      {phase,offline:previous.offline.includes(id)}).angle
+  }
+  if(Math.abs(angleAt(-1)-drive.angle)>1e-12)rigs.push({rotors,angleAt})
+ }
+ if(!rigs.length)return null
+ const motion=offset=>{
+  for(const {rotors,angleAt} of rigs){
+   const a=angleAt(offset)
+   for(const rotor of rotors)rotor.rotation.z=a
+  }
+ }
+ const gate=Math.max(w,h)
+ motion.intervals=gate>=3000?80:gate>=1440?48:24
+ return motion
+}
 
 // Physical depth-of-field and camera shutter on a linear HDR buffer.
 // A 36mm gate and the actual focus distance produce the disk of confusion.
@@ -47,7 +91,8 @@ function lens(r,w,h,msaa=2){
   vec4 p=prev*world;
   vec2 vel=clamp((p.xy/p.w-(st*2.-1.))*.25*wh,vec2(-18.),vec2(18.));
   float focus=params.z, f=params.w/1000.;
-  float coc=clamp(.5*wh.x*abs((f*f/stop)*(z-focus)/(z*max(.01,focus-f)))/.036,0.,wh.x*.006);
+  float gate=.036*min(1.,wh.x/wh.y);
+  float coc=clamp(.5*wh.x*abs((f*f/stop)*(z-focus)/(z*max(.01,focus-f)))/gate,0.,wh.x*.006);
   vec3 rgb=texture2D(raw,st).rgb;
   if(coc>.45||dot(vel,vel)>1.){
    float weights=1.;
@@ -71,29 +116,43 @@ function lens(r,w,h,msaa=2){
  // A shutter can see two sides of a withdrawing lever. Use actual poses,
  // including disoccluded surfaces and shadows, for those 16 frames. Sum
  // linear radiance with half-weights at the two endpoints (trapezoid rule).
- let acc
+ let acc,sum
  const weights={raw:{value:rt.texture},coef:{value:1}}
  const add=new T.ShaderMaterial({uniforms:weights,vertexShader:shader.vertexShader,
     fragmentShader:'varying vec2 st; uniform sampler2D raw;uniform float coef;void main(){gl_FragColor=vec4(coef*texture2D(raw,st).rgb,0.);}',
     depthWrite:false,depthTest:false,transparent:true,blending:T.CustomBlending,
     blendSrc:T.OneFactor,blendDst:T.OneFactor,blendEquation:T.AddEquation})
+ // Integer-weighted FP32 sum resolves back into the original half-float
+ // buffer. Static pixels retain their original values, including the meters.
+ const integrate=new T.ShaderMaterial({uniforms:weights,vertexShader:add.vertexShader,
+    fragmentShader:'uniform sampler2D raw;uniform float coef;void main(){gl_FragColor=vec4(coef*texelFetch(raw,ivec2(gl_FragCoord.xy),0).rgb,0.);}',
+    depthWrite:false,depthTest:false,transparent:true,blending:T.CustomBlending,
+    blendSrc:T.OneFactor,blendDst:T.OneFactor,blendEquation:T.AddEquation})
  return {draw(scene,cam,preset,pv,prior,ride,body,cargo,motion){
-   const n=motion&&cap?(w>=3000?40:w>=1440?24:12):0
+   const motor=!!motion?.intervals
+   const n=motion&&cap&&(!motor||r.extensions.has('EXT_float_blend'))?
+     (motion.intervals??(Math.max(w,h)>=3000?40:Math.max(w,h)>=1440?24:12)):0
    let performance
    if(n){
     acc??=new T.WebGLRenderTarget(w,h,{type:T.HalfFloatType,depthBuffer:false})
-    r.setRenderTarget(acc);r.setViewport(0,0,w,h);r.clear()
+    if(motor)sum??=new T.WebGLRenderTarget(w,h,{type:T.FloatType,depthBuffer:false,minFilter:T.NearestFilter,magFilter:T.NearestFilter})
+    r.setRenderTarget(motor?sum:acc);r.setViewport(0,0,w,h);r.clear()
    }
    for(let i=n;i>=0;i--){
-    if(n)motion(-.5*i/n)
+    if(n)motion(-(motor?1:.5)*i/n)
     r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
     r.render(scene,cam)
     if(!i)performance={...r.info.render,exposures:n+1}
     if(n){
-     weights.coef.value=(i===0||i===n?.5:1)/n
-     quad.material=add
-     r.setRenderTarget(acc);r.render(stage,quadCam)
+     weights.coef.value=(i===0||i===n?.5:1)/(motor?1:n)
+     quad.material=motor?integrate:add
+     r.setRenderTarget(motor?sum:acc);r.render(stage,quadCam)
     }
+   }
+   if(n&&motor){
+    weights.raw.value=sum.texture;weights.coef.value=1/n
+    r.setRenderTarget(acc);r.clear();r.render(stage,quadCam)
+    weights.raw.value=rt.texture
    }
    quad.material=shader
    uniforms.raw.value=n?acc.texture:rt.texture
@@ -107,9 +166,9 @@ function lens(r,w,h,msaa=2){
    uniforms.stop.value=preset.aperture||6;uniforms.ride.value.copy(ride);uniforms.airframe.value.copy(body)
    r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
    return performance
- },dispose(){rt.dispose();acc?.dispose();add.dispose();quad.geometry.dispose();shader.dispose()}}
+ },dispose(){rt.dispose();acc?.dispose();sum?.dispose();integrate.dispose();add.dispose();quad.geometry.dispose();shader.dispose()}}
 }
-export function createStage(canvas,state,{cinema=false,msaa=2}={}){
+export function createStage(canvas,state,{cinema=false,msaa=2,director=directed}={}){
  const r=new T.WebGLRenderer({canvas,alpha:false,antialias:!cinema,preserveDrawingBuffer:true,powerPreference:'high-performance'})
  r.setPixelRatio(1);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1
  r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.autoClear=false
@@ -141,7 +200,18 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    const member=feed?.member??(kind==='pov'&&opt.member&&world.crewObjects.has(opt.member)?opt.member:null)
    const slot=member?current.arrivals.indexOf(member):-1
    const aboard=slot>=0&&target.startsWith('D')
-   let preset=feed?feed.preset:kind==='free'&&opt.free?opt.free:kind==='film'?directed(clock):inspection(kind,id,day,aspect)
+   let preset=feed?feed.preset:kind==='free'&&opt.free?opt.free:kind==='film'?director(clock):inspection(kind,id,day,aspect)
+   // Looking into the compartment from the outside. Keep the visor rig
+   // separate, and never let a user-selected ID move the directed film.
+   const manifestSlot=!feed&&kind==='section'&&target[0]==='D'&&opt.member?current.arrivals.indexOf(opt.member):-1
+   if(manifestSlot>=0){
+    const pad=layout[target],seat=cabinStation(manifestSlot),ride=landingPose(clock.phase)
+    const at=[pad.x+seat.x,cabinSpec.footY+1.54+ride.altitude+ride.suspension,pad.z+seat.z]
+    const eye=[at[0]+.73,at[1]+7.73,at[2]+4.12]
+    const focus=Math.hypot(...eye.map((q,j)=>q-at[j]))
+    const mm=Math.max(10,36*focus/6.73*Math.min(1,aspect,1/aspect))
+    preset={eye,at,mm,focus,section:true,aperture:8}
+   }
    if(aboard)preset=cabinView(target,clock.phase,slot,member,clock.sol>=872?clock.seconds:undefined)
    else if(member){
     // Sample the actual neck and ground orientation before masking the visor.
@@ -162,7 +232,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    if(!i)mainPass={calls:0,triangles:0,points:0,passes:0}
    let metrics
    if(post&&list.length===1){
-    const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,cameraAt(clock.frame-1),aspect):matrix
+    const prev=kind==='film'&&clock.frame>clock.shot.first?viewMatrix(T,priorCam,director(atFrame(clock.frame-1)),aspect):matrix
     const ride=new T.Vector3(),body=new T.Vector4(0,0,0,0)
     let cargo=null
     if(kind==='film'&&clock.frame>clock.shot.first){
@@ -185,17 +255,18 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
     // the joint, the camera and the still-visible mirror at shutter substeps.
     // Do not add optical flow a second time to an integrated camera move.
     const closeout=kind==='film'&&clock.shot.rig==='crown'&&clock.frame>=3391&&clock.frame<=3427
-    const motion=kind==='film'&&clock.shot.rig==='latch'&&clock.frame>=11&&clock.frame<=26?
+    const exposure=kind==='film'?impellerExposure(world,state,clock,current,matrix,w,h):null
+    const motion=exposure??(kind==='film'&&clock.shot.rig==='latch'&&clock.frame>=11&&clock.frame<=26?
       offset=>world.update(current,clock.seconds+offset/24,view.options):closeout?offset=>{
         const f=clock.frame+offset,seconds=f/24
-        const lens=directed({...clock,seconds,frame:f})
+        const lens=director({...clock,seconds,frame:f})
         world.update(current,seconds,{...view.options,eye:lens.eye})
         viewMatrix(T,cam,lens,aspect)
         // A single probe samples the local incoming field. Refresh if an
         // exposure spans a change of the H01 lamps, or after touching the
         // latch, which has entered the field of the probe.
         if([3391,3396,3402,3408,3414,3417].includes(clock.frame))polish.update(cam,ch,f)
-      }:null
+      }:null)
     metrics=post.draw(world.scene,cam,preset,matrix,closeout?matrix:prev,ride,body,cargo,motion)
     view.exposures=metrics.exposures
    }else{

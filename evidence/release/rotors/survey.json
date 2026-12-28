@@ -1,0 +1,348 @@
+{
+  "clock": 3456,
+  "scope": "筛选运动中的主/侧叶轮与冰井螺旋。半径与轴心来自实际几何，筛选面向相机、距眼点不超过镜头毫米数 × 1.65 米、投影矩形 ≥0.8% 画幅且至少 4 帧。依据遮挡后的原片亮度，边界为估算，不是物体像素占比。叶轮取等面积固定圆环，螺旋取垂轴固定矩形。未覆盖人物、线性传动、车辆轮或光源。",
+  "results": [
+    {
+      "shot": "03",
+      "id": "I01",
+      "side": "shaft",
+      "first": 173,
+      "last": 215,
+      "n": 43,
+      "samples": 9000,
+      "boxMax": 0.0141,
+      "rpm": [
+        11.52,
+        60
+      ],
+      "rmsFirst": 28.093,
+      "delta80": 0.0432,
+      "rmsSecond": 44.948,
+      "delta2_160": 0.0234
+    },
+    {
+      "shot": "04",
+      "id": "O01",
+      "side": "front",
+      "first": 216,
+      "last": 287,
+      "n": 72,
+      "samples": 6336,
+      "boxMax": 0.7594,
+      "rpm": [
+        48.6,
+        48.6
+      ],
+      "rmsFirst": 93.899,
+      "delta80": 0.4077,
+      "rmsSecond": 153.422,
+      "delta2_160": 0.3216
+    },
+    {
+      "shot": "04",
+      "id": "I01",
+      "side": "shaft",
+      "first": 275,
+      "last": 287,
+      "n": 13,
+      "samples": 6071,
+      "boxMax": 0.0105,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 46.961,
+      "delta80": 0.1062,
+      "rmsSecond": 67.918,
+      "delta2_160": 0.0124
+    },
+    {
+      "shot": "12A",
+      "id": "I02",
+      "side": "shaft",
+      "first": 864,
+      "last": 911,
+      "n": 48,
+      "samples": 9000,
+      "boxMax": 0.0146,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 26.287,
+      "delta80": 0.0397,
+      "rmsSecond": 45.672,
+      "delta2_160": 0.0294
+    },
+    {
+      "shot": "12B",
+      "id": "I02",
+      "side": "shaft",
+      "first": 912,
+      "last": 959,
+      "n": 48,
+      "samples": 6996,
+      "boxMax": 0.1355,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 36.753,
+      "delta80": 0.079,
+      "rmsSecond": 63.0,
+      "delta2_160": 0.0524
+    },
+    {
+      "shot": "13A",
+      "id": "I02",
+      "side": "shaft",
+      "first": 960,
+      "last": 966,
+      "n": 7,
+      "samples": 6992,
+      "boxMax": 0.1377,
+      "rpm": [
+        8.57,
+        60
+      ],
+      "rmsFirst": 30.197,
+      "delta80": 0.0574,
+      "rmsSecond": 49.463,
+      "delta2_160": 0.0262
+    },
+    {
+      "shot": "14A",
+      "id": "I02",
+      "side": "shaft",
+      "first": 1061,
+      "last": 1079,
+      "n": 19,
+      "samples": 6988,
+      "boxMax": 0.1402,
+      "rpm": [
+        12.0,
+        60
+      ],
+      "rmsFirst": 37.454,
+      "delta80": 0.0824,
+      "rmsSecond": 64.854,
+      "delta2_160": 0.0545
+    },
+    {
+      "shot": "20A",
+      "id": "O02",
+      "side": "front",
+      "first": 1526,
+      "last": 1579,
+      "n": 54,
+      "samples": 8192,
+      "boxMax": 0.0152,
+      "rpm": [
+        49.62,
+        49.62
+      ],
+      "rmsFirst": 76.483,
+      "delta80": 0.2924,
+      "rmsSecond": 122.659,
+      "delta2_160": 0.205
+    },
+    {
+      "shot": "20B",
+      "id": "I01",
+      "side": "shaft",
+      "first": 1580,
+      "last": 1607,
+      "n": 28,
+      "samples": 9000,
+      "boxMax": 0.01,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 86.842,
+      "delta80": 0.4069,
+      "rmsSecond": 140.281,
+      "delta2_160": 0.3213
+    },
+    {
+      "shot": "20B",
+      "id": "O02",
+      "side": "front",
+      "first": 1580,
+      "last": 1607,
+      "n": 28,
+      "samples": 8192,
+      "boxMax": 0.3371,
+      "rpm": [
+        49.62,
+        49.62
+      ],
+      "rmsFirst": 96.249,
+      "delta80": 0.4385,
+      "rmsSecond": 156.405,
+      "delta2_160": 0.3405
+    },
+    {
+      "shot": "21A",
+      "id": "I01",
+      "side": "shaft",
+      "first": 1608,
+      "last": 1634,
+      "n": 27,
+      "samples": 9000,
+      "boxMax": 0.0101,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 51.363,
+      "delta80": 0.1286,
+      "rmsSecond": 76.735,
+      "delta2_160": 0.0939
+    },
+    {
+      "shot": "21A",
+      "id": "O02",
+      "side": "front",
+      "first": 1608,
+      "last": 1623,
+      "n": 16,
+      "samples": 8192,
+      "boxMax": 0.3428,
+      "rpm": [
+        0.56,
+        49.62
+      ],
+      "rmsFirst": 71.559,
+      "delta80": 0.2394,
+      "rmsSecond": 108.707,
+      "delta2_160": 0.1711
+    },
+    {
+      "shot": "21C",
+      "id": "O03",
+      "side": "front",
+      "first": 1656,
+      "last": 1679,
+      "n": 24,
+      "samples": 8192,
+      "boxMax": 0.1236,
+      "rpm": [
+        50.64,
+        50.64
+      ],
+      "rmsFirst": 97.708,
+      "delta80": 0.448,
+      "rmsSecond": 159.9,
+      "delta2_160": 0.344
+    },
+    {
+      "shot": "22A",
+      "id": "I01",
+      "side": "shaft",
+      "first": 1680,
+      "last": 1695,
+      "n": 16,
+      "samples": 9000,
+      "boxMax": 0.0101,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 51.629,
+      "delta80": 0.1206,
+      "rmsSecond": 77.62,
+      "delta2_160": 0.104
+    },
+    {
+      "shot": "22A",
+      "id": "O02",
+      "side": "front",
+      "first": 1686,
+      "last": 1695,
+      "n": 10,
+      "samples": 8192,
+      "boxMax": 0.3428,
+      "rpm": [
+        1.39,
+        49.62
+      ],
+      "rmsFirst": 73.468,
+      "delta80": 0.2467,
+      "rmsSecond": 111.585,
+      "delta2_160": 0.1765
+    },
+    {
+      "shot": "22B",
+      "id": "O03",
+      "side": "front",
+      "first": 1696,
+      "last": 1727,
+      "n": 32,
+      "samples": 8192,
+      "boxMax": 0.1236,
+      "rpm": [
+        50.64,
+        50.64
+      ],
+      "rmsFirst": 98.237,
+      "delta80": 0.4486,
+      "rmsSecond": 160.786,
+      "delta2_160": 0.35
+    },
+    {
+      "shot": "24A",
+      "id": "I01",
+      "side": "shaft",
+      "first": 1814,
+      "last": 1823,
+      "n": 10,
+      "samples": 8732,
+      "boxMax": 0.0095,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 19.003,
+      "delta80": 0.0074,
+      "rmsSecond": 26.58,
+      "delta2_160": 0.0006
+    },
+    {
+      "shot": "33A",
+      "id": "I06",
+      "side": "shaft",
+      "first": 2590,
+      "last": 2634,
+      "n": 45,
+      "samples": 5591,
+      "boxMax": 0.0701,
+      "rpm": [
+        60,
+        60
+      ],
+      "rmsFirst": 11.249,
+      "delta80": 0.007,
+      "rmsSecond": 18.254,
+      "delta2_160": 0.0034
+    },
+    {
+      "shot": "37B",
+      "id": "I07",
+      "side": "shaft",
+      "first": 2952,
+      "last": 2967,
+      "n": 16,
+      "samples": 9000,
+      "boxMax": 0.0097,
+      "rpm": [
+        5.45,
+        60
+      ],
+      "rmsFirst": 15.074,
+      "delta80": 0.0037,
+      "rmsSecond": 25.854,
+      "delta2_160": 0.0011
+    }
+  ]
+}

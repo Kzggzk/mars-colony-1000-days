@@ -1,0 +1,852 @@
+{
+  "result": "PASS",
+  "app": "5056fb1db1dbe8fd8686ab3dee10f76da211e316667172744d37550ef31b660a",
+  "checker": "06031bdace17bda108bdbebb92f54d6807f5dc8855d5f710816988b3cc935c70",
+  "state": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+  "browser": "159.0.8154.113",
+  "scope": "Real offline camera and nearest-mesh pick at centre. Search by ID on desktop. Search across ten flights, phase endpoints and suspension rebound. Physical click of label into visor on each layout. Forward/back to base quarters.",
+  "sizes": [
+    [
+      1360,
+      768
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      320,
+      641
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "flights": [
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E02",
+      "pad": "D01",
+      "sol": 88,
+      "people": 8,
+      "lo": 552,
+      "hi": 623,
+      "cuts": [
+        552,
+        596,
+        623
+      ],
+      "read": 24
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E04",
+      "pad": "D01",
+      "sol": 177,
+      "people": 12,
+      "lo": 816,
+      "hi": 863,
+      "cuts": [
+        816,
+        845,
+        863
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E06",
+      "pad": "D01",
+      "sol": 264,
+      "people": 12,
+      "lo": 1164,
+      "hi": 1223,
+      "cuts": [
+        1164,
+        1201,
+        1223
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E08",
+      "pad": "D01",
+      "sol": 377,
+      "people": 12,
+      "lo": 1464,
+      "hi": 1525,
+      "cuts": [
+        1464,
+        1493,
+        1525
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E10",
+      "pad": "D01",
+      "sol": 466,
+      "people": 12,
+      "lo": 1728,
+      "hi": 1795,
+      "cuts": [
+        1728,
+        1757,
+        1795
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E12",
+      "pad": "D02",
+      "sol": 573,
+      "people": 12,
+      "lo": 1968,
+      "hi": 2053,
+      "cuts": [
+        1968,
+        1998,
+        2053
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E14",
+      "pad": "D02",
+      "sol": 670,
+      "people": 12,
+      "lo": 2328,
+      "hi": 2383,
+      "cuts": [
+        2328,
+        2362,
+        2383
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E15",
+      "pad": "D02",
+      "sol": 780,
+      "people": 12,
+      "lo": 2514,
+      "hi": 2589,
+      "cuts": [
+        2514,
+        2543,
+        2589
+      ],
+      "read": 36
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E16",
+      "pad": "D02",
+      "sol": 872,
+      "people": 16,
+      "lo": 2682,
+      "hi": 2769,
+      "cuts": [
+        2682,
+        2712,
+        2769
+      ],
+      "read": 48
+    },
+    {
+      "width": 1360,
+      "height": 768,
+      "event": "E18",
+      "pad": "D02",
+      "sol": 967,
+      "people": 16,
+      "lo": 3048,
+      "hi": 3143,
+      "cuts": [
+        3048,
+        3082,
+        3143,
+        3086
+      ],
+      "read": 64
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E02",
+      "pad": "D01",
+      "sol": 88,
+      "people": 8,
+      "lo": 552,
+      "hi": 623,
+      "cuts": [
+        552,
+        596,
+        623
+      ],
+      "read": 24
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E04",
+      "pad": "D01",
+      "sol": 177,
+      "people": 12,
+      "lo": 816,
+      "hi": 863,
+      "cuts": [
+        816,
+        845,
+        863
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E06",
+      "pad": "D01",
+      "sol": 264,
+      "people": 12,
+      "lo": 1164,
+      "hi": 1223,
+      "cuts": [
+        1164,
+        1201,
+        1223
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E08",
+      "pad": "D01",
+      "sol": 377,
+      "people": 12,
+      "lo": 1464,
+      "hi": 1525,
+      "cuts": [
+        1464,
+        1493,
+        1525
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E10",
+      "pad": "D01",
+      "sol": 466,
+      "people": 12,
+      "lo": 1728,
+      "hi": 1795,
+      "cuts": [
+        1728,
+        1757,
+        1795
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E12",
+      "pad": "D02",
+      "sol": 573,
+      "people": 12,
+      "lo": 1968,
+      "hi": 2053,
+      "cuts": [
+        1968,
+        1998,
+        2053
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E14",
+      "pad": "D02",
+      "sol": 670,
+      "people": 12,
+      "lo": 2328,
+      "hi": 2383,
+      "cuts": [
+        2328,
+        2362,
+        2383
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E15",
+      "pad": "D02",
+      "sol": 780,
+      "people": 12,
+      "lo": 2514,
+      "hi": 2589,
+      "cuts": [
+        2514,
+        2543,
+        2589
+      ],
+      "read": 36
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E16",
+      "pad": "D02",
+      "sol": 872,
+      "people": 16,
+      "lo": 2682,
+      "hi": 2769,
+      "cuts": [
+        2682,
+        2712,
+        2769
+      ],
+      "read": 48
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "event": "E18",
+      "pad": "D02",
+      "sol": 967,
+      "people": 16,
+      "lo": 3048,
+      "hi": 3143,
+      "cuts": [
+        3048,
+        3082,
+        3143,
+        3086
+      ],
+      "read": 64
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E02",
+      "pad": "D01",
+      "sol": 88,
+      "people": 8,
+      "lo": 552,
+      "hi": 623,
+      "cuts": [
+        552,
+        596,
+        623
+      ],
+      "read": 24
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E04",
+      "pad": "D01",
+      "sol": 177,
+      "people": 12,
+      "lo": 816,
+      "hi": 863,
+      "cuts": [
+        816,
+        845,
+        863
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E06",
+      "pad": "D01",
+      "sol": 264,
+      "people": 12,
+      "lo": 1164,
+      "hi": 1223,
+      "cuts": [
+        1164,
+        1201,
+        1223
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E08",
+      "pad": "D01",
+      "sol": 377,
+      "people": 12,
+      "lo": 1464,
+      "hi": 1525,
+      "cuts": [
+        1464,
+        1493,
+        1525
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E10",
+      "pad": "D01",
+      "sol": 466,
+      "people": 12,
+      "lo": 1728,
+      "hi": 1795,
+      "cuts": [
+        1728,
+        1757,
+        1795
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E12",
+      "pad": "D02",
+      "sol": 573,
+      "people": 12,
+      "lo": 1968,
+      "hi": 2053,
+      "cuts": [
+        1968,
+        1998,
+        2053
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E14",
+      "pad": "D02",
+      "sol": 670,
+      "people": 12,
+      "lo": 2328,
+      "hi": 2383,
+      "cuts": [
+        2328,
+        2362,
+        2383
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E15",
+      "pad": "D02",
+      "sol": 780,
+      "people": 12,
+      "lo": 2514,
+      "hi": 2589,
+      "cuts": [
+        2514,
+        2543,
+        2589
+      ],
+      "read": 36
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E16",
+      "pad": "D02",
+      "sol": 872,
+      "people": 16,
+      "lo": 2682,
+      "hi": 2769,
+      "cuts": [
+        2682,
+        2712,
+        2769
+      ],
+      "read": 48
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "event": "E18",
+      "pad": "D02",
+      "sol": 967,
+      "people": 16,
+      "lo": 3048,
+      "hi": 3143,
+      "cuts": [
+        3048,
+        3082,
+        3143,
+        3086
+      ],
+      "read": 64
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E02",
+      "pad": "D01",
+      "sol": 88,
+      "people": 2,
+      "lo": 552,
+      "hi": 623,
+      "cuts": [
+        552,
+        596,
+        623
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E04",
+      "pad": "D01",
+      "sol": 177,
+      "people": 2,
+      "lo": 816,
+      "hi": 863,
+      "cuts": [
+        816,
+        845,
+        863
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E06",
+      "pad": "D01",
+      "sol": 264,
+      "people": 2,
+      "lo": 1164,
+      "hi": 1223,
+      "cuts": [
+        1164,
+        1201,
+        1223
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E08",
+      "pad": "D01",
+      "sol": 377,
+      "people": 2,
+      "lo": 1464,
+      "hi": 1525,
+      "cuts": [
+        1464,
+        1493,
+        1525
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E10",
+      "pad": "D01",
+      "sol": 466,
+      "people": 2,
+      "lo": 1728,
+      "hi": 1795,
+      "cuts": [
+        1728,
+        1757,
+        1795
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E12",
+      "pad": "D02",
+      "sol": 573,
+      "people": 2,
+      "lo": 1968,
+      "hi": 2053,
+      "cuts": [
+        1968,
+        1998,
+        2053
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E14",
+      "pad": "D02",
+      "sol": 670,
+      "people": 2,
+      "lo": 2328,
+      "hi": 2383,
+      "cuts": [
+        2328,
+        2362,
+        2383
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E15",
+      "pad": "D02",
+      "sol": 780,
+      "people": 2,
+      "lo": 2514,
+      "hi": 2589,
+      "cuts": [
+        2514,
+        2543,
+        2589
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E16",
+      "pad": "D02",
+      "sol": 872,
+      "people": 2,
+      "lo": 2682,
+      "hi": 2769,
+      "cuts": [
+        2682,
+        2712,
+        2769
+      ],
+      "read": 6
+    },
+    {
+      "width": 320,
+      "height": 641,
+      "event": "E18",
+      "pad": "D02",
+      "sol": 967,
+      "people": 2,
+      "lo": 3048,
+      "hi": 3143,
+      "cuts": [
+        3048,
+        3082,
+        3143,
+        3086
+      ],
+      "read": 8
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E02",
+      "pad": "D01",
+      "sol": 88,
+      "people": 2,
+      "lo": 552,
+      "hi": 623,
+      "cuts": [
+        552,
+        596,
+        623
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E04",
+      "pad": "D01",
+      "sol": 177,
+      "people": 2,
+      "lo": 816,
+      "hi": 863,
+      "cuts": [
+        816,
+        845,
+        863
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E06",
+      "pad": "D01",
+      "sol": 264,
+      "people": 2,
+      "lo": 1164,
+      "hi": 1223,
+      "cuts": [
+        1164,
+        1201,
+        1223
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E08",
+      "pad": "D01",
+      "sol": 377,
+      "people": 2,
+      "lo": 1464,
+      "hi": 1525,
+      "cuts": [
+        1464,
+        1493,
+        1525
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E10",
+      "pad": "D01",
+      "sol": 466,
+      "people": 2,
+      "lo": 1728,
+      "hi": 1795,
+      "cuts": [
+        1728,
+        1757,
+        1795
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E12",
+      "pad": "D02",
+      "sol": 573,
+      "people": 2,
+      "lo": 1968,
+      "hi": 2053,
+      "cuts": [
+        1968,
+        1998,
+        2053
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E14",
+      "pad": "D02",
+      "sol": 670,
+      "people": 2,
+      "lo": 2328,
+      "hi": 2383,
+      "cuts": [
+        2328,
+        2362,
+        2383
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E15",
+      "pad": "D02",
+      "sol": 780,
+      "people": 2,
+      "lo": 2514,
+      "hi": 2589,
+      "cuts": [
+        2514,
+        2543,
+        2589
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E16",
+      "pad": "D02",
+      "sol": 872,
+      "people": 2,
+      "lo": 2682,
+      "hi": 2769,
+      "cuts": [
+        2682,
+        2712,
+        2769
+      ],
+      "read": 6
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "event": "E18",
+      "pad": "D02",
+      "sol": 967,
+      "people": 2,
+      "lo": 3048,
+      "hi": 3143,
+      "cuts": [
+        3048,
+        3082,
+        3143,
+        3086
+      ],
+      "read": 8
+    }
+  ],
+  "errors": [],
+  "inFocus": 1288,
+  "reads": 1288,
+  "searches": 124,
+  "headcams": 50,
+  "handoffs": 50,
+  "furthestXZ": 0,
+  "maxRiseError": 4.73232564246473e-15,
+  "rangeToLens": [
+    8.789778154197068,
+    8.789778154197071
+  ],
+  "minEdge": 128.9851043221419,
+  "minLabelMargin": 97.703125,
+  "sequence": "5470e6c8d5832ce24967e8d56831e4653cc4c4762adbe18eea0ea33abfceed93"
+}

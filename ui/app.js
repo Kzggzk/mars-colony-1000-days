@@ -17,6 +17,7 @@ for(const [i,recording] of speech.entries()){
  for(const [start,end] of text)if(start/FPS<recording[2]-.21||end/FPS>recording[2]+recording[1]-recording[0]+.51||end-start<24)throw Error('Subtitle timing '+(i+1))
 }
 import {installNavigation} from './navigate.js'
+import {listening} from './site.js'
 
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 const by=id=>document.getElementById(id)
@@ -24,7 +25,7 @@ const audio=by('soundtrack'),canvas=by('space'),stage=by('stage'),dialog=by('mod
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x))
 const bounds=state.days.length,max=frameOf(bounds,1)
 const names={whole:'基地总览',inspection:'近景',pov:'第一视角',macro:'机构微距',section:'剖视',multi:'同步四屏',film:'正片',free:'自由机位'}
-const ui={frame:0,day:state.days[0],mode:'inspection',tab:'life',id:'T01',member:null,loop:null,free:null,variant:null,rate:90,locked:false,playing:false,labels:false,speed:1,muted:false,cc:4,runningEvent:null,shot:null,recording:false}
+const ui={frame:0,day:state.days[0],mode:'inspection',tab:'life',id:'T01',member:null,loop:null,free:null,variant:null,rate:90,locked:false,playing:false,labels:false,speed:1,muted:false,site:false,cc:4,runningEvent:null,shot:null,recording:false}
 const visible=(el,x)=>{el.hidden=!x}
 let toast
 function notice(s,ms=2850){
@@ -42,6 +43,7 @@ try{app=createStage(canvas,state)}catch(e){
  by('loading').innerHTML='<p>三维引擎启动失败。请在支持 WebGL 2 的近期浏览器中打开本地文件，或用发行包中的正片观看。</p>'
  throw e
 }
+const localSound=listening(state,ui,()=>app.record,notice)
 const isTest=()=>ui.tab==='test'
 const isFilm=()=>ui.mode==='film'&&!isTest()
 function spaceAxis(){
@@ -59,9 +61,13 @@ function spaceAxis(){
 function resize(){
  if(ui.recording)return
  spaceAxis()
- const r=stage.getBoundingClientRect(),scale=Math.min(2,devicePixelRatio||1,2260/Math.max(r.width,1),1490/Math.max(r.height,1))
- app.resize(Math.max(4,Math.round(r.width*scale/2)*2),Math.max(4,Math.round(r.height*scale/2)*2))
  draw()
+}
+// Size the drawing buffer from the camera gate itself. When looking at
+// instruments the controls have their own rows outside the optical field.
+function fitCanvas(){
+ const r=canvas.getBoundingClientRect(),scale=Math.min(2,devicePixelRatio||1,2260/Math.max(r.width,1),1490/Math.max(r.height,1))
+ app.resize(Math.max(4,Math.round(r.width*scale/2)*2),Math.max(4,Math.round(r.height*scale/2)*2))
 }
 by('terminus').textContent='/ '+bounds
 by('jump').max=bounds;scrub.max=max
@@ -150,14 +156,16 @@ function mode(kind){
  if(kind!=='free')ui.free=null
  if(kind==='film'){ui.locked=false;ui.member=null}
  else if(!ui.locked&&kind!=='whole')ui.locked=true
+ if(isTest()&&kind==='macro'&&ui.day.active.includes('I06'))ui.id='I06'
  ui.mode=kind
  draw()
 }
 function pinMap(){
  const target=by('maplabels'),w=canvas.clientWidth,h=canvas.clientHeight
- if((!ui.member&&!ui.labels&&ui.mode!=='whole')||ui.mode==='multi'||isTest()){target.innerHTML='';return}
+ if((!ui.member&&!ui.labels&&ui.mode!=='whole')||ui.mode==='multi'||isTest()||stage.dataset.desk&&ui.mode!=='free'){target.innerHTML='';return}
  const seen=[],pins=[]
- const order=[...new Set([ui.id,...ui.day.offline,...ui.day.active])]
+ const liveSeat=ui.mode==='section'&&ui.member&&ui.id[0]==='D'&&ui.day.arrivals.includes(ui.member.id)
+ const order=liveSeat?[]:[...new Set([ui.id,...ui.day.offline,...ui.day.active])]
  for(const k of order){
    const p=app.project(k)
    if(!p||p[2]>1||p[2]<-1)continue
@@ -168,7 +176,11 @@ function pinMap(){
  }
  if(ui.member&&ui.mode!=='pov'){
    const p=app.project(ui.member.id)
-   if(p&&Math.abs(p[2])<=1&&p[0]>.03&&p[0]<.97&&p[1]>.05&&p[1]<.99)pins.push('<span class="person" style="left:'+p[0]*100+'%;top:'+p[1]*100+'%">'+ui.member.id+'</span>')
+   if(p&&Math.abs(p[2])<=1&&p[0]>.03&&p[0]<.97&&p[1]>.05&&p[1]<.99){
+     const place='left:'+p[0]*100+'%;top:'+p[1]*100+'%'
+     pins.push(liveSeat?`<button class="person flight" data-visor="${ui.member.id}" title="进入 ${ui.member.id} 的头盔视角" style="${place}">${ui.member.id} ↗</button>`:
+       `<span class="person" style="${place}">${ui.member.id}</span>`)
+   }
  }
  target.innerHTML=pins.join('')
 }
@@ -183,17 +195,27 @@ function draw(){
     if(ui.id!==expected){ui.id=expected;ui.mode=onboard?'section':'inspection';ui.free=null}
  }
  if(isTest()&&!ui.id.startsWith('I')){ui.id=d.active.find(x=>x.startsWith('I'))??ui.id}
+ const desk=(ui.mode==='macro'&&['I06','P07','P10','L06'].includes(ui.id))||
+   ui.mode==='pov'&&ui.id==='P07'||ui.mode==='free'&&!ui.shot&&stage.dataset.desk===ui.id
+ document.body.classList.toggle('instrument',desk)
+ document.body.classList.toggle('comparing',isTest())
+ document.body.classList.toggle('multiple',ui.mode==='multi'||isTest())
+ if(desk)stage.dataset.desk=ui.id
+ else if(stage.dataset.desk)delete stage.dataset.desk
+ if(!ui.recording)fitCanvas()
  const rec=app.draw(ui.frame,{mode:ui.mode,selected:ui.id,member:ui.member?.id,free:ui.free,compare:isTest()?ui.variant:null,film:ui.mode==='film'||(ui.mode==='free'&&ui.id==='T01')})
  const v=rec.views[0],film=isFilm(),multi=ui.mode==='multi'
  document.body.classList.toggle('filming',film)
- document.body.classList.toggle('multiple',multi||isTest())
- document.body.classList.toggle('comparing',isTest())
+ document.body.classList.toggle('manifest',!!ui.member&&ui.mode==='section'&&d.arrivals.includes(ui.member.id))
  all('#viewbar button').forEach(b=>{b.classList.toggle('on',b.dataset.mode===ui.mode);b.setAttribute('aria-pressed',b.dataset.mode===ui.mode)})
+ $('#viewbar [data-mode="macro"]').textContent=isTest()&&d.active.includes('I06')?'全站表':'微距'
  by('day').textContent=d.sol
  by('meta').innerHTML=icons('people')+`<span><b>${d.population}</b> 人</span><span><b>${d.moduleCount}</b> 模块</span>`
  by('sky').innerHTML=`${num(d.temp)} °C <i></i> ${d.dust?'光伏衰减 '+num(d.dust*100)+'%':'无额外尘暴'}`
  const live=eventById[d.eventIds[0]]
  by('sceneMessage').textContent=live?live.id+'　'+live.title:film?'':d.commissioned.length&&d.sol>1?'新投运　'+d.commissioned.join(' · '):''
+ visible(by('sceneMessage'),!!by('sceneMessage').textContent)
+ by('sceneMessage').title=live?'暂停在此帧，检查事件记录':'查看新投运模块'
  by('inspect').innerHTML=`<b>${ui.id}</b> ${moduleById[ui.id].name} ${icons('right')}`
  by('cameraStat').innerHTML=`<b>${film?c.shot.id+' · '+c.shot.title:v.member?v.member+(v.aboard?' · 随船':' · 舱外'):names[ui.mode]}</b>　${v.preset.mm.toFixed(0)} mm　/　f ${String(c.frame).padStart(4,'0')}`
  by('views').innerHTML=multi?rec.views.map((v,i)=>`<div class="quad" style="left:${50*(i%2)}%;top:${i>1?50:0}%"><span>0${i+1}　${v.caption?.[0]??names[v.kind]} · ${v.target}　/　Sol ${d.sol}</span>${v.caption?'<b>'+v.caption[1]+'</b>':''}</div>`).join(''):isTest()?splits(d,ui.variant,ui.rate):''
@@ -203,7 +225,7 @@ function draw(){
  scrub.value=ui.frame;by('fill').style.width=100*ui.frame/max+'%'
  scrub.setAttribute('aria-valuetext','Sol '+d.sol+'，'+tc(c.frame))
  const line=words.find(t=>c.frame>=t[0]&&c.frame<t[1])
- visible(by('caption'),!!(line&&ui.cc&&(film||ui.playing)&&!multi&&!isTest()))
+ visible(by('caption'),!!(!ui.site&&line&&ui.cc&&(film||ui.playing)&&!multi&&!isTest()))
  const tag=film&&cameraLabel(state,c),who=by('who')
  visible(who,!!tag)
  if(tag){
@@ -214,14 +236,24 @@ function draw(){
  const pair=film&&waterPair(state,c)
  visible(by('filmWater'),!!pair)
  if(pair)by('filmWater').innerHTML=`<small>回收率　/　${pair.label}　·　${pair.unit}</small>`+pair.items.map(v=>`<span>${Math.round(100*v.rate)}% <b>${num(v.stored,0)}</b></span>`).join('')
- by('caption').textContent=line&&ui.cc?line[ui.cc]:''
+ by('caption').textContent=line&&ui.cc&&!ui.site?line[ui.cc]:''
+ visible(by('siteRead'),ui.site)
+ visible(by('cc'),!ui.site)
+ document.body.classList.toggle('listening',ui.site)
+ if(ui.site){
+  const s=localSound.detail()
+  const route=`${s.dist.toFixed(1)} m · ${s.ms.toFixed(1)} ms`
+  by('siteSource').textContent=s.id
+  by('siteRoute').textContent='　'+route
+  by('siteRead').title=`听点与声源　${s.id}　${route}${multi||isTest()?'　/　第一路':''}`
+ }
  by('screening').innerHTML=film?icons('grid')+'退出正片':icons('play')+'观看正片'
  by('screening').title=film?'保留时码，切到总览':'从第 1 帧播放正片'
  pinMap();panel()
 }
 let startMs=0,startFrame=0,audioClock=false,generation=0,animation
 function pause(){
- ++generation;ui.playing=false;audio.pause();cancelAnimationFrame(animation)
+ ++generation;ui.playing=false;audio.pause();localSound.stop();cancelAnimationFrame(animation)
  by('play').innerHTML=icons('play')
  by('play').title='播放（空格）'
 }
@@ -242,6 +274,7 @@ function play(){
  const rev=generation
  startFrame=ui.frame;startMs=performance.now()
  if(back)notice('倒放中 · 声轨暂停',1200)
+ else if(ui.site){localSound.start(ui.frame)}
  else{
  audio.playbackRate=ui.speed;audio.muted=ui.muted
  if(audio.readyState>=1)audio.currentTime=ui.frame/FPS
@@ -250,7 +283,8 @@ function play(){
  by('play').innerHTML=icons('pause');by('play').title='暂停（空格）'
  const tick=()=>{
   if(!ui.playing||rev!==generation)return
-  const f=audioClock?Math.floor(audio.currentTime*FPS+.0001):startFrame+Math.trunc((performance.now()-startMs)*FPS*ui.speed/1000)
+  const siteFrame=!back&&ui.site?localSound.tick():null
+  const f=siteFrame??(audioClock?Math.floor(audio.currentTime*FPS+.0001):startFrame+Math.trunc((performance.now()-startMs)*FPS*ui.speed/1000))
   if(f<0||f>=max+1||audioClock&&audio.ended){
     seek(f<0?0:max);return
   }
@@ -345,8 +379,9 @@ async function takeAction(act){
   if(act==='load'){by('takeFile').click();return}
   if(!['preview','png','track','mp4'].includes(act))return
   const track=beginShot(app.record,by('trackType').value,Number(by('trackTime').value))
-  const name='SOL-'+track.sol+'-'+track.id+'-f'+track.start
-  if(act==='preview')return preview(track)
+  const onSite=by('trackSound').value==='site'
+  const name='SOL-'+track.sol+'-'+track.id+'-f'+track.start+(act==='mp4'&&onSite?'-field':'')
+  if(act==='preview'){if(onSite!==ui.site)setListening(onSite,false);return preview(track)}
   if(act==='track'){
     save(new Blob([JSON.stringify(track,null,2)+'\n'],{type:'application/json'}),name+'.camera.json')
     notice('已生成轨迹，可在“导出镜头”中重新读入。')
@@ -362,7 +397,7 @@ async function takeAction(act){
     try{
       const blob=await exportVideo(app,canvas,audio,track,(a,b)=>{
        by('doneFrames').textContent=a+' / '+b+' 帧';$('progress').value=a/b
-      },()=>canceled)
+      },()=>canceled,onSite?localSound.prepare():null)
       if(canceled)throw Error('已取消导出')
       save(blob,name+'.mp4')
       dialog.close();notice('已生成 '+name+'.mp4 · '+num(blob.size/1e6)+' MB')
@@ -375,6 +410,7 @@ function help(){
  <p>这是模拟重建。第 1 个火星日只有 4 人和 1 顶帐篷。已装入 ${bounds} 个连续日账、${state.events.length} 起重大事件。模型假设浅冰、加固洞段和预置近火船队可用。</p>
  <h3>看电影，或自己找答案</h3><p>“观看正片”从头开始。空格播放或暂停，J / K / L 分别倒放、暂停、正放，倒放时声轨暂停。速度菜单可选慢放。← → 精确移 1 帧，↑ ↓ 移 1 天。按 / 找模块、成员或事件。按 R 从当前时码接回原镜头。字幕可切换中文、英文和关闭。</p>
  <p>拖动环绕，右键或 Shift 拖动平移，滚轮或双指缩放。按 1–6 切换视角。四屏模式可联查井泵、水仓、制氧、接驳和供电。输入 P07 进入汇流柜，选择第 630–638 日的柱子，检查接点、日发电和储能。停在任意位置导出相机轨迹、PNG 或有声短片。自由相机允许穿过结构，标准机位用于核验。</p>
+ <h3>随镜头听现场</h3><p>按 S 切换。原声含配乐、旁白与拟音。现场声只合成设备、触点和环境，随镜头计算声像与到达时间。按左上声源读数可查坐标。四屏听左上，日账对照听基准侧。按 M 静音，倒放不出声。</p>
  <h3>怎样读账</h3><p>点选 4 环查看计算明细，日账均为当日结清后的读数。影片为 24 帧/秒的压缩重演，帧内运动按日内相位编排。抵达日成员留在船内，常住名册已记入。温度来自季节与尘量代理。</p>
  <p>水回收率试验只改 1 个参数。选中滑块后，左右键步进 0.1 个百分点，Shift 加方向键步进 0.001 个百分点。库存、回收、取冰和电耗重新逐日计算。出现欠供后保留原人口计划以便量出缺口，不作生存承诺。</p>
  <div class="gridlink"><button data-act="csv">导出基准日账 CSV</button></div>
@@ -384,11 +420,46 @@ function help(){
 }
 dialog.addEventListener('cancel',e=>{if(ui.recording){e.preventDefault();canceled=true}})
 dialog.addEventListener('click',e=>{if(e.target===dialog&&!ui.recording)dialog.close()})
+function setListening(enabled,announce=true){
+ const resume=ui.playing
+ pause();ui.site=enabled
+ const b=by('listen')
+ b.setAttribute('aria-pressed',String(enabled));b.textContent=enabled?'现场':'原声'
+ b.title=enabled?'现场声 · 按 S 恢复正片原声':'正片原声 · 按 S 让听点跟随相机'
+ by('cc').disabled=enabled
+ draw()
+ if(announce)notice(enabled?'现场声 · 听点跟随相机，分屏听第一路':'正片原声 · 旁白、配乐与现场混音')
+ if(resume)play()
+}
+function currentNotice(){
+ const live=ui.day.eventIds[0]
+ pause()
+ if(!live){
+  const id=ui.day.commissioned[0]
+  if(id)pick(id)
+  return
+ }
+ ui.runningEvent=live
+ showTab('events',{keep:true})
+ const row=$('#panel [data-event="'+live+'"]')
+ if(row)by('panel').scrollTop=Math.max(0,row.offsetTop-by('panel').offsetTop-40)
+}
+function explainSound(){
+ pause()
+ const q=localSound.detail()
+ const vec=a=>a.map(v=>v.toFixed(3)).join('　')
+ modal('听点与声源',`<h3>${q.id}　/　${q.name}</h3>
+ <p>Sol ${q.sol}　·　${tc(q.frame)}　·　画面 f${q.frame}${isTest()?'　·　左侧基准组':ui.mode==='multi'?'　·　监控 01':''}</p>
+ <div class="code">听点 m　${vec(q.eye)}<br>声源 m　${vec(q.xyz)}<br>距离　${q.dist.toFixed(2)} m　/　方位　${Math.abs(q.pan)<.04?'居中':(q.pan<0?'左':'右')+' '+Math.abs(q.pan).toFixed(2)}</div>
+ <p>低频直达约 ${q.ms.toFixed(2)} ms，高频约 ${q.highMs.toFixed(2)} ms。沿线估计有 ${q.walls} 层遮挡，最多计 3 层。${q.sample==null?'这是设备或站点的参考位置，未必正发声。':'附近的接触动作在第 '+q.sample.toLocaleString('en-US')+' 个采样点。按当前静止听点外推，低频直达在第 '+q.directArrival.toLocaleString('en-US')+' 点。'}</p>
+ <p>坐标沿用三维相机，Y 轴向上。按 240 和 250 m/s 近似薄大气传播，额外保留结构拾振、反射与舱体低频。声场是演示用重建，不能推断人耳在舱外能直接听见。编号与仪表遵循基准日账。</p>`)
+}
 function toggleAudio(){
- ui.muted=!ui.muted;audio.muted=ui.muted;by('audio').innerHTML=icons(ui.muted?'mute':'sound')
+ ui.muted=!ui.muted;audio.muted=ui.muted;localSound.mute();by('audio').innerHTML=icons(ui.muted?'mute':'sound')
  by('audio').setAttribute('aria-pressed',ui.muted);notice(ui.muted?'已静音':'正放时开启声音',1250)
 }
 function cycleCC(){
+ if(ui.site)return notice('现场声没有旁白。按 S 可恢复原声和字幕。')
  ui.cc=ui.cc===4?3:ui.cc===3?0:4
  by('cc').textContent=ui.cc===4?'中':ui.cc===3?'EN':'–'
  by('cc').title=ui.cc===4?'中文字幕':ui.cc===3?'英文字幕':'字幕已关闭'
@@ -404,9 +475,9 @@ function triggerPlay(){
 }
 const commands={
  play:triggerPlay,screening,inspect:()=>pick(ui.id),returnCam:()=>rejoin(),help,
- collapse:toggleWide,cc:cycleCC,audio:toggleAudio,
+ collapse:toggleWide,cc:cycleCC,audio:toggleAudio,listen:()=>setListening(!ui.site),siteRead:explainSound,sceneMessage:currentNotice,
  fullscreen:async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{notice('此环境不支持全屏。可用右侧收起按钮扩大视图。')}},
- take:()=>modal('导出镜头',takeDialog(app.record))
+ take:()=>modal('导出镜头',takeDialog(app.record,ui.site))
 }
 const results=by('results'),find=by('find')
 function search(){
@@ -555,6 +626,7 @@ document.addEventListener('keydown',e=>{
  if(lower==='r')return rejoin()
  if(lower==='c')return cycleCC()
  if(lower==='m')return toggleAudio()
+ if(lower==='s')return setListening(!ui.site)
  if(lower==='i')return step('labels')
  if(lower==='f')return commands.fullscreen()
  if(/^[1-6]$/.test(lower))return mode(keys[+lower-1])
@@ -576,6 +648,8 @@ function route(){
  if(id)pick(id)
  if(a.has('tab'))showTab(a.get('tab'))
  if(a.has('view'))mode(a.get('view'))
+ if(a.has('sound'))setListening(a.get('sound')==='site',false)
+ if(ui.tab==='life'&&['energy','water','oxygen','food'].includes(a.get('loop'))){ui.loop=a.get('loop');draw();panel(true,true)}
  if(a.has('rate')&&isTest()&&Number.isFinite(+a.get('rate')))adjustRate(+a.get('rate'))
 }
 window.addEventListener('hashchange',route)
@@ -586,4 +660,4 @@ new ResizeObserver(spaceAxis).observe(by('transport'))
 showTab('life')
 route()
 visible(by('loading'),false)
-window.sol1000={app,ui,state,seek,day,play,pause,mode,pick,showTab,revealEvent,adjustRate,ready:true,frameOf,atFrame,max,tc,draw,preview,loadTake}
+window.sol1000={app,ui,state,seek,day,play,pause,mode,pick,showTab,revealEvent,adjustRate,ready:true,frameOf,atFrame,max,tc,draw,preview,loadTake,localSound,setListening}

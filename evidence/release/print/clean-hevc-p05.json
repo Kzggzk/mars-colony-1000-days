@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "utcStart": "2026-12-28T20:29:08.397+00:00",
+  "first": 0,
+  "last": 3455,
+  "frames": 3456,
+  "profile": "hevc",
+  "clean": true,
+  "width": 3840,
+  "height": 2160,
+  "inputSize": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "bytesPerChannelSample": 3,
+  "utcUpdated": "2026-12-28T20:44:21.080+00:00",
+  "elapsed": 912.63,
+  "source": {
+    "finish.py": "e82621d2a4d571b6969ce6416abd4b1b575f7ec3ca1ad9984e2efce98b962936",
+    "frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+    "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    "mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "portrait.csv": "a40e30aef0e8f11b90c126d078cc16fe16d0b80e289cd6a72d3ae3f2543531db",
+    "lens-shift.json": "f62300b77451a3a6101ba285161aa1b6234590e6bf3cb983c2c32dd75dc1d247",
+    "sections.json": "aa485edbbb86da20cef8d7ea43b0aa61c90649a1819b9ab8807beaa1379d6b44"
+  },
+  "plateListSha256": "4fbb3e9e3a08c13b7417edaff2f0646db26d12824fe2aa833ca07cb43e6c7603",
+  "ffmpeg": "ffmpeg version 7.1",
+  "encode": [
+    "-filter_complex",
+    "[0:v]trim=end_frame=3456,setpts=PTS-STARTPTS,format=rgb24[base];[base]scale=3840:2160:flags=lanczos+accurate_rnd+full_chroma_int:in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p10le,setsar=1,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709[out];[1:a]atrim=start_sample=0:end_sample=6912000,asetpts=PTS-STARTPTS[aud]",
+    "-map",
+    "[out]",
+    "-map",
+    "[aud]",
+    "-map_metadata:g",
+    "-1",
+    "-map_chapters",
+    "2",
+    "-c:v",
+    "libx265",
+    "-crf",
+    "15",
+    "-preset",
+    "medium",
+    "-x265-params",
+    "keyint=48:min-keyint=12:aq-mode=3:log-level=error:repeat-headers=0:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+    "-tag:v",
+    "hvc1",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "-r",
+    "24",
+    "-fps_mode",
+    "cfr",
+    "-ar",
+    "48000",
+    "-ac",
+    "2",
+    "-c:a",
+    "pcm_s24le",
+    "-metadata",
+    "title=赤昼 / SOL 1000 · 无字",
+    "-metadata",
+    "comment=Original simulated reconstruction. Sol 1 to Sol 1000.",
+    "-movie_timescale",
+    "48000",
+    "-video_track_timescale",
+    "48000",
+    "-movflags",
+    "+faststart+write_colr"
+  ],
+  "streams": [
+    {
+      "codec_name": "hevc",
+      "profile": "Main 10",
+      "codec_tag_string": "hvc1",
+      "width": 3840,
+      "height": 2160,
+      "pix_fmt": "yuv420p10le",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "nb_read_frames": "3456"
+    },
+    {
+      "codec_name": "pcm_s24le",
+      "codec_tag_string": "in24",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "bits_per_raw_sample": "24",
+      "nb_read_frames": "6750"
+    },
+    {
+      "codec_name": "bin_data",
+      "codec_tag_string": "text",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000"
+    }
+  ],
+  "colourAtom": "colrnclc:1-1-1",
+  "audioPCM24Sha256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+  "chapterMaxErrorMs": 0.000333,
+  "chapters": [
+    {
+      "start_time": "0.000000",
+      "end_time": "16.000000",
+      "tags": {
+        "title": "第一顶帐篷"
+      }
+    },
+    {
+      "start_time": "16.000000",
+      "end_time": "30.000000",
+      "tags": {
+        "title": "先耗电的温室"
+      }
+    },
+    {
+      "start_time": "30.000000",
+      "end_time": "51.000000",
+      "tags": {
+        "title": "熔岩管与水罐"
+      }
+    },
+    {
+      "start_time": "51.000000",
+      "end_time": "63.000000",
+      "tags": {
+        "title": "失去阳光"
+      }
+    },
+    {
+      "start_time": "63.000000",
+      "end_time": "78.000000",
+      "tags": {
+        "title": "制氧冗余"
+      }
+    },
+    {
+      "start_time": "78.000000",
+      "end_time": "89.000000",
+      "tags": {
+        "title": "第二发射坪"
+      }
+    },
+    {
+      "start_time": "89.000000",
+      "end_time": "107.916667",
+      "tags": {
+        "title": "六天储电试验"
+      }
+    },
+    {
+      "start_time": "107.916667",
+      "end_time": "117.833333",
+      "tags": {
+        "title": "水回收率"
+      }
+    },
+    {
+      "start_time": "117.833333",
+      "end_time": "127.000000",
+      "tags": {
+        "title": "第二次尘暴"
+      }
+    },
+    {
+      "start_time": "127.000000",
+      "end_time": "136.000000",
+      "tags": {
+        "title": "最后一船"
+      }
+    },
+    {
+      "start_time": "136.000000",
+      "end_time": "144.000000",
+      "tags": {
+        "title": "第 1000 日"
+      }
+    }
+  ],
+  "sha256": "5e631fdb45519996c741896d9e1b00ae7c12cbb654f0a10a6fa661ad8d4ec5d0",
+  "bytes": 572093735,
+  "file": "赤昼-4K无字版.mov"
+}

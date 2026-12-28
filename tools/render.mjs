@@ -7,16 +7,19 @@ import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 import {studio} from './studio.mjs'
 import {atFrame,frameOf,tc,shots} from '../film/timeline.js'
-import {directed} from '../film/camera.js'
+import {directed as wide} from '../film/camera.js'
 const {values:arg}=parseArgs({options:{
   out:{type:'string',default:'.cache/plates'},width:{type:'string',default:'3840'},
   height:{type:'string',default:'2160'},samples:{type:'string',default:'2'},
   workers:{type:'string',default:'1'},format:{type:'string',default:'png'},
   ranges:{type:'string'},quality:{type:'string',default:'.985'},task:{type:'string',default:'plates'},
-  check:{type:'boolean'},recheck:{type:'boolean'},timeout:{type:'string',default:'90000'}
+  portrait:{type:'boolean'},check:{type:'boolean'},recheck:{type:'boolean'},timeout:{type:'string',default:'90000'}
 }})
 const src=JSON.parse(fs.readFileSync('data/state.json'))
 const w=+arg.width,h=+arg.height,samples=+arg.samples,workers=+arg.workers,quality=+arg.quality,through=src.days.length
+const phone=!!arg.portrait
+if(phone)assert(w*16===h*9,'Portrait gate must be exactly 9:16')
+const directed=phone?(await import('../film/portrait.js')).portrait:wide
 const ext=arg.format,dir=arg.out,task=arg.task,timeout=+arg.timeout
 assert.ok(['png','jpg'].includes(ext))
 assert([w,h,samples,workers,timeout].every(Number.isInteger)&&workers>=1&&workers<=6&&w>=320&&h>=180&&samples>=0&&samples<=8&&w<=8192&&h<=8192&&quality>0&&quality<=1&&timeout>=10000)
@@ -35,8 +38,9 @@ for(const term of (arg.ranges||('0-'+max)).split(',')){
  for(let i=lo;i<=hi;i++)wanted.add(i)
 }
 const files=[...fs.readdirSync('scene').filter(s=>s.endsWith('.js')).sort().map(x=>'scene/'+x),'ui/render.js','ui/polish.js','ui/watch.js','ui/studio.js','film/survey.js','tools/studio.mjs','tools/launch.mjs','tools/render.mjs','node_modules/three/build/three.module.js','node_modules/three/build/three.core.js']
-const inputs=Object.fromEntries([...files,'data/state.json','film/timeline.js','film/camera.js','package-lock.json'].map(k=>[k,sum(k)]))
-const settings={w,h,samples,ext,quality,cinema:true,clock:24,seed:src.seed,three:JSON.parse(fs.readFileSync('node_modules/three/package.json')).version}
+if(phone)files.push('ui/portrait.js')
+const inputs=Object.fromEntries([...files,...(phone?['film/portrait.js']:[]),'data/state.json','film/timeline.js','film/camera.js','package-lock.json'].map(k=>[k,sum(k)]))
+const settings={w,h,samples,ext,quality,cinema:true,portrait:phone,clock:24,seed:src.seed,three:JSON.parse(fs.readFileSync('node_modules/three/package.json')).version}
 const shared=signature([settings,files.map(k=>inputs[k]),src.modules,src.crew,src.events])
 const requested=[...wanted].sort((x,y)=>x-y),preflight=stamp(),t0=Date.now()
 fs.mkdirSync(dir,{recursive:true});fs.mkdirSync(path.join(dir,'records'),{recursive:true})
@@ -54,7 +58,10 @@ const entries=[],todo=[]
 let skipped=0,created=0,retries=0,stop=false,peakRSS=0
 function keyFor(f){
  const c=atFrame(f),v=directed(c),prev=c.shot.first===f?v:directed(atFrame(f-1))
- return signature([shared,c,src.days[c.sol-1],v,prev])
+ const partial=c.shot.rig==='crown'&&f>=3391&&f<=3427
+ const steps=Math.max(w,h)>=3000?40:Math.max(w,h)>=1440?24:12
+ const substeps=partial?Array.from({length:steps},(_,i)=>{const frame=f-.5*(i+1)/steps;return directed({...c,frame,seconds:frame/24})}):null
+ return signature([shared,c,src.days[c.sol-1],v,prev,substeps])
 }
 function status(f,key){
  const name=byFrame(f),rec=recordFile(f)
@@ -84,6 +91,7 @@ process.on('SIGTERM',()=>{stop=true})
 const versions=new Set()
 function verify(report,rec,f,img){
  const c=atFrame(f),day=src.days[c.sol-1]
+ assert.equal(rec.mode,'film')
  assert.equal(report.frame,f);assert.equal(report.sol,c.sol);assert.equal(rec.sol,c.sol)
  assert.deepEqual(report.visible,day.active)
  assert.deepEqual(report.crew,src.crew.slice(0,day.population).map(x=>x.id))
@@ -92,6 +100,9 @@ function verify(report,rec,f,img){
  assert.equal(rec.views[0].target,c.shot.target)
  const pose=rec.views[0].preset,v=directed(c)
  for(const k of ['eye','at'])for(let i=0;i<3;i++)assert(Math.abs(v[k][i]-pose[k][i])<1e-8,'camera '+k)
+ assert.deepEqual(pose,v,'Browser camera is not identical to the director clock at '+f)
+ const impeller=[[216,287],[1526,1624],[1635,1679],[1686,1727]].some(([lo,hi])=>f>=lo&&f<=hi)
+ if((impeller&&!phone)||c.shot.id==='04')assert.equal(rec.views[0].exposures,Math.max(w,h)>=3000?81:Math.max(w,h)>=1440?49:25,'missing physical impeller shutter')
  assert(img&&img.length>w*h/1100)
  if(ext==='png'){
    assert.equal(img.toString('ascii',1,4),'PNG');assert.equal(img.readUInt32BE(16),w);assert.equal(img.readUInt32BE(20),h)
@@ -100,12 +111,12 @@ function verify(report,rec,f,img){
  if(c.shot.rig==='crown'){
    const view=rec.views[0]
    if(w>=480)assert(view.reflection?.frame===f&&view.reflection.faces===6&&view.reflection.weight>0,'missing reflected return')
-   if(f>=3391&&f<=3427)assert.equal(view.exposures,w>=3000?41:w>=1440?25:13,'moving camera and lock must share their shutter')
+   if(f>=3391&&f<=3427)assert.equal(view.exposures,Math.max(w,h)>=3000?41:Math.max(w,h)>=1440?25:13,'moving camera and lock must share their shutter')
  }
  if(c.shot.rig==='latch'){
    const view=rec.views[0]
    if(w>=480)assert.ok(view.reflection?.frame===f&&view.reflection.faces===6,'stale mirror')
-   if(f>=11&&f<=26)assert.equal(view.exposures,w>=3000?41:w>=1440?25:13,'shutter subsamples')
+   if(f>=11&&f<=26)assert.equal(view.exposures,Math.max(w,h)>=3000?41:Math.max(w,h)>=1440?25:13,'shutter subsamples')
  }
  return {sol:c.sol,shot:c.shot.id,target:c.shot.target,cam:pose,reflection:rec.views[0].reflection,exposures:rec.views[0].exposures,frameTime:tc(f),phase:c.phase,crew:report.crew.length,modules:report.visible.length,ships:report.ships,drawCalls:report.drawCalls,triangles:report.triangles,geometries:report.geometries,width:w,height:h}
 }
@@ -119,7 +130,7 @@ async function worker(id){
       let timer
       try{
         if(!render){
-          render=await studio({w,h,samples,cinema:true})
+          render=await studio({w,h,samples,cinema:true,portrait:phone})
           versions.add(render.browser.version())
           log({phase:'open',id,renderer:await render.page.evaluate(()=>sol1000.app.renderer),browser:render.browser.version()})
         }

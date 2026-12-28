@@ -29,7 +29,15 @@ if(existsSync(wav)){
 }
 const insert=(s,k,v)=>s.replace('/*'+k+'*/',()=>v)
 const licenses=['three','mp4-muxer'].map(k=>'/* '+k+'\n'+read('node_modules/'+k+'/LICENSE')+' */').join('\n')
-const js=licenses+'\n'+scripts.outputFiles[0].text.replace(/<\/script/ig,'<\\/script')
+const earcut=read('docs/earcut-LICENSE.txt')
+if(sha(earcut)!=='324139c19d87af03fda38afea1590e00ca354c4159bdb2ae9e9cec070cfa46a8')throw Error('Missing or altered ISC notice')
+const embedded=licenses+'\n/* earcut 3.0.1, bundled in Three.js\n'+earcut+`
+Three.js, Triangle.closestPointToPoint
+Algorithm thanks to Real-Time Collision Detection by Christer Ericson,
+published by Morgan Kaufmann Publishers, (c) 2005 Elsevier Inc.,
+under the accompanying license, see chapter 5.1.5 for detailed explanation.
+*/`
+const js=embedded+'\n'+scripts.outputFiles[0].text.replace(/<\/script/ig,'<\\/script')
 const html=insert(insert(insert(read('ui/template.html'),'CSS',read('ui/style.css')),'MIX','data:audio/mpeg;base64,'+mp3.toString('base64')),'BUNDLE',js)
 if(/(src|href)=["']https?:/i.test(html.replace(/<a [^>]+>/ig,'')))throw Error('Unexpected external asset')
 if(/\/Users\/|\/home\/\w+\//.test(html))throw Error('Unexpected private path')

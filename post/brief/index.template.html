@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>赤昼 · 1,000 个火星日　30 秒汇报</title>
+<style>
+:root {color-scheme:dark;--page:#10181a;--panel:#162124;--line:#314144;--ink:#fff6e8;--muted:#a8bbb8;--green:#93e4ce;--orange:#ffb07b;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+* {box-sizing:border-box}
+body {margin:0;color:var(--ink);background:var(--page);font:15px/1.6 system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif}
+button,a,input {font:inherit;cursor:pointer}
+a {color:var(--green);text-decoration:none}
+a:hover {text-decoration:underline}
+button {border:none;background:none;color:inherit;padding:0}
+button:hover {color:var(--green)}
+button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid var(--orange);outline-offset:3px}
+button:disabled {color:#667774;cursor:default}
+h1,h2,p,ol {margin:0}
+main {margin:0 auto;padding:0 clamp(16px,3vw,48px);width:min(100%,1490px)}
+header,footer,.line,.controls,.cue,.marks,.source {display:flex;align-items:center;gap:12px}
+header {justify-content:space-between;padding:18px 0}
+h1 {display:flex;align-items:center;gap:14px;font-size:clamp(18px,2.1vw,29px);line-height:1.25;letter-spacing:.02em;font-weight:650}
+h1 span {font-size:.62em;color:var(--muted);font-weight:500;letter-spacing:0}
+.emblem {width:28px;height:28px;flex:none;color:var(--orange)}
+.eyebrow,.clock,time,.frame {font:13px/1.4 var(--mono);font-variant-numeric:tabular-nums}
+.eyebrow {color:var(--muted);letter-spacing:.055em}
+.line {gap:10px;white-space:nowrap}
+.line strong {font-size:13px;color:var(--orange);font-weight:600}
+.layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(326px,29%);gap:30px;align-items:start}
+.picture {background:#060909;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.picture:fullscreen {display:flex;flex-direction:column;justify-content:center}.picture:fullscreen video {min-height:0;flex:1}.picture:fullscreen .controls {flex:none}
+video {display:block;width:100%;aspect-ratio:16/9;object-fit:contain;cursor:pointer}
+.controls {background:var(--panel);padding:9px 14px;gap:13px}
+.controls button {height:30px;min-width:22px;display:grid;place-items:center;flex:none}
+.controls svg {width:18px;height:18px}
+#play {background:var(--green);border-radius:50%;width:31px;color:#10181a}
+#play:hover {background:#c1ffeb}
+#seek {width:100%;height:20px;min-width:20px;accent-color:var(--green);margin:0}
+.clock {font-size:12px;white-space:nowrap}
+#now {color:var(--green)}
+.source {justify-content:space-between;flex-wrap:wrap;padding:9px 0 12px;font-size:12px;border-bottom:1px solid var(--line);gap:5px;color:var(--muted)}
+.source b {font-weight:550;color:var(--ink)}
+.source .frame {font-size:12px}
+#fact {margin-top:12px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#fact h2 {font-size:19px;font-weight:620}
+#field {font-size:13px;color:var(--green);white-space:nowrap}
+dialog {color:var(--ink);background:var(--panel);border:1px solid #415455;border-radius:12px;padding:20px;width:min(92vw,470px);max-height:90vh}
+dialog::backdrop {background:#030b0ccf}
+dialog .line {justify-content:space-between}
+dialog h2 {font-size:19px;font-weight:600}
+dialog p {font-size:14px;color:var(--muted)}
+#close {font-size:25px;line-height:1;padding:4px 6px;color:var(--green)}
+dl {margin:16px 0 12px}
+dl div {display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+dt {font-size:14px;white-space:nowrap;flex:none;color:var(--muted)}
+dd {margin:0;text-align:right;font:14px/1.6 var(--mono);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#path {display:block;margin:16px 0 8px;color:#e0c4aa;font:12px/1.6 var(--mono);overflow-wrap:anywhere}
+#receipt {font-size:14px}
+#desc {color:#d0dcd8;margin:5px 0 11px;line-height:1.7;font-size:14px;min-height:2.1em}
+.marks {flex-wrap:wrap;gap:8px}
+.marks button {color:var(--green);border:1px solid #405a56;border-radius:5px;background:#142424;padding:5px 11px;font-size:13px}
+.marks button:hover,.marks button.on {color:var(--ink);background:#233d39}
+.marks small {font:11px var(--mono);color:var(--muted);margin-right:8px}
+aside {background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden}
+aside h2 {padding:14px 17px;font:600 14px/1.4 system-ui;display:flex;justify-content:space-between;align-items:center;color:#dfebe6}
+aside h2 span {font-size:12px;color:var(--muted);font-weight:400}
+ol {list-style:none;padding:0}
+.cue {text-align:left;border-top:1px solid #2b3a3d;width:100%;padding:11px 16px;min-height:66px;border-left:3px solid transparent;gap:14px}
+.cue time {color:var(--muted);font-size:13px}
+.cue b {display:block;font-size:15px;line-height:1.45;font-weight:550}
+.cue small {font-size:12px;color:#b3c6c1;display:block}
+.cue:hover {background:#1a292b}
+.cue[aria-current="true"] {border-left-color:var(--orange);background:#223134;color:var(--ink)}
+.cue[aria-current="true"] time,.cue[aria-current="true"] small {color:var(--orange)}
+.cue i {margin-left:auto;display:block;width:7px;height:7px;flex:none;border-right:1px solid var(--muted);border-top:1px solid var(--muted);transform:rotate(45deg)}
+footer {border-top:1px solid var(--line);padding:14px 0 20px;margin-top:19px;justify-content:space-between;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+nav {display:flex;flex-wrap:wrap;gap:9px 20px}
+#notice {font-size:13px;color:var(--orange);margin-bottom:12px}
+[hidden] {display:none!important}
+@media(min-width:1060px) and (max-height:850px) {
+ main {width:min(100%,calc(222vh - 470px))}
+ header {padding:12px 0}.cue {padding:9px 13px;min-height:62px}
+ #desc {min-height:0;font-size:13px;margin:4px 0 9px}
+ .source {padding:7px 0 8px}
+ #fact {margin-top:8px}
+ footer {margin-top:14px;padding:10px 0 14px}
+}
+@media(max-width:1059px){
+ .layout {grid-template-columns:minmax(0,1fr) minmax(245px,29%);gap:18px}
+ .cue {gap:10px;min-height:56px;padding:8px 11px}.cue b {font-size:14px}
+ .controls {gap:8px;padding:8px 10px}.eyebrow {font-size:11px}
+ #fact {flex-wrap:wrap;gap:4px}.clock {font-size:11px}
+}
+@media(max-width:815px){
+ main {max-width:720px}
+ .layout {display:block}aside {margin-top:20px}
+ .cue {min-height:58px}ol {display:grid;grid-template-columns:1fr 1fr}
+ .cue i {display:none}.line .eyebrow {display:none}
+ #fact {display:block}
+ footer {margin-top:13px}
+}
+@media(max-width:545px){
+ body {font-size:14px}main {padding:0 13px}
+ header {padding:13px 0}h1 {font-size:20px;gap:8px}h1 span {font-size:13px}
+ .line strong {font-size:12px}.emblem {width:23px;height:23px}
+ .controls {gap:5px;padding:6px 8px}.controls button {min-width:21px}
+ .controls svg {width:16px}.clock {font-size:11px}#duration,.slash {display:none}
+ .source {font-size:11px}.source .frame {font-size:11px}
+ #desc {font-size:14px;min-height:0}.marks {gap:7px}
+ .marks button {padding:5px 8px}
+ ol {display:block}.cue {gap:12px;min-height:56px}.cue i {display:block}
+ .cue>span {display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+ nav {gap:7px 15px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <h1><svg class="emblem" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M27 13a12 12 0 1 1-8-8" stroke="currentColor" stroke-width="2.1"/><path d="M10 29 27 2" stroke="currentColor" stroke-width="2.1"/></svg>赤昼 <span>1,000 个火星日</span></h1>
+ <div class="line"><span class="eyebrow">00:30　/　24p</span><strong>模拟重建</strong></div>
+</header>
+<div class="layout">
+<section aria-label="30 秒汇报片">
+ <div class="picture">
+  <video id="film" controls playsinline preload="auto" aria-label="赤昼 30 秒汇报版，有中文字幕和英语旁白" src="brief-30s.mp4"></video>
+  <div class="controls" hidden>
+   <button id="play" aria-label="播放" title="播放或暂停 · 空格"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path id="icon" d="M7 4 21 12 7 20Z"/></svg></button>
+   <button id="prev" aria-label="上一帧" title="上一帧 · ←"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4H6V20H4ZM20 4 7 12 20 20Z"/></svg></button>
+   <button id="next" aria-label="下一帧" title="下一帧 · →"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 4H20V20H18ZM4 4 17 12 4 20Z"/></svg></button>
+   <input id="seek" type="range" min="0" max="719" value="0" aria-label="汇报片帧号">
+   <div class="clock"><span id="now">00:00:00</span><span class="slash"> / </span><span id="duration">00:30:00</span></div>
+   <button id="expand" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4H4V9 M15 4H20V9 M4 15V20H9 M20 15V20H15"/></svg></button>
+  </div>
+ </div>
+ <div class="source">
+  <span class="frame" id="frame"></span><span id="origin"></span><a href="edit/source.csv" download>逐帧对照表 ↓</a>
+ </div>
+ <div id="fact"><h2 id="claim"></h2><button id="field" aria-haspopup="dialog">查看依据 ↗</button></div>
+ <p id="desc"></p>
+ <div class="marks" aria-label="当前结论的逐帧证据"></div>
+ <p id="notice" hidden>请保留同一目录下的影片，或直接打开 <a href="brief-30s.mp4">30 秒汇报片</a>。</p>
+</section>
+<aside>
+ <h2>结论索引 <span>点击定位并停帧</span></h2>
+ <ol id="cues"></ol>
+</aside>
+</div>
+<footer>
+ <nav aria-label="导出与复查">
+  <a href="brief-30s.mp4">汇报片</a><a href="brief-clean.mp4">无字版</a><a href="edit/zh-Hans.srt" download>中文字幕</a><a href="edit/en.srt" download>英文字幕</a>
+  <a href="assembly.otio" download>可编辑时间线</a><a href="qa/ledger.json" target="_blank" rel="noopener">模拟日账</a><a href="qa/accept.json" target="_blank" rel="noopener">验收记录</a>
+ </nav>
+ <span>空格播放或暂停　← → 逐帧</span>
+</footer>
+</main>
+<dialog id="proof" aria-labelledby="receipt-title">
+ <div class="line"><h2 id="receipt-title"></h2><button id="close" aria-label="关闭依据" autofocus>×</button></div>
+ <dl id="values"></dl><p id="units"></p>
+ <code id="path"></code><a id="receipt" target="_blank" rel="noopener"></a>
+</dialog>
+<script>
+'use strict';
+const {frames,cards}=__BRIEF__;
+const $=s=>document.querySelector(s), v=$('#film'), dial=$('#seek'), marks=$('.marks'), buttons=[];
+let frame=0,selected=-1,queued=null;
+const pad=n=>String(n).padStart(2,'0'), stamp=f=>pad(Math.floor(f/1440))+':'+pad(Math.floor(f/24)%60)+':'+pad(f%24);
+const clamp=f=>Math.max(0,Math.min(719,f|0));
+const seek=f=>{
+ f=clamp(f);v.pause();queued=f;show(f);
+ if(v.readyState>=1){v.currentTime=(f+0.5)/24;queued=null;}
+};
+function jump(f){seek(f);if(innerWidth<=815) $('.picture').scrollIntoView({block:'start'});}
+function show(f){
+ frame=clamp(f);dial.value=String(frame);
+ const [src,sol,shot,id]=frames[frame];
+ $('#now').textContent=stamp(frame);
+ $('#frame').textContent='SOL '+String(sol).padStart(4,'0')+'  ·  '+shot+' / '+id;
+ $('#origin').textContent='短片 f'+frame+'　正片 f'+src;
+ $('#prev').disabled=frame===0;$('#next').disabled=frame===719;
+ let k=0;while(k+1<cards.length&&frame>=cards[k+1].start)k++;
+ if(selected!==k){
+  selected=k;const data=cards[k];
+  buttons.forEach((b,i)=>b.setAttribute('aria-current',String(i===k)));
+  $('#claim').textContent=data.title;
+  const proof=data.proof;$('#receipt-title').textContent=proof.title;
+  $('#path').textContent=proof.source;$('#receipt').href=data.file;$('#receipt').textContent='打开取值记录 · '+data.file+' ↗';
+  $('#units').textContent=proof.units;$('#values').replaceChildren();
+  for(const [label,value] of proof.rows){
+   const group=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+   dt.textContent=label;dd.textContent=value;group.append(dt,dd);$('#values').append(group);
+  }
+  $('#desc').textContent=data.description;marks.replaceChildren();
+  for(const [at,label] of data.links){
+   const b=document.createElement('button'),t=document.createElement('small');
+   t.textContent='f'+at;b.append(t,label);b.dataset.f=at;b.onclick=()=>seek(at);marks.append(b);
+  }
+ }
+ for(const el of marks.children)el.classList.toggle('on',Number(el.dataset.f)===frame);
+}
+for(const item of cards){
+ const li=document.createElement('li'),b=document.createElement('button'),s=document.createElement('span'),t=document.createElement('time'),title=document.createElement('b'),value=document.createElement('small');
+ const at=item.frame;
+ t.textContent=stamp(at);title.textContent=item.title;value.textContent=item.caption;s.append(title,value);
+ b.append(t,s,document.createElement('i'));b.className='cue';b.dataset.f=at;b.onclick=()=>jump(at);buttons.push(b);li.append(b);$('#cues').append(li);
+}
+function live(){
+ if(!v.paused&&!v.ended){show(Math.floor(v.currentTime*24));requestAnimationFrame(live);}
+}
+function play(){
+ if(v.paused){if(v.ended||frame===719)v.currentTime=0;v.play().catch(()=>{$('#notice').hidden=false;});}
+ else v.pause();
+}
+v.controls=false;$('.controls').hidden=false;
+$('#field').onclick=()=>{v.pause();$('#proof').showModal();};
+$('#close').onclick=()=>$('#proof').close();
+$('#proof').addEventListener('click',e=>{if(e.target===$('#proof'))$('#proof').close();});
+$('#prev').onclick=()=>seek(frame-1);$('#next').onclick=()=>seek(frame+1);
+$('#play').onclick=play;v.onclick=play;
+$('#expand').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if($('.picture').requestFullscreen)$('.picture').requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};
+if(!$('.picture').requestFullscreen&&!v.webkitEnterFullscreen)$('#expand').hidden=true;
+if(!v.requestFullscreen&&!v.webkitEnterFullscreen)$('#expand').hidden=true;
+dial.oninput=()=>seek(+dial.value);
+v.addEventListener('loadedmetadata',()=>{if(queued!==null)seek(queued);});
+v.addEventListener('seeked',()=>{if(v.paused&&!v.seeking)show(Math.floor(v.currentTime*24));});
+v.addEventListener('play',()=>{$('#icon').setAttribute('d','M6 4H10V20H6ZM14 4H18V20H14Z');$('#play').setAttribute('aria-label','暂停');requestAnimationFrame(live);});
+v.addEventListener('pause',()=>{$('#icon').setAttribute('d','M7 4 21 12 7 20Z');$('#play').setAttribute('aria-label','播放');});
+v.addEventListener('ended',()=>show(719));
+v.addEventListener('error',()=>{$('#notice').hidden=false;});
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||$('#proof').open)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame+(e.key==='ArrowLeft'?-1:1));}
+ if(e.code==='Space'&&!e.repeat){e.preventDefault();if(e.target===v||e.target===document.body||!e.target.closest('a'))play();}
+});
+show(0);
+</script>
+</body>
+</html>

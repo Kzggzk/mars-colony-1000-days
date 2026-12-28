@@ -1,0 +1,131 @@
+{
+  "title": "赤昼 · 1,000 个火星日",
+  "fps": 24,
+  "frames": 720,
+  "sourceFrames": 3456,
+  "sampleRate": 48000,
+  "raster": [
+    1920,
+    1080
+  ],
+  "cuts": [
+    {
+      "key": "T",
+      "in": 0,
+      "out": 168,
+      "label": "气闸闭合",
+      "dialogue": [
+        0,
+        168
+      ]
+    },
+    {
+      "key": "P",
+      "in": 2116,
+      "out": 2305,
+      "label": "三路断电与恢复",
+      "dialogue": [
+        2116,
+        2305
+      ]
+    },
+    {
+      "key": "D",
+      "in": 3048,
+      "out": 3144,
+      "label": "最后一艘船",
+      "dialogue": [
+        3036,
+        3156
+      ],
+      "dialogueShiftFrames": 6
+    },
+    {
+      "key": "G",
+      "in": 3189,
+      "out": 3456,
+      "label": "温室、住处与千日应答",
+      "dialogue": [
+        3189,
+        3456
+      ]
+    }
+  ],
+  "speech": [
+    {
+      "clip": "T",
+      "reading": 1
+    },
+    {
+      "clip": "T",
+      "reading": 2
+    },
+    {
+      "clip": "P",
+      "reading": 20
+    },
+    {
+      "clip": "P",
+      "reading": 21
+    },
+    {
+      "clip": "P",
+      "reading": 22
+    },
+    {
+      "clip": "D",
+      "reading": 27
+    },
+    {
+      "clip": "D",
+      "reading": 28
+    },
+    {
+      "clip": "G",
+      "reading": 29
+    },
+    {
+      "clip": "G",
+      "reading": 30,
+      "end": 3373
+    }
+  ],
+  "chapters": [
+    [
+      0,
+      "第一顶帐篷"
+    ],
+    [
+      168,
+      "三路断电"
+    ],
+    [
+      357,
+      "最后一船"
+    ],
+    [
+      528,
+      "第 1000 日"
+    ]
+  ],
+  "mix": {
+    "foleyJoinMs": 8,
+    "roomHalfFrames": [
+      4,
+      5,
+      5
+    ],
+    "musicHalfFrames": [
+      8,
+      6,
+      8
+    ],
+    "note": "对白取完整语句。拟音保持逐样位置。环境与配乐各在切点前后取原分轨手柄做等功率交叉淡化。"
+  },
+  "sourceReading": "film/reading.json",
+  "labels": {
+    "battery": "3 路离线  /  储电净支出",
+    "endDetail": "自产口粮占当日需求",
+    "greenhouses": "座温室"
+  }
+}

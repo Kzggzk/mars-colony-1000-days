@@ -1,0 +1,1235 @@
+{
+  "status": "PASS",
+  "clock": "24 fps / P01",
+  "summary": "固定摄影和仪表，直接调用原 compressorPose 对可见叶轮做一个帧间隔的线性 HDR 积分。签收使用独立阶段正放、逆放、冻结控制和正式工具重渲。",
+  "profiles": {
+    "native": {
+      "checked": 274,
+      "oldEqualsReplayWithFrozenGeometry": 274,
+      "studioEqualsIndependentProbe": 274,
+      "forwardReverse": 274,
+      "exposures": 81,
+      "changed": 258,
+      "ranges": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1635,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "withoutChange": [
+        [
+          1625,
+          1634
+        ],
+        [
+          1680,
+          1685
+        ]
+      ],
+      "protected": {
+        "pixels": 222363298,
+        "changed": 0,
+        "above2": 0,
+        "absSum": 0,
+        "peak": 0
+      },
+      "networkInstrument": {
+        "pixels": 181737025,
+        "changed": 0,
+        "above2": 0,
+        "absSum": 0,
+        "peak": 0
+      },
+      "relayLights": {
+        "pixels": 5202801,
+        "changed": 0,
+        "above2": 0,
+        "absSum": 0,
+        "peak": 0
+      },
+      "housing": {
+        "pixels": 202601190,
+        "changed": 115738,
+        "above2": 27292,
+        "absSum": 224236,
+        "peak": 11
+      },
+      "outerLightRing": {
+        "pixels": 21778354,
+        "changed": 8461,
+        "above2": 3758,
+        "absSum": 39831,
+        "peak": 65
+      },
+      "others": {
+        "pixels": 909408959,
+        "changed": 74372,
+        "above2": 53785,
+        "absSum": 297897,
+        "peak": 8
+      },
+      "frozenComparison": {
+        "allO02In21B": {
+          "pixels": 40591225,
+          "changed": 0
+        },
+        "f1645": {
+          "O02": {
+            "pixels": 1933784,
+            "changed": 0
+          },
+          "O03main": {
+            "pixels": 1425,
+            "changed": 1226,
+            "above2": 858,
+            "peak": 105,
+            "absSum": 16646
+          },
+          "O03side": {
+            "pixels": 11890,
+            "changed": 11407,
+            "above2": 9243,
+            "peak": 145,
+            "absSum": 262353
+          },
+          "anyChanged": 21145,
+          "changedBounds": [
+            451,
+            840,
+            800,
+            1048
+          ]
+        }
+      },
+      "motion": {
+        "worstAngularError": 1.7053025658242404e-13,
+        "worstSpeedError": 1.1102230246251565e-16,
+        "worstJoinError": 0,
+        "bothAxesAtEnd": 1356,
+        "guardPasses": 51078,
+        "measuredMovingPairs": 283,
+        "measuredMovingAngles": 45846,
+        "offscreenPairs": [
+          [
+            "O03",
+            1550
+          ]
+        ]
+      },
+      "temporal": [
+        {
+          "source": "O01",
+          "axis": "front",
+          "first": 216,
+          "last": 287,
+          "points": 23769,
+          "values": {
+            "A": {
+              "rmsFirst": 93.92904,
+              "rmsSecond": 153.47682,
+              "delta80": 0.40795,
+              "delta2_160": 0.32172,
+              "band9to12": 25.12629
+            },
+            "B": {
+              "rmsFirst": 68.44521,
+              "rmsSecond": 108.79046,
+              "delta80": 0.26001,
+              "delta2_160": 0.14196,
+              "band9to12": 15.31874
+            }
+          },
+          "rmsSecondDropPercent": 29.116
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1526,
+          "last": 1579,
+          "points": 28020,
+          "values": {
+            "A": {
+              "rmsFirst": 80.01653,
+              "rmsSecond": 128.33498,
+              "delta80": 0.32028,
+              "delta2_160": 0.22475,
+              "band9to12": 17.64169
+            },
+            "B": {
+              "rmsFirst": 63.16803,
+              "rmsSecond": 98.68642,
+              "delta80": 0.21948,
+              "delta2_160": 0.12508,
+              "band9to12": 10.38788
+            }
+          },
+          "rmsSecondDropPercent": 23.102
+        },
+        {
+          "source": "O02",
+          "axis": "side",
+          "first": 1526,
+          "last": 1579,
+          "points": 25953,
+          "values": {
+            "A": {
+              "rmsFirst": 51.76448,
+              "rmsSecond": 83.02976,
+              "delta80": 0.18272,
+              "delta2_160": 0.06741,
+              "band9to12": 12.32733
+            },
+            "B": {
+              "rmsFirst": 40.51525,
+              "rmsSecond": 62.55126,
+              "delta80": 0.07947,
+              "delta2_160": 0.01944,
+              "band9to12": 6.81939
+            }
+          },
+          "rmsSecondDropPercent": 24.664
+        },
+        {
+          "source": "O03",
+          "axis": "side",
+          "first": 1526,
+          "last": 1549,
+          "points": 735,
+          "values": {
+            "A": {
+              "rmsFirst": 58.2735,
+              "rmsSecond": 89.45346,
+              "delta80": 0.20083,
+              "delta2_160": 0.02529,
+              "band9to12": 6.74164
+            },
+            "B": {
+              "rmsFirst": 49.57135,
+              "rmsSecond": 75.50481,
+              "delta80": 0.08447,
+              "delta2_160": 0.00019,
+              "band9to12": 3.10475
+            }
+          },
+          "rmsSecondDropPercent": 15.593
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1580,
+          "last": 1607,
+          "points": 28210,
+          "values": {
+            "A": {
+              "rmsFirst": 100.3548,
+              "rmsSecond": 163.0723,
+              "delta80": 0.47674,
+              "delta2_160": 0.37071,
+              "band9to12": 24.59628
+            },
+            "B": {
+              "rmsFirst": 75.41708,
+              "rmsSecond": 119.61768,
+              "delta80": 0.31592,
+              "delta2_160": 0.18221,
+              "band9to12": 14.97621
+            }
+          },
+          "rmsSecondDropPercent": 26.647
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1608,
+          "last": 1624,
+          "points": 28107,
+          "values": {
+            "A": {
+              "rmsFirst": 72.4204,
+              "rmsSecond": 109.86263,
+              "delta80": 0.24506,
+              "delta2_160": 0.17434
+            },
+            "B": {
+              "rmsFirst": 59.48692,
+              "rmsSecond": 86.13873,
+              "delta80": 0.19337,
+              "delta2_160": 0.08369
+            }
+          },
+          "rmsSecondDropPercent": 21.594
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1625,
+          "last": 1634,
+          "points": 17869,
+          "values": {
+            "A": {
+              "rmsFirst": 1.5537,
+              "rmsSecond": 2.44392,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            },
+            "B": {
+              "rmsFirst": 1.5537,
+              "rmsSecond": 2.44392,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1635,
+          "last": 1655,
+          "points": 18566,
+          "values": {
+            "A": {
+              "rmsFirst": 5.57437,
+              "rmsSecond": 6.6688,
+              "delta80": 8e-05,
+              "delta2_160": 0.0,
+              "band9to12": 1.27232
+            },
+            "B": {
+              "rmsFirst": 5.57437,
+              "rmsSecond": 6.6688,
+              "delta80": 8e-05,
+              "delta2_160": 0.0,
+              "band9to12": 1.27232
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O02",
+          "axis": "side",
+          "first": 1635,
+          "last": 1655,
+          "points": 17100,
+          "values": {
+            "A": {
+              "rmsFirst": 2.31436,
+              "rmsSecond": 2.88027,
+              "delta80": 0.0,
+              "delta2_160": 0.0,
+              "band9to12": 0.51077
+            },
+            "B": {
+              "rmsFirst": 2.31436,
+              "rmsSecond": 2.88027,
+              "delta80": 0.0,
+              "delta2_160": 0.0,
+              "band9to12": 0.51077
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O03",
+          "axis": "front",
+          "first": 1635,
+          "last": 1655,
+          "points": 6837,
+          "values": {
+            "A": {
+              "rmsFirst": 26.75716,
+              "rmsSecond": 40.86073,
+              "delta80": 0.03047,
+              "delta2_160": 0.00816,
+              "band9to12": 5.6628
+            },
+            "B": {
+              "rmsFirst": 23.06248,
+              "rmsSecond": 33.69294,
+              "delta80": 0.01539,
+              "delta2_160": 0.00109,
+              "band9to12": 3.71587
+            }
+          },
+          "rmsSecondDropPercent": 17.542
+        },
+        {
+          "source": "O03",
+          "axis": "side",
+          "first": 1635,
+          "last": 1655,
+          "points": 29570,
+          "values": {
+            "A": {
+              "rmsFirst": 69.46121,
+              "rmsSecond": 112.74043,
+              "delta80": 0.34098,
+              "delta2_160": 0.13882,
+              "band9to12": 16.63975
+            },
+            "B": {
+              "rmsFirst": 53.80928,
+              "rmsSecond": 84.92242,
+              "delta80": 0.14828,
+              "delta2_160": 0.05173,
+              "band9to12": 9.41672
+            }
+          },
+          "rmsSecondDropPercent": 24.674
+        },
+        {
+          "source": "O03",
+          "axis": "front",
+          "first": 1656,
+          "last": 1679,
+          "points": 27929,
+          "values": {
+            "A": {
+              "rmsFirst": 101.96774,
+              "rmsSecond": 166.91087,
+              "delta80": 0.48726,
+              "delta2_160": 0.37562,
+              "band9to12": 25.78433
+            },
+            "B": {
+              "rmsFirst": 75.36185,
+              "rmsSecond": 120.6621,
+              "delta80": 0.32226,
+              "delta2_160": 0.18215,
+              "band9to12": 15.04499
+            }
+          },
+          "rmsSecondDropPercent": 27.709
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1680,
+          "last": 1685,
+          "points": 17858,
+          "values": {
+            "A": {
+              "rmsFirst": 1.85011,
+              "rmsSecond": 3.12625,
+              "delta80": 1e-05,
+              "delta2_160": 0.0
+            },
+            "B": {
+              "rmsFirst": 1.85011,
+              "rmsSecond": 3.12625,
+              "delta80": 1e-05,
+              "delta2_160": 0.0
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1686,
+          "last": 1695,
+          "points": 28044,
+          "values": {
+            "A": {
+              "rmsFirst": 76.79804,
+              "rmsSecond": 116.59708,
+              "delta80": 0.26868,
+              "delta2_160": 0.19444
+            },
+            "B": {
+              "rmsFirst": 58.16345,
+              "rmsSecond": 82.41378,
+              "delta80": 0.18336,
+              "delta2_160": 0.06807
+            }
+          },
+          "rmsSecondDropPercent": 29.317
+        },
+        {
+          "source": "O03",
+          "axis": "front",
+          "first": 1696,
+          "last": 1727,
+          "points": 27929,
+          "values": {
+            "A": {
+              "rmsFirst": 102.51817,
+              "rmsSecond": 167.78522,
+              "delta80": 0.4879,
+              "delta2_160": 0.38179,
+              "band9to12": 25.75256
+            },
+            "B": {
+              "rmsFirst": 75.73395,
+              "rmsSecond": 121.27475,
+              "delta80": 0.32498,
+              "delta2_160": 0.18598,
+              "band9to12": 14.92367
+            }
+          },
+          "rmsSecondDropPercent": 27.72
+        }
+      ],
+      "exposureMs": {
+        "unmodified": {
+          "captureAndPngMedianMs": 233.19999998807907,
+          "captureAndPng95Ms": 290.80000001192093
+        },
+        "integrated": {
+          "captureAndPngMedianMs": 362.60000002384186,
+          "captureAndPng95Ms": 434.5999999642372
+        }
+      },
+      "studioMs": {
+        "p50": 434.0,
+        "p95": 718.3
+      },
+      "extraFP32MiB": 126.562,
+      "references": [
+        "native-pixels.json",
+        "plates/audit-native.json"
+      ]
+    },
+    "phone": {
+      "checked": 274,
+      "oldEqualsReplayWithFrozenGeometry": 274,
+      "studioEqualsIndependentProbe": 274,
+      "forwardReverse": 274,
+      "exposures": 49,
+      "changed": 237,
+      "ranges": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1656,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "withoutChange": [
+        [
+          1625,
+          1655
+        ],
+        [
+          1680,
+          1685
+        ]
+      ],
+      "protected": {
+        "pixels": 30544148,
+        "changed": 1,
+        "above2": 0,
+        "absSum": 1,
+        "peak": 1
+      },
+      "networkInstrument": {
+        "pixels": 24445937,
+        "changed": 0,
+        "above2": 0,
+        "absSum": 0,
+        "peak": 0
+      },
+      "relayLights": {
+        "pixels": 756362,
+        "changed": 0,
+        "above2": 0,
+        "absSum": 0,
+        "peak": 0
+      },
+      "housing": {
+        "pixels": 27801864,
+        "changed": 28675,
+        "above2": 6799,
+        "absSum": 55865,
+        "peak": 10
+      },
+      "outerLightRing": {
+        "pixels": 4493905,
+        "changed": 1491,
+        "above2": 928,
+        "absSum": 10887,
+        "peak": 63
+      },
+      "others": {
+        "pixels": 295738725,
+        "changed": 18868,
+        "above2": 13191,
+        "absSum": 73704,
+        "peak": 8
+      },
+      "frozenComparison": {
+        "allO02In21B": {
+          "pixels": 6853891,
+          "changed": 0
+        },
+        "f1645": {
+          "O02": {
+            "pixels": 326010,
+            "changed": 0
+          },
+          "O03main": null,
+          "O03side": null,
+          "anyChanged": 0,
+          "changedBounds": null
+        }
+      },
+      "motion": {
+        "worstAngularError": 1.7053025658242404e-13,
+        "worstSpeedError": 1.1102230246251565e-16,
+        "worstJoinError": 0,
+        "bothAxesAtEnd": 1356,
+        "guardPasses": 27894,
+        "measuredMovingPairs": 237,
+        "measuredMovingAngles": 23226,
+        "offscreenPairs": []
+      },
+      "temporal": [
+        {
+          "source": "O01",
+          "axis": "front",
+          "first": 216,
+          "last": 287,
+          "points": 24140,
+          "values": {
+            "A": {
+              "rmsFirst": 94.85503,
+              "rmsSecond": 154.32379,
+              "delta80": 0.40433,
+              "delta2_160": 0.34185,
+              "band9to12": 24.72737
+            },
+            "B": {
+              "rmsFirst": 70.05637,
+              "rmsSecond": 111.23087,
+              "delta80": 0.26074,
+              "delta2_160": 0.15294,
+              "band9to12": 15.40545
+            }
+          },
+          "rmsSecondDropPercent": 27.924
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1526,
+          "last": 1579,
+          "points": 28150,
+          "values": {
+            "A": {
+              "rmsFirst": 78.24373,
+              "rmsSecond": 125.24438,
+              "delta80": 0.30887,
+              "delta2_160": 0.2141,
+              "band9to12": 16.97234
+            },
+            "B": {
+              "rmsFirst": 62.38885,
+              "rmsSecond": 97.42718,
+              "delta80": 0.214,
+              "delta2_160": 0.11862,
+              "band9to12": 10.20887
+            }
+          },
+          "rmsSecondDropPercent": 22.21
+        },
+        {
+          "source": "O02",
+          "axis": "side",
+          "first": 1526,
+          "last": 1579,
+          "points": 26119,
+          "values": {
+            "A": {
+              "rmsFirst": 49.53983,
+              "rmsSecond": 79.30706,
+              "delta80": 0.15715,
+              "delta2_160": 0.0562,
+              "band9to12": 11.57734
+            },
+            "B": {
+              "rmsFirst": 39.4819,
+              "rmsSecond": 61.05369,
+              "delta80": 0.06914,
+              "delta2_160": 0.01581,
+              "band9to12": 6.67334
+            }
+          },
+          "rmsSecondDropPercent": 23.016
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1580,
+          "last": 1607,
+          "points": 21674,
+          "values": {
+            "A": {
+              "rmsFirst": 99.99559,
+              "rmsSecond": 162.21492,
+              "delta80": 0.46456,
+              "delta2_160": 0.38321,
+              "band9to12": 24.13307
+            },
+            "B": {
+              "rmsFirst": 75.96272,
+              "rmsSecond": 120.2907,
+              "delta80": 0.31463,
+              "delta2_160": 0.18708,
+              "band9to12": 14.72501
+            }
+          },
+          "rmsSecondDropPercent": 25.845
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1608,
+          "last": 1624,
+          "points": 21373,
+          "values": {
+            "A": {
+              "rmsFirst": 73.16821,
+              "rmsSecond": 110.73505,
+              "delta80": 0.23895,
+              "delta2_160": 0.19169
+            },
+            "B": {
+              "rmsFirst": 60.58659,
+              "rmsSecond": 87.56038,
+              "delta80": 0.19531,
+              "delta2_160": 0.08939
+            }
+          },
+          "rmsSecondDropPercent": 20.928
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1625,
+          "last": 1634,
+          "points": 13914,
+          "values": {
+            "A": {
+              "rmsFirst": 1.30883,
+              "rmsSecond": 1.85019,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            },
+            "B": {
+              "rmsFirst": 1.30883,
+              "rmsSecond": 1.85019,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1635,
+          "last": 1655,
+          "points": 18816,
+          "values": {
+            "A": {
+              "rmsFirst": 6.16657,
+              "rmsSecond": 9.35515,
+              "delta80": 5e-05,
+              "delta2_160": 0.0,
+              "band9to12": 2.26169
+            },
+            "B": {
+              "rmsFirst": 6.16657,
+              "rmsSecond": 9.35515,
+              "delta80": 5e-05,
+              "delta2_160": 0.0,
+              "band9to12": 2.26169
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O03",
+          "axis": "front",
+          "first": 1656,
+          "last": 1679,
+          "points": 27925,
+          "values": {
+            "A": {
+              "rmsFirst": 100.97245,
+              "rmsSecond": 165.21567,
+              "delta80": 0.48515,
+              "delta2_160": 0.36787,
+              "band9to12": 25.42719
+            },
+            "B": {
+              "rmsFirst": 74.90478,
+              "rmsSecond": 119.88641,
+              "delta80": 0.31926,
+              "delta2_160": 0.1788,
+              "band9to12": 14.89864
+            }
+          },
+          "rmsSecondDropPercent": 27.436
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1680,
+          "last": 1685,
+          "points": 13904,
+          "values": {
+            "A": {
+              "rmsFirst": 1.80334,
+              "rmsSecond": 2.7077,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            },
+            "B": {
+              "rmsFirst": 1.80334,
+              "rmsSecond": 2.7077,
+              "delta80": 0.0,
+              "delta2_160": 0.0
+            }
+          },
+          "rmsSecondDropPercent": 0.0
+        },
+        {
+          "source": "O02",
+          "axis": "front",
+          "first": 1686,
+          "last": 1695,
+          "points": 21338,
+          "values": {
+            "A": {
+              "rmsFirst": 75.47897,
+              "rmsSecond": 114.26447,
+              "delta80": 0.25875,
+              "delta2_160": 0.19741
+            },
+            "B": {
+              "rmsFirst": 57.69621,
+              "rmsSecond": 81.62125,
+              "delta80": 0.17587,
+              "delta2_160": 0.06948
+            }
+          },
+          "rmsSecondDropPercent": 28.568
+        },
+        {
+          "source": "O03",
+          "axis": "front",
+          "first": 1696,
+          "last": 1727,
+          "points": 27925,
+          "values": {
+            "A": {
+              "rmsFirst": 101.5201,
+              "rmsSecond": 166.0876,
+              "delta80": 0.48589,
+              "delta2_160": 0.37302,
+              "band9to12": 25.40959
+            },
+            "B": {
+              "rmsFirst": 75.26884,
+              "rmsSecond": 120.48555,
+              "delta80": 0.32194,
+              "delta2_160": 0.18263,
+              "band9to12": 14.77911
+            }
+          },
+          "rmsSecondDropPercent": 27.457
+        }
+      ],
+      "exposureMs": {
+        "unmodified": {
+          "captureAndPngMedianMs": 56.80000001192093,
+          "captureAndPng95Ms": 72
+        },
+        "integrated": {
+          "captureAndPngMedianMs": 106.5,
+          "captureAndPng95Ms": 186.89999997615814
+        }
+      },
+      "studioMs": {
+        "p50": 115.0,
+        "p95": 159.2
+      },
+      "extraFP32MiB": 31.641,
+      "references": [
+        "phone-pixels.json",
+        "phonePlates/audit-phone.json"
+      ]
+    }
+  },
+  "legacyShutters": {
+    "frames": 53,
+    "ranges": [
+      [
+        11,
+        26
+      ],
+      [
+        3391,
+        3427
+      ]
+    ],
+    "byteIdentical": 53,
+    "note": "按原 tools/render.mjs 压缩构建逐张同 SHA-256。未压缩观察器的 f19、f3417 初始差异在未改与已改副本中完全相同，以正式构建为准。"
+  },
+  "angularEvents": {
+    "1607": {
+      "exposures": 81,
+      "first": -348.93199849809395,
+      "last": -349.1485065918038,
+      "sweepDegrees": 12.404999999998847,
+      "speed": 1,
+      "gap": 0,
+      "closed": true,
+      "online": true
+    },
+    "1608": {
+      "exposures": 81,
+      "first": -349.1485065918038,
+      "last": -349.36501468551376,
+      "sweepDegrees": 12.405000000002104,
+      "speed": 1,
+      "gap": 0,
+      "closed": true,
+      "online": false
+    },
+    "1609": {
+      "exposures": 81,
+      "first": -349.36501468551376,
+      "last": -349.5807034736932,
+      "sweepDegrees": 12.358057250971994,
+      "speed": 0.98876953125,
+      "gap": 0.028888888888888888,
+      "closed": false,
+      "online": false
+    },
+    "1614": {
+      "exposures": 81,
+      "first": -350.35835656809263,
+      "last": -350.5156368007181,
+      "sweepDegrees": 9.011493530274263,
+      "speed": 0.68359375,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1616": {
+      "exposures": 81,
+      "first": -350.6539408600911,
+      "last": -350.772317294628,
+      "sweepDegrees": 6.782470092771774,
+      "speed": 0.5,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1623": {
+      "exposures": 81,
+      "first": -351.090736424635,
+      "last": -351.0962601296625,
+      "sweepDegrees": 0.31648498535011055,
+      "speed": 0.01123046875,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1624": {
+      "exposures": 81,
+      "first": -351.0962601296625,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0.04694274902359614,
+      "speed": 0,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1625": {
+      "exposures": 1,
+      "first": -351.0970794351929,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0,
+      "speed": 0,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1645": {
+      "exposures": 81,
+      "first": -351.0970794351929,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0,
+      "speed": 0,
+      "gap": 0.39,
+      "closed": false,
+      "online": false
+    },
+    "1680": {
+      "exposures": 1,
+      "first": -351.0970794351929,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0,
+      "speed": 0,
+      "gap": 0.39,
+      "closed": false,
+      "online": true
+    },
+    "1684": {
+      "exposures": 1,
+      "first": -351.0970794351929,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0,
+      "speed": 0,
+      "gap": 0.04055999999999995,
+      "closed": false,
+      "online": true
+    },
+    "1685": {
+      "exposures": 1,
+      "first": -351.0970794351929,
+      "last": -351.0970794351929,
+      "sweepDegrees": 0,
+      "speed": 0,
+      "gap": 0,
+      "closed": true,
+      "online": true
+    },
+    "1686": {
+      "exposures": 81,
+      "first": -351.0970794351929,
+      "last": -351.0991362620831,
+      "sweepDegrees": 0.11784749999892404,
+      "speed": 0.028000000000000004,
+      "gap": 0,
+      "closed": true,
+      "online": true
+    },
+    "1690": {
+      "exposures": 81,
+      "first": -351.20793157917234,
+      "last": -351.3000557730459,
+      "sweepDegrees": 5.278327500001518,
+      "speed": 0.5,
+      "gap": 0,
+      "closed": true,
+      "online": true
+    },
+    "1695": {
+      "exposures": 81,
+      "first": -351.9651686369227,
+      "last": -352.1796199037423,
+      "sweepDegrees": 12.287152499996665,
+      "speed": 1,
+      "gap": 0,
+      "closed": true,
+      "online": true
+    }
+  },
+  "shadowControl": {
+    "note": "f1578 竖版动桥非接合处有 1 个像素的各通道亮度 +1。独立复测仅去叶轮投影后该差值消失。生产补丁始终保留阴影。",
+    "hit": {
+      "u": 433,
+      "v": 1182,
+      "part": "O • moving bridge",
+      "world": [
+        -46.502811341635685,
+        1.9333186432841747,
+        3.9418525381110396
+      ],
+      "local": [
+        -0.20281134163568737,
+        -0.1666813567158254,
+        0.08185253811103976
+      ],
+      "distContact": 0.18709053952316107
+    },
+    "values": {
+      "oldPhone": [
+        156,
+        149,
+        137
+      ],
+      "phone": [
+        157,
+        150,
+        138
+      ],
+      "testShadowOld": [
+        158,
+        150,
+        138
+      ],
+      "testShadow": [
+        158,
+        150,
+        138
+      ]
+    },
+    "withoutRotorShadow": [
+      {
+        "tag": "testShadow",
+        "f": 1578,
+        "guardPixels": 97424,
+        "changed": 0
+      },
+      {
+        "tag": "testShadow",
+        "f": 1608,
+        "guardPixels": 426914,
+        "changed": 0
+      },
+      {
+        "tag": "testShadow",
+        "f": 1645,
+        "guardPixels": 198492,
+        "changed": 0
+      },
+      {
+        "tag": "testShadow4K",
+        "f": 1578,
+        "guardPixels": 390215,
+        "changed": 0
+      },
+      {
+        "tag": "testShadow4K",
+        "f": 1608,
+        "guardPixels": 2398651,
+        "changed": 0
+      },
+      {
+        "tag": "testShadow4K",
+        "f": 1645,
+        "guardPixels": 1138286,
+        "changed": 0
+      }
+    ]
+  },
+  "seamCheck": {
+    "worst": [
+      217,
+      220,
+      228,
+      231,
+      232,
+      235,
+      236,
+      246,
+      247,
+      250,
+      251,
+      260,
+      261,
+      263,
+      264
+    ],
+    "error81": {
+      "rms": 0.24458003772570228,
+      "p99Worst": 1,
+      "max": 4
+    },
+    "error161": {
+      "rms": 0.13356076481272858,
+      "p99Worst": 1,
+      "max": 2
+    },
+    "n": 23
+  },
+  "withoutFloatBlend": [
+    216,
+    235,
+    287,
+    1526,
+    1580,
+    1608,
+    1624,
+    1645,
+    1656,
+    1680,
+    1686,
+    1696,
+    1727,
+    19,
+    3417
+  ],
+  "videos": [
+    {
+      "file": "review/O01-04.mp4",
+      "frames": 72,
+      "fps": 24,
+      "sha256": "20e6ca6f5b4ee9f1bd91e1738c76bcf387a17dc7bea4fd3fdf0a125b9c0775b9"
+    },
+    {
+      "file": "review/O02-O03-20-22.mp4",
+      "frames": 202,
+      "fps": 24,
+      "sha256": "2b393aa0654ed9bbe7910ff90a51e61fccf56167471a375469834f74c44c5bf9"
+    },
+    {
+      "file": "review/O03-21B.mp4",
+      "frames": 21,
+      "fps": 24,
+      "sha256": "7a6a4de939b44b1638d02688687397284edc6c95989875c80d2337149fb63a79"
+    },
+    {
+      "file": "review/phone-04.mp4",
+      "frames": 72,
+      "fps": 24,
+      "sha256": "c26a4cf162d9a7eb34fe202f42caedcea0ff4f29389357674220d42161f8f063"
+    },
+    {
+      "file": "review/phone-20-22.mp4",
+      "frames": 202,
+      "fps": 24,
+      "sha256": "35a63b5b30e50e714b97366393218bc39e5d402df8ea865aa43154c66dd6b45f"
+    }
+  ],
+  "files": {
+    "rotor-all.patch": "051dd93b79520d349a77f883c53b08b7318f97992fa58e304da0491b83800d32",
+    "old.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "all.js": "7d322935047359697bd926853ba82d916e5967f145f5d5e8ca6371355835affe",
+    "verify.mjs": "b5dd395bd74885bae587ddef6f1e9991babe4238ca3ee0d0c291cf80963a808c",
+    "capture.js": "4195fa870f28a043ef7f65acdfd26efe83a08e7c266db9f402d8ee267053bd9e",
+    "probe.mjs": "a8913d465650a2f9f2cb12dae5b07aa64db685488d85a4e54b1f639752d2c788",
+    "measure_all.py": "82b4c96b7ef10fbedb953bd960e95f9c35d73f695f007c501dbdb4ef95d6519f",
+    "measure_bounds.py": "92efc6c20aca9a19a18ed5ffc1511fddb69064c4f129afa1425e13ee883484cf",
+    "ids.mjs": "9fee45e1e6c8f48c8d7f65c90e097137fe5fd1a6c4e8e513d470823b907b7baa",
+    "metrics.py": "73be800f1011f20c36b009332da71978c95d26f3d51bbaed77804e09fe0fdd1e",
+    "density.json": "f1736c946b7771c99d9a992225434970b28adc37c82c8ae942c3825deb2fb19f",
+    "investigate.mjs": "d4050ec84e961279a0d6e3c8bc4cb1c71b3b0b3929b6c98aa7207b859e667c86",
+    "audit.py": "270d89b3afc87b9bda711213cecb0bde8c35f213e672222dc076281fb4be2ecc",
+    "review.sh": "3c9bab4ea1c91ffce1a7c5523a4db8826577119525e10ec01f9de14d25b8d272",
+    "run-studio.sh": "925d9a8caee2b59d10f89fa238b2fba4111a3d8269ccbaa147e5b416331e6b6c",
+    "replay.json": "538eba82964cea0b1bb65814abac378f4a6966e414fffb793605a2d8be42fb51",
+    "native-pixels.json": "8000ea44e4b70159dabbeb3df55a51adfde5f8523f0fe23150a633c639023aa0",
+    "phone-pixels.json": "88c7ad913fab91c8bcbff22a84918a30989282770b48beddf73d313b80fa31e0",
+    "legacy/legacy-shutters.json": "5d5815a3e7c4abe1cf42d22ec7a5849edab606fac1ecf6cf1d034e7990ed8f94",
+    "plates/audit-native.json": "876e173447f17381befba50fe61177339eee768b943fc35edcd36a4c5ed3acc8",
+    "phonePlates/audit-phone.json": "c51fb8688dd8bec49ec974868e3951058c408a1ff280f0029e67da8ce827f1ec"
+  }
+}

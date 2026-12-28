@@ -1,0 +1,194 @@
+{
+  "origin": "data/state.json",
+  "sha256": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+  "dayIndex": "days[sol - 1]",
+  "model": "模拟重建。机械动作按帧，人口、储量和供给占比按对应火星日的日结账。",
+  "first": {
+    "sol": 1,
+    "active": [
+      "T01"
+    ],
+    "population": 4
+  },
+  "E13": {
+    "event": {
+      "id": "E13",
+      "peak": 631,
+      "end": 636,
+      "people": 0,
+      "food": 0,
+      "kind": "fault",
+      "start": 631,
+      "targets": [
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "title": "三路汇流排隔离",
+      "description": "P04、P05、P06 停发，独立储电仍可用。Sol 637 恢复。"
+    },
+    "unit": "kWh",
+    "days": [
+      {
+        "sol": 630,
+        "offline": [],
+        "open": 9600,
+        "close": 9600,
+        "netChange": 0,
+        "generated": 6738.877432,
+        "load": 4566.9945252,
+        "spill": 2171.8829068000014,
+        "unmet": 0
+      },
+      {
+        "sol": 631,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 9600,
+        "close": 8883.7925788,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 632,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 8883.7925788,
+        "close": 8167.585157599999,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 633,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 8167.585157599999,
+        "close": 7451.377736399998,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 634,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 7451.377736399998,
+        "close": 6735.170315199997,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 635,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 6735.170315199997,
+        "close": 6018.962893999997,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 636,
+        "offline": [
+          "P04",
+          "P05",
+          "P06"
+        ],
+        "open": 6018.962893999997,
+        "close": 5302.755472799996,
+        "netChange": -716.2074212,
+        "generated": 3850.787104,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 637,
+        "offline": [],
+        "open": 5302.755472799996,
+        "close": 7474.638379599997,
+        "netChange": 2171.8829068,
+        "generated": 6738.877432,
+        "load": 4566.9945252,
+        "spill": 0,
+        "unmet": 0
+      },
+      {
+        "sol": 638,
+        "offline": [],
+        "open": 7474.638379599997,
+        "close": 9600,
+        "netChange": 2125.3616204,
+        "generated": 6738.877432,
+        "load": 4566.9945252,
+        "spill": 46.521286399998644,
+        "unmet": 0
+      }
+    ]
+  },
+  "E18": {
+    "event": {
+      "id": "E18",
+      "peak": 967,
+      "end": 967,
+      "people": 16,
+      "food": 3000,
+      "kind": "supply",
+      "start": 967,
+      "targets": [
+        "D02"
+      ],
+      "title": "D02 · 16 人抵达",
+      "description": "近火轨道接驳船在 D02 降落。16 人当天入住，3000 kg 预置干粮一次入库。"
+    },
+    "openingPeople": 112,
+    "closingPeople": 128,
+    "dryKg": 3000
+  },
+  "sol1000": {
+    "people": 128,
+    "modules": 62,
+    "matureGreenhouses": 12,
+    "producedKg": 15.2890698,
+    "demandKg": 81.5417056,
+    "localShare": 0.1875,
+    "shortfallKg": 0
+  },
+  "housing": {
+    "confirmedMatureOn983": 12,
+    "bedsSol987": 136,
+    "bedsSol988": 148,
+    "commissionedSol988": [
+      "H12"
+    ],
+    "increasedBeds": 12
+  }
+}

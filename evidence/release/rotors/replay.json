@@ -1,0 +1,543 @@
+{
+  "status": "PASS",
+  "scope": "逐帧渲染与 GPU 绘制后实姿。控制项比对末端矩阵、日表、相机、灯和触点，同时逐样检查静态件未动。角度以独立积分公式验算。",
+  "files": {
+    "old.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "all.js": "7d322935047359697bd926853ba82d916e5967f145f5d5e8ca6371355835affe",
+    "rotor-all.patch": "051dd93b79520d349a77f883c53b08b7318f97992fa58e304da0491b83800d32",
+    "root/scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+    "root/film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "root/film/camera.js": "024d8d21a78536f1b5b32fefc9d53fb56745907735a4a0bd7e8dbdaee7caeaeb",
+    "root/data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "capture.js": "4195fa870f28a043ef7f65acdfd26efe83a08e7c266db9f402d8ee267053bd9e",
+    "ids.mjs": "9fee45e1e6c8f48c8d7f65c90e097137fe5fd1a6c4e8e513d470823b907b7baa",
+    "verify.mjs": "b5dd395bd74885bae587ddef6f1e9991babe4238ca3ee0d0c291cf80963a808c"
+  },
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "browser": "159.0.8154.113",
+  "profiles": [
+    {
+      "profile": "native",
+      "frames": 274,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "exposures": 81,
+      "forwardReverse": 274,
+      "holdPixelsEqual": 274,
+      "oldPlateMatches": 274,
+      "exposed": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1635,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "affected": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1635,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "bypass": [
+        [
+          1625,
+          1634
+        ],
+        [
+          1680,
+          1685
+        ]
+      ],
+      "offscreenPairs": [
+        [
+          "O03",
+          1550
+        ]
+      ],
+      "guardPasses": 51078,
+      "bothAxesAtEnd": 1356,
+      "worstAngularError": 1.7053025658242404e-13,
+      "worstSpeedError": 1.1102230246251565e-16,
+      "worstJoinError": 0,
+      "measuredMovingPairs": 283,
+      "measuredMovingAngles": 45846,
+      "contacts": {
+        "1607": {
+          "exposures": 81,
+          "first": -348.93199849809395,
+          "last": -349.1485065918038,
+          "sweepDegrees": 12.404999999998847,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1608": {
+          "exposures": 81,
+          "first": -349.1485065918038,
+          "last": -349.36501468551376,
+          "sweepDegrees": 12.405000000002104,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": false
+        },
+        "1609": {
+          "exposures": 81,
+          "first": -349.36501468551376,
+          "last": -349.5807034736932,
+          "sweepDegrees": 12.358057250971994,
+          "speed": 0.98876953125,
+          "gap": 0.028888888888888888,
+          "closed": false,
+          "online": false
+        },
+        "1614": {
+          "exposures": 81,
+          "first": -350.35835656809263,
+          "last": -350.5156368007181,
+          "sweepDegrees": 9.011493530274263,
+          "speed": 0.68359375,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1616": {
+          "exposures": 81,
+          "first": -350.6539408600911,
+          "last": -350.772317294628,
+          "sweepDegrees": 6.782470092771774,
+          "speed": 0.5,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1623": {
+          "exposures": 81,
+          "first": -351.090736424635,
+          "last": -351.0962601296625,
+          "sweepDegrees": 0.31648498535011055,
+          "speed": 0.01123046875,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1624": {
+          "exposures": 81,
+          "first": -351.0962601296625,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0.04694274902359614,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1625": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1645": {
+          "exposures": 81,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1680": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": true
+        },
+        "1684": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.04055999999999995,
+          "closed": false,
+          "online": true
+        },
+        "1685": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1686": {
+          "exposures": 81,
+          "first": -351.0970794351929,
+          "last": -351.0991362620831,
+          "sweepDegrees": 0.11784749999892404,
+          "speed": 0.028000000000000004,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1690": {
+          "exposures": 81,
+          "first": -351.20793157917234,
+          "last": -351.3000557730459,
+          "sweepDegrees": 5.278327500001518,
+          "speed": 0.5,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1695": {
+          "exposures": 81,
+          "first": -351.9651686369227,
+          "last": -352.1796199037423,
+          "sweepDegrees": 12.287152499996665,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        }
+      },
+      "examples": {
+        "O03": {
+          "frame": 1645,
+          "first": -365.08607534928063,
+          "last": -365.30703403258315,
+          "exposures": 81,
+          "front": 1425,
+          "side": 11890
+        }
+      },
+      "neighbors": [
+        215,
+        288,
+        1525,
+        1728,
+        19,
+        3417
+      ],
+      "legacyFirstPass": [
+        19,
+        3417
+      ],
+      "cost": {
+        "unmodified": {
+          "captureAndPngMedianMs": 233.19999998807907,
+          "captureAndPng95Ms": 290.80000001192093
+        },
+        "integrated": {
+          "captureAndPngMedianMs": 362.60000002384186,
+          "captureAndPng95Ms": 434.5999999642372
+        }
+      },
+      "affectedCount": 258,
+      "exposedCount": 258,
+      "bypassCount": 16
+    },
+    {
+      "profile": "phone",
+      "frames": 274,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "exposures": 49,
+      "forwardReverse": 274,
+      "holdPixelsEqual": 274,
+      "oldPlateMatches": 0,
+      "exposed": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1656,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "affected": [
+        [
+          216,
+          287
+        ],
+        [
+          1526,
+          1624
+        ],
+        [
+          1656,
+          1679
+        ],
+        [
+          1686,
+          1727
+        ]
+      ],
+      "bypass": [
+        [
+          1625,
+          1655
+        ],
+        [
+          1680,
+          1685
+        ]
+      ],
+      "offscreenPairs": [],
+      "guardPasses": 27894,
+      "bothAxesAtEnd": 1356,
+      "worstAngularError": 1.7053025658242404e-13,
+      "worstSpeedError": 1.1102230246251565e-16,
+      "worstJoinError": 0,
+      "measuredMovingPairs": 237,
+      "measuredMovingAngles": 23226,
+      "contacts": {
+        "1607": {
+          "exposures": 49,
+          "first": -348.93199849809395,
+          "last": -349.1485065918038,
+          "sweepDegrees": 12.404999999998847,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1608": {
+          "exposures": 49,
+          "first": -349.1485065918038,
+          "last": -349.36501468551376,
+          "sweepDegrees": 12.405000000002104,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": false
+        },
+        "1609": {
+          "exposures": 49,
+          "first": -349.36501468551376,
+          "last": -349.5807034736932,
+          "sweepDegrees": 12.358057250971994,
+          "speed": 0.98876953125,
+          "gap": 0.028888888888888888,
+          "closed": false,
+          "online": false
+        },
+        "1614": {
+          "exposures": 49,
+          "first": -350.35835656809263,
+          "last": -350.5156368007181,
+          "sweepDegrees": 9.011493530274263,
+          "speed": 0.68359375,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1616": {
+          "exposures": 49,
+          "first": -350.6539408600911,
+          "last": -350.772317294628,
+          "sweepDegrees": 6.782470092771774,
+          "speed": 0.5,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1623": {
+          "exposures": 49,
+          "first": -351.090736424635,
+          "last": -351.0962601296625,
+          "sweepDegrees": 0.31648498535011055,
+          "speed": 0.01123046875,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1624": {
+          "exposures": 49,
+          "first": -351.0962601296625,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0.04694274902359614,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1625": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1645": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": false
+        },
+        "1680": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.39,
+          "closed": false,
+          "online": true
+        },
+        "1684": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0.04055999999999995,
+          "closed": false,
+          "online": true
+        },
+        "1685": {
+          "exposures": 1,
+          "first": -351.0970794351929,
+          "last": -351.0970794351929,
+          "sweepDegrees": 0,
+          "speed": 0,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1686": {
+          "exposures": 49,
+          "first": -351.0970794351929,
+          "last": -351.0991362620831,
+          "sweepDegrees": 0.11784749999892404,
+          "speed": 0.028000000000000004,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1690": {
+          "exposures": 49,
+          "first": -351.20793157917234,
+          "last": -351.3000557730459,
+          "sweepDegrees": 5.278327500001518,
+          "speed": 0.5,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        },
+        "1695": {
+          "exposures": 49,
+          "first": -351.9651686369227,
+          "last": -352.1796199037423,
+          "sweepDegrees": 12.287152499996665,
+          "speed": 1,
+          "gap": 0,
+          "closed": true,
+          "online": true
+        }
+      },
+      "examples": {
+        "O03": {
+          "frame": 1645,
+          "first": -365.30703403258315,
+          "last": -365.30703403258315,
+          "exposures": 1,
+          "front": 0,
+          "side": 0
+        }
+      },
+      "neighbors": [
+        215,
+        288,
+        1525,
+        1728
+      ],
+      "legacyFirstPass": [],
+      "cost": {
+        "unmodified": {
+          "captureAndPngMedianMs": 56.80000001192093,
+          "captureAndPng95Ms": 72
+        },
+        "integrated": {
+          "captureAndPngMedianMs": 106.5,
+          "captureAndPng95Ms": 186.89999997615814
+        }
+      },
+      "affectedCount": 237,
+      "exposedCount": 237,
+      "bypassCount": 37
+    }
+  ],
+  "withoutFloatBlend": [
+    216,
+    235,
+    287,
+    1526,
+    1580,
+    1608,
+    1624,
+    1645,
+    1656,
+    1680,
+    1686,
+    1696,
+    1727,
+    19,
+    3417
+  ]
+}

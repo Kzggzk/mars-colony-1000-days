@@ -1,0 +1,581 @@
+{
+  "status": "PASS",
+  "hash": "5056fb1db1dbe8fd8686ab3dee10f76da211e316667172744d37550ef31b660a",
+  "clock": 24,
+  "rate": 48000,
+  "contacts": 278,
+  "probes": [
+    {
+      "mode": "film",
+      "target": "T01",
+      "member": null,
+      "screens": 1,
+      "id": "T01",
+      "xyz": [
+        1.185,
+        1.69,
+        7.144
+      ],
+      "dist": 2.0374861643829836,
+      "pan": 0.1191681404074432,
+      "ms": 8.489525684929099,
+      "highMs": 8.149944657531934,
+      "walls": 0,
+      "gain": 0.8322141648790442,
+      "high": 0.8804317337587123,
+      "eye": [
+        1.716482061182808,
+        1.9289327346742626,
+        9.096380044200933
+      ],
+      "frame": 20,
+      "sol": 1,
+      "name": "T01 contact",
+      "sample": 42240,
+      "directArrival": 42647,
+      "online": false
+    },
+    {
+      "mode": "film",
+      "target": "T01",
+      "member": null,
+      "screens": 1,
+      "id": "T01",
+      "xyz": [
+        1.185,
+        1.69,
+        7.144
+      ],
+      "dist": 2.0374861643829836,
+      "pan": 0.1191681404074432,
+      "ms": 8.489525684929099,
+      "highMs": 8.149944657531934,
+      "walls": 0,
+      "gain": 0.8322141648790442,
+      "high": 0.8804317337587123,
+      "eye": [
+        1.716482061182808,
+        1.9289327346742626,
+        9.096380044200933
+      ],
+      "frame": 20,
+      "sol": 1,
+      "name": "T01 contact",
+      "sample": 42240,
+      "directArrival": 42647,
+      "online": false
+    },
+    {
+      "mode": "inspection",
+      "target": "I02",
+      "member": null,
+      "screens": 1,
+      "id": "I02",
+      "xyz": [
+        -71.79,
+        2.53,
+        -20.13
+      ],
+      "dist": 19.128562413312718,
+      "pan": -0.15984596300845413,
+      "ms": 79.70234338880299,
+      "highMs": 76.51424965325087,
+      "walls": 0,
+      "gain": 0.35857951481948525,
+      "high": 0.30254200524661784,
+      "eye": [
+        -59,
+        8,
+        -7
+      ],
+      "frame": 981,
+      "sol": 229,
+      "name": "设备位置",
+      "sample": null,
+      "directArrival": null,
+      "online": false
+    },
+    {
+      "mode": "multi",
+      "target": "I02",
+      "member": null,
+      "screens": 4,
+      "id": "I02",
+      "xyz": [
+        -71.79,
+        2.53,
+        -20.13
+      ],
+      "dist": 3.671471094806546,
+      "pan": 0,
+      "ms": 15.297796228360609,
+      "highMs": 14.685884379226184,
+      "walls": 0,
+      "gain": 0.7349772983176137,
+      "high": 0.7949572467670303,
+      "eye": [
+        -72.45,
+        2.82,
+        -16.53
+      ],
+      "frame": 981,
+      "sol": 229,
+      "name": "设备位置",
+      "sample": null,
+      "directArrival": null,
+      "online": false
+    },
+    {
+      "mode": "macro",
+      "target": "I02",
+      "member": null,
+      "screens": 1,
+      "id": "I02",
+      "xyz": [
+        -71.79,
+        2.53,
+        -20.13
+      ],
+      "dist": 5.719763981144674,
+      "pan": 0.2731591965212026,
+      "ms": 23.832349921436144,
+      "highMs": 22.879055924578697,
+      "walls": 0,
+      "gain": 0.6422550039436656,
+      "high": 0.6994330163278754,
+      "eye": [
+        -73.65,
+        2.84,
+        -14.73
+      ],
+      "frame": 1629,
+      "sol": 446,
+      "name": "设备位置",
+      "sample": null,
+      "directArrival": null,
+      "online": true
+    },
+    {
+      "mode": "film",
+      "target": "D02",
+      "member": null,
+      "screens": 1,
+      "id": "D02",
+      "xyz": [
+        129.7264527368531,
+        0.2145,
+        98.7264527368531
+      ],
+      "dist": 6.751709142231198,
+      "pan": -0.2427352132038904,
+      "ms": 28.132121425963327,
+      "highMs": 27.006836568924793,
+      "walls": 0,
+      "gain": 0.6042592996513313,
+      "high": 0.6557459598355165,
+      "eye": [
+        127.47085091956444,
+        6.172923973101514,
+        96.49149847783535
+      ],
+      "frame": 2710,
+      "sol": 872,
+      "name": "E16 strut 1",
+      "sample": 5420000,
+      "directArrival": 5421350,
+      "online": false
+    },
+    {
+      "mode": "section",
+      "target": "P10",
+      "member": null,
+      "screens": 1,
+      "id": "P10",
+      "xyz": [
+        167.4,
+        1.46,
+        58.57
+      ],
+      "dist": 12.390177561278126,
+      "pan": -0.061884063400607106,
+      "ms": 51.62573983865886,
+      "highMs": 49.5607102451125,
+      "walls": 0,
+      "gain": 0.4588020056734165,
+      "high": 0.4609866949969869,
+      "eye": [
+        172,
+        11,
+        65
+      ],
+      "frame": 3000,
+      "sol": 946,
+      "name": "设备位置",
+      "sample": null,
+      "directArrival": null,
+      "online": true
+    },
+    {
+      "mode": "whole",
+      "target": "P10",
+      "member": null,
+      "screens": 1,
+      "id": "P10",
+      "xyz": [
+        164,
+        6.8,
+        56.224000000000004
+      ],
+      "dist": 241.10132786354777,
+      "pan": 0.5664625392472955,
+      "ms": 1004.5888660981158,
+      "highMs": 964.4053114541911,
+      "walls": 0,
+      "gain": 0.05017805933438338,
+      "high": 2.855544832740786e-7,
+      "eye": [
+        155.1693200383584,
+        173.92813970650735,
+        229.77530165810683
+      ],
+      "frame": 3358,
+      "sol": 1000,
+      "name": "P10 array answer",
+      "sample": 6692160,
+      "directArrival": 6740380,
+      "online": true
+    },
+    {
+      "mode": "pov",
+      "target": "D02",
+      "member": "C128",
+      "screens": 1,
+      "id": "D02",
+      "xyz": [
+        126,
+        1.4810220363721722,
+        95
+      ],
+      "dist": 5.261923052981846,
+      "pan": 0.2000434329092675,
+      "ms": 21.92467938742436,
+      "highMs": 21.047692211927384,
+      "walls": 0,
+      "gain": 0.6607816566238365,
+      "high": 0.7197364390865938,
+      "eye": [
+        127.46996038029171,
+        6.309310469589705,
+        96.48818060111407
+      ],
+      "frame": 3083,
+      "sol": 967,
+      "name": "E18 peak compression",
+      "sample": 6162000,
+      "directArrival": 6163052,
+      "online": false
+    },
+    {
+      "mode": "film",
+      "target": "T01",
+      "member": null,
+      "screens": 1,
+      "id": "T01",
+      "xyz": [
+        0.7819963136823187,
+        1.7749444384776856,
+        7.144
+      ],
+      "dist": 2.2613979024009696,
+      "pan": -0.1193000606865503,
+      "ms": 9.42249126000404,
+      "highMs": 9.045591609603878,
+      "walls": 0,
+      "gain": 0.8173069370130867,
+      "high": 0.8681963598330689,
+      "eye": [
+        1.825,
+        1.98,
+        9.14
+      ],
+      "frame": 0,
+      "sol": 1,
+      "name": "T01 guide",
+      "sample": 20160,
+      "directArrival": 20612,
+      "online": false
+    },
+    {
+      "mode": "film",
+      "target": "I01",
+      "member": null,
+      "screens": 1,
+      "id": "I01",
+      "xyz": [
+        -48,
+        3.9,
+        -24
+      ],
+      "dist": 23.000127619635112,
+      "pan": 0,
+      "ms": 95.83386508181297,
+      "highMs": 92.00051047854045,
+      "walls": 0,
+      "gain": 0.3192873550281888,
+      "high": 0.23751892458299714,
+      "eye": [
+        -36.29571108521233,
+        8.527228841393526,
+        -4.748915750845189
+      ],
+      "frame": 208,
+      "sol": 12,
+      "name": "well piston",
+      "sample": 405600,
+      "directArrival": 410200,
+      "online": true
+    },
+    {
+      "mode": "pov",
+      "target": "D02",
+      "member": "C128",
+      "screens": 1,
+      "id": "D02",
+      "xyz": [
+        129.7264527368531,
+        0.2145,
+        98.7264527368531
+      ],
+      "dist": 7.148059649241769,
+      "pan": -0.22651076243670165,
+      "ms": 29.783581871840703,
+      "highMs": 28.592238596967075,
+      "walls": 0,
+      "gain": 0.5908945005367607,
+      "high": 0.6397014293782606,
+      "eye": [
+        127.47204790858908,
+        6.622974619912397,
+        96.5029715326697
+      ],
+      "frame": 3076,
+      "sol": 967,
+      "name": "E18 strut 1",
+      "sample": 6160000,
+      "directArrival": 6161430,
+      "online": false
+    }
+  ],
+  "runs": [
+    {
+      "view": 28,
+      "mutedOriginal": true,
+      "playing": true,
+      "head": 32,
+      "stalls": 0,
+      "emitted": 28,
+      "active": 4,
+      "rate": 48000,
+      "time": 1.072,
+      "origin": 0.048
+    }
+  ],
+  "viewports": [
+    {
+      "w": 1440,
+      "documentWidth": 1440,
+      "rowWidth": 1380,
+      "inner": 1380,
+      "rowEnd": 1409.765625,
+      "gap": 10,
+      "button": 42,
+      "readout": 162
+    },
+    {
+      "w": 1080,
+      "documentWidth": 1080,
+      "rowWidth": 1046,
+      "inner": 1046,
+      "rowEnd": 1063,
+      "gap": 5,
+      "button": 42,
+      "readout": 51
+    },
+    {
+      "w": 850,
+      "documentWidth": 850,
+      "rowWidth": 816,
+      "inner": 816,
+      "rowEnd": 833,
+      "gap": 5,
+      "button": 42,
+      "readout": 51
+    },
+    {
+      "w": 720,
+      "documentWidth": 720,
+      "rowWidth": 694,
+      "inner": 694,
+      "rowEnd": 707,
+      "gap": 19.40625,
+      "button": 34,
+      "readout": 51
+    },
+    {
+      "w": 620,
+      "documentWidth": 620,
+      "rowWidth": 594,
+      "inner": 594,
+      "rowEnd": 607,
+      "gap": 17.09375,
+      "button": 30,
+      "readout": 51
+    },
+    {
+      "w": 500,
+      "documentWidth": 500,
+      "rowWidth": 474,
+      "inner": 474,
+      "rowEnd": 487,
+      "gap": 5.09375,
+      "button": 30,
+      "readout": 51
+    },
+    {
+      "w": 421,
+      "documentWidth": 421,
+      "rowWidth": 395,
+      "inner": 395,
+      "rowEnd": 408,
+      "gap": 1.59375,
+      "button": 30,
+      "readout": 51
+    },
+    {
+      "w": 414,
+      "documentWidth": 414,
+      "rowWidth": 388,
+      "inner": 388,
+      "rowEnd": 401,
+      "gap": 5.5,
+      "button": 30,
+      "readout": 51
+    },
+    {
+      "w": 390,
+      "documentWidth": 390,
+      "rowWidth": 364,
+      "inner": 364,
+      "rowEnd": 377,
+      "gap": 2.5,
+      "button": 30,
+      "readout": 51
+    },
+    {
+      "w": 360,
+      "documentWidth": 360,
+      "rowWidth": 342,
+      "inner": 342,
+      "rowEnd": 351,
+      "gap": 4,
+      "button": 28,
+      "readout": 51
+    },
+    {
+      "w": 320,
+      "documentWidth": 320,
+      "rowWidth": 302,
+      "inner": 302,
+      "rowEnd": 311,
+      "gap": 2.15625,
+      "button": 28,
+      "readout": 51
+    }
+  ],
+  "exports": [
+    {
+      "first": 0,
+      "last": 47,
+      "style": "original",
+      "filename": "original.mp4",
+      "sha256": "8cb16e217d010b8054e92d6e328d8cdedb0354004ee07385807c71b4d7b931e7",
+      "exported": {
+        "frames": 48,
+        "lag": 2112,
+        "correlation": 0.9940991873071678,
+        "audio": "mp4a.40.2",
+        "video": "avc1.42001f",
+        "bytes": 2298306,
+        "sound": "site"
+      },
+      "decodedSamples": 96192,
+      "syncAfterEdit": [
+        {
+          "lag": 0,
+          "correlation": 0.9940991873071678
+        },
+        {
+          "lag": 0,
+          "correlation": 0.9941627959989833
+        }
+      ]
+    },
+    {
+      "first": 208,
+      "last": 255,
+      "style": "orbit",
+      "filename": "orbit.mp4",
+      "sha256": "8781012df3db34765e756facabe34af84a148baf6d776cc227133191161c1a30",
+      "exported": {
+        "frames": 48,
+        "lag": 2112,
+        "correlation": 0.995939957958392,
+        "audio": "mp4a.40.2",
+        "video": "avc1.42001f",
+        "bytes": 2248256,
+        "sound": "site"
+      },
+      "decodedSamples": 96192,
+      "syncAfterEdit": [
+        {
+          "lag": 0,
+          "correlation": 0.995939957958392
+        },
+        {
+          "lag": 0,
+          "correlation": 0.9955978349854948
+        }
+      ]
+    },
+    {
+      "first": 3076,
+      "last": 3123,
+      "style": "cabin",
+      "filename": "cabin.mp4",
+      "sha256": "db26ad2108b1a7b8562a26ac9a95c20d9dc6fb543598133f0e2e01ef4c54801d",
+      "exported": {
+        "frames": 48,
+        "lag": 2112,
+        "correlation": 0.9901246045748178,
+        "audio": "mp4a.40.2",
+        "video": "avc1.42001f",
+        "bytes": 1283763,
+        "sound": "site"
+      },
+      "decodedSamples": 96192,
+      "syncAfterEdit": [
+        {
+          "lag": 0,
+          "correlation": 0.9901246045748178
+        },
+        {
+          "lag": 0,
+          "correlation": 0.9925216573377675
+        }
+      ]
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "network": [],
+  "errors": []
+}

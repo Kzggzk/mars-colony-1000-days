@@ -1,0 +1,101 @@
+{
+  "study": "Final 2x control + 4x production, no ID helper or lookup tables injected",
+  "old": "ad49997, separate references.json",
+  "A": {
+    "21": "899c1d3ee6d2cf75cc1f9f0d30bd431abfc3eef58d2115bdf8298e31c34d2aa9",
+    "71": "7f48acb51952d021d56f255835474e48c25e0b5f2c48212733c66522c9a893d6",
+    "72": "161888528b6df9b1454e3a08f11fb4d04fee14ea17d339a85741e8b64de26bcb",
+    "329": "85055f10fc387d49db92d591895d330004cfacac549432b51fbc0faf1fa6f82a",
+    "566": "b20ce1965bdf4a80ed0a5c962db5e1781dff2ff76f33af1f97defc968160f3f9",
+    "2006": "eddbf213e4501250b084fc32991acfce05cddb2c4657702e274977a3327ec17e",
+    "2252": "6d202d41dfd94b7ee07478a2b54d587ca715860436971ecaa9d327c39bf47e94",
+    "2897": "9cba9b3a24d8b1e49df8516f1fb3624eeb2ebeb55157d28d601fc30e03bcc6f4",
+    "3034": "38fe23214cfc33f46ca368285840806b39b4f489230b45976cf08d802258ef86",
+    "3168": "64f687f6922fc3e7e5b13cad7d5eb8ada52bb0e618254a1c73868ec06f2e5cc2",
+    "3358": "c01debc9c1e3ea0539730920d84d339366ece6d519d277189775b756a475b1ff",
+    "3384": "6b46a6efd3e25594e06f14309118506136fd749bb5ca756204a5ef7f32f3c666"
+  },
+  "B": {
+    "21": "54256870b25b9d0f7fd073f81ef07ae030c441d20df19b7e41ab9b9546e9516c",
+    "71": "ad7f2d55f40441324a43d7a101dca0a26a3a47850fa8a99f57f944dc92f6a120",
+    "72": "3261af95c5b2e1c4dadd53b89b9c5802fee4cd19b28331e7fd1d50bc782a9b2d",
+    "329": "f8c44ad84e2d65d7bc5b2e8e25a5e3dcaae3ee49cafee6e32ca4aeed5fc9d421",
+    "566": "bda8ae10a3225b458a58761983b543f078e81aa7e99ca9c0836afb629fc96478",
+    "2006": "675f6eb45a398fcab5e151ea62e3ffb423e9153e2d947098875ead130dbc0ec5",
+    "2252": "eb4f2c0b442499d876a91d502b539b3b566fb9e53673d83a62190775ebcbe069",
+    "2897": "c5655358a5f7483d5a7a5b4394064359891b3150ef0eb5749e089c53fa95c9a8",
+    "3034": "b0601329129d5d7c6ba5a5dd8899f7f77c20cc59b1fb2009f1e95142addcbac8",
+    "3168": "54fd9e3c8dbb868ef1197ce6a68fd7c63ffb1523d3d36d0d36d1c1bbeed4d20e",
+    "3358": "656d5ef81214523454167ef885636d8e8869fc8f3e70606f60aeaad6045b5c08",
+    "3384": "55d34a110aab45cb8dbf6c28119accf0753f7f3f209ed5b749f3e5cfe1bc48e9"
+  },
+  "lateB": {},
+  "ordered4": {
+    "21": "4b4dc164f4b27345aa4ad77c9377cc9fb0009ce779b8225e17dfb1a90a98da26",
+    "71": "ed2e2f356a264db4ea64fbf538aa901753090663fc45bbd534f43b746bace277",
+    "72": "9104a7963168c7b74698c58548f5bc81637e6cf4998152cb0d1a8d1c5154aafb",
+    "329": "fbdb64fcdf45501aa219d7cdd9adeb5f1915ed0bb5dab59dd214a0004db92b90",
+    "566": "0a85c497c2054a4260f4bdbe058f719e5d4086b0f1b72d8a6e08ed8318707d30",
+    "2006": "6742c86c19b30791a33c0b1a48fbc1ecdf2b589b999f1e29d25b9dc3f1000304",
+    "2252": "d14b5f89b5e8174a8c18674d5e972e07ade692704377f9e3164fb2118ff370ee",
+    "2897": "c9d587419629bda164ec3b179e8fc8d530197a4af29e69416788e6a368c38fe4",
+    "3034": "de2b6e84bce600aae353c57b77ba0c83c2b820a05f35586b03cdb09ec5c16614",
+    "3168": "b59006f4c8594fa331c3ebe71ccc5a23660523e29bdb881f0058f70898dc7662",
+    "3358": "fa0eca8575895651c2c6b16c425d7a3eb9f68b7b550b5ee7aae9ae76a9627a71",
+    "3384": "f3fcdc2c342257f26c304b0683110412a5ea03d3487799c87a4be11c5e46ebdc"
+  },
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "instantB": "ca15ab19dc17e648559611ecc137fe2675a5a1a7778f337b727ffb6593d336b1",
+  "productionFrames": [
+    {
+      "frame": 21,
+      "identical": true
+    },
+    {
+      "frame": 71,
+      "identical": true
+    },
+    {
+      "frame": 72,
+      "identical": true
+    },
+    {
+      "frame": 329,
+      "identical": true
+    },
+    {
+      "frame": 566,
+      "identical": true
+    },
+    {
+      "frame": 2006,
+      "identical": true
+    },
+    {
+      "frame": 2252,
+      "identical": true
+    },
+    {
+      "frame": 2897,
+      "identical": true
+    },
+    {
+      "frame": 3034,
+      "identical": true
+    },
+    {
+      "frame": 3168,
+      "identical": true
+    },
+    {
+      "frame": 3358,
+      "identical": true
+    },
+    {
+      "frame": 3384,
+      "identical": true
+    }
+  ]
+}

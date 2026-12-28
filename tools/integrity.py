@@ -29,10 +29,12 @@ MEDIA = {
     'film/sources/score.flac':(144,'fc8cc17e687988f5788e903a6549c1b8dae28580ee0f77475ee4571ab2c4a122'),
 }
 INPUTS = ('state.json','ledger.csv','modules.csv','crew.csv','events.csv')
-BASE = '''package.json package-lock.json requirements.txt SPEC.md PLAN.md SOURCES.md docs/INTERFACE.md
+BASE = '''package.json package-lock.json requirements.txt SPEC.md PLAN.md SOURCES.md docs/INTERFACE.md LICENSE docs/earcut-LICENSE.txt
 docs/FOUNDATION.json engine/index.js engine/format.js engine/calendar.js engine/export.js
 analysis/README.md analysis/model.py analysis/build.py analysis/verify.py analysis/ods.py analysis/SOL-1000.ods
 film/timeline.js film/camera.js film/voice.json film/reading.json film/identity.js film/finale.js
+film/field.js film/graphics.json film/site.json ui/site.js tools/titles.py tools/finish.py
+film/portrait.js ui/portrait.js tools/field-browser.mjs tests/field.test.mjs
 film/type/SolSans-Bold.otf film/type/SolSans-Regular.otf film/type/OFL.txt film/type/type.json film/sources/viewer.mp3
 scene/index.js scene/layout.js scene/kit.js
 scene/crew.js scene/service.js scene/motion.js scene/pad.js scene/industry.js scene/habitat.js
@@ -51,16 +53,23 @@ import {build} from 'esbuild'
 import * as THREE from 'three'
 import {FPS,SEED,FRAMES,frameOf,atFrame,tc,shots,chapterList} from './film/timeline.js'
 import {directed,viewMatrix} from './film/camera.js'
+import {portrait} from './film/portrait.js'
 import {anchors,layout} from './scene/layout.js'
 const end=Number(process.argv[2]),last=frameOf(end,1)
-const graph=await build({entryPoints:['ui/app.js','ui/studio.js'],bundle:true,write:false,
+const graph=await build({entryPoints:['ui/app.js','ui/studio.js','ui/portrait.js'],bundle:true,write:false,
   metafile:true,platform:'browser',format:'iife',target:'es2022',outdir:'memory-only',logLevel:'silent'})
 const frames=[],cam=new THREE.PerspectiveCamera()
 for(let i=0;i<=last;i++){
- const v=atFrame(i),m=directed(v),s=v.shot
+ const v=atFrame(i),m=directed(v),p=portrait(v),s=v.shot
+ for(const k of ['eye','at','up','section','aperture','focus']){
+   if(JSON.stringify(p[k])!==JSON.stringify(m[k]))throw Error('mobile camera/listener mismatch f'+i)
+ }
+ viewMatrix(THREE,cam,p,9/16)
+ if(!Number.isFinite(cam.fov)||cam.fov<=0||cam.fov>=180||!(p.mm>0))throw Error('vertical projection f'+i)
+ const mobile={lens:p.mm,shiftX:cam.filmOffset}
  viewMatrix(THREE,cam,m,16/9)
  frames.push({frame:v.frame,seconds:v.seconds,tc:tc(i),sol:v.sol,phase:v.phase,
-              shot:s.id,id:s.target,rig:s.rig,eye:m.eye,at:m.at,focus:m.focus,mm:m.mm,
+              shot:s.id,id:s.target,rig:s.rig,section:!!m.section,mobile,eye:m.eye,at:m.at,focus:m.focus,mm:m.mm,
               aperture:m.aperture,shiftX:cam.filmOffset,clipNear:cam.near,clipFar:cam.far,back:frameOf(v.sol,v.phase)})
 }
 const events=Array.from({length:end},(_,i)=>[frameOf(i+1),frameOf(i+1,.58),frameOf(i+1,1)])
@@ -199,8 +208,8 @@ def runtime(root, graph):
     files=[k for k in graph['inputs'] if not k.startswith('node_modules/')]
     for key,meta in graph['inputs'].items():
         need(not any(r.get('external') for r in meta['imports']),'external module '+key)
-    for k in ('data/state.json','film/camera.js','film/timeline.js','film/voice.json','film/reading.json','film/identity.js',
-              'scene/index.js','engine/index.js','ui/app.js','ui/studio.js','ui/take.js'):
+    for k in ('data/state.json','film/camera.js','film/timeline.js','film/voice.json','film/reading.json','film/identity.js','film/field.js','film/site.json','ui/site.js',
+              'scene/index.js','engine/index.js','ui/app.js','ui/studio.js','ui/take.js','ui/portrait.js','film/portrait.js'):
         need(k in files,'missing browser bundle input '+k)
     template=(root/'ui/template.html').read_text(encoding='utf-8')
     for slot in ('/*CSS*/','/*MIX*/','/*BUNDLE*/'):
@@ -296,6 +305,15 @@ def conform(folder,graph,state,voice):
     c=rows(folder/'frames.csv')
     count=len(graph['frames'])
     need(len(c)==count,f'stale {folder.name}/frames.csv {len(c)} != {count}')
+    need(load(folder/'sections.json')==[dict(frame=v['frame'],shot=v['shot'],id=v['id'])
+         for v in graph['frames'] if v['section']],'incorrect cutaway seals or dates')
+    upright=rows(folder/'portrait.csv')
+    need(len(upright)==count,'wrong count of upright shots')
+    for r,m in zip(upright,graph['frames']):
+        need([int(r['frame']),r['shot'],int(r['sol']),int(r['section'])]==
+             [m['frame'],m['shot'],m['sol'],int(m['section'])] and
+             [float(r['lens_mm']),float(r['shiftX_mm'])]==[m['mobile']['lens'],m['mobile']['shiftX']],
+             'wrong mobile optics f'+str(m['frame']))
     shifts=load(folder/'lens-shift.json')
     need(shifts==[dict(frame=row['frame'],shiftX_mm=row['shiftX']) for row in graph['frames'] if row['shiftX']],
          'camera shift and optical metadata disagree')
@@ -417,6 +435,13 @@ def spatial_cues(cues,graph,state):
 
 def mix(directory,graph,voice,state):
     m=load(directory/'mix.json')
+    field=load(directory/'site.json')
+    need(sha(directory/'site.json')==sha(directory.parent.parent/'film/site.json'),
+         'site mix differs from browser cue sheet')
+    need(field and [c[0] for c in field]==sorted(c[0] for c in field) and all(
+        type(c[0]) is int and 0<=c[0]<len(graph['frames'])*SAMPLES and
+        c[1] in graph['layout'] and len(c[3])==3 and all(math.isfinite(v) for v in c[3]) for c in field),
+        'invalid site source, sample or position')
     count=len(graph['frames'])
     need(m['frame_count']==count and m['sample_rate']==SR and m['bits']==24 and m['samples']==count*SAMPLES,
          'stale mix timebase or length')
@@ -432,7 +457,7 @@ def mix(directory,graph,voice,state):
     speech=[(q['t'],q['words']) for q in cues if 'words' in q]
     need(speech==[(row[2],row[3]) for row in voice if row[2]<count/FPS],'voiceover cue mismatch')
     positions=spatial_cues(cues,graph,state)
-    return dict(samplesPerChannel=count*SAMPLES,stems=len(m['tracks']),cues=len(cues),
+    return dict(samplesPerChannel=count*SAMPLES,siteContacts=len(field),stems=len(m['tracks']),cues=len(cues),
                 mixSha256=m['tracks']['mix']['sha256'],**positions)
 
 

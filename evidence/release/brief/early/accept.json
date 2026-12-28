@@ -1,0 +1,578 @@
+{
+  "runtime": "30 s / 24p",
+  "frames": 720,
+  "edit": {
+    "shots": 16,
+    "discontinuousEdits": [
+      168,
+      357,
+      453
+    ],
+    "perFrameDates": 720,
+    "sourceHashes": {
+      "film/reading.json": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+      "film/graphics.json": "32c46fc902d1ac816c7b5dfab4dbbcf57aa827362dfcb522f1f37e6503993815",
+      "film/type/SolSans-Bold.otf": "4c5e4a9862c5086e6e81d01b36b51957228e70efe2de1ac95d8082972633b3d3",
+      "film/type/SolSans-Regular.otf": "50f5f6635a99acd48ebf4044b5d3c39c3c95cb10bbdb549bb00a7ed30a1d7ef9",
+      "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "tools/titles.py": "e1549858e0735851e30d7f515ee7434776016b7eb3bab9323980f4ce6df40ee8",
+      "conform/frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+      "sound/mix.json": "99a3e1ec546bac883d10d663e8d895a539ae9855f971794cd938eaf922160ac7",
+      "sound/sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+      "edit.json": "20611f8e3346aa925653ffec302f723e66ba5f4ee5cafa005b79c7ce74548606",
+      "conform/read-zh-Hans.srt": "da04a3831bebcd1e4d05c459d6f4e1d7afc627a010053b355b3e00de094181d7",
+      "conform/read-en.srt": "ebbb447725cc12eb9e50199ef998f7fd8fc74e022d78a37a69e749e8872d761f",
+      "conform/sections.json": "aa485edbbb86da20cef8d7ea43b0aa61c90649a1819b9ab8807beaa1379d6b44",
+      "conform/water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+      "conform/identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+      "conform/bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+      "conform/lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+      "conform/finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046",
+      "conform/last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+      "conform/landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade"
+    },
+    "historicalRendererChange": {},
+    "cmxEvents": 16,
+    "subtitleSentences": 9,
+    "subtitleFiles": 4,
+    "assembly": {
+      "relativeReferences": 6,
+      "videoTracks": 2,
+      "stereoTracks": 4,
+      "validated": "JSON structure, paths and frame ranges only"
+    }
+  },
+  "sol1000": {
+    "people": 128,
+    "modules": 62,
+    "matureGreenhouses": 12,
+    "producedKg": 15.2890698,
+    "demandKg": 81.5417056,
+    "localShare": 0.1875,
+    "shortfallKg": 0
+  },
+  "timing": {
+    "totalCues": 63,
+    "voiceBlocks": 6,
+    "airDelayRetained": true,
+    "lockFirstExposure": 22,
+    "battery": {
+      "generators": [
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "open": 189,
+      "resetBegin": 308,
+      "seated": 318,
+      "full": 340
+    },
+    "landing": {
+      "touch": 389,
+      "front": 409,
+      "rear": 411,
+      "stop": 416,
+      "release": 434
+    },
+    "response": {
+      "cues": 21,
+      "answer": 611,
+      "repeatLast": 678,
+      "finalLock": 681,
+      "settle": 685
+    }
+  },
+  "stems": {
+    "dialogue": {
+      "samplesPerChannel": 1440000,
+      "rebuildMaxLSB": 0,
+      "sourceSHA256": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+      "stemSHA256": "af88fe4d68f4a31f5ab003407143887ae204a133cc96fd53bd934376a0fbc112",
+      "peakDBFS": -4.1126,
+      "nonzeroVoiceOverlapSamples": 0,
+      "maxOutsideCaptionDBFS": -65.2111,
+      "speech": [
+        {
+          "reading": 1,
+          "voice": 1,
+          "en": "Seal confirmed.",
+          "zh": "密封确认。",
+          "caption": [
+            30,
+            81
+          ],
+          "voicedSamples": [
+            62600,
+            153659
+          ],
+          "leadMS": 54.17,
+          "tailMS": 173.77
+        },
+        {
+          "reading": 2,
+          "voice": 2,
+          "en": "Four of us, one shelter.",
+          "zh": "地面只有 4 个人、1 顶帐篷。",
+          "caption": [
+            97,
+            166
+          ],
+          "voicedSamples": [
+            196554,
+            318297
+          ],
+          "leadMS": 53.21,
+          "tailMS": 285.48
+        },
+        {
+          "reading": 20,
+          "voice": 12,
+          "en": "Three feeds just dropped out.",
+          "zh": "3 路供电同时中断。",
+          "caption": [
+            189,
+            249
+          ],
+          "voicedSamples": [
+            381505,
+            485687
+          ],
+          "leadMS": 73.02,
+          "tailMS": 256.52
+        },
+        {
+          "reading": 21,
+          "voice": 12,
+          "en": "We're drawing on the batteries.",
+          "zh": "基地正在用储备电。",
+          "caption": [
+            257,
+            308
+          ],
+          "voicedSamples": [
+            518370,
+            608434
+          ],
+          "leadMS": 91.04,
+          "tailMS": 157.62
+        },
+        {
+          "reading": 22,
+          "voice": 13,
+          "en": "Power is back.",
+          "zh": "供电恢复了。",
+          "caption": [
+            318,
+            353
+          ],
+          "voicedSamples": [
+            639331,
+            687979
+          ],
+          "leadMS": 69.4,
+          "tailMS": 375.44
+        },
+        {
+          "reading": 27,
+          "voice": 16,
+          "en": "Last landing.",
+          "zh": "最后一艘船。",
+          "caption": [
+            357,
+            390
+          ],
+          "voicedSamples": [
+            715616,
+            768082
+          ],
+          "leadMS": 33.67,
+          "tailMS": 248.29
+        },
+        {
+          "reading": 28,
+          "voice": 16,
+          "en": "Sixteen people and three tonnes of food.",
+          "zh": "16 个人，3 吨干粮。",
+          "caption": [
+            395,
+            467
+          ],
+          "voicedSamples": [
+            792886,
+            926657
+          ],
+          "leadMS": 60.12,
+          "tailMS": 152.98
+        },
+        {
+          "reading": 29,
+          "voice": 17,
+          "en": "We're a hundred and twenty-eight now.",
+          "zh": "现在地面有 128 人。",
+          "caption": [
+            486,
+            548
+          ],
+          "voicedSamples": [
+            976807,
+            1079657
+          ],
+          "leadMS": 100.15,
+          "tailMS": 340.48
+        },
+        {
+          "reading": 30,
+          "voice": 17,
+          "en": "We still need the next shipment.",
+          "zh": "下一批补给，依然少不了。",
+          "caption": [
+            574,
+            637
+          ],
+          "voicedSamples": [
+            1151850,
+            1269704
+          ],
+          "leadMS": 80.21,
+          "tailMS": 89.5
+        }
+      ]
+    },
+    "foley": {
+      "samplesPerChannel": 1440000,
+      "rebuildMaxLSB": 0,
+      "sourceSHA256": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+      "stemSHA256": "89d278f57089c2a0e7e64373d54097bc74d5edb015e2226b323881c896d8c1f6",
+      "peakDBFS": -4.9503
+    },
+    "ambience": {
+      "samplesPerChannel": 1440000,
+      "rebuildMaxLSB": 0,
+      "sourceSHA256": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+      "stemSHA256": "e4f4f67be076bf85863c2e9e30cd2b2bd7ed9d994df2d129c7e3aee821bb7692",
+      "peakDBFS": -27.3143
+    },
+    "score": {
+      "samplesPerChannel": 1440000,
+      "rebuildMaxLSB": 0,
+      "sourceSHA256": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+      "stemSHA256": "0a000262a2570a2810d6751546fda014e97d76ebaf5f01818f30be8e9eca1daf",
+      "peakDBFS": -15.9055
+    },
+    "mix": {
+      "sha256": "3486db540a6e023f4bb336357432b8f21f9d243b3a85ba903a7d76b094978695",
+      "samplesPerChannel": 1440000,
+      "peakDBFS": -4.1517,
+      "summationErrorLSB": 0
+    }
+  },
+  "aac": {
+    "presentedSamplesPerChannel": 1440000,
+    "decodedBeforeEndTrim": 1440768,
+    "aacTailPadding": 768,
+    "identicalCleanDecode": true,
+    "minCorrelation": 0.999813,
+    "maxAbsoluteLagSamples": 0,
+    "integratedLUFS": -15.4,
+    "rangeLU": 4.4,
+    "peakDBTP": -4.2
+  },
+  "streams": {
+    "brief-clean.mp4": {
+      "codec": "AVC High 4.1 · Rec.709 · yuv420p · AAC LC 48 kHz stereo",
+      "frames": 720,
+      "seconds": 30,
+      "raster": [
+        1920,
+        1080
+      ],
+      "firstPTS": 0,
+      "lastPTS": 719,
+      "ptsRate": 24,
+      "atoms": {
+        "vide": {
+          "sampleCount": 720,
+          "timebase": 12288,
+          "mediaDuration": 368640,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              720,
+              512
+            ]
+          ]
+        },
+        "soun": {
+          "sampleCount": 1408,
+          "timebase": 48000,
+          "mediaDuration": 1441024,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              1407,
+              1024
+            ],
+            [
+              1,
+              256
+            ]
+          ]
+        }
+      },
+      "chapters": [
+        [
+          0,
+          168
+        ],
+        [
+          168,
+          357
+        ],
+        [
+          357,
+          528
+        ],
+        [
+          528,
+          720
+        ]
+      ]
+    },
+    "brief-30s.mp4": {
+      "codec": "AVC High 4.1 · Rec.709 · yuv420p · AAC LC 48 kHz stereo",
+      "frames": 720,
+      "seconds": 30,
+      "raster": [
+        1920,
+        1080
+      ],
+      "firstPTS": 0,
+      "lastPTS": 719,
+      "ptsRate": 24,
+      "atoms": {
+        "vide": {
+          "sampleCount": 720,
+          "timebase": 12288,
+          "mediaDuration": 368640,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              720,
+              512
+            ]
+          ]
+        },
+        "soun": {
+          "sampleCount": 1408,
+          "timebase": 48000,
+          "mediaDuration": 1441024,
+          "mediaStart": 1024,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              1407,
+              1024
+            ],
+            [
+              1,
+              256
+            ]
+          ]
+        }
+      },
+      "chapters": [
+        [
+          0,
+          168
+        ],
+        [
+          168,
+          357
+        ],
+        [
+          357,
+          528
+        ],
+        [
+          528,
+          720
+        ]
+      ]
+    },
+    "titles-alpha.mov": {
+      "codec": "qtrle argb straight",
+      "frames": 720,
+      "seconds": 30,
+      "raster": [
+        1920,
+        1080
+      ],
+      "firstPTS": 0,
+      "lastPTS": 719,
+      "ptsRate": 24,
+      "atoms": {
+        "vide": {
+          "sampleCount": 720,
+          "timebase": 12288,
+          "mediaDuration": 368640,
+          "mediaStart": 0,
+          "presentedSeconds": 30,
+          "decodeRuns": [
+            [
+              720,
+              512
+            ]
+          ]
+        }
+      },
+      "chapters": []
+    }
+  },
+  "typography": {
+    "decodedRGBABytes": 5971968000,
+    "decodedRgbaSHA256": "21898c74a176c5ea5ebbc9dcd2ec90b02f266c43239f0d5b5862c4b3d41cea08",
+    "fontGlyphs": 101,
+    "comparedToLiveTypography": true,
+    "verifiedCutawayFrames": 45
+  },
+  "picture": {
+    "checkedNativeFrames": 720,
+    "matchedReceipts": 720,
+    "verifiedSequenceSHA256": "a045c10fef118780de823bf4c8818f32190e584ac8ce6d49e3202a632f965cd2",
+    "archive": {
+      "id": "reel-v1",
+      "sequenceSHA256": "dbf40f439d4e274abb0d14efc62da7192787534d732176373847f2f39a19ae31",
+      "receiptCount": 3456,
+      "uniqueImages": 3456
+    },
+    "proxy": [
+      160,
+      90
+    ],
+    "cleanVsPlates": {
+      "meanAbsolute8bit": 0.411342,
+      "maxFrameMean": 0.591528,
+      "worstFrame": 518,
+      "rms8bit": 0.677017
+    },
+    "viewVsCleanAndTitles": {
+      "meanAbsolute8bit": 0.327251,
+      "maxFrameMean": 0.516852,
+      "worstFrame": 522,
+      "rms8bit": 0.602457
+    },
+    "sourceCuts": [
+      {
+        "record": 168,
+        "fromSource": 167,
+        "toSource": 2116,
+        "priorDay": 7,
+        "nextDay": 617,
+        "meanJump8bit": 70.9738
+      },
+      {
+        "record": 357,
+        "fromSource": 2304,
+        "toSource": 3048,
+        "priorDay": 650,
+        "nextDay": 967,
+        "meanJump8bit": 79.41178
+      },
+      {
+        "record": 453,
+        "fromSource": 3143,
+        "toSource": 3189,
+        "priorDay": 967,
+        "nextDay": 980,
+        "meanJump8bit": 58.08148
+      }
+    ]
+  },
+  "contactSheets": {
+    "seconds.jpg": [
+      12,
+      36,
+      60,
+      84,
+      108,
+      132,
+      156,
+      180,
+      204,
+      228,
+      252,
+      276,
+      300,
+      324,
+      348,
+      372,
+      396,
+      420,
+      444,
+      468,
+      492,
+      516,
+      540,
+      564,
+      588,
+      612,
+      636,
+      660,
+      684,
+      708
+    ],
+    "details.jpg": [
+      22,
+      35,
+      100,
+      167,
+      168,
+      189,
+      198,
+      228,
+      300,
+      318,
+      330,
+      341,
+      356,
+      357,
+      389,
+      409,
+      434,
+      452,
+      453,
+      465,
+      505,
+      548,
+      612,
+      631,
+      678,
+      681,
+      685,
+      719
+    ],
+    "joins.jpg": [
+      166,
+      167,
+      168,
+      169,
+      355,
+      356,
+      357,
+      358,
+      451,
+      452,
+      453,
+      454
+    ]
+  },
+  "limits": [
+    "画面全帧逐张重算来源哈希，转码后的画面以 160 × 90 像素代理比对。",
+    "每句用 −42.5 dBFS 门限检查，另外逐句试听。",
+    "时间线核对结构、媒体、切点与轨长，未在商业剪辑软件中试导入。"
+  ],
+  "status": "PASS"
+}

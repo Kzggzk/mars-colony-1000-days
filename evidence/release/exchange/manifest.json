@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "unit": "metre",
+  "glTF": "2.0 binary",
+  "blender": "5.2.1 LTS",
+  "mode": "Static editable snapshots",
+  "models": [
+    {
+      "assetId": "Sol-1000",
+      "sol": 1000,
+      "frame": 3358,
+      "seconds": 139.91666666666666,
+      "worldOrigin": [
+        0,
+        0,
+        0
+      ],
+      "activeModules": 62,
+      "people": 128,
+      "drawnTriangles": 3902702,
+      "meshDefinitions": 562,
+      "linkedMeshUses": 1704,
+      "bounds": {
+        "min": [
+          -1277,
+          -16.7086181640625,
+          -1277
+        ],
+        "max": [
+          1277,
+          116.41126251220703,
+          1277
+        ],
+        "size": [
+          2554,
+          133.11988067626953,
+          2554
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/Sol-1000.glb",
+          "bytes": 75297480,
+          "sha256": "6053320516f7bd2b9f9f6e8bfb01080ca18dcb93c9b9f32af4c0827c1edb0023"
+        },
+        "blend": {
+          "path": "assets/Sol-1000.blend",
+          "bytes": 54046511,
+          "sha256": "fa458091fe41fa2acdb8f9c0d851fbfd80f172eaf5bf7d7312db9b69321b75d4"
+        },
+        "png": {
+          "path": "previews/Sol-1000.png",
+          "bytes": 758340,
+          "sha256": "a2f727176a7d2805a311e9972fa6147c426838e999a289f47faec054dd00f6d0"
+        }
+      },
+      "preparedObjects": 3744
+    },
+    {
+      "assetId": "Sol-0001",
+      "sol": 1,
+      "frame": 71,
+      "seconds": 2.9583333333333335,
+      "worldOrigin": [
+        0,
+        0,
+        0
+      ],
+      "activeModules": 1,
+      "people": 4,
+      "drawnTriangles": 637140,
+      "meshDefinitions": 55,
+      "linkedMeshUses": 10,
+      "bounds": {
+        "min": [
+          -1277,
+          -16.7086181640625,
+          -1277
+        ],
+        "max": [
+          1277,
+          116.41126251220703,
+          1277
+        ],
+        "size": [
+          2554,
+          133.11988067626953,
+          2554
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/Sol-0001.glb",
+          "bytes": 8667388,
+          "sha256": "dd667c3e9550afc1b8822b9e2c14b7171f88fad9938f53d9a6e9170cd1dfebbb"
+        },
+        "blend": {
+          "path": "assets/Sol-0001.blend",
+          "bytes": 8747170,
+          "sha256": "a0968f099ab8625cb2c8c612e94208600c59f0f561152795682192b0467df4b7"
+        },
+        "png": {
+          "path": "previews/Sol-0001.png",
+          "bytes": 632807,
+          "sha256": "1defd947f10b3bb63d60af3ca9d93afacff8ba10fdce81d7e3f801abd174ce1f"
+        }
+      },
+      "preparedObjects": 109
+    },
+    {
+      "assetId": "E18",
+      "sol": 967,
+      "frame": 3099,
+      "seconds": 129.125,
+      "worldOrigin": [
+        126,
+        0,
+        95
+      ],
+      "activeModules": 1,
+      "people": 16,
+      "drawnTriangles": 141396,
+      "meshDefinitions": 127,
+      "linkedMeshUses": 115,
+      "bounds": {
+        "min": [
+          -16.799999237060547,
+          -0.0035000001080334187,
+          -16.799999237060547
+        ],
+        "max": [
+          16.799999237060547,
+          8.991999626159668,
+          16.799999237060547
+        ],
+        "size": [
+          33.599998474121094,
+          8.995499626267701,
+          33.599998474121094
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/E18.glb",
+          "bytes": 3265168,
+          "sha256": "c5df549d023471f4cb13950521a4480ae729f04d3dfd30c0a5e333a1f13a8594"
+        },
+        "blend": {
+          "path": "assets/E18.blend",
+          "bytes": 1489602,
+          "sha256": "67fab15b7f079e8c48ae95f1225de847d0890c20ebc994aa110f707ecc32e656"
+        },
+        "png": {
+          "path": "previews/E18.png",
+          "bytes": 595459,
+          "sha256": "a322052f3b03898a942b4f14a9f31e3f0a141bb09af99733dafc7cb5ba8868df"
+        }
+      },
+      "preparedObjects": 404
+    },
+    {
+      "assetId": "T01",
+      "sol": 1,
+      "frame": 71,
+      "seconds": 2.9583333333333335,
+      "worldOrigin": [
+        0,
+        0,
+        0
+      ],
+      "activeModules": 1,
+      "people": 0,
+      "drawnTriangles": 43456,
+      "meshDefinitions": 37,
+      "linkedMeshUses": 0,
+      "bounds": {
+        "min": [
+          -7.420645713806152,
+          -0.014999999664723873,
+          -7.443421363830566
+        ],
+        "max": [
+          7.420645713806152,
+          7.677000045776367,
+          7.954999923706055
+        ],
+        "size": [
+          14.841291427612305,
+          7.692000045441091,
+          15.398421287536621
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/T01.glb",
+          "bytes": 1637524,
+          "sha256": "b0eef29eda19422c8f5c7f7ece88739fc77e021dc4a201e7c66b3af5ebbc0578"
+        },
+        "blend": {
+          "path": "assets/T01.blend",
+          "bytes": 1008830,
+          "sha256": "4a643b3c611690adb0fa8990c8192795bd2518bf5c32a1fe9b52fdc1abc92f89"
+        },
+        "png": {
+          "path": "previews/T01.png",
+          "bytes": 534741,
+          "sha256": "423d9a18475bd11e0c05ce45f24f11fa56f60b161db5d567dadc6e86408c27a3"
+        }
+      },
+      "preparedObjects": 54
+    },
+    {
+      "assetId": "G12",
+      "sol": 1000,
+      "frame": 3358,
+      "seconds": 139.91666666666666,
+      "worldOrigin": [
+        72,
+        0,
+        -72
+      ],
+      "activeModules": 1,
+      "people": 0,
+      "drawnTriangles": 76112,
+      "meshDefinitions": 28,
+      "linkedMeshUses": 9,
+      "bounds": {
+        "min": [
+          -8.034000396728516,
+          -0.06400000303983688,
+          -5.269999980926514
+        ],
+        "max": [
+          8.034000396728516,
+          5.611999988555908,
+          7.4730000495910645
+        ],
+        "size": [
+          16.06800079345703,
+          5.675999991595745,
+          12.743000030517578
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/G12.glb",
+          "bytes": 2876884,
+          "sha256": "2d5e49df3c69c6399a475a3dc41130175a002eed82d28d68d8eae6e019d9b840"
+        },
+        "blend": {
+          "path": "assets/G12.blend",
+          "bytes": 2008550,
+          "sha256": "283f79c428a04c82db3fb3008f206095ad99e24fac29d834051acec3a433e953"
+        },
+        "png": {
+          "path": "previews/G12.png",
+          "bytes": 621894,
+          "sha256": "661aac1af9dd68f49a9706b5d0d12270c8c6013ea53555ae1036a4fb6fce1e75"
+        }
+      },
+      "preparedObjects": 64
+    },
+    {
+      "assetId": "D02",
+      "sol": 1000,
+      "frame": 3358,
+      "seconds": 139.91666666666666,
+      "worldOrigin": [
+        126,
+        0,
+        95
+      ],
+      "activeModules": 1,
+      "people": 0,
+      "drawnTriangles": 28268,
+      "meshDefinitions": 34,
+      "linkedMeshUses": 0,
+      "bounds": {
+        "min": [
+          -16.799999237060547,
+          -0.0035000001080334187,
+          -16.799999237060547
+        ],
+        "max": [
+          16.799999237060547,
+          8.146499633789062,
+          16.799999237060547
+        ],
+        "size": [
+          33.599998474121094,
+          8.149999633897096,
+          33.599998474121094
+        ]
+      },
+      "sourceState": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "files": {
+        "glb": {
+          "path": "assets/D02.glb",
+          "bytes": 1174728,
+          "sha256": "a5002884f8f7833bcc8997a32ebdfa5695097615e4121b323f70ff562286d227"
+        },
+        "blend": {
+          "path": "assets/D02.blend",
+          "bytes": 666752,
+          "sha256": "79506e212b296cefd0bd7728941f623d2faa861bad214a326d772812899d6944"
+        },
+        "png": {
+          "path": "previews/D02.png",
+          "bytes": 547228,
+          "sha256": "30c88a13bdf4ef866e992a71b672442af380e6e53747f923cdc89a168eb22061"
+        }
+      },
+      "preparedObjects": 62
+    }
+  ]
+}

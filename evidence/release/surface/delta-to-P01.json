@@ -1,0 +1,514 @@
+{
+  "sha256": {
+    "scene/index.js": "4e84da4b403e0409c676ec0bf1fcc11c421f2ab24869ab2824aa2b27efd36ac5",
+    "scene/finish.js": "2013a90be39fe2400b150941750a8746b58086cb17f47782ea8ad21fd18da723",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "tools/identity.mjs": "f1ac1aa432027ae0e6c4c46b8ca1b733f3b34bd2a0c23bf95d5b293728a7b256",
+    "film/camera.js": "f3456c254997b9d9413ee0252a437c608af49400da8b08e20477e933c0ac7629",
+    "film/timeline.js": "f41ca73fee60cbedf17bbbd3eabb2a9dfe1b963bf9cf2229687fdc505051e4be",
+    "ui/render.js": "6756aa2a03b78e76467ca7809742667dc1e4796f2e7cffc36016238076cd3362",
+    "ui/polish.js": "0d6a9513ba71681083e0343da637b46361cacf1ad50a1b4fc04383e07f2eca10"
+  },
+  "scope": "Production B and one-line fallback A in the same locked world. No media or remote resource needed. Optional study 4K stills and pre-coat scene folder are read when present.",
+  "geometry": {
+    "default": "B",
+    "fallback": "A",
+    "stats": {
+      "strength": 0.88,
+      "programVariants": 7,
+      "textureMipBytes": 5603328,
+      "totals": {
+        "canopy": {
+          "meshes": 1,
+          "eligibleFaces": 4288,
+          "bytes": 12266
+        },
+        "fixed": {
+          "meshes": 230,
+          "eligibleFaces": 93628,
+          "bytes": 756094
+        },
+        "wall": {
+          "meshes": 12,
+          "eligibleFaces": 21264,
+          "bytes": 67968
+        },
+        "pad": {
+          "meshes": 2,
+          "eligibleFaces": 960,
+          "bytes": 1944
+        },
+        "lab": {
+          "meshes": 6,
+          "eligibleFaces": 8736,
+          "bytes": 23478
+        },
+        "land": {
+          "meshes": 1,
+          "eligibleFaces": 175232,
+          "bytes": 0
+        }
+      },
+      "sites": 62
+    },
+    "staticPairs": 3568,
+    "poses": 19,
+    "visible": 38788,
+    "emissive": 4524,
+    "protectedCrew": 128,
+    "protectedShips": 2,
+    "preStudy": false,
+    "changed": 252
+  },
+  "film": [
+    {
+      "frame": 21,
+      "B": {
+        "png": "54256870b25b9d0f7fd073f81ef07ae030c441d20df19b7e41ab9b9546e9516c",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "899c1d3ee6d2cf75cc1f9f0d30bd431abfc3eef58d2115bdf8298e31c34d2aa9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 71,
+      "B": {
+        "png": "ad7f2d55f40441324a43d7a101dca0a26a3a47850fa8a99f57f944dc92f6a120",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "7f48acb51952d021d56f255835474e48c25e0b5f2c48212733c66522c9a893d6",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 72,
+      "B": {
+        "png": "3261af95c5b2e1c4dadd53b89b9c5802fee4cd19b28331e7fd1d50bc782a9b2d",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "161888528b6df9b1454e3a08f11fb4d04fee14ea17d339a85741e8b64de26bcb",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 329,
+      "B": {
+        "png": "f8c44ad84e2d65d7bc5b2e8e25a5e3dcaae3ee49cafee6e32ca4aeed5fc9d421",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "85055f10fc387d49db92d591895d330004cfacac549432b51fbc0faf1fa6f82a",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 566,
+      "B": {
+        "png": "bda8ae10a3225b458a58761983b543f078e81aa7e99ca9c0836afb629fc96478",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "b20ce1965bdf4a80ed0a5c962db5e1781dff2ff76f33af1f97defc968160f3f9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 2006,
+      "B": {
+        "png": "675f6eb45a398fcab5e151ea62e3ffb423e9153e2d947098875ead130dbc0ec5",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "eddbf213e4501250b084fc32991acfce05cddb2c4657702e274977a3327ec17e",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 2252,
+      "B": {
+        "png": "eb4f2c0b442499d876a91d502b539b3b566fb9e53673d83a62190775ebcbe069",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      },
+      "A": {
+        "png": "6d202d41dfd94b7ee07478a2b54d587ca715860436971ecaa9d327c39bf47e94",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      }
+    },
+    {
+      "frame": 2897,
+      "B": {
+        "png": "c5655358a5f7483d5a7a5b4394064359891b3150ef0eb5749e089c53fa95c9a8",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      },
+      "A": {
+        "png": "9cba9b3a24d8b1e49df8516f1fb3624eeb2ebeb55157d28d601fc30e03bcc6f4",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      }
+    },
+    {
+      "frame": 3034,
+      "B": {
+        "png": "b0601329129d5d7c6ba5a5dd8899f7f77c20cc59b1fb2009f1e95142addcbac8",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "38fe23214cfc33f46ca368285840806b39b4f489230b45976cf08d802258ef86",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 3168,
+      "B": {
+        "png": "54fd9e3c8dbb868ef1197ce6a68fd7c63ffb1523d3d36d0d36d1c1bbeed4d20e",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      },
+      "A": {
+        "png": "64f687f6922fc3e7e5b13cad7d5eb8ada52bb0e618254a1c73868ec06f2e5cc2",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      }
+    },
+    {
+      "frame": 3358,
+      "B": {
+        "png": "656d5ef81214523454167ef885636d8e8869fc8f3e70606f60aeaad6045b5c08",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      },
+      "A": {
+        "png": "c01debc9c1e3ea0539730920d84d339366ece6d519d277189775b756a475b1ff",
+        "identicalToStudy": false,
+        "sameAsLateStudy": false
+      }
+    },
+    {
+      "frame": 3384,
+      "B": {
+        "png": "55d34a110aab45cb8dbf6c28119accf0753f7f3f209ed5b749f3e5cfe1bc48e9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "6b46a6efd3e25594e06f14309118506136fd749bb5ca756204a5ef7f32f3c666",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    }
+  ],
+  "ids": [
+    {
+      "f": 21,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 5,
+      "hits": 5,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "75f1d1ecf4a56260f3e9dc660849365ce17ea4cde19af78567e2d8c1d1942d5f"
+    },
+    {
+      "f": 71,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 6,
+      "hits": 6,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "bc53434050066e78323facf7b452106bdacdb71250d2cd208c5fdfb44a99bf70"
+    },
+    {
+      "f": 329,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 13,
+      "hits": 12,
+      "mask": "5fadc2d48a441ba8367f32a0dd98262b3a80df03b34209d9258b2a55934c37f4",
+      "depth": "a73cf5c6d33fe48c704b8c20d5856aea2d20ecddf4ffc8d31103312c4033dc24"
+    },
+    {
+      "f": 566,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 14,
+      "hits": 10,
+      "mask": "4d2b8beeecc4502ff49b25b37c9be929281a8e936684acec5bbd443645ceff3b",
+      "depth": "5f84948eb594da724ce9ce1a033f1001c0f5a07a6456d151fbb0694fd84932bf"
+    },
+    {
+      "f": 2006,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 17,
+      "mask": "8c910fa706a620cf13b0b14ecb9b66a513ed7050ede4c774c5f2069cf0c92202",
+      "depth": "907ad809dae8565a63a133b75aaeab73dc62c66cfc2bcebe97324bb19b27c81c"
+    },
+    {
+      "f": 2252,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 7,
+      "hits": 7,
+      "mask": "968d180ca544f89003e77ce259f218ccbb0dadcef7334035fbf75756bd98a41e",
+      "depth": "cba6d6a324abf44747a702dd7a0967a51482ba22a46a6d4334ea2d4bd4a3d753"
+    },
+    {
+      "f": 2897,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "fb4724884fd3468e3a0ec7721bc5e542d3bcd7f39fd1b9ffbde8a56eb41d7330",
+      "depth": "27de4928cf42db968a31495e39c790fd5d6089a9632a2bc8e19910ac00225fe1"
+    },
+    {
+      "f": 3034,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 5,
+      "hits": 5,
+      "mask": "01c5992b6db0422523a97ff40967e811fc3360c9ebaeb1e6f1bc43786ed0e405",
+      "depth": "96cae68c53957e63fa886798a2ddec7f02e9e993f2d81cb39a80b7067dbe5d7a"
+    },
+    {
+      "f": 3168,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "60722908daea7a7bcbaf33675bfd50fbea4f52154e0e52c9b6517beebf2fa7cd",
+      "depth": "78838c1493d0e7e241ed6194155dd8b2425f8e8de57ea5072dc1666501a89fe6"
+    },
+    {
+      "f": 3358,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "4681bb3c69f9d99cbe6276a5896055b7dc5159e8b3b14206118c601a7a23ddc2",
+      "depth": "c995ff8a09b1787402837789e2041a19fd10001a5fbbb222117d0d396a1373ef"
+    },
+    {
+      "f": 3384,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 12,
+      "hits": 12,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "a375235391152a0d137d022ec0ff92ae6bd75fdf3d26087450fcf90d5c057205"
+    }
+  ],
+  "live": [
+    {
+      "f": 71,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 6,
+      "hits": 6,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "bc53434050066e78323facf7b452106bdacdb71250d2cd208c5fdfb44a99bf70"
+    },
+    {
+      "f": 329,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 13,
+      "hits": 12,
+      "mask": "a68cf21a0b5fa90950f9004d1c5eea58973ff583f14d6b6b91aaf68e9bef4602",
+      "depth": "f7cbaa5b55b7b9014b79216a192b7765ceb2a7fbc2996dd1980a5ac6e5edf41c"
+    },
+    {
+      "f": 2252,
+      "mode": "inspection",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "ed7604a85bfc6ec177573e4a62ee1842f8cff1420b2c01eb52770193b2e8bb3e",
+      "depth": "704a13e5f2b61aaf19db0a55538e1a7eed025d2a46ffe9603424b3d03173db43"
+    },
+    {
+      "f": 2897,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "bbdf77576a17b5e0a8dfd8747cae8418a8279623e11cce60ae64da4b3c3daf37",
+      "depth": "7d31d3d2bd4f8d367d78a045190ecca0349d45c113b44e4097ff68b4149fb44d"
+    },
+    {
+      "f": 3168,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "e048221e0ccafae1e76fb3657e3c96f1c30674da8c872bf7644452f74f0f318b",
+      "depth": "518ea7d0933c2ead8feff02e9c9717ba2646621215280a61a48bc5deb3b49ac3"
+    },
+    {
+      "f": 3358,
+      "mode": "whole",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "337a743da067f83648e0de97414ef4b94da3831ccb75d85073a137d92c6ae697",
+      "depth": "548e1820ebb3cc6926d292068c2fa9436990e1e32c444190e06e06577efea1cd"
+    }
+  ],
+  "errors": [],
+  "studyOrder": {
+    "source": "e7354779f8ed183113c71ecbded9b841437fd3487390b9e6f91b43438b9f28f0",
+    "prior": "30279eb4b5ceac027454486c8d6da85e45a7a6f4beb5b3c0c3b5f6a266123f58",
+    "lateDelta": {
+      "frame": 3358,
+      "differentPixels": 1841,
+      "all": 8294400,
+      "meanPixelChannelError": 0.0014750916280864197,
+      "peakError": 88,
+      "scope": "Archived A-then-install-B study only. The shared production stage always installs on creation. This probe retains both comparisons and does not change the approval reference."
+    },
+    "experiment": {
+      "action": "Diagnostic only. Render the outer apron before the ground, emulating material creation after the first aerial shot.",
+      "hash": "04535fd6d0ab5e17162188efaa5944d1b0ce9a7e7f736a56222df1eb1d2abd36",
+      "matchesLate": false
+    }
+  },
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "rewind3358": false,
+  "instantRepeat": true,
+  "instantHash": "ca15ab19dc17e648559611ecc137fe2675a5a1a7778f337b727ffb6593d336b1",
+  "instantSecond": "ca15ab19dc17e648559611ecc137fe2675a5a1a7778f337b727ffb6593d336b1",
+  "freshProduction3358": false,
+  "directVsSequence": {
+    "identical": false,
+    "reference": {
+      "count": 127,
+      "maxRgbDelta": 1,
+      "frame": 3358,
+      "description": "Visit order probe on the same study. B-only direct jump vs B-only chronological. Identical one-to-one in both modes against the production build, small ±1 display rounding differences between visit histories."
+    }
+  },
+  "passed": false
+}

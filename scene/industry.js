@@ -209,7 +209,30 @@ function greenhouse(k,rec,root){
   casing(b,-1.043,.978,5.21,2.111,1.901,1.204,C.mint);
   b.cube(1.55,.994,5.096,1.462,1.962,.637,C.ceramic);
   b.cube(1.55,.627,5.43,.751,.283,.073,C.dark);
-  for(const x of [1.37,1.73])b.pipe([x,.65,5.45],[x,.101,5.938],.088,C.deep);
+  // Dual instrument conduits, from the sealed glands to a service hatch.
+  // The old lower end planes were ~43 mm above even the nominal grade.
+  // Terminate both full cross sections inside the recessed floor tray.
+  const gland=k.group(root),feed=k.batch(gland)
+  gland.name=rec.id+' • cable transit'
+  feed.cube(1.55,.038,5.795,1.016,.204,.752,C.dark)
+  feed.cube(1.55,.156,5.854,.942,.032,.562,C.steel)
+  feed.cube(1.55,.166,6.14,.61,.012,.01,C.ochre)
+  for(const sign of [-1,1]){
+    for(const l of [-1,1]){
+      const x=1.55+sign*.393,z=5.854+l*.192
+      feed.drum(x,.179,z,.035,.014,C.dark,null,'paint',12)
+      feed.drum(x,.193,z,.022,.014,C.rim,null,'metal',6)
+    }
+    const x=1.55+.18*sign,axis=t=>[x,.65-.549*t,5.45+.488*t]
+    feed.pipe(axis(-.30),axis(1.044),.088,C.deep,'paint',24)
+    for(const [a,z,r,c,n] of [
+      [-.322,.163,.12,C.dark,16],[.151,.189,.128,C.rim,12],
+      [.186,.212,.104,C.black,24],[.237,.253,.089,C.mint,24],
+      [.722,.744,.09,C.mint,24],[.765,.806,.108,C.black,24],
+      [.797,.844,.126,C.rim,12],[.83,1.044,.122,C.dark,16]
+    ])feed.pipe(axis(a),axis(z),r,c,'paint',n)
+  }
+  feed.flush()
   const lever=latch(k,root,b,1.55,1.43,5.6);
   plaque(b,rec.id,-1.061,1.35,5.842,1.344,C.mint);
   const weigh=dailyYield(k,b,root);

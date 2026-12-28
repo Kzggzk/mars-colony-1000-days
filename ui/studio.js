@@ -3,7 +3,8 @@ import data from '../data/state.json'
 import {atFrame,frameOf,tc} from '../film/timeline.js'
 const params=new URLSearchParams(location.search),canvas=document.querySelector('canvas')
 const cinema=params.has('cinema')
-const app=createStage(canvas,data,{cinema,msaa:Number(params.get('samples')??2)})
+export function boot(director){
+const app=createStage(canvas,data,{cinema,director,msaa:Number(params.get('samples')??2)})
 app.resize(Number(params.get('w')||innerWidth),Number(params.get('h')||innerHeight))
 const max=frameOf(data.days.length,1)
 function grab(frame,mode='film',selected=null,type='image/png',quality=.985,preset=null) {
@@ -14,3 +15,5 @@ function grab(frame,mode='film',selected=null,type='image/png',quality=.985,pres
  return {rec,report,img,tc:tc(frame)}
 }
 window.sol1000={ready:true,app,data,grab,atFrame,frameOf,tc,max}
+}
+if(!params.has('portrait'))boot()

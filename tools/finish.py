@@ -62,18 +62,37 @@ def run():
         alt.write_text(json.dumps(rpt,ensure_ascii=False,indent=2)+'\n')
         alt.replace(receipt)
     mark('checking')
+    def obj(name):
+        return json.loads((o.conform/name).read_text(encoding='utf-8'))
+    shifts={k['frame']:k['shiftX_mm'] for k in obj('lens-shift.json')}
+    sections={k['frame']:(k['shot'],k['id']) for k in obj('sections.json')}
+    with (o.conform/'portrait.csv').open(encoding='utf-8',newline='') as f:
+        upright=list(csv.DictReader(f))
+    need(len(upright)==3456,'mobile transfer incomplete')
     sequence=hashlib.sha256()
     for i in range(first,last+1):
         pic=o.plates/('%05d.png'%i)
         rec=json.loads((o.plates/'records'/('%05d.json'%i)).read_text())
         r=rows[i]
         need(rec['verified'] and (rec['width'],rec['height'],rec['f'],rec['sol'],rec['shot'])==(w,h,i,int(r['sol']),r['shot']),f'Clock or size mismatch at frame {i}')
+        cam=rec['cam']
+        u=upright[i]
+        need((int(u['frame']),u['shot'],u['sol'])==(i,r['shot'],r['sol']),'mobile frame alignment')
+        need((i in sections)==bool(int(u['section']))==bool(cam.get('section')) and
+             (i not in sections or sections[i]==(r['shot'],r['id'])),f'cutaway flag f{i}')
+        need(rec['target']==r['id'] and rec['frameTime']==r['tc'] and
+             [rec['crew'],rec['modules']]==[int(r['people']),int(r['modules'])],f'Object clock f{i}')
+        lens,shift=(float(u['lens_mm']),float(u['shiftX_mm'])) if o.profile=='phone' else (float(r['lens_mm']),shifts.get(i,0))
+        need(abs(cam['mm']-lens)<1e-8 and abs((cam.get('shiftX') or 0)-shift)<1e-8,f'Optics f{i}')
+        need(max(abs(a-float(r[b])) for a,b in zip(cam['eye']+cam['at']+[cam['focus'],cam['aperture'],rec['phase']],
+             ['x','y','z','tx','ty','tz','focus_m','fstop','phase']))<.51e-6,f'Pose f{i}')
         need(pic.stat().st_size==rec['bytes'] and sha(pic)==rec['sha256'],f'Re-render damaged plate {i}')
         sequence.update((str(i)+' '+rec['sha256']+'\n').encode())
     mix=o.sound/'mix.wav'
     doc=json.loads((o.sound/'mix.json').read_text())
     need(doc['tracks']['mix']['sha256']==sha(mix) and doc['samples']==3456*2000 and doc['sample_rate']==48000,'Invalid mix')
     stamps=[P(__file__),src,o.conform/'chapters.ffmeta',mix, P('data/state.json')]
+    stamps+=[o.conform/k for k in ('portrait.csv','lens-shift.json','sections.json')]
     if not o.clean:
         stamps+=list(map(P,['tools/titles.py','film/reading.json','film/type/SolSans-Bold.otf','film/type/SolSans-Regular.otf']))
         stamps+=[o.conform/'identities.json',o.conform/'water-pair.json']

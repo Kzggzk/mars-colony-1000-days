@@ -1,0 +1,322 @@
+{
+  "result": "PASS",
+  "file": "index.html",
+  "sha256": "81f3772054ad03152b99ab8576a5ec68ad03b2acb1ce483ba1b63bd0508d3dc4",
+  "browser": "159.0.8154.113",
+  "network": "offline",
+  "sourceCounts": {
+    "cards": 8,
+    "moments": 24
+  },
+  "observed": [
+    {
+      "target": 101,
+      "presented": 101,
+      "t": 4.229166,
+      "visible": 101,
+      "source": "短片 f101　正片 f101",
+      "paused": true
+    },
+    {
+      "target": 22,
+      "presented": 22,
+      "t": 0.9375,
+      "visible": 22,
+      "source": "短片 f22　正片 f22",
+      "paused": true
+    },
+    {
+      "target": 101,
+      "presented": 101,
+      "t": 4.229166,
+      "visible": 101,
+      "source": "短片 f101　正片 f101",
+      "paused": true
+    },
+    {
+      "target": 198,
+      "presented": 198,
+      "t": 8.270833,
+      "visible": 198,
+      "source": "短片 f198　正片 f2146",
+      "paused": true
+    },
+    {
+      "target": 180,
+      "presented": 180,
+      "t": 7.520833,
+      "visible": 180,
+      "source": "短片 f180　正片 f2128",
+      "paused": true
+    },
+    {
+      "target": 189,
+      "presented": 189,
+      "t": 7.895833,
+      "visible": 189,
+      "source": "短片 f189　正片 f2137",
+      "paused": true
+    },
+    {
+      "target": 198,
+      "presented": 198,
+      "t": 8.270833,
+      "visible": 198,
+      "source": "短片 f198　正片 f2146",
+      "paused": true
+    },
+    {
+      "target": 228,
+      "presented": 228,
+      "t": 9.520833,
+      "visible": 228,
+      "source": "短片 f228　正片 f2176",
+      "paused": true
+    },
+    {
+      "target": 302,
+      "presented": 302,
+      "t": 12.604166,
+      "visible": 302,
+      "source": "短片 f302　正片 f2250",
+      "paused": true
+    },
+    {
+      "target": 228,
+      "presented": 228,
+      "t": 9.520833,
+      "visible": 228,
+      "source": "短片 f228　正片 f2176",
+      "paused": true
+    },
+    {
+      "target": 277,
+      "presented": 277,
+      "t": 11.5625,
+      "visible": 277,
+      "source": "短片 f277　正片 f2225",
+      "paused": true
+    },
+    {
+      "target": 302,
+      "presented": 302,
+      "t": 12.604166,
+      "visible": 302,
+      "source": "短片 f302　正片 f2250",
+      "paused": true
+    },
+    {
+      "target": 330,
+      "presented": 330,
+      "t": 13.770833,
+      "visible": 330,
+      "source": "短片 f330　正片 f2278",
+      "paused": true
+    },
+    {
+      "target": 318,
+      "presented": 318,
+      "t": 13.270833,
+      "visible": 318,
+      "source": "短片 f318　正片 f2266",
+      "paused": true
+    },
+    {
+      "target": 330,
+      "presented": 330,
+      "t": 13.770833,
+      "visible": 330,
+      "source": "短片 f330　正片 f2278",
+      "paused": true
+    },
+    {
+      "target": 340,
+      "presented": 340,
+      "t": 14.1875,
+      "visible": 340,
+      "source": "短片 f340　正片 f2288",
+      "paused": true
+    },
+    {
+      "target": 434,
+      "presented": 434,
+      "t": 18.104166,
+      "visible": 434,
+      "source": "短片 f434　正片 f3125",
+      "paused": true
+    },
+    {
+      "target": 372,
+      "presented": 372,
+      "t": 15.520833,
+      "visible": 372,
+      "source": "短片 f372　正片 f3063",
+      "paused": true
+    },
+    {
+      "target": 389,
+      "presented": 389,
+      "t": 16.229166,
+      "visible": 389,
+      "source": "短片 f389　正片 f3080",
+      "paused": true
+    },
+    {
+      "target": 420,
+      "presented": 420,
+      "t": 17.520833,
+      "visible": 420,
+      "source": "短片 f420　正片 f3111",
+      "paused": true
+    },
+    {
+      "target": 434,
+      "presented": 434,
+      "t": 18.104166,
+      "visible": 434,
+      "source": "短片 f434　正片 f3125",
+      "paused": true
+    },
+    {
+      "target": 465,
+      "presented": 465,
+      "t": 19.395833,
+      "visible": 465,
+      "source": "短片 f465　正片 f3201",
+      "paused": true
+    },
+    {
+      "target": 465,
+      "presented": 465,
+      "t": 19.395833,
+      "visible": 465,
+      "source": "短片 f465　正片 f3201",
+      "paused": true
+    },
+    {
+      "target": 510,
+      "presented": 510,
+      "t": 21.270833,
+      "visible": 510,
+      "source": "短片 f510　正片 f3246",
+      "paused": true
+    },
+    {
+      "target": 557,
+      "presented": 557,
+      "t": 23.229166,
+      "visible": 557,
+      "source": "短片 f557　正片 f3293",
+      "paused": true
+    },
+    {
+      "target": 541,
+      "presented": 541,
+      "t": 22.5625,
+      "visible": 541,
+      "source": "短片 f541　正片 f3277",
+      "paused": true
+    },
+    {
+      "target": 557,
+      "presented": 557,
+      "t": 23.229166,
+      "visible": 557,
+      "source": "短片 f557　正片 f3293",
+      "paused": true
+    },
+    {
+      "target": 611,
+      "presented": 611,
+      "t": 25.479166,
+      "visible": 611,
+      "source": "短片 f611　正片 f3347",
+      "paused": true
+    },
+    {
+      "target": 611,
+      "presented": 611,
+      "t": 25.479166,
+      "visible": 611,
+      "source": "短片 f611　正片 f3347",
+      "paused": true
+    },
+    {
+      "target": 660,
+      "presented": 660,
+      "t": 27.520833,
+      "visible": 660,
+      "source": "短片 f660　正片 f3396",
+      "paused": true
+    },
+    {
+      "target": 681,
+      "presented": 681,
+      "t": 28.395833,
+      "visible": 681,
+      "source": "短片 f681　正片 f3417",
+      "paused": true
+    },
+    {
+      "target": 719,
+      "presented": 719,
+      "t": 29.979166,
+      "visible": 719,
+      "source": "短片 f719　正片 f3455",
+      "paused": true
+    }
+  ],
+  "errors": [],
+  "layouts": [
+    {
+      "width": 1380,
+      "fullWidth": 1380,
+      "fullHeight": 800,
+      "player": 837,
+      "overflow": []
+    },
+    {
+      "width": 1280,
+      "fullWidth": 1280,
+      "fullHeight": 720,
+      "player": 694,
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "fullWidth": 1024,
+      "fullHeight": 768,
+      "player": 663,
+      "overflow": []
+    },
+    {
+      "width": 815,
+      "fullWidth": 815,
+      "fullHeight": 1063,
+      "player": 669,
+      "overflow": []
+    },
+    {
+      "width": 430,
+      "fullWidth": 430,
+      "fullHeight": 1169,
+      "player": 402,
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "fullWidth": 390,
+      "fullHeight": 1146,
+      "player": 362,
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "fullWidth": 320,
+      "fullHeight": 1203,
+      "player": 292,
+      "overflow": []
+    }
+  ],
+  "methods": "The browser sought to each requested frame center and paused. The video clock and source labels were checked. Where supported, the browser also reported the actual video frame via requestVideoFrameCallback. Raw pixels are audited separately in accept.json."
+}

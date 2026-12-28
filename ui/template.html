@@ -47,9 +47,9 @@
  <canvas id="space" tabindex="0" aria-label="拖动旋转，滚轮缩放，点选对象查阅"></canvas>
  <div id="views"></div>
  <div id="readout"><div class="solar"><small>SOL</small> <strong id="day">1</strong> <span id="terminus"></span></div>
- <div id="meta"></div><div id="sky"></div></div>
+ <div id="meta"></div><div id="sky"></div>
+ <button id="sceneMessage" hidden></button></div>
  <div id="maplabels"></div>
- <div id="sceneMessage"></div>
  <nav id="viewbar" aria-label="视角">
  <button data-mode="whole"><svg><use href="#i-home"/></svg>总览</button><button data-mode="inspection">近景</button><button data-mode="pov">第一视角</button><button data-mode="macro">微距</button><button data-mode="section">剖视</button><button data-mode="multi" title="同时看 4 个机位"><svg><use href="#i-grid"/></svg>四屏</button>
  </nav>
@@ -76,6 +76,8 @@
   <div class="spacer"></div>
   <select id="speed" aria-label="播放速度" title="负数倒放 · J K L"><option value="-4">−4×</option><option value="-1">−1×</option><option value="-0.5">−½×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
   <button id="cc" title="切换字幕" aria-label="字幕">中</button>
+  <button id="siteRead" title="查看听点与声源坐标" aria-label="听点与声源" hidden><span id="siteSource"></span><span id="siteRoute"></span> ↗</button>
+  <button id="listen" title="切换正片原声与跟随机位的现场声 (S)" aria-label="现场声" aria-pressed="false">原声</button>
   <button id="audio" title="声音开关" class="icon" aria-label="声音开关"><svg><use href="#i-sound"/></svg></button>
   <button id="take" title="导出新镜头" aria-label="导出新镜头"><svg><use href="#i-cam"/></svg><span>导出镜头</span></button>
   <button id="collapse" class="icon" aria-label="显示或收起面板" title="显示或收起面板"><svg><use href="#i-expand"/></svg></button>

@@ -37,6 +37,7 @@ class Plates:
         self.frames=list(csv.DictReader(text(conform/'frames.csv').splitlines()))
         self.captions=read(D/'film/reading.json')
         self.pairs={p['frame']:p for p in read(conform/'water-pair.json')}
+        self.sections={q['frame']:(q['shot'],q['id']) for q in read(conform/'sections.json')}
         self.tags={p['frame']:p for p in read(conform/'identities.json')}
         self.extra=read(D/'film/graphics.json') if (D/'film/graphics.json').exists() else []
         self.state=read(D/'data/state.json')
@@ -87,7 +88,12 @@ class Plates:
         x+=r*2+18
         self.words(x,y-3,'SOL',23 if not self.v else 29,True,outline=1.25)
         self.words(x+(54 if not self.v else 71),y-2,str(int(d['sol'])).zfill(4),38 if not self.v else 47,True,outline=1.5)
-        self.words(self.W-self.ml,y-6,'火星  /  模拟重建',24 if not self.v else 31,False,'rs',outline=1.25)
+        # This label follows the real camera.section flag, including the
+        # seven-frame approach to the shaft with the ground still intact.
+        cut=self.sections.get(int(d['frame']))
+        if cut:assert cut==(d['shot'],d['id'])
+        name='剖视  /  模拟重建' if cut else '火星  /  模拟重建'
+        self.words(self.W-self.ml,y-6,name,24 if not self.v else 31,False,'rs',outline=1.25)
     def identify(self,d,q):
         assert q['sol']==int(d['sol']) and q['shot']==d['shot']
         if q['kind']=='visor':
@@ -100,8 +106,8 @@ class Plates:
         else:
             assert q['kind']=='homes' and len(q['groups'])==2
             for i,g in enumerate(q['groups'][::-1]):
-                x=(.245+.51*i)*self.W
-                y=self.H-(384 if self.v else 260)
+                x=((.266+.487*i) if self.v else (.245+.51*i))*self.W
+                y=self.H-(598 if self.v else 260)
                 self.words(x,y,g['home']+'   /   '+str(g['n'])+' 人',31 if self.v else 30,True,'ms',outline=1.5)
     def water(self,p):
         assert p['unit']=='kg' and p['sol']==int(self.frames[p['frame']]['sol'])

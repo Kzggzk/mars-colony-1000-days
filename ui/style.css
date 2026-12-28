@@ -155,12 +155,16 @@ body.filming #meta{gap:10px}
 #panel .growCard summary{font-size:12px;line-height:1.6;color:var(--mint);cursor:pointer;margin-top:10px}
 #panel #lockRead p,#panel .growCard p{font-size:12px;line-height:1.68}
 
-#filmWater{position:absolute;top:5%;right:4%;font-size:clamp(13px,1.2vw,22px);background:#0f1719eb;text-align:right;color:#dce3de;border-left:3px solid #7addc3;border-radius:0 5px 5px 0;box-shadow:0 2px 18px #21130f1f;padding:.62em 1em .69em;font-variant-numeric:tabular-nums}
+#filmWater{display:grid;justify-items:stretch;gap:2px;white-space:nowrap;position:absolute;top:5%;right:4%;font-size:clamp(13px,1.2vw,22px);background:#0f1719eb;text-align:right;color:#dce3de;border-left:3px solid #7addc3;border-radius:0 5px 5px 0;box-shadow:0 2px 18px #21130f1f;padding:.62em 1em .69em;font-variant-numeric:tabular-nums}
 #filmWater small{display:block;margin:0 0 .25em;letter-spacing:.07em;color:#eae9de;font-size:.84em}
 #filmWater span{display:flex;justify-content:space-between;align-items:center;gap:2em;line-height:1.24}
 #filmWater span b{font-size:1.32em;color:#7addc3}
 #filmWater span:last-child b{color:#ff9d65}
 #filmWater:hover{background:#132b2b}
+#maplabels .person.flight{pointer-events:auto;background:#12302bef;white-space:nowrap;border-radius:5px;line-height:1.1}
+#maplabels .person.flight:hover{background:#1c574f;color:#fff}
+#maplabels .person.flight:after{width:2px;left:50%}
+@media(max-width:370px){#filmWater span{gap:.75em}#filmWater small{font-size:.8em;letter-spacing:0}#filmWater span b{font-size:1.22em}}
 @media(max-width:660px){#filmWater{font-size:12px;top:12px;right:12px;padding:.5em .75em}}
 .chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:10px}
 .chain button{font:12px ui-monospace,monospace;border:1px solid #425554;padding:7px 0;border-radius:5px;background:#192b2a}
@@ -171,3 +175,83 @@ body.filming #meta{gap:10px}
 #who button{font-size:clamp(13px,1.2vw,22px);background:#0f1719eb;letter-spacing:.015em;color:#f8f7e9;border-left:3px solid #7addc3;padding:.5em .8em}
 #who button:hover{background:#173531}
 @media(max-width:660px){#who{top:12px;right:12px}#who button{font-size:12px;padding:.45em .56em}}
+
+#listen,#siteRead{font-size:12px;color:#d9e4e2;border:1px solid #768384;padding:5px 8px;border-radius:6px;white-space:nowrap;line-height:1.1}
+#listen:hover,#listen[aria-pressed="true"]{background:#214337;border-color:var(--mint);color:#acffdd}
+#siteRead{font:500 11px var(--mono);display:block;margin-top:10px;background:var(--hud);color:var(--mint);border-color:#a5d6c555;pointer-events:auto}
+#siteRead:hover{border-color:var(--mint)}
+#cc:disabled{opacity:.4}
+.takeForm{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:680px){#transport #listen{min-width:28px;font-size:11px;padding:3px;height:25px}#transport .step{display:none}#siteRead{font-size:10px;padding:5px;margin-top:4px}}
+@media(max-width:415px){#transport #fullscreen{display:none}}
+@media(max-width:369px){#transport .field label{display:none}#transport .field{width:42px;flex-basis:42px}#transport .clock{flex-basis:69px}}
+/* The event tag follows the day readout. The acoustic probe replaces
+   captions in the transport, including in split and control-room views. */
+#readout #sceneMessage{position:static;display:block;margin-top:10px;max-width:min(280px,48vw);pointer-events:auto;line-height:1.3;text-align:left}
+#readout #sceneMessage:hover{background:#261a13f0;border-left-color:#fff}
+#transport #siteRead{margin-top:0;min-width:51px;padding:5px 6px;height:28px;flex-shrink:0;font-variant-numeric:tabular-nums;background:#12302a}
+#siteSource{font-weight:600;letter-spacing:.02em}
+@media(max-width:1110px){#siteRoute{display:none}#transport #siteRead{height:26px;padding:4px}}
+@media(max-width:680px),(max-height:540px){#readout #sceneMessage{max-width:min(193px,50vw);font-size:11px;margin-top:6px;padding:5px 8px}}
+@media(max-width:414px){body.listening #transport .field label{display:none}body.listening #transport .field{width:42px;flex-basis:42px}body.listening #transport .clock{flex-basis:69px;letter-spacing:-.35px}body.listening #transport select{width:40px}}
+@media(max-width:369px){body.listening #transport{margin:0 -4px}body.listening #transport button#listen{min-width:25px;padding:2px}}
+
+/* Preserve the selected seat and person label through the handover. */
+body.manifest #sky{display:none}
+body.manifest #readout #sceneMessage{margin-top:6px;max-width:calc(50vw - 56px)}
+@media(max-width:540px),(max-height:420px){
+ body.manifest #readout{top:10px;left:12px}
+ body.manifest .solar strong,body.manifest #readout .solar strong{font-size:24px}
+ body.manifest #terminus,body.manifest #meta{display:none}
+ body.manifest #readout #sceneMessage{max-width:130px;font-size:10px;padding:4px 6px;margin-top:3px}
+}
+
+/* Reserved rows for the actual water, grid, storage and lab panels.
+   Canvas, DOM hit tests and point projection use the same resized gate. */
+body.instrument #stage{container-type:size;--deck:56px;--rail:61px;background:#151d20}
+body.instrument #stage:after{display:none}
+body.instrument.comparing #stage{--deck:86px}
+body.instrument :is(#space,#maplabels){top:var(--deck);bottom:auto;height:calc(100% - var(--deck) - var(--rail))}
+body.instrument #viewbar{top:auto;bottom:calc(var(--rail)/2);left:50%;right:auto;transform:translate(-50%,50%);padding:3px}
+body.instrument #viewbar button.on:before{display:none}
+body.instrument #cameraTools{left:auto;right:116px;bottom:auto;top:calc(var(--deck)/2);transform:translateY(-50%);padding:2px;flex-direction:row}
+body.instrument .sceneFoot{left:auto;right:14px;top:0;height:var(--deck);bottom:auto}
+body.instrument :is(#sky,#cameraStat,#terminus){display:none}
+body.instrument:not(.multiple) #readout{left:16px;top:0;height:var(--deck);display:flex;align-items:center;gap:18px}
+body.instrument #readout #sceneMessage,body.instrument #meta{margin:0}
+body.instrument #readout .solar strong{font-size:25px}
+body.instrument #readout .solar{gap:6px}
+body.instrument #inspect{top:auto;bottom:calc(var(--rail)/2);transform:translateY(50%);max-width:198px;overflow:hidden;height:36px}
+body.instrument .caption{display:none}
+body.instrument #stage #views .split{padding:0 16px;display:flex;gap:13px;align-items:center;height:var(--deck);white-space:nowrap}
+body.instrument #stage #views .split span,body.instrument #stage #views .split b{font-size:12px;line-height:1.34;display:block;margin:0;padding:5px 8px;width:auto;height:auto;letter-spacing:0}
+body.instrument #stage #views .split span{color:var(--mint);font-weight:600;white-space:nowrap}
+body.instrument #stage #views .split b{font-variant-numeric:tabular-nums}
+@container (max-width:900px){
+ body.instrument #inspect{display:none}
+ body.instrument #meta{display:none}
+ body.instrument #stage #views .split{padding:0 8px;gap:7px}
+ body.instrument #stage #views .split b,body.instrument #stage #views .split span{font-size:11px;padding:4px}
+}
+@container (max-width:610px){
+ body.instrument #readout #sceneMessage{font-size:10.5px;max-width:calc(100cqw - 257px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;padding:4px 6px}
+ body.instrument #readout .solar strong{font-size:20px}
+ body.instrument #readout .solar small{font-size:10px}
+ body.instrument:not(.multiple) #readout{left:8px;gap:7px}
+ body.instrument #cameraTools{right:87px}
+ body.instrument #cameraTools button{height:27px;width:27px;padding:5px}
+ body.instrument .sceneFoot{right:8px}
+ body.instrument #returnCam{font-size:11px;padding:5px 7px}
+ body.instrument #stage #views .split{align-items:flex-start;justify-content:center;flex-direction:column;gap:1px;padding:0 7px}
+ body.instrument #stage #views .split span,body.instrument #stage #views .split b{font-size:11px;line-height:1.18;padding:2px 5px}
+ body.instrument #viewbar button{height:27px;padding:5px;font-size:11px}
+}
+@container (max-width:395px){
+ body.instrument #readout .solar small{display:none}
+ body.instrument:not(.multiple) #readout{flex-direction:column;justify-content:center;align-items:flex-start;gap:1px}
+ body.instrument #readout #sceneMessage{max-width:calc(100cqw - 224px);padding:3px 5px}
+}
+@media(max-width:720px),(max-height:540px){
+ body.instrument #stage{--deck:52px;--rail:43px}
+ body.instrument.comparing #stage{--deck:66px}
+}

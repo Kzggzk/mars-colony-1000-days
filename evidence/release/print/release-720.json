@@ -1,0 +1,213 @@
+{
+  "status": "PASS",
+  "utcStart": "2026-12-28T21:14:29.893+00:00",
+  "first": 0,
+  "last": 3455,
+  "frames": 3456,
+  "profile": "preview",
+  "clean": false,
+  "width": 1280,
+  "height": 720,
+  "inputSize": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "bytesPerChannelSample": null,
+  "utcUpdated": "2026-12-28T21:20:34.530+00:00",
+  "elapsed": 364.634,
+  "source": {
+    "finish.py": "e82621d2a4d571b6969ce6416abd4b1b575f7ec3ca1ad9984e2efce98b962936",
+    "frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+    "chapters.ffmeta": "a48b66b58f0e8047c0e849b4ed9d6b5f99414230690b38616a0deb71baa91752",
+    "mix.wav": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "portrait.csv": "a40e30aef0e8f11b90c126d078cc16fe16d0b80e289cd6a72d3ae3f2543531db",
+    "lens-shift.json": "f62300b77451a3a6101ba285161aa1b6234590e6bf3cb983c2c32dd75dc1d247",
+    "sections.json": "aa485edbbb86da20cef8d7ea43b0aa61c90649a1819b9ab8807beaa1379d6b44",
+    "titles.py": "e1549858e0735851e30d7f515ee7434776016b7eb3bab9323980f4ce6df40ee8",
+    "reading.json": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+    "SolSans-Bold.otf": "4c5e4a9862c5086e6e81d01b36b51957228e70efe2de1ac95d8082972633b3d3",
+    "SolSans-Regular.otf": "50f5f6635a99acd48ebf4044b5d3c39c3c95cb10bbdb549bb00a7ed30a1d7ef9",
+    "identities.json": "ee393c5088f997091abcae295cdd8e23532a59c5b705afe4f3bdc7c7f0ef0609",
+    "water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+    "graphics.json": "32c46fc902d1ac816c7b5dfab4dbbcf57aa827362dfcb522f1f37e6503993815"
+  },
+  "plateListSha256": "9bf154d915286a48f8d94fbc822aefef8666b39a751108eedc7a9504193a025e",
+  "ffmpeg": "ffmpeg version 7.1",
+  "encode": [
+    "-filter_complex",
+    "[0:v]trim=end_frame=3456,setpts=PTS-STARTPTS,format=rgb24[base];[base][2:v]overlay=x=0:y=0:format=rgb:shortest=1:alpha=straight[print];[print]scale=1280:720:flags=lanczos+accurate_rnd+full_chroma_int:in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p,setsar=1,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709[out];[1:a]atrim=start_sample=0:end_sample=6912000,asetpts=PTS-STARTPTS[aud]",
+    "-map",
+    "[out]",
+    "-map",
+    "[aud]",
+    "-map_metadata:g",
+    "-1",
+    "-map_chapters",
+    "3",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "19",
+    "-preset",
+    "fast",
+    "-g",
+    "48",
+    "-profile:v",
+    "high",
+    "-level:v",
+    "4.1",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_range",
+    "tv",
+    "-r",
+    "24",
+    "-fps_mode",
+    "cfr",
+    "-ar",
+    "48000",
+    "-ac",
+    "2",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "288k",
+    "-metadata",
+    "title=赤昼 / SOL 1000",
+    "-metadata",
+    "comment=Original simulated reconstruction. Sol 1 to Sol 1000.",
+    "-movie_timescale",
+    "48000",
+    "-video_track_timescale",
+    "48000",
+    "-movflags",
+    "+faststart+write_colr"
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_tag_string": "avc1",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "bits_per_raw_sample": "8",
+      "nb_read_frames": "3456"
+    },
+    {
+      "codec_name": "aac",
+      "profile": "LC",
+      "codec_tag_string": "mp4a",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000",
+      "nb_read_frames": "6750"
+    },
+    {
+      "codec_name": "bin_data",
+      "codec_tag_string": "text",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "144.000000"
+    }
+  ],
+  "colourAtom": "colrnclx:1-1-1",
+  "chapterMaxErrorMs": 0.000333,
+  "chapters": [
+    {
+      "start_time": "0.000000",
+      "end_time": "16.000000",
+      "tags": {
+        "title": "第一顶帐篷"
+      }
+    },
+    {
+      "start_time": "16.000000",
+      "end_time": "30.000000",
+      "tags": {
+        "title": "先耗电的温室"
+      }
+    },
+    {
+      "start_time": "30.000000",
+      "end_time": "51.000000",
+      "tags": {
+        "title": "熔岩管与水罐"
+      }
+    },
+    {
+      "start_time": "51.000000",
+      "end_time": "63.000000",
+      "tags": {
+        "title": "失去阳光"
+      }
+    },
+    {
+      "start_time": "63.000000",
+      "end_time": "78.000000",
+      "tags": {
+        "title": "制氧冗余"
+      }
+    },
+    {
+      "start_time": "78.000000",
+      "end_time": "89.000000",
+      "tags": {
+        "title": "第二发射坪"
+      }
+    },
+    {
+      "start_time": "89.000000",
+      "end_time": "107.916667",
+      "tags": {
+        "title": "六天储电试验"
+      }
+    },
+    {
+      "start_time": "107.916667",
+      "end_time": "117.833333",
+      "tags": {
+        "title": "水回收率"
+      }
+    },
+    {
+      "start_time": "117.833333",
+      "end_time": "127.000000",
+      "tags": {
+        "title": "第二次尘暴"
+      }
+    },
+    {
+      "start_time": "127.000000",
+      "end_time": "136.000000",
+      "tags": {
+        "title": "最后一船"
+      }
+    },
+    {
+      "start_time": "136.000000",
+      "end_time": "144.000000",
+      "tags": {
+        "title": "第 1000 日"
+      }
+    }
+  ],
+  "sha256": "e05728cc56a161618e88de51662f753c6b6bfbfbaf1abcae79f55a69461c7b32",
+  "bytes": 67206211,
+  "file": "赤昼-720p预览.mp4"
+}

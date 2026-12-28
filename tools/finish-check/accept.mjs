@@ -44,7 +44,7 @@ const slice=idSrc.slice(idSrc.indexOf('const {app}=sol1000'),idSrc.indexOf('retu
 a.ok(slice.includes('owner')&&slice.includes('lib.values()'));
 const browserText=`
 import * as T from 'three';
-import {createStage} from './ui/render.js';
+import {createStage} from '../../ui/render.js';
 window.boot=(state,cinema,w,h)=>{
  const el=document.createElement('canvas');document.body.appendChild(el);
  const app=createStage(el,state,{cinema,msaa:2});app.resize(w,h);window.sol1000={app};
@@ -84,7 +84,7 @@ window.boot=(state,cinema,w,h)=>{
  };
  return [app.renderer,world.finish];
 };`;
-const {outputFiles}=await build({write:false,bundle:true,platform:'browser',format:'iife',stdin:{resolveDir:root,contents:browserText}});
+const {outputFiles}=await build({write:false,bundle:true,platform:'browser',format:'iife',stdin:{resolveDir:resolve(root,'tools/finish-check'),contents:browserText}});
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',args:['--enable-gpu','--enable-webgl','--use-angle=metal','--disable-component-update','--disable-sync','--disable-background-timer-throttling','--no-first-run','--ignore-gpu-blocklist'],env:{...process.env}});
 async function canvas(cinema,W,H){
  const page=await browser.newPage({offline:true,viewport:{width:800,height:450}});
