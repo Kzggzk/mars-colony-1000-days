@@ -1,0 +1,335 @@
+{
+  "source": "Sol 1–1000",
+  "allowlistedInputs": 46,
+  "freshBuildWithoutOldArtifacts": true,
+  "testProjectContainedOnlyInputsPlus": [
+    "analysis/reproduce.py",
+    "analysis/REBUILD.md"
+  ],
+  "noOldEvidenceInProject": true,
+  "sourceHashes": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "SOURCES.md": "93740fedcc9756d34c72053e387ce902f345da00e75ebd30b72b4fa7be5faf0e",
+    "docs/DUST.md": "611ad7908067569084985c79bbd797b2dfc5b224e9261b6bb483b7dfd2df3d69",
+    "package.json": "cd8fb5239ce8d517aabfc03a530e539ffe4bc8fd87d00ec5b14aef95389eb66f",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "analysis/build.py": "bed180cfbf2e5d513710e522ad4f29180d76c7d3cb55a7a378544ab5d2a7710f",
+    "analysis/verify.py": "9baa50c409909c4c466782a240d49707fd57832f495564c4c941e80646d05442",
+    "analysis/ods.py": "63bedca3f4e69aec0ab7ed67f771945cc9b06562243e5b83594cd8d0cc64c6c8",
+    "analysis/model.py": "d192d341c421252ad8fdb1636dbcfcb17389a75b4514a5af282f2901c86890bf",
+    "analysis/intervals.py": "0dc28b14c5374b3040d464871fd8138245ecd0174841eeaec1f68e7b0cc22546",
+    "analysis/summary.py": "aa7e6c6cd2833ff3f871e7e44a0d26a047fe21c09b177976d8b889a7679ee87b",
+    "analysis/frontier.py": "ccdab47eddaffddc3946034434595ed53a958574c5dd60f2667602967bc10cee",
+    "analysis/oxygen.py": "e093aba04b27a69f7ec7164e1fa250b5e1c7db461c488642dbfe270800b5d076",
+    "analysis/cargo.py": "5137075bf3b8527cd19d2a05c373ac0b47e01a3f592b91f2f51d8b3041f58d09",
+    "analysis/coverage.py": "fef44895d19715ef2e0763098140e9ab0dd119b9695d40159726d3daf012a4ec",
+    "analysis/power.py": "b0f9d9069f3d2eb47a535b13f231860303f8d42ebb80ae1051df1192ad0b5c35",
+    "analysis/weather.py": "e06921c9515b4d51381268cc7a190344ee493abf936d9e7701b78c18593a481d",
+    "analysis/crops.py": "4be975142f4c52d55bacc22b1ba3c2e7581495a52368fc2b36b034bc9595616a",
+    "analysis/report.py": "ad27bd49a45e816d893fab72062314baaf8a0e727b1f9b39a9056512928b6a14",
+    "analysis/report-test.py": "5c0fd34f04937dd339f8621a620c80ff9422fc4ad88f2f93a4fa8f343a456ebf",
+    "analysis/arrival-margin.py": "60f7856546e1f608b834facaef476fe25c4d2cf98c2351bc07bf7e904be87247",
+    "analysis/arrival-lab.py": "00e19d3760cb1489494d33c79559e89e24c9a5f0399940eb9d6ea1ad5d7bcd62",
+    "analysis/report-template.html": "e1a9670f9fc31042c01f1656c1ad0aadc48563c741330fff82e349f2e4d7f291",
+    "analysis/arrival-lab.html": "1ed01a6f46a80cfcdb33a8d7de3bfb09e208dbcce1a7b2618a22dd314d90df65",
+    "engine/index.js": "5b15e7da5ebcc43d66b474d35b4463842694b5b3bcdc86ea6a104577f17f4ad0",
+    "engine/calendar.js": "0472a0b2fcd971458b45ecb88d6aec6f8319b05cb88563f850b1b5f61a7a506c",
+    "engine/water-boundary.js": "d5f318d60d59ec090c10a1835ad8de2442879e864c4c98cd3733fcc0d112038d",
+    "engine/format.js": "483f0fae3d6409b1410a73783efd2d4fb5884a46e193b19f3393334bf2994f95",
+    "ui/margin.js": "5a9b91c4018db7896ed36f8155166f1069415b323b7ef4df7f3166f8a5e9ab04",
+    "ui/grid-study.js": "d20a346c7e6a588680cadc2e4078df8b670bdae1aaa14fcc63f4e8a8a08c1b3a",
+    "ui/crops.js": "00bde19b3c4d4006287866fd752b8d4106f82baecf9293b7529f8cf1ae8513f3",
+    "ui/delivery.js": "d42e965606b609395ef5e375532cbc87473b96cf7d3a087dc8778f244505bcc9",
+    "ui/stores.js": "ae8a3a1175b552285aea0a6acce1158a49c3e4744881b96d60c36b00585cf1bc",
+    "ui/cargo-case.js": "25f4f7b4adfe4c7f60bfe7df8671bf654167ac32815eabcf4770717e67a926bd",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "tools/frontier-compare.mjs": "74f5ff4cb4dbfcd0409ff2de5f592a243230f22f0e52d5066d1a6315e3114e63",
+    "tests/engine.test.mjs": "4921875d8c4edc8571687478fcaa1b8bc7e73a02f32001b0dc59f74946b58664",
+    "tests/grid-study.test.mjs": "cf4c9a2eb668493b4e777b3fac7e364d9dcad368744b2de8998a5a240c612cbe",
+    "tests/crops.test.mjs": "7a49311fc51f33598ca31d2eef7ff8af051415b34425b2f1e148a9be512278b1",
+    "tests/delivery.test.mjs": "ebf6ab32bbb1d471d9c50d0156acdbd885dc9ca6a982eba89ebb12f98d8fc282",
+    "tests/stores.test.mjs": "fcd248d9020e233831d211a79814c2833e3502e17855d470eb4904b018720383",
+    "tests/cargo-case.test.mjs": "fd58374e223b6ed6141cc7220f5b899b0d1a32161c2b7f181a4c5ec20fe663ec"
+  },
+  "script": {
+    "analysis/reproduce.py": "2b90ab21c86fb38fee4872fbef95e539c785a6048bd673c3ab035ac289f159b8"
+  },
+  "documentationSha256": "910bded4a6cadf4d6a9fd83ef35671af63e76715e5a9b032a9c33f5394ad8ce8",
+  "runtime": {
+    "node": "v26.8.1",
+    "python": "3.9.6",
+    "calc": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5"
+  },
+  "offline": {
+    "kernelVerified": true,
+    "method": "macOS sandbox-exec, deny inbound/outbound IP",
+    "localProbe": "IP loopback connection blocked before worker"
+  },
+  "referenceOutputs": {
+    "赤昼-研究与反证.html": {
+      "bytes": 1105720,
+      "sha256": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+      "byteIdentical": true
+    },
+    "赤昼-补给推演.html": {
+      "bytes": 114187,
+      "sha256": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+      "byteIdentical": true
+    },
+    "赤昼-干粮到货边界.zip": {
+      "bytes": 202210,
+      "sha256": "e9b61d8c5297b216a0a394712ded46221e5dd020b72f7a8dd9759cc0a938e529",
+      "byteIdentical": true
+    },
+    "analysis/SOL-1000.ods": {
+      "bytes": 1543229,
+      "sha256": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a",
+      "byteIdentical": true
+    }
+  },
+  "filesVerified": 41,
+  "sameManifestOutputsAllFourRuns": true,
+  "generated": {
+    "analysis/SOL-1000.ods": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a",
+    "arrival/arrival-bands.csv": "202fbc095f4de1cac73445d4170212abc221943b375432c36b277773505569fb",
+    "arrival/arrival-days.csv": "840680fb6fb829b4f8cc12c853df41df4f43e5a9c2651dce835a0c776b288e45",
+    "arrival/arrival-margin.md": "3a0167058e34979cf34c929188b23bec60d0924a7a4cef7e774045f3497bfeea",
+    "arrival/arrival-matrix.csv": "bebda886c04813a07ed3f602642ebb808b0241a67a849517808fc25a707bb4cc",
+    "arrival/arrival-proof.json": "dbadb45d02b4826f389e09ea3c4c1bb777b001918be96dc8eca4465fd9f45e42",
+    "arrival/arrival-summary.csv": "d4a38a56e1c0219feaad5943c318ceb48b704ab7810a9e8ba5f9b6ed21003965",
+    "evidence/milestones/0500/oxygen.json": "b7713abd87c3189c80c9c7732d514a27f4f1b09b02bbfade449a5b23d91f0cc1",
+    "evidence/milestones/1000/anomalies.json": "5ee5b1700e4668fa4bb9c85916460ea865fc693029e9b6459dad5063449ea24e",
+    "evidence/milestones/1000/cargo.csv": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7",
+    "evidence/milestones/1000/cargo.json": "6829e9706b1f3d266e339e8229513402d351b739715ea98c3387a1a3c1afead3",
+    "evidence/milestones/1000/coverage.json": "af10d148d17d23b15392b85bb60537974865c0f534dc17eaa30a20472a78237a",
+    "evidence/milestones/1000/coverage.md": "84a2bd23cdfeff4ad7bdd51de7c16e409858aab8183c69cb4152ed46aa4edeed",
+    "evidence/milestones/1000/crops.json": "d62dd908994bc225395df39c58d1588afe493c7d2740dd89e40b5a9e3b823d7f",
+    "evidence/milestones/1000/daily.csv": "c7f623187ce438ca2a084d0f45854f7b19bbaa7ce4d5343cf28e4443b3a40452",
+    "evidence/milestones/1000/deliveryUI.json": "e98173600ebad19bb5ea49f8bedc80588ee427eb85464381e15d08042337962a",
+    "evidence/milestones/1000/frontier-check.json": "bd9c1aa190a4b3e3378ed5110f7abcd9fdc22e10c4f59d84dd22def0910102b7",
+    "evidence/milestones/1000/frontier.csv": "62c76f2b49d3bcd9746a8476ee90d6f0f5d5c55e4e433e30fed7d5291f7b1a88",
+    "evidence/milestones/1000/frontier.json": "e968b7ee48593a086763a63bba116d0b0ba9db937f99e5b471d0d865ecb9f519",
+    "evidence/milestones/1000/grid-study.json": "05c4f6725b8b79ea2e353fd2dc1b0b1251d79618d0ac1a5126c0447f5dc93c28",
+    "evidence/milestones/1000/interval.json": "9c9acbb842e133c6235b99ea7f0bb4a719ba47862ac77f5de4e20dcbc7dea312",
+    "evidence/milestones/1000/last-batch.json": "69d4c49103221061ede8b7bcfb07ed5fc32bf7fe2acc9216ea2bfe49333b2f99",
+    "evidence/milestones/1000/power.json": "d22fc0f1fdd97ccf5a454d0922ca02ca62d1c0547f0b5780066668a5457af369",
+    "evidence/milestones/1000/prefix-reconstructed.json": "b997c972eb1dafdad81f8b5064ce27f2dc3e4b3c710a728f5a6fec4cbf15afbb",
+    "evidence/milestones/1000/reader/report-check.json": "646bfb879c31672a9bcea0eda4f032bcfd1238f58dca0cfbf26df5a9c1f808e4",
+    "evidence/milestones/1000/reader/tables/cargo.csv": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7",
+    "evidence/milestones/1000/reader/tables/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "evidence/milestones/1000/reader/tables/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "evidence/milestones/1000/reader/tables/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "evidence/milestones/1000/reader/tables/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "evidence/milestones/1000/reader/tables/water-bounds.csv": "263f0d7d0eed1df92ba72cf429d66ab2b34b193b4e049a74f1117546c31e813b",
+    "evidence/milestones/1000/reader/tables/whole-batches.csv": "778a10863e27e5dc5fcfc777c768132fff54bb5464879d0f377050a5cef22d4f",
+    "evidence/milestones/1000/replay.json": "62fabaf257ce78d0c5a88cc59fabd08bfb63fae59acce3dca52666e9379eefb5",
+    "evidence/milestones/1000/research.json": "28eb92a173bb81ea4dbd1a497679067793be66633b68d9707017c781aa46a4de",
+    "evidence/milestones/1000/sheet-check.json": "a347083f5f0e7920dd6e9a9a0406acd4bca48e75060b4978affe130966fb0644",
+    "evidence/milestones/1000/storm-load.json": "ff822f67a05e987aa42e280a6aeef6519dcd6c5de4a19ccade0d56f71e7eb00a",
+    "evidence/milestones/1000/variant.json": "a19c527b2749dd8f6469b033a0aa92c828fb14d09538ce80c543ed0b4a69065c",
+    "evidence/milestones/1000/weather.json": "e187b6ca756375d070228cd69278c4381ae558466836435db7d71709ef5f4f47",
+    "赤昼-干粮到货边界.zip": "e9b61d8c5297b216a0a394712ded46221e5dd020b72f7a8dd9759cc0a938e529",
+    "赤昼-研究与反证.html": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+    "赤昼-补给推演.html": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c"
+  },
+  "independentArchiveComparison": {
+    "exact": [
+      "analysis/SOL-1000.ods",
+      "evidence/milestones/0500/oxygen.json",
+      "evidence/milestones/1000/anomalies.json",
+      "evidence/milestones/1000/cargo.csv",
+      "evidence/milestones/1000/cargo.json",
+      "evidence/milestones/1000/coverage.json",
+      "evidence/milestones/1000/coverage.md",
+      "evidence/milestones/1000/crops.json",
+      "evidence/milestones/1000/daily.csv",
+      "evidence/milestones/1000/deliveryUI.json",
+      "evidence/milestones/1000/frontier-check.json",
+      "evidence/milestones/1000/frontier.csv",
+      "evidence/milestones/1000/frontier.json",
+      "evidence/milestones/1000/grid-study.json",
+      "evidence/milestones/1000/interval.json",
+      "evidence/milestones/1000/last-batch.json",
+      "evidence/milestones/1000/power.json",
+      "evidence/milestones/1000/reader/report-check.json",
+      "evidence/milestones/1000/replay.json",
+      "evidence/milestones/1000/research.json",
+      "evidence/milestones/1000/sheet-check.json",
+      "evidence/milestones/1000/storm-load.json",
+      "evidence/milestones/1000/weather.json"
+    ],
+    "notArchived": [
+      "evidence/milestones/1000/prefix-reconstructed.json",
+      "evidence/milestones/1000/reader/tables/cargo.csv",
+      "evidence/milestones/1000/reader/tables/crew.csv",
+      "evidence/milestones/1000/reader/tables/events.csv",
+      "evidence/milestones/1000/reader/tables/ledger.csv",
+      "evidence/milestones/1000/reader/tables/modules.csv",
+      "evidence/milestones/1000/reader/tables/water-bounds.csv",
+      "evidence/milestones/1000/reader/tables/whole-batches.csv",
+      "evidence/milestones/1000/variant.json"
+    ],
+    "different": []
+  },
+  "facts": {
+    "sols": 1000,
+    "terminal": {
+      "oxygen": 1520,
+      "water": 3600,
+      "food": 6371.70277374839,
+      "energy": 13200
+    },
+    "resourcesFullyServed": true,
+    "personSols": 58312,
+    "oxygenStudyThrough": 500,
+    "oxygenSpill": {
+      "count": 80,
+      "first": 573,
+      "kgEach": 1.1368683772161603e-13
+    },
+    "waterLowerBound": "182243/200240",
+    "bindingWindow": [
+      573,
+      1000
+    ],
+    "intervals": 500500,
+    "comparison90FirstMissingSol": 498,
+    "comparison90GrossShortKg": 106534.99999999985,
+    "comparison90NetShortKg": 10653.499999999985,
+    "fullSupplyCargoSubsets": 2,
+    "arrival": {
+      "validCells": 13333526,
+      "fullySupplied": 1962071,
+      "withUnmetDemand": 11371455
+    },
+    "independentSheetCases": 8,
+    "formulas": 112288,
+    "calcMaxError": 3.632158041000366e-08,
+    "tamperedReference": {
+      "anomalousDays": 1.0,
+      "firstSol": "异常"
+    }
+  },
+  "javascriptTests": {
+    "tests": 64,
+    "pass": 64,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "internalProbe": {
+    "file": "赤昼-补给推演.html",
+    "method": "one bit at byte 10, rebuilt from uncompressed primary outputs",
+    "original": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+    "damaged": "804b00c5ab2b9e662623d678a8472d03203d5dbc5efe6f4159d48531d5b443d6",
+    "restored": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+    "detected": true,
+    "restoredIdentically": true
+  },
+  "cliCorruptionTest": {
+    "file": "赤昼-补给推演.html",
+    "byteIndexZeroBased": 1764,
+    "bitsFlipped": 1,
+    "expected": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+    "damaged": "03709bf055e5e01089d7a6f49e166c854e9e14afc03c3114d0c251bdd9ca7d2c",
+    "restored": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+    "checkDidNotRepair": true,
+    "runs": [
+      {
+        "operation": "generate",
+        "exitCode": 0,
+        "passed": true,
+        "networkBlocked": true,
+        "detected": [],
+        "repaired": []
+      },
+      {
+        "operation": "check",
+        "exitCode": 2,
+        "passed": false,
+        "networkBlocked": true,
+        "detected": [
+          "赤昼-补给推演.html"
+        ],
+        "repaired": []
+      },
+      {
+        "operation": "repair",
+        "exitCode": 0,
+        "passed": true,
+        "networkBlocked": true,
+        "detected": [
+          "赤昼-补给推演.html"
+        ],
+        "repaired": [
+          "赤昼-补给推演.html"
+        ]
+      },
+      {
+        "operation": "check",
+        "exitCode": 0,
+        "passed": true,
+        "networkBlocked": true,
+        "detected": [],
+        "repaired": []
+      }
+    ]
+  },
+  "guards": {
+    "checked": [
+      {
+        "test": "source-dir",
+        "refused": true,
+        "reason": "Choose a separate output directory"
+      },
+      {
+        "test": "protected-data",
+        "refused": true,
+        "reason": "Output must not overlap inputs or evidence"
+      },
+      {
+        "test": "unrecognized-output",
+        "refused": true,
+        "reason": "Existing managed output manifest missing"
+      },
+      {
+        "test": "repair-to-unknown",
+        "refused": true,
+        "reason": "Existing managed output manifest missing"
+      },
+      {
+        "test": "overwriting-managed-output",
+        "refused": true,
+        "reason": "New output must be empty"
+      },
+      {
+        "test": "receipt-over-source",
+        "refused": true,
+        "reason": "Receipt path is not an independent JSON file"
+      },
+      {
+        "test": "receipt-over-generated",
+        "refused": true,
+        "reason": "Receipt path is not an independent JSON file"
+      },
+      {
+        "test": "scratch-as-output",
+        "refused": true,
+        "reason": "Choose an existing separate scratch parent"
+      },
+      {
+        "test": "optimized-python",
+        "refused": true,
+        "reason": "Use Python 3.9+ with assertions enabled"
+      }
+    ],
+    "sourcesUnchanged": true
+  },
+  "excluded": "Review signatures, historical timestamps, browser interactions, screenshots, recordings and live source retrieval remain separate.",
+  "passed": true
+}

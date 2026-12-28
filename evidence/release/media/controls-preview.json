@@ -1,0 +1,451 @@
+{
+  "status": "PASS",
+  "script": "51c75404e4bf8a988e6cfd27ce94133f822d417d010f63c4251ba4417b85d2a4",
+  "checker": "b17e61ecddcceb04414eebf5d819ea152a2c4d924a8d7aa69e6042294322f2ed",
+  "source": {
+    "manifest": {
+      "name": "previz.json",
+      "sha256": "bcea6232805ac7afa00e51ea06c871d1243cf3827c4e5a28ece583f5e01c7295",
+      "bytes": 507594
+    },
+    "clock": {
+      "name": "frames.csv",
+      "sha256": "cb4485a63d90f67bc4b173a4db94fdef9a287fe185b70b8a8a54d4612ab9f813",
+      "bytes": 537560
+    },
+    "mix": {
+      "name": "mix.wav",
+      "sha256": "a8deab98aff9c32d7845308caae477639d20b792506efe05e958b6e410cfa54c",
+      "bytes": 41472044
+    },
+    "mix_manifest": {
+      "name": "mix.json",
+      "sha256": "e02cd6633d05ace4b2f29e1e44be92b616eff6fc0809bd3ff27efab1e6b1bd1f",
+      "bytes": 919
+    },
+    "sequenceSHA256": "edfaf2769cf49284a506ba021d8ee41e2b774e3a5da34cce8fe727345192e7c7",
+    "selectedImageSHA256": "4db5c199e05329fb704c38a3326687984673cd947f102fcf7388baf8c9004c2d",
+    "section_changes": [],
+    "verified_unique": 48,
+    "first": 24,
+    "last": 71,
+    "canvas_px": [
+      1280,
+      720
+    ],
+    "frames": 48,
+    "mix_origin": 0,
+    "mix_audio": "pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s",
+    "mix_packets": 1688,
+    "mix_samples": 6912000,
+    "mix_meter": {
+      "I_LUFS": -15.9,
+      "LRA_LU": 14.0,
+      "true_peak_dBTP": -3.5
+    }
+  },
+  "format": "720p24 MOV H264 PCM24, AAC for lossy_clean",
+  "controls": [
+    {
+      "case": "clean",
+      "expected": "PASS",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "88e26fd697a7a78fa08b60424c5efc43f716a5903cf4fc666b6730b9222588d2",
+      "status": "PASS",
+      "flags": {},
+      "proof": null
+    },
+    {
+      "case": "lossy_clean",
+      "expected": "PASS",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "dbcd9207de4d4abc129c51a75218182c1c49db0852abac1f944825254ad042d5",
+      "status": "PASS",
+      "flags": {},
+      "proof": {
+        "padding_samples": 256,
+        "movie": {
+          "timescale": 48000,
+          "video": 96000,
+          "audio": 96000
+        }
+      }
+    },
+    {
+      "case": "black",
+      "expected": "BLACK_FRAME",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "83f0f189211d12ea84bd5a0998dc63ab9b2ac229c14712f9d0360ac3ddfe19df",
+      "status": "FAIL",
+      "flags": {
+        "BLACK_FRAME": 1,
+        "YUV_DRIFT": 1,
+        "UNMARKED_JUMP": 2,
+        "FLASH": 1,
+        "LOCAL_FLASH": 1,
+        "NATIVE_QUALITY": 1,
+        "POOLED_QUALITY": 1
+      },
+      "proof": {
+        "code": "BLACK_FRAME",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "dark_fraction": 1.0
+        }
+      }
+    },
+    {
+      "case": "repeat",
+      "expected": "DUPLICATE_FRAME",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "9063795457a71cad07d8b809d22972106ae6d059b2ec64f91bdd649136809b97",
+      "status": "FAIL",
+      "flags": {
+        "DUPLICATE_FRAME": 1,
+        "ORDER_MISMATCH": 1,
+        "NATIVE_ORDER": 1,
+        "AMBIGUOUS_PAIR": 1,
+        "NATIVE_QUALITY": 1
+      },
+      "proof": {
+        "code": "DUPLICATE_FRAME",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "other_f": 43,
+          "planes": "3F066917 636A7621 9D11B9AA"
+        }
+      }
+    },
+    {
+      "case": "freeze",
+      "expected": "FREEZE",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "85fc536cb4411faaa44fec082b102585d687123f1037897e0e21038db8145199",
+      "status": "FAIL",
+      "flags": {
+        "DUPLICATE_FRAME": 6,
+        "ORDER_MISMATCH": 4,
+        "FREEZE": 1,
+        "NATIVE_ORDER": 3,
+        "AMBIGUOUS_PAIR": 4,
+        "SWAPPED_PAIR": 2,
+        "NATIVE_QUALITY": 6,
+        "POOLED_QUALITY": 1
+      },
+      "proof": {
+        "code": "FREEZE",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "end_frame": 47,
+          "frames": 4
+        }
+      }
+    },
+    {
+      "case": "swap",
+      "expected": "SWAPPED_PAIR",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "0a41203b47708761554bbd50158b897dc97653465d05e9b7a33dd11404d668f4",
+      "status": "FAIL",
+      "flags": {
+        "ORDER_MISMATCH": 2,
+        "NATIVE_ORDER": 2,
+        "SWAPPED_PAIR": 1,
+        "NATIVE_QUALITY": 2
+      },
+      "proof": {
+        "code": "SWAPPED_PAIR",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "next_f": 45,
+          "expected_cost": 2090.29834,
+          "exchanged_cost": 10.860874
+        }
+      }
+    },
+    {
+      "case": "flash",
+      "expected": "FLASH",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "a9957358c2770de5e07b90c0b8b333c8ad46a8ce2d9f9f9d1f2f785af351ab04",
+      "status": "FAIL",
+      "flags": {
+        "YUV_DRIFT": 1,
+        "UNMARKED_JUMP": 2,
+        "FLASH": 1,
+        "LOCAL_FLASH": 1,
+        "NATIVE_QUALITY": 1,
+        "POOLED_QUALITY": 1
+      },
+      "proof": {
+        "code": "FLASH",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "impulse_YUV": [
+            59.469514,
+            0.15875,
+            0.728472
+          ]
+        }
+      }
+    },
+    {
+      "case": "patch",
+      "expected": "LOCAL_FLASH",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "338404a51f2641a19f990e04474c0618daab59718a1cd3bad8783256aae26cd9",
+      "status": "FAIL",
+      "flags": {
+        "LOCAL_FLASH": 1,
+        "NATIVE_QUALITY": 1
+      },
+      "proof": {
+        "code": "LOCAL_FLASH",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "blocks": 14,
+          "first_yx": [
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "case": "hue",
+      "expected": "YUV_DRIFT",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "03f98621b2a9244b6571d56bb7070db29be042f18314f09badc2e78a572c3ce0",
+      "status": "FAIL",
+      "flags": {
+        "YUV_DRIFT": 3,
+        "UNMARKED_JUMP": 2,
+        "NATIVE_QUALITY": 3
+      },
+      "proof": {
+        "code": "YUV_DRIFT",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": [
+          -5.796458,
+          41.764653,
+          1.414306
+        ]
+      }
+    },
+    {
+      "case": "matrix",
+      "expected": "COLOR_MATRIX",
+      "frame": 24,
+      "as_expected": true,
+      "encoded_sha256": "18a9d173b2886ac750e38754604c3322272ecf790870ce2894e25723c6517d6e",
+      "status": "FAIL",
+      "flags": {
+        "COLOR_MATRIX": 1
+      },
+      "proof": {
+        "code": "COLOR_MATRIX",
+        "level": "FAIL",
+        "frame": 24,
+        "tc": "00:00:01:00",
+        "local_frame": 0,
+        "detail": [
+          {
+            "range": "tv",
+            "matrix": "smpte170m",
+            "primaries": "unknown",
+            "transfer": "unknown",
+            "frames": 48
+          }
+        ]
+      }
+    },
+    {
+      "case": "pts",
+      "expected": "FRAME_PTS",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "0947b1c65bda7baf9ffcee0a9e193fb93d19d4d44ebc35bb7fda79aad5babf8c",
+      "status": "FAIL",
+      "flags": {
+        "FRAME_RATE": 1,
+        "FRAME_DURATION": 2,
+        "FRAME_PTS": 1
+      },
+      "proof": {
+        "code": "FRAME_PTS",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "pts": 41000,
+          "expected": 40000.0
+        }
+      }
+    },
+    {
+      "case": "loss",
+      "expected": "POOLED_QUALITY",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "5392f7b049902fa658c974d3f1c5205a30dce1e580fd77ca9010eb0be8a35217",
+      "status": "FAIL",
+      "flags": {
+        "NATIVE_QUALITY": 46,
+        "POOLED_QUALITY": 1
+      },
+      "proof": {
+        "code": "POOLED_QUALITY",
+        "level": "FAIL",
+        "frame": 71,
+        "tc": "00:00:02:23",
+        "local_frame": 47,
+        "detail": {
+          "psnr_db": 25.783593,
+          "ssim": 0.809604
+        }
+      }
+    },
+    {
+      "case": "silence",
+      "expected": "AUDIO_DROPOUT",
+      "frame": 44,
+      "as_expected": true,
+      "encoded_sha256": "3e3607997148bb29fb8c18555f4e19b03ddd9a89288e781d277bb69e566d58d3",
+      "status": "FAIL",
+      "flags": {
+        "AUDIO_DROPOUT": 2
+      },
+      "proof": {
+        "code": "AUDIO_DROPOUT",
+        "level": "FAIL",
+        "frame": 44,
+        "tc": "00:00:01:20",
+        "local_frame": 20,
+        "detail": {
+          "channel": 0,
+          "sample": 88080,
+          "end_exclusive": 88920,
+          "min_dBFS": -240.0,
+          "max_drop_dB": 218.877533
+        }
+      }
+    },
+    {
+      "case": "lag",
+      "expected": "AUDIO_SHIFT",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "cd30a7b8ca176c57d77d7de2bca7c4fb9648400cc75c890377952d713d108d16",
+      "status": "FAIL",
+      "flags": {
+        "AUDIO_DROPOUT": 14,
+        "AUDIO_DIFFERENCE": 2,
+        "AUDIO_SHIFT": 8,
+        "AUDIO_LOCAL_ERROR": 8,
+        "STEREO_FIELD": 1
+      },
+      "proof": {
+        "code": "AUDIO_SHIFT",
+        "level": "FAIL",
+        "frame": 24,
+        "tc": "00:00:01:00",
+        "local_frame": 0,
+        "detail": {
+          "channel": 0,
+          "lag_samples": 2000,
+          "zero": 0.01319,
+          "best": 1.0
+        }
+      }
+    },
+    {
+      "case": "right_lag",
+      "expected": "AUDIO_SHIFT",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "d8bb2d1fab21f2e93e562a4e98bee895722eebd05b18a88b96b966f633d6f693",
+      "status": "FAIL",
+      "flags": {
+        "AUDIO_DIFFERENCE": 1,
+        "AUDIO_SHIFT": 4,
+        "AUDIO_LOCAL_ERROR": 4,
+        "STEREO_FIELD": 1
+      },
+      "proof": {
+        "code": "AUDIO_SHIFT",
+        "level": "FAIL",
+        "frame": 24,
+        "tc": "00:00:01:00",
+        "local_frame": 0,
+        "detail": {
+          "channel": 1,
+          "lag_samples": 96,
+          "zero": 0.022498,
+          "best": 1.0
+        }
+      }
+    },
+    {
+      "case": "swap_lr",
+      "expected": "STEREO_FIELD",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "3e741954bd4ecf00088e98fa64d9066c966c2dc4e7d0ed381c4dc29b97eba328",
+      "status": "FAIL",
+      "flags": {
+        "STEREO_FIELD": 1
+      },
+      "proof": {
+        "code": "STEREO_FIELD",
+        "level": "FAIL",
+        "frame": 24,
+        "tc": "00:00:01:00",
+        "local_frame": 0,
+        "detail": {
+          "side_corr": -1.0,
+          "side_delta_db": 0.0
+        }
+      }
+    },
+    {
+      "case": "missing_frame",
+      "expected": "frame count 47 vs 48",
+      "frame": null,
+      "as_expected": true,
+      "encoded_sha256": "08333a855d941af1d1d20e8f2469af5c03036895da99404e503ff9bc02f52e47",
+      "status": "FAIL",
+      "reason": "frame count 47 vs 48"
+    }
+  ]
+}

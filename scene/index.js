@@ -1,3 +1,4 @@
+import {installFinish} from './finish.js';
 import {installSurface,makeContacts} from './surface.js';
 import {layout,anchors} from './layout.js';
 import {makeKit,clamp,smooth} from './kit.js';
@@ -13,7 +14,7 @@ import {service,makeHighlight} from './service.js';
 
 export {layout,anchors};
 export {cabinView} from './cabin.js';
-export function createWorld(THREE,state){
+export function createWorld(THREE,state,{finish='B'}={}){
   const scene=new THREE.Scene(),kit=makeKit(THREE),land=makeTerrain(THREE,scene),wires=service(kit);
   kit.support=land.support;
   const objects=new Map(),vehicles=new Map(),builders=new Map(),marker=makeHighlight(kit,scene);
@@ -36,6 +37,7 @@ export function createWorld(THREE,state){
     builders.set(id,apply);
   }
   for(const rec of state?.modules||[])install(rec);
+  const coating=installFinish(THREE,{scene,objects},finish);
   let finale;
   function update(day,seconds=0,options={}){
     const closeout=finalePose(day,seconds);
@@ -72,6 +74,7 @@ export function createWorld(THREE,state){
     const dust=options.quality==='film'&&!options.section?prior+(now-prior)*phase:now;
     land.update(day,seconds,options,{cx:(x0+x1)*.5,cz:(z0+z1)*.5,r:Math.max(18,.55*Math.hypot(x1-x0,z1-z0)+4)},dust);
     atmosphere.update(day,seconds,dust);
+    coating.sync(day);
     scene.userData.sol=day.sol;scene.userData.absoluteSeconds=seconds;
     scene.updateMatrixWorld(true);
   }
@@ -79,7 +82,8 @@ export function createWorld(THREE,state){
     const dynamic=new Set();
     scene.traverse(o=>{if(o.isPoints){dynamic.add(o.geometry);dynamic.add(o.material)}});
     for(const r of dynamic)r.dispose();
-    atmosphere.dispose();disposeSurface();contacts.dispose();land.dispose();kit.dispose();scene.clear();objects.clear();crewObjects.clear();builders.clear();vehicles.clear();
+    coating.dispose();atmosphere.dispose();disposeSurface();contacts.dispose();land.dispose();kit.dispose();scene.clear();objects.clear();crewObjects.clear();builders.clear();vehicles.clear();
   }
-  return {scene,update,objects,anchors,crewObjects,vehicles,dispose};
+  return {scene,update,objects,anchors,crewObjects,vehicles,dispose,
+    setFinish:coating.set,get finish(){return coating.current()},finishReport:coating.report};
 }

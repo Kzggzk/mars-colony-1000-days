@@ -1,0 +1,681 @@
+{
+  "sha256": {
+    "scene/index.js": "4e84da4b403e0409c676ec0bf1fcc11c421f2ab24869ab2824aa2b27efd36ac5",
+    "scene/finish.js": "2013a90be39fe2400b150941750a8746b58086cb17f47782ea8ad21fd18da723",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "tools/identity.mjs": "f1ac1aa432027ae0e6c4c46b8ca1b733f3b34bd2a0c23bf95d5b293728a7b256",
+    "film/camera.js": "2fca48f1763c067fd30b2b0aff81dd4f03dfec7d82f89163bb907535131a80f5",
+    "film/timeline.js": "6644e516e9ceeeab34467a7ec7a397e7759ef13efecc5b2940ba7152cd3712e4",
+    "ui/render.js": "657b72d89ab1a4054ac8559219dda3d633541fd5d5a9c77704979670beae79d6",
+    "ui/polish.js": "0d6a9513ba71681083e0343da637b46361cacf1ad50a1b4fc04383e07f2eca10"
+  },
+  "scope": "Production B and one-line fallback A in the same locked world. No media or remote resource needed. Optional study 4K stills and pre-coat scene folder are read when present.",
+  "geometry": {
+    "default": "B",
+    "fallback": "A",
+    "stats": {
+      "strength": 0.88,
+      "programVariants": 7,
+      "textureMipBytes": 5603328,
+      "totals": {
+        "canopy": {
+          "meshes": 1,
+          "eligibleFaces": 4288,
+          "bytes": 12266
+        },
+        "fixed": {
+          "meshes": 230,
+          "eligibleFaces": 93628,
+          "bytes": 757342
+        },
+        "wall": {
+          "meshes": 12,
+          "eligibleFaces": 21264,
+          "bytes": 67968
+        },
+        "pad": {
+          "meshes": 2,
+          "eligibleFaces": 960,
+          "bytes": 1944
+        },
+        "lab": {
+          "meshes": 6,
+          "eligibleFaces": 8736,
+          "bytes": 23478
+        },
+        "land": {
+          "meshes": 1,
+          "eligibleFaces": 175232,
+          "bytes": 0
+        }
+      },
+      "sites": 62
+    },
+    "staticPairs": 3544,
+    "poses": 19,
+    "visible": 38410,
+    "emissive": 4524,
+    "protectedCrew": 128,
+    "protectedShips": 2,
+    "preStudy": true,
+    "changed": 252
+  },
+  "film": [
+    {
+      "frame": 21,
+      "B": {
+        "png": "54256870b25b9d0f7fd073f81ef07ae030c441d20df19b7e41ab9b9546e9516c",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "899c1d3ee6d2cf75cc1f9f0d30bd431abfc3eef58d2115bdf8298e31c34d2aa9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 71,
+      "B": {
+        "png": "ad7f2d55f40441324a43d7a101dca0a26a3a47850fa8a99f57f944dc92f6a120",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "7f48acb51952d021d56f255835474e48c25e0b5f2c48212733c66522c9a893d6",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 72,
+      "B": {
+        "png": "3261af95c5b2e1c4dadd53b89b9c5802fee4cd19b28331e7fd1d50bc782a9b2d",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "161888528b6df9b1454e3a08f11fb4d04fee14ea17d339a85741e8b64de26bcb",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 329,
+      "B": {
+        "png": "f8c44ad84e2d65d7bc5b2e8e25a5e3dcaae3ee49cafee6e32ca4aeed5fc9d421",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "85055f10fc387d49db92d591895d330004cfacac549432b51fbc0faf1fa6f82a",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 566,
+      "B": {
+        "png": "bda8ae10a3225b458a58761983b543f078e81aa7e99ca9c0836afb629fc96478",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "b20ce1965bdf4a80ed0a5c962db5e1781dff2ff76f33af1f97defc968160f3f9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 2006,
+      "B": {
+        "png": "675f6eb45a398fcab5e151ea62e3ffb423e9153e2d947098875ead130dbc0ec5",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "eddbf213e4501250b084fc32991acfce05cddb2c4657702e274977a3327ec17e",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 2252,
+      "B": {
+        "png": "7d9c83294de5dc39e6ff5ef51aaa7e006efd9adbd952076469cf296bfe7ef0d3",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "7d9c83294de5dc39e6ff5ef51aaa7e006efd9adbd952076469cf296bfe7ef0d3",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 2897,
+      "B": {
+        "png": "35efcdfd2c341edec33f05489cfe6b6dd444073e7f33bcd959daff0a73ae3d5c",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "8570ccd5fc7e07b669383432dff76def3e14d043b61b672f3775e872bca350e4",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 3034,
+      "B": {
+        "png": "b0601329129d5d7c6ba5a5dd8899f7f77c20cc59b1fb2009f1e95142addcbac8",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "38fe23214cfc33f46ca368285840806b39b4f489230b45976cf08d802258ef86",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 3168,
+      "B": {
+        "png": "e648f6366455908e784999f7b9b2c4a7b11c1c4e3913cd83589b60129383562f",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "3f51659bb1862370fd075fe82e3e7ef915309e8a1ffba51ee31790d0f5121697",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 3358,
+      "B": {
+        "png": "c5f3434e991c03376cf94ac9484f15dbb6626277da3dddec0258fd4bc13f858c",
+        "identicalToStudy": true,
+        "sameAsLateStudy": false
+      },
+      "A": {
+        "png": "0a4eb3e710ece488b6a8bda07a8716b73bd5a2dd3b689f0060231b85c60b6bc1",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    },
+    {
+      "frame": 3384,
+      "B": {
+        "png": "55d34a110aab45cb8dbf6c28119accf0753f7f3f209ed5b749f3e5cfe1bc48e9",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      },
+      "A": {
+        "png": "6b46a6efd3e25594e06f14309118506136fd749bb5ca756204a5ef7f32f3c666",
+        "identicalToStudy": true,
+        "sameAsLateStudy": true
+      }
+    }
+  ],
+  "ids": [
+    {
+      "f": 21,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 5,
+      "hits": 5,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "75f1d1ecf4a56260f3e9dc660849365ce17ea4cde19af78567e2d8c1d1942d5f"
+    },
+    {
+      "f": 71,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 6,
+      "hits": 6,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "bc53434050066e78323facf7b452106bdacdb71250d2cd208c5fdfb44a99bf70"
+    },
+    {
+      "f": 329,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 13,
+      "hits": 12,
+      "mask": "5fadc2d48a441ba8367f32a0dd98262b3a80df03b34209d9258b2a55934c37f4",
+      "depth": "a73cf5c6d33fe48c704b8c20d5856aea2d20ecddf4ffc8d31103312c4033dc24"
+    },
+    {
+      "f": 566,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 14,
+      "hits": 10,
+      "mask": "4d2b8beeecc4502ff49b25b37c9be929281a8e936684acec5bbd443645ceff3b",
+      "depth": "5f84948eb594da724ce9ce1a033f1001c0f5a07a6456d151fbb0694fd84932bf"
+    },
+    {
+      "f": 2006,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 17,
+      "mask": "8c910fa706a620cf13b0b14ecb9b66a513ed7050ede4c774c5f2069cf0c92202",
+      "depth": "907ad809dae8565a63a133b75aaeab73dc62c66cfc2bcebe97324bb19b27c81c"
+    },
+    {
+      "f": 2252,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 7,
+      "hits": 7,
+      "mask": "8b48a2e8712bc33c3128782b01798d1b896b5229fda5fed5e9fc055260cba618",
+      "depth": "1044e0cb6d0154a8be22245824b25b96c74faf1c5f5ec2fda90a08b5aa28bfe1"
+    },
+    {
+      "f": 2897,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "b545276c4d5b09c3ce2c7b7a181923d22718c1dd68a3aca5ee2eaa40a8aa4360",
+      "depth": "34caaae44ee56de00b91d45f35079d904d954008dcabba9976b753e8f65f3363"
+    },
+    {
+      "f": 3034,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 5,
+      "hits": 5,
+      "mask": "01c5992b6db0422523a97ff40967e811fc3360c9ebaeb1e6f1bc43786ed0e405",
+      "depth": "96cae68c53957e63fa886798a2ddec7f02e9e993f2d81cb39a80b7067dbe5d7a"
+    },
+    {
+      "f": 3168,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "60722908daea7a7bcbaf33675bfd50fbea4f52154e0e52c9b6517beebf2fa7cd",
+      "depth": "470b427000e6594727596c6a7f83fb8ef355c1fa24ee3b8cfe39a88e443180ae"
+    },
+    {
+      "f": 3358,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "30487ade643ebfa9a6ef535a90099e82a94352148d7e81775250a5497f563ca1",
+      "depth": "a8196f4dfa4451603cad0a79de4e8730918b9f073f9459468b043e6874d56457"
+    },
+    {
+      "f": 3384,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 12,
+      "hits": 12,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "a375235391152a0d137d022ec0ff92ae6bd75fdf3d26087450fcf90d5c057205"
+    }
+  ],
+  "live": [
+    {
+      "f": 71,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 6,
+      "hits": 6,
+      "mask": "e045048b0b92b0015e621f40e361a631bc4eb9c028130666ed742a1ae5fe8194",
+      "depth": "bc53434050066e78323facf7b452106bdacdb71250d2cd208c5fdfb44a99bf70"
+    },
+    {
+      "f": 329,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 13,
+      "hits": 12,
+      "mask": "a68cf21a0b5fa90950f9004d1c5eea58973ff583f14d6b6b91aaf68e9bef4602",
+      "depth": "f7cbaa5b55b7b9014b79216a192b7765ceb2a7fbc2996dd1980a5ac6e5edf41c"
+    },
+    {
+      "f": 2252,
+      "mode": "inspection",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "ed4a6f85e5756035321820b971d40d73412b8dce034d6f08cb00d8e6054397d2",
+      "depth": "2806fcc07529debe726bb05fe757ca535a12549f5262825e26f06dd8b75880f6"
+    },
+    {
+      "f": 2897,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "801d6a9d519026f7223bdb2bfe620722e8bba59720d87166091ddd2a1ddcf4fb",
+      "depth": "c5d656394dd96aaa2e4682422daf57593d0f09638ec6726c6baabc71077b1cda"
+    },
+    {
+      "f": 3168,
+      "mode": "film",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 16,
+      "mask": "e048221e0ccafae1e76fb3657e3c96f1c30674da8c872bf7644452f74f0f318b",
+      "depth": "7e73ff390dadba6d5f6a3fde68427b1d3f28ba273142cc85ff48bd909891af47"
+    },
+    {
+      "f": 3358,
+      "mode": "whole",
+      "flags": {
+        "pixelsRestored": true,
+        "depth": true,
+        "masks": true,
+        "metadata": true,
+        "picks": true
+      },
+      "sampleCount": 17,
+      "hits": 15,
+      "mask": "be25fd118e1d001862f9c132f1ca62eabd12c65492f42e4bf316e3204bfb2cb8",
+      "depth": "735576bf43025d5b8ed82493a5a3ac3afae72ab868bd58693a60a2a05f4ef6cc"
+    }
+  ],
+  "errors": [],
+  "studyOrder": {
+    "source": "e7354779f8ed183113c71ecbded9b841437fd3487390b9e6f91b43438b9f28f0",
+    "prior": "30279eb4b5ceac027454486c8d6da85e45a7a6f4beb5b3c0c3b5f6a266123f58",
+    "lateDelta": {
+      "frame": 3358,
+      "differentPixels": 1841,
+      "all": 8294400,
+      "meanPixelChannelError": 0.0014750916280864197,
+      "peakError": 88,
+      "scope": "Archived A-then-install-B study only. The shared production stage always installs on creation. This probe retains both comparisons and does not change the approval reference."
+    },
+    "experiment": {
+      "action": "Diagnostic only. Render the outer apron before the ground, emulating material creation after the first aerial shot.",
+      "hash": "411821e5067cbfa7f7b52563bbc6fa34cfa2233b874bfcbb9aa130ea4ac64114",
+      "matchesLate": false
+    }
+  },
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "rewind3358": true,
+  "instantRepeat": true,
+  "instantHash": "bda99af69308af315f4dd3f7ff385c6b4a4714b78213fda3b1ad7ec03a47ecba",
+  "instantSecond": "bda99af69308af315f4dd3f7ff385c6b4a4714b78213fda3b1ad7ec03a47ecba",
+  "freshProduction3358": true,
+  "directVsSequence": {
+    "identical": false,
+    "reference": {
+      "count": 127,
+      "maxRgbDelta": 1,
+      "frame": 3358,
+      "description": "Visit order probe on the same study. B-only direct jump vs B-only chronological. Identical one-to-one in both modes against the production build, small ±1 display rounding differences between visit histories."
+    }
+  },
+  "passed": true,
+  "study": {
+    "finish": "e7354779f8ed183113c71ecbded9b841437fd3487390b9e6f91b43438b9f28f0",
+    "aggregate": {
+      "A": {
+        "sumMs": 140.7,
+        "medianMs": 8.5,
+        "relativeTime": 1
+      },
+      "B": {
+        "sumMs": 152.4,
+        "medianMs": 9.350000000000001,
+        "relativeTime": 1.0831556503198296
+      },
+      "C": {
+        "sumMs": 153.14999999999998,
+        "medianMs": 9.4,
+        "relativeTime": 1.0884861407249466
+      }
+    },
+    "stability": {
+      "71": {
+        "A": {
+          "n": 8135783,
+          "energy": 0.9122470449371621,
+          "curveMean": 0.24377456970029807,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.009587276356805485,
+          "reversePngIdentical": true
+        },
+        "B": {
+          "n": 8135783,
+          "energy": 0.9687527309909815,
+          "curveMean": 0.25364798938221433,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.009587276356805485,
+          "reversePngIdentical": true
+        },
+        "C": {
+          "n": 8135783,
+          "energy": 1.0475067980549628,
+          "curveMean": 0.266065601798868,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.009574984976860863
+        }
+      },
+      "329": {
+        "A": {
+          "n": 7846737,
+          "energy": 1.6293501362413447,
+          "curveMean": 0.3587879904729826,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.024685420194406924,
+          "reversePngIdentical": true
+        },
+        "B": {
+          "n": 7846737,
+          "energy": 2.243703592971193,
+          "curveMean": 0.44658805309773986,
+          "p95": 2,
+          "p99": 3,
+          "percentOver16": 0.03239563145801879,
+          "reversePngIdentical": true
+        },
+        "C": {
+          "n": 7846737,
+          "energy": 3.188925664260189,
+          "curveMean": 0.572999706757089,
+          "p95": 2,
+          "p99": 3,
+          "percentOver16": 0.09012663480374071
+        }
+      },
+      "2006": {
+        "A": {
+          "n": 7713053,
+          "energy": 1.557633663349649,
+          "curveMean": 0.34774764285944876,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.021742363238007052,
+          "reversePngIdentical": true
+        },
+        "B": {
+          "n": 7713053,
+          "energy": 2.0933460459820514,
+          "curveMean": 0.42253255617457836,
+          "p95": 2,
+          "p99": 3,
+          "percentOver16": 0.022312824766016776,
+          "reversePngIdentical": true
+        },
+        "C": {
+          "n": 7713053,
+          "energy": 2.6759764259366556,
+          "curveMean": 0.5114713979017128,
+          "p95": 2,
+          "p99": 4,
+          "percentOver16": 0.02294811146766397
+        }
+      },
+      "3168": {
+        "A": {
+          "n": 7268169,
+          "energy": 2.202181870014305,
+          "curveMean": 0.4051071184503277,
+          "p95": 1,
+          "p99": 2,
+          "percentOver16": 0.07514960095176654,
+          "reversePngIdentical": true
+        },
+        "B": {
+          "n": 7268169,
+          "energy": 2.794103576843081,
+          "curveMean": 0.4905964624653059,
+          "p95": 2,
+          "p99": 3,
+          "percentOver16": 0.09710836388091691,
+          "reversePngIdentical": true
+        },
+        "C": {
+          "n": 7268169,
+          "energy": 3.84914976522973,
+          "curveMean": 0.6202007685842198,
+          "p95": 2,
+          "p99": 3,
+          "percentOver16": 0.14878575333072194
+        }
+      },
+      "3358": {
+        "A": {
+          "n": 6325751,
+          "energy": 3.662298278892103,
+          "curveMean": 0.8399862719857294,
+          "p95": 2,
+          "p99": 4,
+          "percentOver16": 0.21205387312905616,
+          "reversePngIdentical": true
+        },
+        "B": {
+          "n": 6325751,
+          "energy": 4.05258442831531,
+          "curveMean": 0.8570138154347207,
+          "p95": 2,
+          "p99": 4,
+          "percentOver16": 0.20897123519405045,
+          "reversePngIdentical": true
+        },
+        "C": {
+          "n": 6325751,
+          "energy": 4.841236084063379,
+          "curveMean": 0.8879491146584809,
+          "p95": 2,
+          "p99": 4,
+          "percentOver16": 0.22564909684241446
+        }
+      }
+    },
+    "method": {
+      "timing": "Three AB/BA batches. A/B/C then C/B/A then B/C/A. At each shot drop first three, keep six framebuffer-synced times. Includes world update, GPU and a one-pixel read. Excludes PNG and encoding.",
+      "stability": "Freeze the native scene. Translate eye and target together by ±0.375 focus-plane pixels in camera right. Temporal curvature = abs(L−+L+−2L0). Only low edge pixels in reference A with 4-neighbor Laplacian < 10 except borders. Units 8-bit luma. Reverse repeated frame checks compare all decoded RGB bytes.",
+      "limits": "Sample throughput on one GPU, not end-to-end encoding or universal FPS. Quarter-pixel motion is an image-space stability probe, not a surface correspondence estimator."
+    }
+  }
+}

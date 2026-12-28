@@ -1,0 +1,61 @@
+{
+  "A": {
+    "2006": "eddbf213e4501250b084fc32991acfce05cddb2c4657702e274977a3327ec17e",
+    "21": "899c1d3ee6d2cf75cc1f9f0d30bd431abfc3eef58d2115bdf8298e31c34d2aa9",
+    "2252": "7d9c83294de5dc39e6ff5ef51aaa7e006efd9adbd952076469cf296bfe7ef0d3",
+    "2897": "8570ccd5fc7e07b669383432dff76def3e14d043b61b672f3775e872bca350e4",
+    "3034": "38fe23214cfc33f46ca368285840806b39b4f489230b45976cf08d802258ef86",
+    "3168": "3f51659bb1862370fd075fe82e3e7ef915309e8a1ffba51ee31790d0f5121697",
+    "329": "85055f10fc387d49db92d591895d330004cfacac549432b51fbc0faf1fa6f82a",
+    "3358": "0a4eb3e710ece488b6a8bda07a8716b73bd5a2dd3b689f0060231b85c60b6bc1",
+    "3384": "6b46a6efd3e25594e06f14309118506136fd749bb5ca756204a5ef7f32f3c666",
+    "566": "b20ce1965bdf4a80ed0a5c962db5e1781dff2ff76f33af1f97defc968160f3f9",
+    "71": "7f48acb51952d021d56f255835474e48c25e0b5f2c48212733c66522c9a893d6",
+    "72": "161888528b6df9b1454e3a08f11fb4d04fee14ea17d339a85741e8b64de26bcb"
+  },
+  "B": {
+    "2006": "675f6eb45a398fcab5e151ea62e3ffb423e9153e2d947098875ead130dbc0ec5",
+    "21": "54256870b25b9d0f7fd073f81ef07ae030c441d20df19b7e41ab9b9546e9516c",
+    "2252": "7d9c83294de5dc39e6ff5ef51aaa7e006efd9adbd952076469cf296bfe7ef0d3",
+    "2897": "35efcdfd2c341edec33f05489cfe6b6dd444073e7f33bcd959daff0a73ae3d5c",
+    "3034": "b0601329129d5d7c6ba5a5dd8899f7f77c20cc59b1fb2009f1e95142addcbac8",
+    "3168": "e648f6366455908e784999f7b9b2c4a7b11c1c4e3913cd83589b60129383562f",
+    "329": "f8c44ad84e2d65d7bc5b2e8e25a5e3dcaae3ee49cafee6e32ca4aeed5fc9d421",
+    "3358": "c5f3434e991c03376cf94ac9484f15dbb6626277da3dddec0258fd4bc13f858c",
+    "3384": "55d34a110aab45cb8dbf6c28119accf0753f7f3f209ed5b749f3e5cfe1bc48e9",
+    "566": "bda8ae10a3225b458a58761983b543f078e81aa7e99ca9c0836afb629fc96478",
+    "71": "ad7f2d55f40441324a43d7a101dca0a26a3a47850fa8a99f57f944dc92f6a120",
+    "72": "3261af95c5b2e1c4dadd53b89b9c5802fee4cd19b28331e7fd1d50bc782a9b2d"
+  },
+  "lateB": {
+    "2006": "675f6eb45a398fcab5e151ea62e3ffb423e9153e2d947098875ead130dbc0ec5",
+    "21": "54256870b25b9d0f7fd073f81ef07ae030c441d20df19b7e41ab9b9546e9516c",
+    "2252": "7d9c83294de5dc39e6ff5ef51aaa7e006efd9adbd952076469cf296bfe7ef0d3",
+    "2897": "35efcdfd2c341edec33f05489cfe6b6dd444073e7f33bcd959daff0a73ae3d5c",
+    "3034": "b0601329129d5d7c6ba5a5dd8899f7f77c20cc59b1fb2009f1e95142addcbac8",
+    "3168": "e648f6366455908e784999f7b9b2c4a7b11c1c4e3913cd83589b60129383562f",
+    "329": "f8c44ad84e2d65d7bc5b2e8e25a5e3dcaae3ee49cafee6e32ca4aeed5fc9d421",
+    "3358": "fb8921586a89b87532e93eca2393565ca54afebb9e796f9d920aefaeeff14e13",
+    "3384": "55d34a110aab45cb8dbf6c28119accf0753f7f3f209ed5b749f3e5cfe1bc48e9",
+    "566": "bda8ae10a3225b458a58761983b543f078e81aa7e99ca9c0836afb629fc96478",
+    "71": "ad7f2d55f40441324a43d7a101dca0a26a3a47850fa8a99f57f944dc92f6a120",
+    "72": "3261af95c5b2e1c4dadd53b89b9c5802fee4cd19b28331e7fd1d50bc782a9b2d"
+  },
+  "study": "e7354779f8ed183113c71ecbded9b841437fd3487390b9e6f91b43438b9f28f0",
+  "old": "30279eb4b5ceac027454486c8d6da85e45a7a6f4beb5b3c0c3b5f6a266123f58",
+  "lateDifference": {
+    "frame": 3358,
+    "differentPixels": 1841,
+    "all": 8294400,
+    "meanPixelChannelError": 0.0014750916280864197,
+    "peakError": 88,
+    "scope": "Archived A-then-install-B study only. The shared production stage always installs on creation. This probe retains both comparisons and does not change the approval reference."
+  },
+  "instantB": "bda99af69308af315f4dd3f7ff385c6b4a4714b78213fda3b1ad7ec03a47ecba",
+  "orderOnly": {
+    "count": 127,
+    "maxRgbDelta": 1,
+    "frame": 3358,
+    "description": "Visit order probe on the same study. B-only direct jump vs B-only chronological. Identical one-to-one in both modes against the production build, small \u00b11 display rounding differences between visit histories."
+  }
+}

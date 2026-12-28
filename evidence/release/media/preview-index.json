@@ -1,0 +1,25 @@
+{
+  "scope": "preview-720p24",
+  "machine": "REVIEW",
+  "reviewed": "PASS",
+  "review": "preview-review.md",
+  "notes": [
+    {
+      "code": "SOURCE_JUMP",
+      "f": 727,
+      "resolved": "B01 section off to on, same CGI exposure"
+    }
+  ],
+  "files": {
+    "README.md": "495105845c65b9ee67325f15be9a1b17263933431505f96113e837f55256c8f7",
+    "audit_media.py": "b17e61ecddcceb04414eebf5d819ea152a2c4d924a8d7aa69e6042294322f2ed",
+    "challenge_media.py": "51c75404e4bf8a988e6cfd27ce94133f822d417d010f63c4251ba4417b85d2a4",
+    "controls-preview.json": "9e19194572c88a065de07fc299416ca635b8f392d5f8af1474d74e3e5c800408",
+    "preview-review.md": "00deebe3403bacc971ec40ed700125e0458ba9a3ba0062bcd3837282253ae069",
+    "preview.json": "a3e1b8d71612411af611d2eaafb00a052e554636a711ea8931a29819064973be"
+  },
+  "media": {
+    "work/qa/previz-1000.mp4": "878978769c7c0b21f699f360f3d3345edbd81a926a5589068553b783c42904e7",
+    "outputs/赤昼-1000日有声预演.mp4": "8f0256beb966563a0a104f5e94d3f056b82d1461253a815049498b9b0fc1f603"
+  }
+}
