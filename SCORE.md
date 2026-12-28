@@ -6,3 +6,4 @@
 |---|---|---|---|---|---|---|---|
 |Sol 250|24|18|11,000 字段|1,087 帧核时|5 事件|9.0 / 8.3 / 8.9 / 8.5 = 34.7|[简报](evidence/milestones/0250/brief.md) · [验收](evidence/milestones/0250/validated.json) · 0b43bbe|
 |Sol 500|60|32|22,000 字段|1,834 帧核时|10 事件|9.3 / 8.8 / 9.2 / 8.9 = 36.2|[简报](evidence/milestones/0500/brief.md) · [验收](evidence/milestones/0500/validated.json) · 50d7e5b|
+|Sol 750|84|48|33,000 字段|2,467 帧核时|14 事件|9.5 / 9.2 / 9.5 / 9.4 = 37.6|[简报](evidence/milestones/0750/brief.md) · [验收](evidence/milestones/0750/validated.json) · 5427145|
