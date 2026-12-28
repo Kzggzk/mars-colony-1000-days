@@ -27,7 +27,7 @@ def site(id,x,y,z):
     r=sites[id]
     return [r['x']+x,r['y']+y,r['z']+z]
 def emit(row,id,anchor):
-    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar'}
+    keys={'machine':'macro','latch':'macro','switch':'macro','clutch':'drive','reserve':'waterColumn','cut':'collar','rotor':'axis','oxygenLine':'axis','oxygenGrid':'oxygenGrid'}
     anchor=anchor or keys.get(row['rig'],'center')
     return anchors[id][anchor] if isinstance(anchor,str) else anchor
 def location(row,source):
@@ -49,7 +49,7 @@ def occlusion(ear,source,id,day):
             if math.hypot(ear[0]+dx*scale-q['x'],ear[2]+dz*scale-q['z'])<q['radius']*.43:
                 count+=1
     return min(3,count)
-rnd=np.random.default_rng(int(days['seed']))
+streams={}
 t=np.arange(length,dtype=np.float64)/SR
 pi=np.pi
 def decode(file):
@@ -77,8 +77,20 @@ def add(dst,sec,x,pan=0.0,gain=1.0):
     pan=float(np.clip(pan,-.94,.94))
     dst[offset+m:offset+n,0]+=y*math.sqrt(1-pan)
     dst[offset+m:offset+n,1]+=y*math.sqrt(1+pan)
-def noise(n,lo,hi):
-    return unit(filt(rnd.standard_normal(n).astype('f4'),lo,hi))
+def noise(n,lo,hi,*keys):
+    # A longer cut, a different call order, or a new sound must not alter
+    # the noise in an existing take. Normalize on a fixed calibration head.
+    assert keys
+    uid=json.dumps([int(days['seed']),lo,hi,*keys],ensure_ascii=True,separators=(',',':'))
+    key=hashlib.sha256(uid.encode('ascii')).digest()
+    assert key.hex() not in streams,uid
+    rng=np.random.Generator(np.random.PCG64(int.from_bytes(key[:16],'little')))
+    cal=48000
+    a=filt(rng.standard_normal(max(n,cal)).astype('f4'),lo,hi)
+    anchor=a[:cal]
+    scale=np.sqrt(np.mean(anchor**2))+.0000001
+    streams[key.hex()]=dict(name=uid,calibration=hashlib.sha256(anchor.tobytes()).hexdigest(),samples=n)
+    return a[:n]/scale
 def osc(phase):return np.sin(2*pi*phase)
 def local(sec):return np.arange(round(sec*SR))/SR
 def db(amp):return round(float(20*np.log10(max(1e-12,amp))),3)
@@ -112,25 +124,36 @@ distance=interpolate('source_m')
 dust=interpolate('dust')
 count=interpolate('modules')
 motor=np.interp(t,np.arange(frames)/FPS,[float(days['days'][int(q['sol'])-1]['ledger']['energy']['produced']) for q in rows])
-outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut','cabin') else 1.0 for q in rows])
-# A cut changes the listening position, not the velocity of a motor.
-vframe=np.zeros(frames)
-for i in range(1,frames):
-    if rows[i-1]['shot']==rows[i]['shot']:
-        vframe[i]=(float(rows[i]['source_m'])-float(rows[i-1]['source_m']))*FPS
-vel=np.repeat(np.clip(vframe,-12.,12.),spf)
-doppler=240/(240+vel)
+outside=np.interp(t,np.arange(frames)/FPS,[.14 if q['rig'] in ('latch','aisle','inside','cut','cabin','bunks') else 1.0 for q in rows])
+# The machine oscillator uses the absolute production clock. The listener
+# receives a local retarded copy, so shot changes cannot shift the carrier
+# phase of any later shot. Use a short structure-only bridge at each cut.
 load=0.28+.72*np.clip(motor/9500.,0.,1.)
-phase=np.cumsum((49.6+.45*load+.045*osc(t*.434))*doppler)/SR
-low=osc(phase)+.38*osc(phase*2+.22)+.12*osc(phase*3)
+phase=np.cumsum(49.6+.45*load+.045*osc(t*.434))/SR
+motorSignal=osc(phase)+.38*osc(phase*2+.22)+.12*osc(phase*3)
+low=motorSignal.copy()
+start=0
+while start<frames:
+    end=start+1
+    while end<frames and rows[end]['shot']==rows[start]['shot']:end+=1
+    clip=slice(start*spf,end*spf)
+    x=np.arange(start*spf,end*spf)
+    dist=np.interp(x,np.arange(start,end)*spf,[float(q['source_m']) for q in rows[start:end]])
+    bridge=ramp((x-start*spf)/(.024*SR))*ramp((end*spf-1-x)/(.024*SR))
+    delayed=x-dist*SR/240
+    # Linear interpolation in source time, with no extrapolation before f0.
+    base=np.clip(np.floor(delayed).astype('i8'),0,length-2)
+    airPath=np.where(delayed>=0,motorSignal[base]+(delayed-base)*(motorSignal[base+1]-motorSignal[base]),0)
+    low[clip]+=.31*bridge*(airPath-low[clip])
+    start=end
 close=1/(1+distance/47)
 wind=(.73+.14*osc(t*.071)+.1*osc(.234*t+.1))*(.0037+(.019*dust**1.2))*outside
 for ch in range(2):
-    air[:,ch]+=noise(length,45,366)*wind
-    air[:,ch]+=noise(length,340,1450)*wind*(.116+dust*.11)
-    air[:,ch]+=noise(length,185,820)*(.0019+.0022*(1-outside))*close
+    air[:,ch]+=noise(length,45,366,'environment',ch)*wind
+    air[:,ch]+=noise(length,340,1450,'environment',ch)*wind*(.116+dust*.11)
+    air[:,ch]+=noise(length,185,820,'environment',ch)*(.0019+.0022*(1-outside))*close
     air[:,ch]+=low*(.0029+.0071*load)*(.86+.15*close)
-    air[:,ch]+=noise(length,32,78)*(.00078+.00157*load)
+    air[:,ch]+=noise(length,32,78,'environment',ch)*(.00078+.00157*load)
 air*=((1-.89*envelope(0,2.6,.01,.7))*(1-.35*duck)*ramp((143.7-t)/3.3))[:,None]
 # Material impulse bank. Each impact has a mechanical return channel plus two
 # short reflections. Projected distance attenuates and delays the airborne component.
@@ -153,7 +176,7 @@ def hit(sec,kind='steel',amp=.20,side=0.0,anchor=None,tag=None,mass=1.0,emitter=
     x=np.zeros(len(a))
     for hz,g,decay in bands:
         x+=g*osc(hz*a/(mass**.31)+.021*osc(42*a))*np.exp(-a/decay)
-    x+=noise(len(a),150,11300)*np.exp(-a/.008)*.48
+    x+=noise(len(a),150,11300,'contact',kind,emitter,tag,round(sec*SR),xyz)*np.exp(-a/.008)*.48
     x*=ramp(a/.00055)
     x=x/np.max(np.abs(x))
     gain=amp*(1+dist/18)**(-.4)
@@ -169,7 +192,7 @@ def servo(start,end,gain,pan=.0,fr=255):
     a=local(end-start)
     w=ramp(a/.045)*ramp((end-start-a)/.063)
     rotor=osc(np.cumsum((fr*(.29+.71*w)+.8*osc(a*39)))/SR)
-    x=(.45*rotor+.17*osc(a*fr*2.08)+.45*noise(len(a),520,1890))*.8*w
+    x=(.45*rotor+.17*osc(a*fr*2.08)+.45*noise(len(a),520,1890,'drive',fr,round(start*SR),pan))*.8*w
     add(fx,start,x,pan,gain)
 def wind_burst(start,end,amp):
     a=local(end-start)
@@ -180,11 +203,11 @@ def wind_burst(start,end,amp):
     # Dust flux and gusts drive the radiator and the left-to-right grit.
     # No independent pseudo-landing rumble beneath the storm.
     g*=d*cover*(.72+.18*osc(.72*a)+.10*osc(1.35*a))
-    core=noise(len(a),43,245)+.15*noise(len(a),385,2380)
+    core=noise(len(a),43,245,'weather',round(start*SR))+.15*noise(len(a),385,2380,'weather',round(start*SR))
     add(fx,start,g*(core+.39*osc(87*a+1.2*osc(2.75*a))),.03,amp)
     for side in [-.69,.69]:
-        add(fx,start+.010+.044*(side+1),g*noise(len(a),70,410),side,.35*amp)
-        rasp=noise(len(a),1420,6320)*np.power(np.abs(noise(len(a),28,55)),2)
+        add(fx,start+.010+.044*(side+1),g*noise(len(a),70,410,'weather',round(start*SR),side),side,.35*amp)
+        rasp=noise(len(a),1420,6320,'weather',round(start*SR),side)*np.power(np.abs(noise(len(a),28,55,'weather',round(start*SR),side)),2)
         add(fx,start+.003+.041*(side+1),rasp*g,side,.07*amp)
 # A continuous source follows the centroid of the four engine bells. Keep
 # its structure channel sync-locked. Interpolating the airborne path delay
@@ -199,7 +222,7 @@ def flyby(ev):
     timeline=local(end-t0+.5)
     clock=timeline+t0
     env=ramp(timeline/.18)*ramp((end+.035-clock)/.135)
-    broad=noise(len(clock),33,218); hiss=noise(len(clock),285,5250)
+    broad=noise(len(clock),33,218,'flight',ev['id']); hiss=noise(len(clock),285,5250,'flight',ev['id'])
     body=osc(np.cumsum(45.1+6.6*env+1.54*osc(timeline*2.3))/SR)*.50
     flow=env*(broad+body+.172*hiss)
     baffled=filt(flow,26,490)
@@ -243,6 +266,62 @@ def flyby(ev):
     flight_log.extend(records)
 
 
+def compressor(ev):
+    bank=json.loads((args.conform/'compressor.json').read_text(encoding='utf-8'))
+    pad=bank['id']
+    assert (ev['id'],pad)==('E09','O02')
+    # The two poles open together, run to a shared mechanical stop, then
+    # meet again. No load pulse from the isolated unit while it is stopped.
+    for i,post in enumerate(bank['electrodes']):
+        hit(bank['firstOpen']/FPS,'relay',.163,0,post,'O02 pole '+str(i+1)+' opens',.98,pad)
+        hit(bank['contact']/FPS,'clamp',.155,0,post,'O02 pole '+str(i+1)+' seats',1.12,pad)
+    hit(bank['fullyOpen']/FPS,'clamp',.165,.02,bank['stop'],'O02 limit',1.23,pad)
+    servo((bank['contact']-5)/FPS,bank['contact']/FPS,.013,.39,240)
+    # Eight vanes pass a fixed casing. Turn the low pulse train into
+    # audible structure-borne harmonics. The pilot channel is a sonification.
+    points=bank['samples']
+    first=points[0]['f']
+    idx=np.arange(len(points)*spf)
+    pf=[q['f'] for q in points]
+    sample=idx/spf+first
+    pan=[];delay=[];trans=[];atten=[]
+    for q in points:
+        r=rows[q['f']]
+        ear,dd,pp=location(r,bank['axis'])
+        assert math.dist(ear,q['eye'])<1e-6
+        oc=occlusion(ear,bank['axis'],pad,days['days'][q['sol']-1])
+        trans.append(.73**oc);pan.append(np.clip(pp*1.5,-.86,.86))
+        delay.append(dd/240*SR);atten.append(1/(1+dd/22)**.6)
+    def curve(key):return np.interp(sample,pf,[q[key] for q in points])
+    cycle=-curve('angle')/2/np.pi*bank['blades']
+    speed=curve('speed')
+    edge=ramp(idx/(.074*SR))*ramp((len(idx)-idx)/(.095*SR))
+    pressure=.78+.18*osc(cycle)+.04*osc(cycle*2.12)
+    surface=noise(len(idx),321,1870,'compressor',pad)
+    y=(.89*osc(cycle*13)+.42*osc(cycle*26+.003)+.29*osc(cycle*37)+.206*surface)*pressure*edge*speed
+    # Delay slopes are continuous within one shot. Never Doppler the listener cut.
+    a=0;dry=np.zeros(len(y));wet=np.zeros(len(y))
+    while a<len(points):
+        b=a+1
+        while b<len(points) and points[b]['rig']==points[a]['rig']:b+=1
+        seg=slice(a*spf,b*spf)
+        def band(values):return np.interp(sample[seg],pf[a:b],values[a:b])
+        dry[seg]=y[seg]*.56
+        wet[seg]=np.interp(idx[seg]-band(delay),idx,y,left=0,right=0)*band(trans)*.63
+        a=b
+    force=.021*(dry+wet)*np.interp(sample,pf,atten)
+    for ch,sign in enumerate([-1,1]):
+        fx[first*spf:first*spf+len(idx),ch]+=force*np.sqrt(1+sign*np.interp(sample,pf,pan))
+    # Only the neighbouring unit provides the distant tick during the hold.
+    for f in (1636,1648,1660,1672):
+        hit(f/FPS,'relay',.063,0,'axis','O03 response',1.33,'O03')
+    cue.append(dict(name='O02 blade signal',t=round(first/FPS,5),frame=first,sol=points[0]['sol'],
+                    id=pad,emitter=pad,source_xyz_m=bank['axis'],blades=bank['blades'],shape='drive',
+                    pan=round(float(pan[0]),5),side=0,air_delay_s=round(delay[0]/SR,5),
+                    distance_m=round(delay[0]*240/SR,5),
+                    haltFrame=bank['halt'],contactFrame=bank['contact'],nominalFrame=bank['nominal'],
+                    stoppedDirectPeak=float(np.max(np.abs(dry[(bank['halt']-first)*spf:(bank['contact']-first)*spf])))))
+
 # Opening latch and a return in the far field at the close.
 servo(.36,.9,.021,.06,375)
 hit(.42,'relay',.117,-.12,'macro','T01 guide')
@@ -281,7 +360,9 @@ for ev in days['events']:
             for axle in contact['axles']:
                 hit(axle['f']/FPS,'foot',.134,0,axle['xyz'],ev['id']+' '+axle['key']+' wheels',.865,pad)
         hit(contact['stop']/FPS,'steel',.104,-.22,contact['pallet'],ev['id']+' pallet',1.35,pad)
-    if ev['kind']=='fault':
+    if ev['id']=='E09':
+        compressor(ev)
+    elif ev['kind']=='fault':
         for index,t0 in enumerate(np.arange(lo-3.,lo-.11,.5)):
             hit(t0,'foot' if index%2==0 else 'relay',.124,-.28+.54*(index%2),tag='load pulse')
         hit(lo-.075,'clamp',.162,-.24,tag=ev['id']+' trip')
@@ -352,6 +433,7 @@ for name,y in tracks.items():
 save('mix',mix)
 (dest/'sound-cues.json').write_text(json.dumps(sorted(cue,key=lambda x:x['t']),ensure_ascii=False,indent=2)+'\n')
 (dest/'flight.json').write_text(json.dumps(flight_log,indent=1)+'\n')
+(dest/'streams.json').write_text(json.dumps(streams,indent=1,sort_keys=True)+'\n')
 (dest/'mix.json').write_text(json.dumps(info,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(info,indent=1))
 

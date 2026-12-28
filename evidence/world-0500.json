@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "days": 500,
+  "framesWithCamera": 1834,
+  "sweeps": 2,
+  "scope": "One sample per sol in each direction; active module meshes, offline IDs, crew, passenger positions, ships, lens and camera targets. All frame camera targets also checked.",
+  "sequenceSHA256": "3c889fe0fa95ef2333a0340fb5edfbaf5802bdc801b76f6bffc5fb77d2c0fcfc",
+  "first": {
+    "meshNodes": 43,
+    "meshInstances": 19172,
+    "sceneTrianglesBeforeFrustum": 621184,
+    "geometryBuffers": 42,
+    "distinctPositionIndexStreams": 24,
+    "distinctStreamTriangles": 206638,
+    "distinctStreamVertices": 123242,
+    "note": "CPU scene graph with visible ancestors, before camera culling. Includes terrain, excludes point sprites. Geometry uniqueness uses position plus index bytes. No claim of pixels visible, engineering parts, or population."
+  },
+  "last": {
+    "meshNodes": 1019,
+    "meshInstances": 20467,
+    "sceneTrianglesBeforeFrustum": 2017626,
+    "geometryBuffers": 718,
+    "distinctPositionIndexStreams": 237,
+    "distinctStreamTriangles": 1058710,
+    "distinctStreamVertices": 1175199,
+    "note": "CPU scene graph with visible ancestors, before camera culling. Includes terrain, excludes point sprites. Geometry uniqueness uses position plus index bytes. No claim of pixels visible, engineering parts, or population."
+  },
+  "inputSha256": {
+    "data/state.json": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198",
+    "scene/atmosphere.js": "9c879dec7b3cf59d227fc528a2eb091ba20019781d17e83a020702db72842479",
+    "scene/cabin.js": "ff80c35654d3869a57e23551b6abc8f914c86ceafed9507b0806e378e7aa6bc1",
+    "scene/crew.js": "1d0db3146ff93f69e5c4d914bea265816574457c2eb1f09cee173d3df1bdc7db",
+    "scene/habitat.js": "ff309210df3ffee5f7e43da82d908053a6b14e22bc9458ac63f48923be12768c",
+    "scene/ice.js": "f42ca6c759ae19df9e3bd37411455c9fe7dabf1251cbb799a50aaa9e1aaf65a5",
+    "scene/index.js": "2b545b78c700bb369e68d0165eac939cc7e7662c0d819de00783488c072be697",
+    "scene/industry.js": "ca2f269ff24ae01fe9741c9f04bfd2e11cc717284a9d09f09b902e90a73e8732",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "scene/layout.js": "b83c7885f38e7e06c60c6b2b4513c0cc2060495aebfa0c01422f7c9567bee51a",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+    "scene/pad.js": "4c1f27f7e8c770d007e302b44c3f02aa6f631b169724196d4a13bab26ad8a7c9",
+    "scene/power.js": "8e90eaeb2d1adf52d9f1ce92a2b208a890c3024f5befa66b1f79ff851a4211e1",
+    "scene/service.js": "a88254eb5685e2a46e74a2e347c14f3f020ee5857ceb57a7b26aff80f3b5f649",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "scene/surface.js": "82f51d51d4d8b38d3ba601a408517fc5e2721f1b6b3dfe5c94d8e88abfa50ffb",
+    "scene/terrain.js": "327dd231f80f80fc7cc3ef1d70094c3c8667d281293b05145321d1debdf910d9",
+    "film/camera.js": "34e747d880ae07a479bc49cc82bbdf69e2ef447e5a0c1984d9da625d00d22b22",
+    "film/timeline.js": "ce73842f52ba68200556b9adfba87ea78173614056701bfc91a7c64ed0d552b8",
+    "tools/world-audit.mjs": "162042e1a52cb15626427d5b46b203050bbe807d77a266419bd1a0c7f331ae62"
+  }
+}

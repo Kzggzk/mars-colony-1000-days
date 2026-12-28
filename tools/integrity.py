@@ -40,7 +40,8 @@ tools/launch.mjs tools/studio.mjs tools/reels.mjs tools/dailies.mjs tools/confor
 tools/world-audit.mjs tools/audit.py tools/challenge.py tools/challenge-all.py tools/gate.py tools/render.mjs
 tests/clock.test.mjs tests/motion.test.mjs tests/engine.test.mjs'''.split()
 SOUND_POINTS = dict(machine='macro',latch='macro',switch='macro',clutch='drive',
-                    cut='collar',reserve='waterColumn')
+                    cut='collar',reserve='waterColumn',rotor='axis',oxygenGrid='oxygenGrid',
+                    oxygenLine='axis')
 # esbuild resolves the actual browser-side dependency graph in memory. The
 # timeline returns data only through the last frame of the supplied prefix.
 NODE = r"""

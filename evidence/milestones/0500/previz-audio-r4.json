@@ -1,0 +1,84 @@
+{
+  "result": "PASS",
+  "frames": 1834,
+  "rate": 48000,
+  "expectedSamples": 3668000,
+  "ffmpeg": "ffmpeg version 7.1",
+  "sha256": "dd85b48684ed14291e10528ce1af997157d4a924f90e9a030a41c826a94b0536",
+  "decodedSamples": 3668992,
+  "tailAfterEditSamples": 992,
+  "waveform": {
+    "samples": 3668000,
+    "channels": 2,
+    "dc": [
+      0.0005288,
+      0.0005584
+    ],
+    "samplePeak_dBFS": -3.53354,
+    "rms_dBFS": -19.79204,
+    "correlation": 0.97721,
+    "windowMs": 400,
+    "stepMs": 100,
+    "rmsGate_dBFS": -60,
+    "minCorrAt_s": 29.2,
+    "windowCorrelation": [
+      0.00916,
+      0.35478,
+      0.52877,
+      0.98898,
+      0.99922,
+      0.99978
+    ],
+    "percentiles": [
+      0,
+      1,
+      5,
+      50,
+      95,
+      100
+    ],
+    "belowMinusHalf": 0,
+    "windows": 761,
+    "equalPower_dBFS": -1.22005
+  },
+  "meters": {
+    "stereo": {
+      "LUFS": -15.8,
+      "truePeak_dBTP": -3.53,
+      "range_LU": 11.4,
+      "threshold_LUFS": -27.6
+    },
+    "arithmeticMono": {
+      "LUFS": -18.83,
+      "truePeak_dBTP": -4.06,
+      "range_LU": 11.5,
+      "threshold_LUFS": -30.65
+    },
+    "equalPower": {
+      "LUFS": -15.82,
+      "truePeak_dBTP": -1.05,
+      "range_LU": 11.6,
+      "threshold_LUFS": -27.64
+    },
+    "smallSpeaker": {
+      "LUFS": -20.45,
+      "truePeak_dBTP": -3.32,
+      "range_LU": 14.3,
+      "threshold_LUFS": -32.39
+    },
+    "crossfeed": {
+      "LUFS": -15.81,
+      "truePeak_dBTP": -3.74,
+      "range_LU": 11.5,
+      "threshold_LUFS": -27.61
+    }
+  },
+  "auditionFilters": {
+    "stereo": "anull",
+    "arithmeticMono": "pan=mono|c0=0.5*c0+0.5*c1",
+    "equalPower": "pan=mono|c0=0.7071067812*c0+0.7071067812*c1",
+    "smallSpeaker": "pan=mono|c0=0.5*c0+0.5*c1,highpass=f=180:p=2,lowpass=f=7700:p=2",
+    "crossfeed": "pan=stereo|c0=0.88*c0+0.12*c1|c1=0.88*c1+0.12*c0"
+  },
+  "scope": "Digital playback simulations, no physical loudspeaker or headphone measurement."
+}

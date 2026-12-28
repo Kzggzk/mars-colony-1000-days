@@ -1,4 +1,5 @@
 import {ice} from './ice.js';
+import {fitOxygen} from './oxygen.js';
 import {powerMeters} from './power.js';
 import {C,Q,PI,TWO,clamp,smooth,seeded} from './kit.js';
 import {casing,pedestal,plaque} from './habitat.js';
@@ -62,7 +63,7 @@ function power(k,rec,root){
   update.reset=()=>{delete root.userData.power;lid.visible=true};
   return update;
 }
-function oxygen(k,rec,root){
+function oxygen(k,rec,root,events){
   const b=k.batch(root),cap=k.group(root),s=k.batch(cap);pedestal(b,14.43,8.71,C.mint);
   for(const sx of [-4.46,4.46]){
     b.drum(sx,.395,-.21,1.68,.301,C.dark);
@@ -80,25 +81,15 @@ function oxygen(k,rec,root){
     b.pipe([sx,1.205,.944],[sx,1.205,2.83],.157,C.mint);
     b.pipe([sx,1.205,2.83],[0,1.205,2.83],.157,C.mint);
   }
-  b.cube(0,1.924,-.604,4.36,3.263,4.383,C.dark);
+  b.cube(0,1.924,-.6545,4.36,3.263,4.282,C.dark);
   for(let x=-1;x<=1;x++){
     b.drum(x*1.3,3.624,-1.069,.484,1.32,C.steel,null,'metal',14);
     for(let j=0;j<4;j++)b.drum(x*1.3,3.684+j*.181,-1.069,.526,.071,C.orange,null,'paint',14);
   }
   b.cube(0,1.917,2.438,4.15,3.18,1.903,C.ceramic);
-  b.drum(0,1.94,3.45,1.201,.256,C.dark,[Q,0,0],'paint',32);
-  b.ring(0,1.94,3.617,1.064,.099,C.mint,null,'paint',32);
-  const rotor=k.group(root,0,1.94,3.657),blades=k.batch(rotor);
-  for(let i=0;i<10;i++){const a=i*TWO/10;
-    blades.cube(.577*Math.sin(a),.577*Math.cos(a),0,.199,.691,.062,C.steel,[0,.32,-a+.269],'metal');
-  }
-  blades.drum(0,0,.039,.293,.274,C.orange,[Q,0,0],'paint',24);
-  blades.drum(0,0,.194,.121,.086,C.dark,[Q,0,0],'metal',6);
-  for(let i=0;i<8;i++){const a=i*TWO/8;b.pipe([0,1.94,3.9],[1.129*Math.sin(a),1.94+1.129*Math.cos(a),3.9],.019,C.rim,'metal')}
-  plaque(b,rec.id,0,3.349,3.414,1.082,C.mint);
-  const lever=latch(k,root,b,1.555,1.521,3.624);
-  b.flush();s.flush();blades.flush();
-  return (day,t,opt)=>{cap.visible=!opt.cut;rotor.rotation.z=opt.offline||!day.ledger?.oxygen?.produced?0:-t*5.073;lever(opt.offline?0:opt.activation)};
+  const update=fitOxygen(k,rec,root,b,cap,events);
+  b.flush();s.flush();
+  return update;
 }
 const yieldGlyphs=new WeakMap();
 function dailyYield(k,b,root){

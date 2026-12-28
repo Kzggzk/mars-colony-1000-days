@@ -1,0 +1,36 @@
+{
+  "video": "previz-0500-r5.mp4",
+  "sha256": "9fd9b9aa8d88e0c26a66879acf82483e411200a3ed75920134f434c81a61c166",
+  "manifest": "5b14a38a1e2c90a100f0cf0fc7484e04d1330f142d2b6ff3a56e76bc5edb8ee9",
+  "through": 500,
+  "size": [
+    1280,
+    720
+  ],
+  "frames": 1834,
+  "decodedUnique": 1834,
+  "sourceUnique": 1834,
+  "sourceDuplicates": [],
+  "blackOrFreeze": [
+    " lavfi.freezedetect.freeze_start: 53.458333",
+    " lavfi.freezedetect.freeze_start: 53.791667",
+    " lavfi.freezedetect.freeze_start: 54.041667",
+    " lavfi.freezedetect.freeze_start: 54.25",
+    " lavfi.freezedetect.freeze_start: 54.458333",
+    " lavfi.freezedetect.freeze_start: 54.666667"
+  ],
+  "audio": {
+    "aacDecodedSamples": 3668992,
+    "aacResidualSamples": 992,
+    "sample_peak_dBFS": -1.22005,
+    "I_LUFS": -15.7,
+    "peak": "Peak:       -3.5 dBFS",
+    "waveSha256": "5eee64b90997224fbf13869b60cbdc1445a22f7a0d95427a4935225085ab1216",
+    "bestOffsetSamples": 0,
+    "corr": 0.9999354920507247,
+    "worst3Seconds": [
+      0.9997660186239222,
+      1512
+    ]
+  }
+}

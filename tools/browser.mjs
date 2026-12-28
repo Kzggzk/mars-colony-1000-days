@@ -147,6 +147,25 @@ try{
  const sr=await p.evaluate(()=>{const u=sol1000.ui;const b=u.variant.days.find(d=>!d.feasible);return {at:b?.sol,missing:u.variant.days.at(-1).cumulativeShortfall}})
  if(limit===1000)assert(sr.at&&sr.missing.water>0)
  await shot('05-compare')
+ if(limit>=500){
+   const local=JSON.parse(fs.readFileSync('evidence/'+(limit%250?'0'+(limit/100):'milestones/'+String(limit).padStart(4,'0'))+'/interval.json')).primaryWaterBound
+   const label=await control('#marginRead strong')
+   assert.equal(label,local.requiredPercent.toFixed(5)+'%')
+   for(const edge of ['low','high']){
+    await click('[data-edge='+edge+']')
+    const probe=await p.evaluate(()=>{const {ui}=sol1000;return {rate:ui.rate,slider:+document.querySelector('#rate').value,recalc:ui.variant.recovery,first:ui.variant.days.find(q=>q.ledger.water.shortfall>0)?.sol,unserved:ui.variant.days.at(-1).cumulativeShortfall.water}})
+    assert.equal(probe.rate,probe.slider)
+    assert.equal(probe.rate/100,probe.recalc)
+    assert(edge==='low'?probe.unserved>0:probe.unserved===0)
+    log('Recovery boundary '+edge,probe)
+   }
+   await p.locator('#rate').focus()
+   const high=(await inspect()).rate
+   await p.keyboard.press('Shift+ArrowLeft')
+   assert(Math.abs((await inspect()).rate-high+.001)<1e-8)
+   await click('[data-rate="90"]')
+   await shot('05-margin')
+ }
  await click('[data-rate="93"]')
  assert(await p.evaluate(()=>JSON.stringify(sol1000.state)===JSON.stringify(sol1000.ui.variant)))
  await p.locator('#rate').focus();await p.keyboard.press('ArrowLeft')

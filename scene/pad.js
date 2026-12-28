@@ -149,8 +149,13 @@ export function pad(k,rec,root,vehicles,events){
   }
   h.cube(0,5.535,2.639,2.334,1.72,.342,C.ivory);
   h.cube(0,4.754,2.589,2.271,.378,1.018,C.dark);
-  h.cube(0,rampSpec.floorY-.171,2.18,2.241,.342,1.96,C.steel);
-  for(const sign of [-1,1])h.cube(sign*rampSpec.track/2,rampSpec.floorY-.01,2.18,.21,.02,1.96,C.rim);
+  // The sill and both rails are load-bearing. Keep the same surveyed
+  // surfaces under the tyres when the front pressure skin is sectioned.
+  const cargoSill=batch=>{
+    batch.cube(0,rampSpec.floorY-.171,2.18,2.241,.342,1.96,C.steel);
+    for(const sign of [-1,1])batch.cube(sign*rampSpec.track/2,rampSpec.floorY-.01,2.18,.21,.02,1.96,C.rim);
+  };
+  cargoSill(h);
   h.cube(0,3.283,1.354,2.284,2.314,.311,C.dark);
   for(const s of [-1,1]){
     h.cube(s*1.126,3.662,2.538,.197,3.096,1.123,C.dark);
@@ -161,12 +166,39 @@ export function pad(k,rec,root,vehicles,events){
   // Two 8-position status panels follow the actual flight manifest.
   const pips=[];
   const frame=k.group(body),f=k.batch(frame);
+  frame.name='D • load-bearing section';
+  cargoSill(f);
   // A half-shell in section mode retains the keel and deck supports.
   f.drum(0,1.761,0,2.984,.703,C.dark,null,'paint',32);
   f.drum(0,2.082,0,2.985,.168,C.orange,null,'paint',32);
   f.drum(0,4.359,0,2.931,.213,C.ivory,null,'paint',32);
   f.ring(0,4.502,0,2.825,.081,C.orange,[Q,0,0],'paint',36);
   f.shape(k.primitive('D:half',()=>new k.T.CylinderGeometry(.959,1,1,24,1,true,Math.PI/2,Math.PI)),0,3.191,0,2.941,2.282,2.941,C.ivory,null,'foliage');
+  // The passenger compartment is sectioned on the same longitudinal plane
+  // as the hold. Keep the rear pressure wall and its curved window frames.
+  // This assembly moves with the sprung decks and is never drawn in POV.
+  const rear=(y0,y1,r0,r1,color,kind='foliage')=>{
+    const wall=k.primitive('D:section:'+y0,()=>new k.T.CylinderGeometry(r1,r0,1,36,1,true,Q,PI));
+    f.shape(wall,0,(y0+y1)*.5,0,1,y1-y0,1,color,null,kind);
+  };
+  rear(4.446,5.824,2.878,2.827,C.steel);
+  rear(5.824,5.97,2.827,2.799,C.ivory);
+  rear(5.97,6.958,2.799,2.526,0x67a1ad,'glass');
+  rear(6.958,7.052,2.526,2.505,C.ivory);
+  const station=(a,r,y)=>[Math.sin(a)*r,y,Math.cos(a)*r];
+  for(let j=0;j<=36;j++){
+    const a=Q+j*PI/36;
+    if(j<36)for(const [r,y,d,c] of [[2.846,4.545,.08,C.orange],[2.788,5.91,.049,C.dark],[2.524,7.044,.073,C.orange]]){
+      f.pipe(station(a,r,y),station(a+PI/36,r,y),d,c);
+    }
+    if(j%6)continue;
+    const color=j===0||j===36?C.orange:C.ivory;
+    f.strut(station(a,2.875,4.463),station(a,2.796,5.925),.143,color);
+    f.strut(station(a,2.796,5.925),station(a,2.525,7.058),.143,color);
+    for(const [r,h] of [[2.806,4.754],[2.734,5.831],[2.47,6.944]]){
+      f.drum(...station(a,r,h),.048,.064,C.rim,[Q,a,0,'YXZ'],'metal',6);
+    }
+  }
   for(let i=0;i<10;i++){
     const a=(i+.49)*TWO/10;
     if(Math.cos(a)>.8)continue; // Open centre bay between the door jambs.
@@ -177,6 +209,8 @@ export function pad(k,rec,root,vehicles,events){
     const point=(r,y)=>[r*x,y,r*z];
     f.pipe(point(2.733,4.354),point(4.491,1.562),.146,C.steel,'metal',10);
     f.pipe(point(2.958,2.389),point(4.459,1.567),.117,C.dark,'metal',10);
+    f.pipe(point(2.958,2.389),point(2.736,2.031),.13,C.steel,'metal',10);
+    f.ball(x*2.958,2.389,z*2.958,.154,.154,.154,C.steel,null,'metal',12);
     f.drum(x*1.77,1.158,z*1.77,.657,.738,C.steel,null,'metal',18,.57);
   }
   f.flush();

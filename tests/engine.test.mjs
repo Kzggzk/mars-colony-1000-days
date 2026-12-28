@@ -404,3 +404,149 @@ if (end >= 400) test('04 | E08 puts C037–048 on the D01 manifest once and pres
   }
   assert.deepEqual(simulate(400,.93).days,state.days.slice(0,400));
 });
+
+if (end >= 500) test('05 | E09 cuts O02 capacity for nine sols, not dispatched group production or storage', () => {
+  const event=state.events.find(e=>e.id==='E09');
+  assert.deepEqual([event.kind,event.start,event.end,event.targets],['fault',446,454,['O02']]);
+  assert.deepEqual(sol(440).commissioned,['O04']);
+  closeTo(sol(439).ledger.oxygen.close,800);
+  closeTo(sol(440).ledger.oxygen.cap,980);
+  for (let n=440;n<=442;n++) closeTo(sol(n).ledger.oxygen.produced,4*HOUR);
+  closeTo(sol(443).ledger.oxygen.produced,47.8235256);
+  closeTo(sol(443).ledger.oxygen.close,980);
+  const outage=state.days.filter(d=>d.eventIds.includes('E09'));
+  assert.deepEqual(outage.map(d=>d.sol),Array.from({length:9},(_,i)=>446+i));
+  for (let n=445;n<=466;n++) {
+    const d=sol(n), o=d.ledger.oxygen, unavailable=n>=446 && n<=454;
+    const use=(n<466?48:60)*.83*DAY;
+    assert.deepEqual(d.active.filter(id=>id.startsWith('O')),['O01','O02','O03','O04']);
+    assert.deepEqual(d.offline,unavailable ? ['O02'] : []);
+    closeTo(d.oxygenCapacity,(unavailable ? 3 : 4)*HOUR);
+    closeTo(d.margins.oxygen,d.oxygenCapacity-use);
+    closeTo(o.demand,use);
+    closeTo(o.produced,use);
+    closeTo(d.powerLoads.oxygen,12*use);
+    assert.deepEqual([o.open,o.cap,o.close,o.spill,o.shortfall],[980,980,980,0,0]);
+  }
+  const total=fn=>outage.reduce((acc,d)=>acc+fn(d),0);
+  closeTo(total(d=>4*HOUR-d.oxygenCapacity),221.93811);
+  closeTo(total(d=>d.ledger.oxygen.produced),368.4172626);
+  closeTo(total(d=>d.powerLoads.oxygen),4421.0071512);
+  closeTo(sol(446).margins.oxygen,33.0441186);
+  closeTo(sol(455).margins.oxygen,57.7039086);
+  closeTo(sol(466).ledger.oxygen.produced-sol(465).ledger.oxygen.produced,10.23381285);
+});
+
+if (end >= 500) test('05 | E10 D01 receives C049–060 and 3850 kg once before the 500-sol checkpoint', () => {
+  const section=state.days.slice(400,500);
+  const e=state.events.find(ev=>ev.id==='E10');
+  assert.deepEqual([e.kind,e.start,e.end,e.targets,e.food,e.people],['supply',466,466,['D01'],3850,12]);
+  assert.deepEqual(section.flatMap(d=>d.commissioned),['H05','P05','G06','O04','B03','I04']);
+  assert.deepEqual([465,466,467].map(n=>sol(n).population),[48,60,60]);
+  assert.deepEqual([465,466,467].map(n=>sol(n).ledger.food.delivered),[0,3850,0]);
+  assert.equal(section.reduce((v,d)=>v+d.ledger.food.delivered,0),3850);
+  const ids=Array.from({length:12},(_,i)=>'C0'+(49+i));
+  assert.deepEqual(sol(466).arrivals,ids);
+  assert.deepEqual(section.flatMap(d=>d.arrivals),ids);
+  assert.deepEqual(state.crew.filter(c=>c.event==='E10'),
+                   ids.map((id,i)=>({id,sol:466,home:i<4?'H04':'H05',event:'E10'})));
+  assert.equal(sol(457).beds,64);
+  assert.deepEqual(sol(458).commissioned,['B03']);
+  assert.equal(sol(458).beds,64);
+  assert.equal(sol(500).beds-sol(500).population,4);
+  assert.deepEqual([426,427,466,467].map(n=>sol(n).mature),[4,5,5,6]);
+  closeTo(sol(466).ledger.food.close,sol(465).ledger.food.close+3850-50*.62*DAY);
+  closeTo(sol(500).ledger.food.close,sol(400).ledger.food.close+3850-
+          (65*48+35*60-26*8-40*10-34*12)*.62*DAY);
+  assert.deepEqual(sol(483).commissioned,['I04']);
+  closeTo(sol(482).ledger.water.close,2000);
+  closeTo(sol(483).ledger.water.close,2035);
+  closeTo(sol(494).ledger.water.close,2400);
+  assert.deepEqual([sol(500).population,sol(500).moduleCount,sol(500).ledger.energy.close],[60,32,7200]);
+});
+
+if (end >= 500) test('05 | 90% draws the last kg on 497, then misses 10 kg gross and 1 kg net on each sol', () => {
+  const alt=simulate(500,.90);
+  const row=n=>alt.days[n-1];
+  for (let n=466;n<=500;n++) {
+    const d=row(n), w=d.ledger.water;
+    const reserve=n<=482 ? 576-33*(n-465) : Math.max(0,15-(n-482));
+    closeTo(w.close,reserve);
+    closeTo(w.produced,n<=482 ? 96 : 128);
+    closeTo(d.waterGreenhouseUsed,9);
+    closeTo(d.waterResidentUsed,n<498 ? 1200 : 1190);
+    closeTo(w.shortfall,n<498 ? 0 : 10);
+    closeTo(w.used-w.recycled,n<498 ? 129 : 128);
+    closeTo(d.cumulativeShortfall.water,Math.max(0,n-497)*10);
+    assert.equal(d.feasible,n<498);
+    assert.equal(d.ledger.energy.shortfall,0);
+  }
+  assert.equal(alt.days.find(d=>!d.feasible).sol,498);
+  closeTo(row(497).ledger.water.close,0);
+  closeTo(row(497).ledger.water.shortfall,0);
+  closeTo(row(500).ledger.water.recycled,1071);
+  closeTo(row(500).ledger.water.used,1199);
+  const critical=62641/69600;
+  const low=simulate(500,critical-1e-6), high=simulate(500,critical+1e-6);
+  closeTo(high.days.at(-1).ledger.water.close,.2088);
+  closeTo(high.days.at(-1).cumulativeShortfall.water,0);
+  closeTo(low.days.at(-1).cumulativeShortfall.water*(1-critical+1e-6),.2088);
+  assert.deepEqual(simulate(500,.93).days,state.days.slice(0,500));
+});
+
+test('water | exact equality supplies all users even when the tank reaches zero', () => {
+  for (const [t,rate] of [[204,331/400],[335,71/80],[500,62641/69600]]) {
+    if (t>end) continue;
+    const d=simulate(t,rate).days.at(-1), w=d.ledger.water;
+    assert.equal(w.close,0);
+    assert.equal(w.shortfall,0);
+    assert.equal(d.waterResidentUsed,20*d.population);
+    assert.equal(w.used,w.demand);
+    assert.equal(d.cumulativeShortfall.water,0);
+    assert.equal(d.feasible,true);
+    closeTo(w.open+w.produced+w.recycled-w.used,w.close);
+  }
+});
+
+test('water | every observed prefix distinguishes its exact bound from each adjacent binary64 input', () => {
+  // Independent interval proof in whole units of 0.5 kg. At a positive
+  // threshold, one binary64 step down must reveal a real unserved quantity.
+  const numeric=new Float64Array(1), encoded=new BigUint64Array(numeric.buffer);
+  const adjacent=(value,step)=>{
+    numeric[0]=value;
+    encoded[0]+=step;
+    return numeric[0];
+  };
+  let numerator=0, denominator=1, firstTight=0;
+  for (let t=1;t<=end;t++) {
+    let demand=0, supply=0;
+    for (let s=t;s>=1;s--) {
+      const d=sol(s);
+      demand+=40*d.population;
+      supply+=2*d.waterCapacity-3*d.active.filter(id=>id[0]==='G' && !d.offline.includes(id)).length;
+      const opening=s===1 ? 900 : 2*sol(s-1).ledger.water.cap;
+      const deficit=demand-opening-supply;
+      assert.ok(Number.isSafeInteger(deficit*denominator) && Number.isSafeInteger(demand*numerator));
+      if (deficit*denominator>numerator*demand) {
+        numerator=deficit;
+        denominator=demand;
+        firstTight=t;
+      }
+    }
+    if (numerator===0) {
+      assert.equal(simulate(t,0).days.at(-1).cumulativeShortfall.water,0);
+      continue;
+    }
+    const r=numerator/denominator;
+    const lower=simulate(t,adjacent(r,-1n)).days;
+    const exact=simulate(t,r).days;
+    const upper=simulate(t,adjacent(r,1n)).days;
+    assert.equal(lower.find(d=>d.ledger.water.shortfall>0)?.sol,firstTight,'first shortfall, cutoff '+t);
+    assert.ok(lower.at(-1).cumulativeShortfall.water>0);
+    assert.equal(lower.at(-1).feasible,false);
+    assert.equal(exact[firstTight-1].ledger.water.close,0);
+    assert.equal(exact.at(-1).cumulativeShortfall.water,0);
+    assert.equal(upper.at(-1).cumulativeShortfall.water,0);
+    assert.ok(upper[firstTight-1].ledger.water.close>0);
+  }
+});

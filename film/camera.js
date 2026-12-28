@@ -1,5 +1,6 @@
 // One spatial authority for the film, the interactive viewer and sound positions.
 import {layout,anchors} from '../scene/layout.js'
+import {landingPose} from '../scene/motion.js'
 import {cabinView} from '../scene/cabin.js'
 import {atFrame,shots} from './timeline.js'
 const mix=(a,b,u)=>a+(b-a)*u
@@ -19,7 +20,10 @@ export function directed(clock){
  const rel=(lo,hi,look=c,ap=6)=>move(add(c,lo),add(c,hi),look,ap)
  switch(rig){
   case 'latch':return move(add(a.close,[.04,.055,.31]),add(a.close,[-.18,.043,.11]),add(a.macro,[.085,.057,.01]),5.6)
-  case 'machine':return move(add(a.close,[-.55,.13,.66]),add(a.close,[.52,-.18,.12]),a.macro,4.5)
+  case 'machine':{
+    const aim=add(a.axis,[.132,.024,.174])
+    return move(add(a.close,[-.89,.086,.79]),add(a.close,[-.186,-.104,.165]),aim,4.5)
+  }
   case 'harvest':{
     const o=[layout[id].x-24,0,layout[id].z]
     return move(add(o,[32.25,2.38,9.50]),add(o,[31.67,1.42,9.87]),add(o,[29.02,.76,5.98]),6.3)
@@ -40,8 +44,25 @@ export function directed(clock){
   }
   case 'reserve':return move(add(a.reserveEye,[.32,.19,.45]),add(a.reserveEye,[-.55,-.05,.26]),a.reserve,6.3)
   case 'wells':return rel([6,12.5,43],[11,10,42],add(c,[12.2,-1,0]),8)
-  case 'front':if(id==='I01')return move(add(a.front,[3.5,2,4]),add(a.front,[-1.71,.4,2.1]),add(c,[0,.92,0]),7)
+  case 'rotor':{
+    const v=shot.id==='22A'?1-s*.36:pace((clock.frame-1580)/54)
+    const target=add(a.rotor,[.30,.125,0]),eye=add(a.rotorEye,[0,0,-.04])
+    return point(lerp(add(eye,[.1,.05,.06]),eye,v),target,7.1)
+  }
+  case 'oxygenLine':return move(add(a.lineEye,[.3,.05,.8]),a.lineEye,a.line,8)
+  case 'oxygenGrid':return point(add(a.oxygenEye,[.68,-.10,.41]),add(a.oxygenGrid,[1.49,0,0]),8)
+  case 'manifest':{
+    const {altitude,suspension}=landingPose(clock.phase)
+    const o=[layout[id].x,altitude+suspension,layout[id].z]
+    return point(lerp(add(o,[3.35,13.44,7.22]),add(o,[2.31,10.29,7.44]),s),add(o,[0,5.64,.19]),8,true)
+  }
+  case 'front':if(shot.id==='20A')return point(lerp(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),pace((clock.frame-1526)/81)),c,7)
+    if(id==='I01')return move(add(a.front,[3.5,2,4]),add(a.front,[-1.71,.4,2.1]),add(c,[0,.92,0]),7)
     return move(add(a.front,[2.8,1.4,1.6]),add(a.front,[-3.2,-.9,-.9]),c,7)
+  case 'waybill':{
+    const o=[layout[id].x,0,layout[id].z]
+    return move(add(o,[1.37,3.32,8.54]),add(o,[.41,3.22,6.16]),add(o,[0,3.17,-.21]),7.1,true)
+  }
   case 'dock':return rel([-22,9,29],[-19,6,31],add(c,[0,1.7+9.4*Math.pow(Math.max(0,1-u/.66),2),0]))
   case 'approach':{
     const o=[layout[id].x,0,layout[id].z]
@@ -62,13 +83,16 @@ export function directed(clock){
     const k=clock.frame-shot.first
     const travel=pace(Math.min(1,k/41))
     const exit=pace(Math.min(1,Math.max(0,(k-44)/51)))
-    const eye=lerp(add(a.section,[2,.6,2]),add(a.collar,[1.23,3.13,10.8]),travel)
+    const eye=lerp(add(a.section,[2,.6,2]),add(a.collar,[1.23,3.13,9.72]),travel)
     const end=lerp(add(a.shaft,[2.4,.62,0]),add(a.collar,[-.64,.14,0]),travel)
-    return point(add(eye,[exit*3.8,-exit*1.5,exit*.52]),lerp(end,add(a.refuge,[-1,0,0]),exit),6.3,k>=7)
+    return point(add(eye,[exit*3.8,-exit*1.5,exit*.04]),lerp(end,add(a.refuge,[-1,0,0]),exit),6.3,k>=7)
   }
   case 'pad':return rel([-30,22,26],[-21,14,33],add(c,[0,-.6,0]))
   case 'rack':return rel([17,10,21],[1,8,25],add(c,[0,.25,0]))
   case 'storm':return point(add(c,[13,4.7,24]),add(c,[-2,.25,0]),8)
+  case 'residents':return move([-8.35,3.4,43.2],[-5.5,2.98,42.1],[0,2.05,29.29],7.1)
+  case 'bunks':return move([-24.55,7.9,40.5],[-24,7.35,39.6],[-24,2.76,23.55],8,true)
+  case 'twoHomes':return move([-14,15,63],[-10,16.6,64],[-12,2.3,23.5],9)
   case 'camp':return move([48,48,82],[21,55,90],[6,1,4],10)
   case 'water':return rel([-9,6,22],[11,7.5,23],add(c,[0,-.6,0]))
   case 'laboratory':return rel([18,5,15],[7,9,19],c,5)

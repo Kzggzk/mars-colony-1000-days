@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
+import {compressorTable} from '../film/compressor.js'
 import {landingTable} from '../film/contact.js'
 import {layout} from '../scene/layout.js'
 import {atFrame} from '../film/timeline.js'
@@ -39,6 +40,21 @@ if(load('data/state.json').days.length>=236){
  const pulses=cues.filter(c=>c.frame>=967&&c.frame<1060&&c.name==='I01 pulse')
  assert.deepEqual(pulses.map(c=>[c.frame,c.emitter]),Array.from({length:8},(_,i)=>[968+12*i,'I01']))
  assert.equal(cues.filter(c=>c.frame>967&&c.frame<1060&&c.emitter==='I02'&&/pulse|load/.test(c.name)).length,0)
+}
+if(load('data/state.json').days.length>=466){
+ const bank=load(dir+'/conform/compressor.json')
+ assert.deepEqual(bank,compressorTable(load('data/state.json')))
+ const {firstOpen,fullyOpen,halt,contact,nominal,axis,stop,electrodes}=bank
+ assert.deepEqual([firstOpen,fullyOpen,halt,contact,nominal],[1609,1614,1624,1685,1695])
+ for(const [i,p] of electrodes.entries()){
+  match('O02 pole '+(i+1)+' opens',firstOpen,'O02',p)
+  match('O02 pole '+(i+1)+' seats',contact,'O02',p)
+ }
+ match('O02 limit',fullyOpen,'O02',stop)
+ match('O02 blade signal',1580,'O02',axis)
+ assert.equal(cues.find(x=>x.name==='O02 blade signal').stoppedDirectPeak,0)
+ assert(!cues.some(c=>c.emitter==='O02'&&c.frame>=halt&&c.frame<contact))
+ assert.equal(cues.filter(c=>c.emitter==='O03'&&c.frame>=halt&&c.frame<contact).length,4)
 }
 for(const [name,id,frame] of [['first harvest','G01',493],['fourth harvest','G04',1451]]){
  if(load('data/state.json').days.length<atFrame(frame).sol)continue

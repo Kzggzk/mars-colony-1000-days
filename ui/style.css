@@ -114,3 +114,10 @@ body.filming #meta{gap:10px}
 #panel .effect{padding:13px;margin:12px -1px;background:#20282b;border-radius:7px}
 #panel .effect p:last-child{margin-top:9px}
 #panel .effect .row b{white-space:nowrap;color:var(--mint)}
+.marginRead{margin:9px 0 16px;border-left:2px solid #85c7b5;background:#202a2c;padding:12px 13px;font-size:12px;line-height:1.55}
+.marginRead strong{font:600 16px var(--mono,monospace);color:#91e7d3}
+#panel .marginRead p{font-size:12px;margin:5px 0;line-height:1.56}
+.marginRead .bracket{display:flex;gap:5px;padding:3px 0 7px}.marginRead button{flex:1;min-width:0;padding:4px 1px;line-height:1.25;min-height:31px;font-size:11.5px;font-variant-numeric:tabular-nums}
+.marginRead .gap{color:#94ebd2;margin:3px 0 5px}.marginRead .lost{color:#ffd09f}
+.marginRead summary{cursor:pointer;color:#d1dcdb;font-size:11.5px}.marginRead summary:focus-visible{outline:2px solid #94ebd2}
+.marginRead .group{gap:6px;flex-wrap:wrap}

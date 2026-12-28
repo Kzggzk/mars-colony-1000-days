@@ -61,7 +61,9 @@ function panel(reset=false,force=false){
   content.innerHTML=panelContent(ui)
   // Reparenting a range input releases its native pointer capture on Blink.
   by('rateValue').textContent=content.querySelector('#rateValue').textContent
+  const expanded=!!document.querySelector('#marginRead details[open]')
   by('rateResults').replaceChildren(...content.querySelector('#rateResults').childNodes)
+  if(expanded)document.querySelector('#marginRead details').open=true
   if(+old.value!==ui.rate)old.value=ui.rate
  }else p.innerHTML=panelContent(ui)
  if(idx!==-1&&!reset)p.querySelectorAll('button,input')[idx]?.focus({preventScroll:true})
@@ -259,7 +261,7 @@ function rejoin(autoplay=false){
 }
 function adjustRate(value){
  const old=by('rate'),s=Number(value)
- ui.rate=clamp(Math.round(s*10)/10,80,99)
+ ui.rate=clamp(Math.round(s*1000)/1000,80,99)
  ui.variant=experiment(ui.rate/100)
  if(old&&+old.value!==ui.rate)old.value=ui.rate
  draw()
@@ -278,7 +280,7 @@ function step(act){
  case 'csv':case 'variant':{
   const src=act==='variant'?ui.variant:state
   const body=artifacts(src)['ledger.csv']
-  return save(new Blob(['\uFEFF',body],{type:'text/csv;charset=utf-8'}),'SOL-'+bounds+'-r'+num(src.recovery*100,1)+'.csv')
+  return save(new Blob(['\uFEFF',body],{type:'text/csv;charset=utf-8'}),'SOL-'+bounds+'-r'+num(src.recovery*100,3)+'.csv')
  }
  default:return takeAction(act)
  }
@@ -338,7 +340,7 @@ function help(){
  <h3>看电影，或自己找答案</h3><p>“观看正片”从头开始。空格播放或暂停，J / K / L 分别倒放、暂停、正放，倒放时声轨暂停。速度菜单可选慢放。← → 精确移 1 帧，↑ ↓ 移 1 天。按 / 找模块、成员或事件。按 R 从当前时码接回原镜头。字幕可切换中文、英文和关闭。</p>
  <p>拖动环绕，右键或 Shift 拖动平移，滚轮或双指缩放。按 1–6 切换视角。停在任意位置导出相机轨迹、PNG 或有声短片。自由相机允许穿过结构，标准机位用于核验。</p>
  <h3>怎样读账</h3><p>点选 4 环查看计算明细，日账均为当日结清后的读数。影片为 24 帧/秒的压缩重演，帧内运动按日内相位编排。抵达日成员留在船内，常住名册已记入。温度来自季节与尘量代理。</p>
- <p>水回收率试验只改 1 个参数。库存、回收、取冰和电耗重新逐日计算。出现欠供后保留原人口计划以便量出缺口，不作生存承诺。</p>
+ <p>水回收率试验只改 1 个参数。选中滑块后，左右键步进 0.1 个百分点，Shift 加方向键步进 0.001 个百分点。库存、回收、取冰和电耗重新逐日计算。出现欠供后保留原人口计划以便量出缺口，不作生存承诺。</p>
  <div class="gridlink"><button data-act="csv">导出基准日账 CSV</button></div>
  <h3>核验文件</h3><p>工程内的 SPEC.md、SOURCES.md 和 evidence 目录分别保留公式、出处与逐次检查。下列入口需要网络，离线运行无需访问。</p>
  <p><a href="https://github.com/Kzggzk/mars-colony-1000-days/blob/main/SPEC.md" target="_blank" rel="noreferrer">查看规格</a>　<a href="https://github.com/Kzggzk/mars-colony-1000-days/blob/main/SOURCES.md" target="_blank" rel="noreferrer">来源目录</a>　<a href="https://github.com/Kzggzk/mars-colony-1000-days" target="_blank" rel="noreferrer">源码</a></p>
@@ -454,6 +456,11 @@ const keys=['whole','inspection','pov','macro','section','multi']
 document.addEventListener('keydown',e=>{
  if(dialog.open||ui.recording||e.metaKey||e.altKey||e.ctrlKey)return
  if(e.key==='Escape'){visible(results,false);return}
+ if(e.target.id==='rate'&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key)){
+   e.preventDefault()
+   const dir=['ArrowLeft','ArrowDown'].includes(e.key)?-1:1
+   return adjustRate(ui.rate+dir*(e.shiftKey?.001:.1))
+ }
  if(e.target.matches('input,select,textarea,[contenteditable]')&&e.target!==scrub)return
  if(e.target===scrub&&e.key===' ')e.target.blur()
  if(e.key===' '){e.preventDefault();triggerPlay();return}

@@ -1,3 +1,4 @@
+import {waterFrontier,missingPrimary} from './margin.js'
 import {layout} from '../scene/layout.js'
 import {frameOf,tc} from '../film/timeline.js'
 import state from '../data/state.json'
@@ -26,6 +27,22 @@ export const moduleById=Object.fromEntries(state.modules.map(x=>[x.id,x]))
 export const crewById=Object.fromEntries(state.crew.map(x=>[x.id,x]))
 export const eventById=Object.fromEntries(state.events.map(x=>[x.id,x]))
 const axes=Object.keys(resources),n=state.days.length
+const front=waterFrontier(state.days)
+const rateLabel=x=>num(x,Math.abs(x*10-Math.round(x*10))<1e-8?1:3)
+function threshold(d,trial){
+ const b=front[d.sol-1],all=front.at(-1)
+ const gross=trial.days.at(-1).cumulativeShortfall.water
+ const net=trial.days.reduce((s,x)=>s+missingPrimary(x,trial.recovery),0)
+ const lower=all.low,upper=all.high
+ return `<section class="marginRead" id="marginRead">
+ <div class="group"><b>第 1–${n} 日 · 水量下限</b><strong>${num(all.percent,5)}%</strong></div>
+ <p>约束最紧的是第 ${all.from}–${all.to} 日。点击相邻两档重算全期。</p>
+ ${lower>=80&&upper<=99?`<div class="bracket"><button data-edge="low" data-rate="${num(lower,3)}">下沿　${num(lower,3)}%</button><button data-edge="high" data-rate="${num(upper,3)}">上沿　${num(upper,3)}%</button></div>`:''}
+ <div class="gap${gross>1e-8?' lost':''}">${gross>1e-8?'全期未供 '+num(gross,gross>=1?2:4)+' kg，需净补 '+num(net,net>=1?2:4)+' kg':'全期用水需求已满足'}</div>
+ <details><summary>到当前日的下限约 ${num(b.percent,5)}%</summary>
+ <p>逐一核对截至第 ${d.sol} 日的 ${num(b.intervals,0)} 个连续区间。最紧的区间为第 ${b.from}–${b.to} 日。</p><p>可用水最多 ${num(b.start/2,1)} kg，加上最多可采 ${num(b.mine/2,1)} kg，扣除温室补水 ${num(b.garden/2,1)} kg。居民总用水 ${num(b.gross/2,1)} kg，差额需回收。</p>
+ <p>临界分数 ${b.ratio}。前项为需回收量，后项为居民总用量，已约分。水量下限不含电力约束。各档仍按全系统逐日重算。</p></details></section>`
+}
 const chips=(list,key='id')=>list.length?`<div class="gridlink">${list.map(x=>`<button class="key" data-${key}="${x}">${x}</button>`).join('')}</div>`:'<p>当前尚无投运对象</p>'
 const row=(k,v,cls='')=>`<div class="row ${cls}"><span>${k}</span><b>${v}</b></div>`
 const go=(sol,title)=>sol<=n?`<button class="ghost" data-day="${sol}">${title}</button>`:''
@@ -126,10 +143,10 @@ function test(d,b,rate){
  const f=(k,g,v)=>`<div class="tableline"><span>${k}</span><b>${num(g,1)}</b><b>${num(v,1)}</b></div>`
  return `<div class="group"><h2>水回收率试验</h2><small>种子 ${state.seed}</small></div>
  <p class="lead">只改居民废水回收率，沿用同一套设施、天气、到货与人数，从首日重算。</p>
- <div class="group spaced"><span>基准 93%</span><b class="green" id="rateValue">试验 ${num(rate,1)}%</b></div>
- <input id="rate" type="range" min="80" max="99" step=".1" value="${rate}" aria-label="试验回收率百分比">
+ <div class="group spaced"><span>基准 93%</span><b class="green" id="rateValue">试验 ${rateLabel(rate)}%</b></div>
+ <input id="rate" type="range" min="80" max="99" step=".001" value="${rate}" aria-label="试验回收率百分比">
  <div class="group"><small>80%</small><small>99%</small></div>
- <div id="rateResults"><div class="tableline"><span>Sol ${d.sol}</span><span>基准 A</span><span class="green">试验 B</span></div>
+ <div id="rateResults">${threshold(d,b)}<div class="tableline"><span>Sol ${d.sol}</span><span>基准 A</span><span class="green">试验 B</span></div>
  ${[['取冰 kg',x=>x.ledger.water.produced],['回收 kg',x=>x.ledger.water.recycled],['存水 kg',x=>x.ledger.water.close],['取冰电 kWh',x=>x.powerLoads.water],['储电 kWh',x=>x.ledger.energy.close],['水欠供 kg',x=>x.ledger.water.shortfall],['累欠水 kg',x=>x.cumulativeShortfall.water],['累欠电 kWh',x=>x.cumulativeShortfall.energy]].map(([k,fn])=>f(k,fn(d),fn(other))).join('')}
  <div class="effect"><p>截至第 ${d.sol} 日，试验相比基准</p>
  ${row('累计采冰',signed(B.ice-A.ice,2)+' kg')}
@@ -147,7 +164,7 @@ export function panelContent({day,tab,loop,id,member,runningEvent,variant,rate})
  return test(day,variant,rate)
 }
 export function splits(day,variant,rate){
- return [day,variant.days[day.sol-1]].map((d,i)=>`<div class="split" style="left:${i*50}%"><span>${i?'B · 回收 '+num(rate,1)+'%':'A · 回收 93%'}</span><b class="${d.feasible?'':'bad'}">取冰 ${num(d.ledger.water.produced)} kg<br>存水 ${num(d.ledger.water.close)} kg<br>${d.feasible?'取冰用电 '+num(d.powerLoads.water)+' kWh':'累欠水 '+num(d.cumulativeShortfall.water)+' kg'}</b></div>`).join('')
+ return [day,variant.days[day.sol-1]].map((d,i)=>`<div class="split" style="left:${i*50}%"><span>${i?'B · 回收 '+rateLabel(rate)+'%':'A · 回收 93%'}</span><b class="${d.feasible?'':'bad'}">取冰 ${num(d.ledger.water.produced)} kg<br>存水 ${num(d.ledger.water.close)} kg<br>${d.feasible?'取冰用电 '+num(d.powerLoads.water)+' kWh':'累欠水 '+num(d.cumulativeShortfall.water)+' kg'}</b></div>`).join('')
 }
 export function lookup(query,current){
  const q=query.trim().toUpperCase(),numeric=/^(?:SOL\s*)?(\d+)$/.exec(q),d=Number(numeric?.[1])

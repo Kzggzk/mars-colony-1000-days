@@ -1,0 +1,44 @@
+{
+  "sha256": "9fd9b9aa8d88e0c26a66879acf82483e411200a3ed75920134f434c81a61c166",
+  "movieScale": 48000,
+  "editTicks": 3668000,
+  "tracks": {
+    "vide": {
+      "timescale": 48000,
+      "mediaLength": 3668000,
+      "edits": [
+        3668000,
+        4000,
+        1,
+        0
+      ],
+      "runCount": 1,
+      "tail": [
+        1834,
+        2000
+      ]
+    },
+    "soun": {
+      "timescale": 48000,
+      "mediaLength": 3669024,
+      "edits": [
+        3668000,
+        1024,
+        1,
+        0
+      ],
+      "runCount": 2,
+      "tail": [
+        1,
+        32
+      ]
+    }
+  },
+  "cutSamples": 3668000,
+  "extraSamples": 992,
+  "cutPeakdBFS": -3.5335,
+  "last20msPeakdBFS": -71.8191,
+  "lastFramePeakdBFS": -55.9235,
+  "tailPeakdBFS": -119.0565,
+  "tailAfter4msPeakdBFS": -122.2833
+}

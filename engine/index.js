@@ -3,6 +3,7 @@
  * network or mutable state are shared by successive runs. See SPEC.md.
  */
 import {manifest} from './calendar.js';
+import {waterBoundary} from './water-boundary.js';
 
 export const SOL_SECONDS = 88775.244;
 export const YEAR_SOLS = 668.5921;
@@ -50,14 +51,20 @@ function dispatch(rate, demand, cap, open) {
 // All ten accounting terms are explicit. A negative stock is a hard error.
 // A spill is posted only for actual material or energy already produced.
 function account(sol, resource, open, produced, demand, cap,
-                 {delivered = 0, recycled = 0, used} = {}) {
+                 {delivered = 0, recycled = 0, used, projection} = {}) {
   const available = open + delivered + produced + recycled;
   if (used === undefined) used = Math.min(demand, available);
   const loss = 0;
-  const balance = available - used - loss;
+  const balance = projection ? projection.balance : available - used - loss;
   const spill = cap === null ? 0 : Math.max(0, balance - cap);
   const close = balance - spill;
-  const shortfall = demand - used;
+  const shortfall = projection ? projection.shortfall : demand - used;
+  if (projection) {
+    // EPS is only a conservation check on the rounded public fields.
+    // The allocation witness has already decided both signs exactly.
+    assert(resource === 'water' && Math.abs(available-used-loss-balance) <= EPS &&
+      Math.abs(demand-used-shortfall) <= EPS, sol, 'water projection failed to reconcile');
+  }
   const entry = {open, delivered, produced, recycled, demand, used, loss, spill, close, shortfall, cap};
   for (const [key, quantity] of Object.entries(entry))
     assert(quantity === null || (Number.isFinite(quantity) && quantity >= 0),
@@ -92,6 +99,7 @@ export function simulate(endSol = 1000, recovery = RECOVERY) {
   const days = [], crew = [], berths = [], installed = [];
   const counts = {T: 0, H: 0, G: 0, I: 0, O: 0, P: 0, L: 0, D: 0, B: 0};
   let stock = {...INITIAL};
+  const checkWater = waterBoundary(recovery, INITIAL.water);
   let feasible = true;
   const cumulativeShortfall = {oxygen: 0, water: 0, food: 0, energy: 0};
   for (let sol = 1; sol <= endSol; sol++) {
@@ -131,9 +139,12 @@ export function simulate(endSol = 1000, recovery = RECOVERY) {
     const waterCrops = 1.5 * online.G;
     const waterNet = waterResidents * (1 - recovery) + waterCrops;
     const oxygenOutput = dispatch(oxygenCapacity, oxygenDemand, oxygenCap, stock.oxygen);
-    const waterOutput = dispatch(waterCapacity, waterNet, waterCap, stock.water);
-    const {waterResidentUsed, waterGreenhouseUsed} =
-      distributeWater(stock.water, waterOutput, waterResidents, waterCrops, recovery);
+    const plannedWater = dispatch(waterCapacity, waterNet, waterCap, stock.water);
+    const allocation = distributeWater(stock.water, plannedWater, waterResidents, waterCrops, recovery);
+    const projection = checkWater(stock.water, plannedWater, waterResidents, waterCrops,
+                                  waterCapacity, waterCap, allocation);
+    const waterOutput = projection?.produced ?? plannedWater;
+    const {waterResidentUsed, waterGreenhouseUsed} = projection ?? allocation;
 
     const basePower = online.P * 40 * HOURS * .86;
     const solar = online.P * 200 * .22 * 2.6 * (1 - dust);
@@ -145,9 +156,9 @@ export function simulate(endSol = 1000, recovery = RECOVERY) {
     const harvest = mature * 2 * RATION * (1 - .45 * dust);
     const ledger = {
       oxygen: account(sol, 'oxygen', stock.oxygen, oxygenOutput, oxygenDemand, oxygenCap),
-      water: account(sol, 'water', stock.water, waterOutput, waterResidents + waterCrops,
-                     waterCap, {used: waterResidentUsed + waterGreenhouseUsed,
-                                recycled: waterResidentUsed * recovery}),
+      water: account(sol, 'water', stock.water, waterOutput, waterResidents + waterCrops, waterCap,
+                     {used: waterResidentUsed + waterGreenhouseUsed,
+                      recycled: projection?.recycled ?? waterResidentUsed * recovery, projection}),
       food: account(sol, 'food', stock.food, harvest, population * RATION, null,
                     {delivered: deliveredFood}),
       energy: account(sol, 'energy', stock.energy, basePower + solar, powerDemand, energyCap),

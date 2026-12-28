@@ -1,0 +1,113 @@
+{
+  "recorded": {
+    "0.93": {
+      "unchangedBytes": true,
+      "prefixes": 500,
+      "sha256": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198"
+    },
+    "0.9": {
+      "unchangedBytes": true,
+      "prefixes": 500,
+      "sha256": "97b78e0b636033e63cc2b40aa8634c3f999bb3bc317d94b889f7662eafa6209c"
+    }
+  },
+  "files": {
+    "ledger.csv": "1447ecbb7a0108f0d40ab436a1b3bb3c79fa16fc1d182cb1faaa989aaecf0634",
+    "crew.csv": "96c5e3ec9ecf31bcfca5134f31f617d0a61716722c2cb131df19111dc5813fad",
+    "modules.csv": "5615aa6cc63ab56f1c691d11dc69d884457aa2c45bf63022ef63b62ca123b480",
+    "events.csv": "6fe0a602a390859047cfbefb52b10a9261435075053b01e289710b908b20f958",
+    "state.json": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198"
+  },
+  "adjacentAndExactTrials": 1485,
+  "examples": [
+    {
+      "sol": 204,
+      "rate": "331/400",
+      "down": {
+        "recovery": 0.8274999999999999,
+        "first": 204,
+        "close": 0,
+        "grossShortfallKg": 5.985612006043084e-11
+      },
+      "at": {
+        "recovery": 0.8275,
+        "first": null,
+        "close": 0,
+        "grossShortfallKg": 0
+      },
+      "up": {
+        "recovery": 0.8275000000000001,
+        "first": null,
+        "close": 3.48e-12,
+        "grossShortfallKg": 0
+      }
+    },
+    {
+      "sol": 335,
+      "rate": "71/80",
+      "down": {
+        "recovery": 0.8874999999999998,
+        "first": 335,
+        "close": 0,
+        "grossShortfallKg": 1.4097167877480388e-11
+      },
+      "at": {
+        "recovery": 0.8875,
+        "first": null,
+        "close": 0,
+        "grossShortfallKg": 0
+      },
+      "up": {
+        "recovery": 0.8875000000000001,
+        "first": null,
+        "close": 6.912e-12,
+        "grossShortfallKg": 0
+      }
+    },
+    {
+      "sol": 497,
+      "rate": "9/10",
+      "down": {
+        "recovery": 0.8999999999999999,
+        "first": 497,
+        "close": 0,
+        "grossShortfallKg": 1.1368683772161603e-12
+      },
+      "at": {
+        "recovery": 0.9,
+        "first": null,
+        "close": 0,
+        "grossShortfallKg": 0
+      },
+      "up": {
+        "recovery": 0.9000000000000001,
+        "first": null,
+        "close": 7.275957614183426e-12,
+        "grossShortfallKg": 0
+      }
+    },
+    {
+      "sol": 500,
+      "rate": "62641/69600",
+      "down": {
+        "recovery": 0.9000143678160919,
+        "first": 500,
+        "close": 0,
+        "grossShortfallKg": 1.1281620922546337e-10
+      },
+      "at": {
+        "recovery": 0.900014367816092,
+        "first": null,
+        "close": 0,
+        "grossShortfallKg": 0
+      },
+      "up": {
+        "recovery": 0.9000143678160921,
+        "first": null,
+        "close": 1.750777300912887e-11,
+        "grossShortfallKg": 0
+      }
+    }
+  ],
+  "extremeRates": 8
+}

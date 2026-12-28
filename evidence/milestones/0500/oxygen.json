@@ -1,0 +1,630 @@
+{
+  "throughSol": 500,
+  "sourceSha256": {
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "data/state.json": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198",
+    "data/ledger.csv": "1447ecbb7a0108f0d40ab436a1b3bb3c79fa16fc1d182cb1faaa989aaecf0634"
+  },
+  "verifiedDailyRecords": 500,
+  "maxAbsError": 1.1e-13,
+  "units": {
+    "capacity": "kg/sol",
+    "production": "kg/sol",
+    "consumption": "kg/sol",
+    "inventory": "kg",
+    "energy": "kWh",
+    "ratedOutput": "kg/h",
+    "hoursPerSol": 24.65979
+  },
+  "attribution": [
+    "只从日账读取机群实产与电耗。设备清单只给出投运和离线状态，无法识别每台在线机组的实际分工。",
+    "在线日产能为在线数乘每火星日小时数，按每台 1 kg/h 假设。可调度产量为在线产能与当日耗氧加期初空仓量的较小者。",
+    "同日无故障比较只恢复可用上限，固定人口与期初库存。潜在产能差、按需实产差、库存变化分别核算。",
+    "连续运行所需最低台数和最低平均小时率只衡量当天收支平衡。低于门槛时可消耗库存，不能据此断言立即断供。",
+    "极端检验只看已发生的停机区间，假定所有库存可用、需求不变、无泄漏。全停余额为故障前库存减该段需求，负值表示短缺。",
+    "没有求解事故联动、瞬态电力、纯化失效或分机排班。备用产能未发出，不计作氧气损失或实际用电。"
+  ],
+  "perUnitActualProductionIdentifiable": false,
+  "faults": [
+    {
+      "id": "E09",
+      "targets": [
+        "O02"
+      ],
+      "start": 446,
+      "through": 454,
+      "observedDays": 9,
+      "completed": true,
+      "firstObservedRestoredSol": 455,
+      "nextSupplySol": 466,
+      "selectedSols": [
+        {
+          "sol": 445,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [],
+          "online": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 98.63916,
+          "unavailableCapacityKgPerSol": 0.0,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 57.7039086,
+          "unusedOnlineCapacityKgPerSol": 57.70390860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.415,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 446,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 454,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 455,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [],
+          "online": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 98.63916,
+          "unavailableCapacityKgPerSol": 0.0,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 57.7039086,
+          "unusedOnlineCapacityKgPerSol": 57.70390860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.415,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 465,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [],
+          "online": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 98.63916,
+          "unavailableCapacityKgPerSol": 0.0,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 57.7039086,
+          "unusedOnlineCapacityKgPerSol": 57.70390860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.415,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 466,
+          "population": 60,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [],
+          "online": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 98.63916,
+          "unavailableCapacityKgPerSol": 0.0,
+          "demandKgPerSol": 51.16906425,
+          "servedKgPerSol": 51.16906425,
+          "actualProductionKgPerSol": 51.16906425,
+          "dispatchLimitKgPerSol": 51.16906425,
+          "headroomAboveDemandKgPerSol": 47.47009575,
+          "unusedOnlineCapacityKgPerSol": 47.47009575,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 614.028771,
+          "fixedOpeningNoFaultDispatchKgPerSol": 51.16906425,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 3,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.51875,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 6e-15
+        }
+      ],
+      "duringFault": [
+        {
+          "sol": 446,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 447,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 448,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 449,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 450,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 451,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 452,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 453,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        },
+        {
+          "sol": 454,
+          "population": 48,
+          "installed": [
+            "O01",
+            "O02",
+            "O03",
+            "O04"
+          ],
+          "offline": [
+            "O02"
+          ],
+          "online": [
+            "O01",
+            "O03",
+            "O04"
+          ],
+          "installedCapacityKgPerSol": 98.63916,
+          "onlineCapacityKgPerSol": 73.97937,
+          "unavailableCapacityKgPerSol": 24.65979,
+          "demandKgPerSol": 40.93525139999999,
+          "servedKgPerSol": 40.93525139999999,
+          "actualProductionKgPerSol": 40.93525139999999,
+          "dispatchLimitKgPerSol": 40.9352514,
+          "headroomAboveDemandKgPerSol": 33.0441186,
+          "unusedOnlineCapacityKgPerSol": 33.04411860000001,
+          "openingKg": 980,
+          "storageCapacityKg": 980,
+          "closingKg": 980,
+          "netStoreChangeKg": 0,
+          "actualProductionEnergyKWh": 491.22301679999987,
+          "fixedOpeningNoFaultDispatchKgPerSol": 40.9352514,
+          "fixedOpeningDispatchReductionKgPerSol": 0.0,
+          "minimumWorkingUnitsForSteadyDemand": 2,
+          "minimumMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+          "dailyReserveUseIfOneMoreUnitOfflineKg": 0,
+          "maxAbsError": 1e-14
+        }
+      ],
+      "totals": {
+        "unavailableCapacityKg": 221.93811,
+        "onlineCapacityKg": 665.81433,
+        "actualProductionKg": 368.4172625999999,
+        "servedKg": 368.4172625999999,
+        "demandKg": 368.4172625999999,
+        "productionEnergyKWh": 4421.007151199999,
+        "fixedOpeningDispatchReductionKg": 0.0,
+        "netStoreChangeKg": 0
+      },
+      "staticStress": {
+        "minimumDailyCapacityHeadroomKgPerSol": 33.0441186,
+        "maximumRequiredMeanRateKgPerHourPerOnlineUnit": 0.5533333333333333,
+        "additionalSingleOutageStoreDrawKg": 0,
+        "openingKg": 980,
+        "balanceWithoutAnyProductionKg": 611.5827374,
+        "unmetWithoutAnyProductionKg": 0
+      }
+    }
+  ]
+}

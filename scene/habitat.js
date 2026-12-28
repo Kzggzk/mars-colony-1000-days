@@ -155,6 +155,153 @@ function tent(k,rec,root){
   b.flush();
   return (day,sec,opt)=>{shell.visible=!opt.cut;lock(day,sec,opt)};
 }
+// Longitudinal section through the habitation barrel. The existing airlock,
+// floor slab and apron remain in place. Numbering is independent of occupancy.
+function residenceSection(k,root,id){
+  const T=k.T,room=k.group(root),b=k.batch(room);
+  room.name='H • berth section';
+  const floor=1.029,axis=3.052,lower=-.736,upper=Q;
+  // Extrude a real annular sector. The open side is +Z, towards the viewer.
+  function arc(x,width,inner,outer,tint,start=lower,end=upper){
+    const shape=k.primitive(['H:arc',inner,outer,start,end].join('/'),()=>{
+      const path=new T.Shape(),n=32;
+      for(let i=0;i<=n;i++){
+        const a=start+(end-start)*i/n;path[i?'lineTo':'moveTo'](outer*Math.cos(a),outer*Math.sin(a));
+      }
+      if(inner)for(let i=n;i>=0;i--){
+        const a=start+(end-start)*i/n;path.lineTo(inner*Math.cos(a),inner*Math.sin(a));
+      }else path.lineTo(0,0);
+      path.closePath();
+      return new T.ExtrudeGeometry(path,{depth:1,bevelEnabled:false});
+    });
+    b.shape(shape,x-width/2,axis,0,1,1,width,tint,[0,Q,0]);
+  }
+  arc(0,13.925,2.846,2.981,C.ivory);
+  for(const x of [-6.67,-4.25,-1.91,1.91,4.25,6.67]){
+    arc(x,.19,2.743,3.013,Math.abs(x)>6?C.orange:C.steel);
+    arc(x,.058,2.721,2.743,C.rim);
+  }
+  for(const s of [-1,1]){
+    arc(s*6.866,.176,0,2.846,C.steel);
+    // The lower end-panel sector is closed to the slab at the cut plane.
+    b.cube(s*6.866,(floor+axis)/2,-1.033,.176,axis-floor,2.066,C.steel,null,'rubber');
+    b.cube(s*6.866,3.451,.016,.178,4.844,.039,C.orange);
+    b.cube(s*6.866,3.451,.04,.052,4.744,.013,C.bright);
+    for(const z of [-1.932,-.483]){
+      b.cube(s*6.747,2.953,z,.066,3.73,.113,C.dark);
+    }
+  }
+  b.cube(0,5.964,.028,13.924,.143,.063,C.orange);
+  b.cube(0,5.929,.062,13.73,.019,.012,C.bright);
+  for(const s of [-1,1]){
+    // Stowage beam and reading lights, above the back of each bed bank.
+    b.cube(s*4.29,4.967,-1.951,4.614,.221,.34,C.dark);
+    b.cube(s*4.29,4.956,-1.773,4.383,.133,.027,C.rim);
+    b.cube(s*4.29,4.933,-1.754,4.181,.057,.014,C.bright,null,'light');
+    for(const x of [2.14,4.25,6.44]){
+      b.strut([s*x,4.98,-1.92],[s*x,5.199,-1.823],.089,C.steel);
+    }
+  }
+  // Retain the lower sill and its four mounting sockets where the exterior
+  // diagonal braces terminate. The cut removes only the shell above this line.
+  for(const side of [-1,1]){
+    const x=side*4.288;
+    b.cube(x,1.348,2.427,5.174,.638,.175,C.dark);
+    b.cube(x,1.662,2.424,5.228,.055,.221,C.orange);
+    b.cube(x,1.407,2.517,5.076,.341,.024,C.foam);
+    b.cube(x,1.112,2.521,5.109,.045,.02,C.rim);
+    for(const offset of [2.5,5]){
+      b.cube(side*offset,1.551,2.542,.279,.281,.12,C.steel);
+      for(const dx of [-.104,.104])b.drum(side*offset+dx,1.557,2.611,.02,.029,C.rim,[Q,0,0],'metal',8);
+    }
+    for(let i=0;i<5;i++){
+      const cx=side*(2.237+i*1.024);
+      b.cube(cx,1.041,1.041,1.014,.024,2.472,C.rim);
+      for(let j=0;j<2;j++)b.cube(cx,1.057,.035+j*2.005,.901,.009,.029,C.steel);
+    }
+    b.cube(x,1.065,.189,5.065,.012,.051,C.ochre);
+  }
+  // A fixed module sign on the spine, above the vestibule. This is the
+  // installed count. Neither the plate nor the bed IDs imply occupancy.
+  for(const x of [-1.29,1.29]){
+    b.cube(x,3.466,-2.301,.107,1.852,.205,C.steel);
+    for(const y of [2.633,4.101])b.pipe([x,y,-Math.sqrt(2.88**2-(y-axis)**2)],[x,y,-2.39],.052,C.steel);
+    b.pipe([x,4.12,-2.327],[x,4.12,-2.11],.062,C.dark);
+    b.pipe([x,3.317,-2.327],[x,3.317,-2.11],.062,C.dark);
+  }
+  b.cube(0,3.695,-2.069,3.22,1.527,.157,C.ink);
+  b.cube(0,3.611,-1.982,2.922,.025,.02,C.steel);
+  b.text(id,0,4.007,-1.978,.463,C.bright,'light');
+  b.text('12 BEDS',0,3.286,-1.978,.313,C.hot,'light');
+  for(const s of [-1,1]){
+    b.cube(s*1.269,4.006,-1.979,.195,.435,.024,s<0?C.mint:C.orange);
+    b.cube(s*.862,1.783,-1.799,1.637,1.508,.624,C.steel);
+    for(let row=0;row<3;row++){
+      const y=1.296+row*.484;
+      b.cube(s*.862,y,-1.465,1.538,.441,.054,C.ivory);
+      b.cube(s*.862,y,-1.431,.468,.168,.033,C.dark);
+      b.cube(s*.862,y,-1.395,.372,.062,.05,C.ochre);
+      for(const dx of [-.633,.633])b.drum(s*.862+dx,y,-1.429,.046,.028,C.dark,[Q,0,0],'metal',8);
+    }
+  }
+  // Rounded textile forms with a flat tangent at their support plane.
+  const textile=k.primitive('H:soft',()=>{
+    const g=new T.SphereGeometry(1,24,12),a=g.attributes.position;
+    const swell=v=>Math.abs(v)<1e-9?0:Math.sign(v)*Math.pow(Math.abs(v),.46);
+    for(let i=0;i<a.count;i++)a.setXYZ(i,swell(a.getX(i)),swell(a.getY(i)),swell(a.getZ(i)));
+    g.computeVertexNormals();return g;
+  });
+  const z=-.936;
+  for(const [c,x] of [-5.539,-3.183,3.183,5.539].entries()){
+    const s=Math.sign(x),accent=s<0?C.mint:C.ochre;
+    const fabric=s<0?0x397e82:0xb15e36;
+    // Four continuous posts carry the three trays. The feet sit on the slab.
+    for(const dx of [-1.112,1.112])for(const dz of [-.477,.477]){
+      b.cube(x+dx,2.725,z+dz,.078,3.392,.078,C.dark);
+      b.cube(x+dx,1.091,z+dz,.114,.124,.115,C.steel);
+      b.cube(x+dx,4.436,z+dz,.102,.03,.104,accent);
+    }
+    b.cube(x,4.394,z-.477,2.146,.054,.078,C.steel);
+    b.cube(x,1.225,z,2.12,.392,.969,C.dark);
+    for(const dx of [-.52,.52]){
+      b.cube(x+dx,1.223,z+.494,.997,.323,.041,C.foam);
+      b.cube(x+dx,1.232,z+.524,.292,.119,.032,C.ink);
+      b.cube(x+dx,1.229,z+.55,.218,.052,.024,C.rim);
+      b.cube(x+dx+.171,1.231,z+.525,.047,.109,.034,accent);
+    }
+    for(let t=0;t<3;t++){
+      const y=1.473+t*1.142,n=String(4*(2-t)+c+1).padStart(2,'0');
+      const bed=k.group(room,x,y,z),a=k.batch(bed);bed.name='H • berth '+n;
+      if(t)for(const end of [-1,1]){
+        a.cube(end*.992,-.081,0,.162,.058,1.014,C.dark);
+        for(const side of [-1,1])a.strut([end*1.104,-.231,side*.477],[end*.936,-.094,side*.477],.039,C.rim);
+      }
+      a.cube(0,0,0,2.146,.104,1.038,C.steel);
+      a.cube(0,.128,0,2.058,.152,.931,C.ceramic);
+      a.cube(0,.115,.468,1.988,.022,.013,C.foam);
+      a.shape(textile,s*.727,.29,0,.257,.086,.359,C.bright,null,'rubber');
+      a.cube(-s*.329,.249,0,1.337,.09,.927,fabric);
+      a.shape(textile,s*.251,.332,0,.099,.038,.462,accent,null,'rubber');
+      a.cube(-s*.789,.301,0,.089,.014,.925,C.ivory);
+      a.cube(-s*.789,.234,.464,.089,.132,.014,C.ivory);
+      a.cube(0,-.003,.535,2.121,.102,.033,C.dark);
+      a.cube(-s*.276,.01,.555,1.401,.033,.013,accent);
+      a.cube(s*.712,.045,.575,.61,.313,.051,C.ink);
+      a.text(n,s*.712,.045,.608,.201,C.bright,'light');
+      for(const dx of [-1.018,1.018])a.drum(dx,-.004,.557,.028,.024,C.rim,[Q,0,0],'metal',8);
+      a.flush();
+    }
+  }
+  for(const s of [-1,1]){
+    for(const dx of [-.176,.176]){
+      const x=s*4.361+dx;
+      b.cube(x,2.542,-.238,.047,3.026,.061,C.rim);
+      for(const y of [1.473,2.615,3.757])b.cube(x,y,-.341,.075,.065,.154,C.steel);
+    }
+    for(let i=0;i<8;i++)b.cube(s*4.361,1.308+i*.355,-.238,.307,.044,.078,i%3?C.steel:C.ochre);
+  }
+  b.flush();room.visible=false;return room;
+}
 function residence(k,rec,root,lab){
   const b=k.batch(root),shell=k.group(root),s=k.batch(shell);
   pedestal(b,14.84,7.12,lab?C.mint:C.orange);
@@ -178,7 +325,7 @@ function residence(k,rec,root,lab){
   }
   const lock=airlock(k,root,rec.id,b,5.685,lab?C.mint:C.orange);
   plaque(b,rec.id,0,3.49,5.66,1.27,lab?C.mint:C.orange);
-  let dish;
+  let dish,section,closed;
   if(lab){
     for(const x of [-5.5,-3.25,3.25,5.5]){
       casing(b,x,1.89,-1.19,1.94,1.77,1.5,C.mint);
@@ -196,12 +343,14 @@ function residence(k,rec,root,lab){
     s.ball(-3.4,7.715,0,.85,.62,.85,C.bright);
     for(let i=0;i<2;i++)s.drum(-5.5+i*.5,6.78+i*.49,0,.06,1.87+i*1.2,C.dark);
   }else{
-    bunkRoom(b,12);
+    closed=k.group(root);const original=k.batch(closed);bunkRoom(original,12);original.flush();
+    section=residenceSection(k,root,rec.id);
     for(const x of [-4.5,0,4.5])casing(s,x,6.05,0,2.73,.82,1.32,C.orange);
   }
   b.flush();s.flush();
   return (day,t,opt)=>{
     shell.visible=!opt.cut;lock(day,t,opt);
+    if(section){section.visible=!!opt.cut;closed.visible=!opt.cut}
     if(dish)dish.rotation.y=PI+.98*Math.sin(.41*t+Number(rec.id.slice(1)));
   };
 }

@@ -1,0 +1,75 @@
+// Read-only near-plane and same-shot line-of-sight sweep. No procedural motion imports.
+// node lens-clearance.mjs ROOT END FIRST LAST
+import {resolve} from 'node:path'
+import {pathToFileURL} from 'node:url'
+import {createRequire} from 'node:module'
+import {readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+const [root,end,from,through]=process.argv.slice(2),src=s=>resolve(root,s),read=s=>readFileSync(src(s)),mod=s=>import(pathToFileURL(src(s)))
+const state=JSON.parse(read('data/state.json')),check=(ok,m)=>{if(!ok)throw Error(m)}
+check(state.days.length===+end,'exact prefix')
+const {createWorld}=await mod('scene/index.js'),{atFrame,frameOf}=await mod('film/timeline.js'),{directed,viewMatrix}=await mod('film/camera.js')
+const T=createRequire(src('package.json'))('three'),v=(...a)=>new T.Vector3(...a)
+const w=createWorld(T,state),cam=new T.PerspectiveCamera(),aspect=16/9,first=+from,last=+through
+check(first>=0&&first<=last&&last<=frameOf(+end,1),'invalid interval')
+const files=['data/state.json','scene/oxygen.js','scene/industry.js','scene/crew.js','scene/pad.js','scene/cabin.js','scene/index.js','scene/layout.js','film/camera.js','film/timeline.js']
+const sha=k=>createHash('sha256').update(read(k)).digest('hex')
+const hashes=Object.fromEntries(files.map(k=>[k,sha(k)]))
+const stats={},old=new Map(),issues=[]
+const box=new T.Box3(),maxSeek=10,tri=new T.Triangle(),probe=v(),eyeLocal=v(),mprev=v(),solid=new T.Box3()
+const sphereCenter=v(),delta=v(),inv=new T.Matrix4(),R=new T.Ray()
+let casts=0
+function path(g){
+ const ids=[];for(let node=g;node;node=node.parent)if(node.name)ids.unshift(node.name)
+ return ids.join(' / ')
+}
+for(let f=first;f<=last;f++){
+ const t=atFrame(f),c=directed(t),d=state.days[t.sol-1]
+ w.update(d,t.seconds,{quality:'film',selected:t.shot.target,phase:t.phase,eye:c.eye,section:!!c.section})
+ viewMatrix(T,cam,c,aspect)
+ const shot=t.shot.id,eye=cam.position,radius=cam.near*Math.hypot(1,Math.sqrt(1+aspect**2)*Math.tan(T.MathUtils.degToRad(cam.fov/2)))
+ const s=stats[shot]??={first:f,last:f,rig:t.shot.rig,rays:0,nearestM:Infinity,minClearanceM:Infinity}
+ s.last=f
+ let best=maxSeek,closest='beyond search radius'
+ function inspect(m){
+  if(!m.isMesh||m.isInstancedMesh)return
+  const g=m.geometry
+  if(!g.boundingBox)g.computeBoundingBox()
+  box.copy(g.boundingBox).applyMatrix4(m.matrixWorld)
+  const before=old.get(m)
+  inv.copy(m.matrixWorld).invert();eyeLocal.copy(eye).applyMatrix4(inv)
+  const travel=before&&before.f===f-1&&before.shot===shot
+  let length=0
+  if(travel){
+   mprev.copy(before.pt).applyMatrix4(m.matrixWorld)
+   delta.subVectors(eye,mprev);length=delta.length()
+   if(length>1e-9)R.set(mprev,delta.normalize())
+  }
+  old.set(m,{f,shot,pt:eyeLocal.clone()})
+  if(box.distanceToPoint(eye)>best+length)return
+  const p=g.attributes.position,idx=g.index?.array
+  for(let k=0;k<(idx?.length??p.count);k+=3){
+   const a=idx?idx[k]:k,b=idx?idx[k+1]:k+1,c=idx?idx[k+2]:k+2
+   tri.a.fromBufferAttribute(p,a).applyMatrix4(m.matrixWorld)
+   tri.b.fromBufferAttribute(p,b).applyMatrix4(m.matrixWorld)
+   tri.c.fromBufferAttribute(p,c).applyMatrix4(m.matrixWorld)
+   solid.makeEmpty().expandByPoint(tri.a).expandByPoint(tri.b).expandByPoint(tri.c)
+   if(solid.distanceToPoint(eye)>best+length)continue
+   if(length>1e-9){
+    casts++;s.rays++
+    if(R.intersectTriangle(tri.a,tri.b,tri.c,false,probe)&&probe.distanceTo(mprev)<=length)issues.push({f,shot,what:'relative path crosses triangle',mesh:path(m)})
+   }
+   const dist=tri.closestPointToPoint(eye,probe).distanceTo(eye)
+   if(dist<best){best=dist;closest=path(m)}
+  }
+ }
+ for(const g of w.objects.values())if(g.visible)g.traverseVisible(inspect)
+ for(const g of w.crewObjects.values())if(g.visible)g.traverseVisible(inspect)
+ if(best<s.nearestM)s.nearestM=best
+ if(best-radius<s.minClearanceM)Object.assign(s,{minClearanceM:best-radius,at:f,nearSphereM:radius,closest})
+ if(best<=radius)issues.push({f,shot,what:'camera to near corner sphere',closest,best,radius})
+}
+for(const k of files)check(sha(k)===hashes[k],'source changed '+k)
+w.dispose()
+console.log(JSON.stringify({result:issues.length?'FAIL':'PASS',first,last,casts,scope:'visible non-instanced hardware and personnel; straight relative camera centre chord within each shot; near-plane corner sphere at every actual frame; 10 m capped search',stats,issues,hashes},null,2))
+process.exitCode=issues.length?1:0

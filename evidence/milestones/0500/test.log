@@ -1,0 +1,41 @@
+✔ mapping is onto, consecutive, bounded and reversible (7.02925ms)
+✔ no shot points to a future module across the verified prefix (0.185375ms)
+✔ E02 contact, compression, rebound, ramp and wheels (0.504333ms)
+✔ E04 contact, compression, rebound, ramp and wheels (0.24125ms)
+✔ E06 contact, compression, rebound, ramp and wheels (0.144875ms)
+✔ E08 contact, compression, rebound, ramp and wheels (0.408542ms)
+✔ E10 contact, compression, rebound, ramp and wheels (0.1945ms)
+✔ WebCodecs offset is measured from samples, including 0 and 2112 (56.033875ms)
+✔ input bounds and a complete exported day index (1.913416ms)
+✔ JSON and all CSV bytes regenerate from the same checkpoint (16.912333ms)
+✔ no future state leaks into prefixes and no run or day aliases another (57.066ms)
+✔ crew identity, unique housing allocation, commissioned and operational sets (1.948833ms)
+✔ ledger continuity, no fictitious deliveries, no hidden debit, no shortfall (3.3135ms)
+✔ independent rate, maturation, weather, storage and energy calculations (1.650125ms)
+✔ supply booked once, named fault windows restore, first harvest starts after 35 sols (0.116291ms)
+✔ single-knob experiments keep the schedule, ration and oxygen fixed and expose deficits (27.52075ms)
+✔ 02 | B01 refuge adds no beds; D01 intake occupies permanent homes exactly once (0.19875ms)
+✔ 03a | eight days without I02, then recovery with a newly connected G03 (2.217625ms)
+✔ 03b | D01 books C025–036 and 2500 kg once, G03 starts harvest on 271 (2.11475ms)
+✔ 04 | E07 dims every array, reduces the three mature harvests and raises heat demand (0.197708ms)
+✔ 04 | E08 puts C037–048 on the D01 manifest once and preserves the pre-storm balance (2.727709ms)
+✔ 05 | E09 cuts O02 capacity for nine sols, not dispatched group production or storage (0.268375ms)
+✔ 05 | E10 D01 receives C049–060 and 3850 kg once before the 500-sol checkpoint (0.140625ms)
+✔ 05 | 90% draws the last kg on 497, then misses 10 kg gross and 1 kg net on each sol (6.837958ms)
+✔ water | exact equality supplies all users even when the tank reaches zero (2.527458ms)
+✔ water | every observed prefix distinguishes its exact bound from each adjacent binary64 input (515.6915ms)
+✔ water-only lower bound covers every possible stock horizon (0.710666ms)
+✔ each stored milestone is bracketed to a thousandth of a percentage point (13.104334ms)
+✔ net replenishment and unserved gross demand have different units of account (3.047791ms)
+✔ each wheel contacts a finite support and the wheelbase remains rigid (21.493125ms)
+✔ reversible subshots leave landing pose and arrival day continuous (1.251542ms)
+✔ ride-along tracks prove membership, local optics and end-exclusive handoff (6.550167ms)
+✔ a free rig can orbit, lock or return to the current shot with true clock (0.260541ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 695.850208

@@ -32,10 +32,13 @@ const rows=[
  ['18C',1430/24,367,376,'harvest','G04',31,'第 4 座温室交粮','同一种出库声从另一座温室传来，切到另一种补给。'],
  ['19',61,377,377,'landing','D01',33,'风暴后的着陆','接地声替代恢复的稳定节拍。'],
  ['20',1526/24,378,445,'front','O02',32,'产能与实产','先见压缩机工作。'],
- ['21',67,446,454,'machine','O02',39,'压缩机隔离','压缩机停机，其他设备填上流量缺口。'],
- ['22',70,455,465,'front','O02',32,'备用量回来','回到同机位，分清储备与产量。'],
- ['23',72,466,466,'dock','D01',32,'第 60 位居民','落货后从居住区回认地面人数。'],
- ['24',74,467,534,'laboratory','L03',35,'走廊里的分工','沿实验室到走廊，转向第二个交通节点。'],
+ ['21A',67,446,446,'rotor','O02',36.5,'转子停下','压缩机触点弹开，制动到零。'],
+ ['21B',1635/24,447,450,'oxygenLine','O02',35,'还有谁在转','轴线转向工作中的邻机，近点保持停机。'],
+ ['21C',69,451,454,'oxygenGrid','O03',30.5,'产能与实产','跟着远处仍转的 O03 切近，全网表给出 3 台在役的日产上限、需求和实产。'],
+ ['22A',70,455,455,'rotor','O02',36.5,'触点复位','回到脱扣机位，接通后才起转。'],
+ ['22B',1696/24,456,465,'oxygenGrid','O03',30.5,'冗余恢复','同角度核对供氧上限恢复，需求与实产不变。'],
+ ['23',72,466,466,'manifest','D01',29,'第 60 位居民','剖开舱壁，逐席辨认本批乘员与随船粮食。'],
+ ['24',1796/24,467,534,'laboratory','L03',35,'走廊里的分工','沿实验室到走廊，转向第二个交通节点。'],
  ['25',78,535,572,'pad','D02',35,'第二发射坪','保留空坪，辨认与第一坪的间距。'],
  ['26',82,573,573,'landing','D02',30,'换一个入口','原地构图接船，核对第二坪开始使用。'],
  ['27',85,574,630,'rack','P06',31,'七路发电','太阳板与传输端的秩序建立节奏。'],
@@ -63,12 +66,23 @@ export const shots=spans.flatMap(s=>s.id==='15'?[
 ]:s.id==='19'?[
   {...s,id:'19A',last:1496,end:1497/FPS,rig:'approach',mm:30,title:'货舱对准接驳位',why:'沿卸载方向的右前方接近，保留足垫与地面的间距。'},
   {...s,id:'19B',first:1497,start:1497/FPS,rig:'freight',mm:32,title:'从轨道到车轮',why:'坡板展开时下切，保留每个车轴越过坡脚和刹停后的动作。'}
+]:s.id==='20'?[
+  {...s,id:'20A',hi:421,last:1579,end:1580/FPS,title:'制氧区',why:'用围绕 O02 的钢瓶与管线辨认位置，再对准一只转子。'},
+  {...s,id:'20B',lo:422,first:1580,start:1580/FPS,rig:'rotor',mm:36.5,title:'一台运转中的压缩机',why:'保持同一方向观察叶轮和闭合触点，先听正常节律。'}
+]:s.id==='23'?[
+  {...s,id:'23A',last:1762,end:1763/FPS,title:'第 60 位居民',why:'剖视上层，12 个乘员位与 4 个空位随舱下落。'},
+  {...s,id:'23B',first:1763,start:1763/FPS,rig:'waybill',mm:35,title:'第 5 张货单',why:'切到同一艘船的下层，卸下货车后留出货签与载员灯点。'}
+]:s.id==='09'?[
+  {...s,id:'09A',hi:105,last:650,end:651/FPS,rig:'residents',target:'H01',mm:33,title:'12 人在地面',why:'第一批新成员在 H01 门廊聚齐，装货声延续至场内。'},
+  {...s,id:'09B',lo:106,hi:134,first:651,last:695,start:651/FPS,end:696/FPS,rig:'bunks',target:'H02',mm:36,title:'空出的 12 张床',why:'剖开 H02，左右各两列三层铺位。先有床位，人员随后抵达。'},
+  {...s,id:'09C',lo:135,first:696,start:696/FPS,rig:'twoHomes',target:'H02',mm:31,title:'两座常住舱',why:'让两座常住舱同框，接入不增加床位的应急避难站。'}
 ]:[s])
 // Dwell on an actuator cue while still reserving >=1 frame for every other sol.
 const holdFrames={74:9,151:56,236:10,367:22,455:16,535:35,637:13,946:13}
 function boundary(s,day){
  const n=s.hi-s.lo+1,f=s.last-s.first+1,hold=holdFrames[s.lo]??0,k=day-s.lo
  if(!k)return s.first
+ if(n===1)return s.last+1
  // Preserve the signed prefix to Sol 250. Finish the spoken water balance
  // before switching to the arriving crew, without skipping the intervening sols.
  if(s.id==='14B')return s.first+(k<=5?Math.ceil(k*24/18-1e-8):7+Math.ceil((k-5)*(f-7)/13-1e-8))
@@ -78,7 +92,7 @@ function boundary(s,day){
 // Retime the cut to the unloaded pallet. This is a strictly increasing
 // bijection, including the parked interval, so every frame has its own phase.
 // Piecewise points are (relative frame, kinematic phase).
-const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]]}
+const tempo={377:[[0,0],[36,36/47],[54,.9991],[61,1]],466:[[0,0],[36,36/47],[53,.9991],[67,1]]}
 function mapTime(knots,t,inv=false){
  const a=inv?1:0,b=1-a
  if(t<=knots[0][a])return knots[0][b]

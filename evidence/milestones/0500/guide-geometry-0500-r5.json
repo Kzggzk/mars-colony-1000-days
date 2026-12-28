@@ -1,0 +1,1384 @@
+{
+  "result": "PASS",
+  "inputSha256": {
+    "scene/pad.js": "4c1f27f7e8c770d007e302b44c3f02aa6f631b169724196d4a13bab26ad8a7c9",
+    "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+    "film/timeline.js": "ce73842f52ba68200556b9adfba87ea78173614056701bfc91a7c64ed0d552b8",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "data/state.json": "efff2add7a0a41794a1ca73cd1d12c021774f4e3927ac61f1200742c395a1198"
+  },
+  "toleranceM": 0.000001,
+  "errors": [],
+  "reports": {
+    "E02": {
+      "frames": [
+        552,
+        623
+      ],
+      "rampVertices": 120,
+      "wheelVertices": [
+        516,
+        516
+      ],
+      "firstRailContact": 606,
+      "firstBottomBreach": null,
+      "firstHingeBreach": null,
+      "hingeIntrusionM": 0,
+      "minimumRampGapM": 1.2580156028008105e-8,
+      "firstWheelVertexMotion": 608,
+      "firstAxleMotion": 608,
+      "firstSpin": 608,
+      "wheelbaseErrorM": 2.4424906541753444e-15,
+      "trackErrorM": 5.476260878101158e-8,
+      "worstTyrePenetrationM": 0,
+      "parcelVerticalClearanceM": 0.05277200099494861,
+      "doorSideClearanceM": 0.08899998664855957,
+      "headerClearanceM": 0.29572401046749164,
+      "maxWaitingTranslationM": 1.7763568394002505e-15,
+      "maxWaitingWheelVertexMotionM": 1.7763568394002505e-15,
+      "rayTests": 47734,
+      "rows": [
+        {
+          "f": 552,
+          "sol": 88,
+          "edgeGapM": 20.568499957203862,
+          "lowM": null,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 0,
+          "vertexShiftM": 0,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 604,
+          "sol": 88,
+          "edgeGapM": 0.2731866478779079,
+          "lowM": 0.23741489894676482,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 605,
+          "sol": 88,
+          "edgeGapM": 0.022287055912998177,
+          "lowM": 0.019253247963292086,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 606,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 607,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 608,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.316577897861059,
+          "axleTranslationM": 0.03957789786105792,
+          "vertexShiftM": 0.07902801394157137,
+          "spinDisplacementM": 0.03945081368304972
+        },
+        {
+          "f": 609,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.4602390496956126,
+          "axleTranslationM": 0.18323904969561156,
+          "vertexShiftM": 0.35411098831300086,
+          "spinDisplacementM": 0.1708729692224018
+        },
+        {
+          "f": 610,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.6946405553104356,
+          "axleTranslationM": 0.41764055531043454,
+          "vertexShiftM": 0.7010548546380955,
+          "spinDisplacementM": 0.2834186980339336
+        },
+        {
+          "f": 611,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.004779049331809,
+          "axleTranslationM": 0.7336877037743802,
+          "vertexShiftM": 0.8867773236957741,
+          "spinDisplacementM": 0.15322030640715043
+        },
+        {
+          "f": 612,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.3756511663860067,
+          "axleTranslationM": 1.1558659580354522,
+          "vertexShiftM": 1.381553250654328,
+          "spinDisplacementM": 0.23951775932080863
+        },
+        {
+          "f": 613,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.79225354109931,
+          "axleTranslationM": 1.6190324833316991,
+          "vertexShiftM": 1.7226731955807042,
+          "spinDisplacementM": 0.1036526697742256
+        },
+        {
+          "f": 614,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.2395828080979925,
+          "axleTranslationM": 2.1699792247377525,
+          "vertexShiftM": 2.4536667288647274,
+          "spinDisplacementM": 0.2837053088070032
+        },
+        {
+          "f": 615,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.702635602008343,
+          "axleTranslationM": 2.764801927562239,
+          "vertexShiftM": 2.933716507515422,
+          "spinDisplacementM": 0.16896110783451865
+        },
+        {
+          "f": 616,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.166408557456627,
+          "axleTranslationM": 3.362880743732227,
+          "vertexShiftM": 3.47220657581475,
+          "spinDisplacementM": 0.10932645167574467
+        },
+        {
+          "f": 617,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.615898309069127,
+          "axleTranslationM": 3.90377688700934,
+          "vertexShiftM": 4.188444521002817,
+          "spinDisplacementM": 0.28470180700932096
+        },
+        {
+          "f": 618,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.036101491472124,
+          "axleTranslationM": 4.307140226468824,
+          "vertexShiftM": 4.3425453470286595,
+          "spinDisplacementM": 0.03540586321598136
+        },
+        {
+          "f": 619,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.412014739291891,
+          "axleTranslationM": 4.640202274056723,
+          "vertexShiftM": 4.9231029878584005,
+          "spinDisplacementM": 0.28290221212176914
+        },
+        {
+          "f": 620,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.728634687154713,
+          "axleTranslationM": 4.924447343395911,
+          "vertexShiftM": 5.080928759529001,
+          "spinDisplacementM": 0.1564860198881352
+        },
+        {
+          "f": 621,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.970957969686864,
+          "axleTranslationM": 5.144547761580879,
+          "vertexShiftM": 5.22029085957261,
+          "spinDisplacementM": 0.07574418509951393
+        },
+        {
+          "f": 622,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.123981221514619,
+          "axleTranslationM": 5.28453945124032,
+          "vertexShiftM": 5.490157707036078,
+          "spinDisplacementM": 0.2056194310030113
+        },
+        {
+          "f": 623,
+          "sol": 88,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        }
+      ],
+      "loadSamples": 36,
+      "lowAt": {
+        "f": 606,
+        "boardXYZ": [
+          1.05700004,
+          3.270432,
+          0.0245
+        ],
+        "worldXYZ": [
+          113.05700004,
+          0.21450001,
+          -26.33736221
+        ]
+      }
+    },
+    "E04": {
+      "frames": [
+        816,
+        863
+      ],
+      "rampVertices": 120,
+      "wheelVertices": [
+        516,
+        516
+      ],
+      "firstRailContact": 852,
+      "firstBottomBreach": null,
+      "firstHingeBreach": null,
+      "hingeIntrusionM": 0,
+      "minimumRampGapM": 1.2580156028008105e-8,
+      "firstWheelVertexMotion": 853,
+      "firstAxleMotion": 853,
+      "firstSpin": 853,
+      "wheelbaseErrorM": 2.886579864025407e-15,
+      "trackErrorM": 5.476260844794467e-8,
+      "worstTyrePenetrationM": 0,
+      "parcelVerticalClearanceM": 0.05289568631353403,
+      "doorSideClearanceM": 0.08899998664855957,
+      "headerClearanceM": 0.29572401046756625,
+      "maxWaitingTranslationM": 1.7763568394002505e-15,
+      "maxWaitingWheelVertexMotionM": 1.7763568394002505e-15,
+      "rayTests": 55006,
+      "rows": [
+        {
+          "f": 816,
+          "sol": 177,
+          "edgeGapM": 20.568499957203862,
+          "lowM": null,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 0,
+          "vertexShiftM": 0,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 851,
+          "sol": 177,
+          "edgeGapM": 0.03895342226268461,
+          "lowM": 0.03366501131360211,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 852,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 853,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.3072548247177096,
+          "axleTranslationM": 0.030254824717708573,
+          "vertexShiftM": 0.0604523757368654,
+          "spinDisplacementM": 0.030198032824155455
+        },
+        {
+          "f": 854,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.544916138427066,
+          "axleTranslationM": 0.26791613842706496,
+          "vertexShiftM": 0.49807632876769453,
+          "spinDisplacementM": 0.2301635883477625
+        },
+        {
+          "f": 855,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.975808551873172,
+          "axleTranslationM": 0.7031987394388705,
+          "vertexShiftM": 0.881021178572843,
+          "spinDisplacementM": 0.17825227186648593
+        },
+        {
+          "f": 856,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.5482106786168544,
+          "axleTranslationM": 1.356989159726082,
+          "vertexShiftM": 1.6409193639496324,
+          "spinDisplacementM": 0.2839340463324893
+        },
+        {
+          "f": 857,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.210401132218941,
+          "axleTranslationM": 2.132616180123737,
+          "vertexShiftM": 2.417364602124914,
+          "spinDisplacementM": 0.2847983669557579
+        },
+        {
+          "f": 858,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.910658526240251,
+          "axleTranslationM": 3.0328607286141964,
+          "vertexShiftM": 3.3177823242864544,
+          "spinDisplacementM": 0.28498048599465403
+        },
+        {
+          "f": 859,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.597261474241627,
+          "axleTranslationM": 3.88495592275717,
+          "vertexShiftM": 4.169767073281644,
+          "spinDisplacementM": 0.2848471782233746
+        },
+        {
+          "f": 860,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.218488589783888,
+          "axleTranslationM": 4.4686085701699785,
+          "vertexShiftM": 4.667058071975325,
+          "spinDisplacementM": 0.1984703155649793
+        },
+        {
+          "f": 861,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.722618486427862,
+          "axleTranslationM": 4.91900945078063,
+          "vertexShiftM": 5.080473425365147,
+          "spinDisplacementM": 0.16147896580768192
+        },
+        {
+          "f": 862,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.057929777734376,
+          "axleTranslationM": 5.224023333564587,
+          "vertexShiftM": 5.378805742309625,
+          "spinDisplacementM": 0.1547933587133729
+        },
+        {
+          "f": 863,
+          "sol": 177,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        }
+      ],
+      "loadSamples": 36,
+      "lowAt": {
+        "f": 852,
+        "boardXYZ": [
+          1.05700004,
+          3.270432,
+          0.0245
+        ],
+        "worldXYZ": [
+          113.05700004,
+          0.21450001,
+          -26.33736221
+        ]
+      }
+    },
+    "E06": {
+      "frames": [
+        1164,
+        1223
+      ],
+      "rampVertices": 120,
+      "wheelVertices": [
+        516,
+        516
+      ],
+      "firstRailContact": 1209,
+      "firstBottomBreach": null,
+      "firstHingeBreach": null,
+      "hingeIntrusionM": 0,
+      "minimumRampGapM": 1.2580156028008105e-8,
+      "firstWheelVertexMotion": 1210,
+      "firstAxleMotion": 1210,
+      "firstSpin": 1210,
+      "wheelbaseErrorM": 2.4424906541753444e-15,
+      "trackErrorM": 5.476260894754503e-8,
+      "worstTyrePenetrationM": 5.355572618714888e-8,
+      "parcelVerticalClearanceM": 0.0528170951776501,
+      "doorSideClearanceM": 0.08899998664855957,
+      "headerClearanceM": 0.29572401046749164,
+      "maxWaitingTranslationM": 1.7763568394002505e-15,
+      "maxWaitingWheelVertexMotionM": 1.7763568394002505e-15,
+      "rayTests": 51532,
+      "rows": [
+        {
+          "f": 1164,
+          "sol": 264,
+          "edgeGapM": 20.568499957203862,
+          "lowM": null,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 0,
+          "vertexShiftM": 0,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1207,
+          "sol": 264,
+          "edgeGapM": 0.38043310537316577,
+          "lowM": 0.33133859834867674,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1208,
+          "sol": 264,
+          "edgeGapM": 0.028379925354873325,
+          "lowM": 0.024520488045845834,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1209,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1210,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.2790934740912974,
+          "axleTranslationM": 0.0020934740912963434,
+          "vertexShiftM": 0.0041869010911264985,
+          "spinDisplacementM": 0.0020934553729688218
+        },
+        {
+          "f": 1211,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.384859915467729,
+          "axleTranslationM": 0.10785991546772777,
+          "vertexShiftM": 0.21315802599708586,
+          "spinDisplacementM": 0.1053035223938247
+        },
+        {
+          "f": 1212,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.631606380931565,
+          "axleTranslationM": 0.35460638093156405,
+          "vertexShiftM": 0.624521954851097,
+          "spinDisplacementM": 0.26993786579186047
+        },
+        {
+          "f": 1213,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.993186723582319,
+          "axleTranslationM": 0.7214807724004673,
+          "vertexShiftM": 0.8846875035587829,
+          "spinDisplacementM": 0.163500886790146
+        },
+        {
+          "f": 1214,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.4434547965195073,
+          "axleTranslationM": 1.2386281708535058,
+          "vertexShiftM": 1.5046618891959265,
+          "spinDisplacementM": 0.2694416722001801
+        },
+        {
+          "f": 1215,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.956264452842653,
+          "axleTranslationM": 1.8081708786821469,
+          "vertexShiftM": 1.9125772261309593,
+          "spinDisplacementM": 0.10442260619213654
+        },
+        {
+          "f": 1216,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.50546954565127,
+          "axleTranslationM": 2.511148199952624,
+          "vertexShiftM": 2.585458710937241,
+          "spinDisplacementM": 0.07432892072669554
+        },
+        {
+          "f": 1217,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.064923928044877,
+          "axleTranslationM": 3.231872975613402,
+          "vertexShiftM": 3.4471212734023724,
+          "spinDisplacementM": 0.215265078341033
+        },
+        {
+          "f": 1218,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.608481453122987,
+          "axleTranslationM": 3.896295507655063,
+          "vertexShiftM": 4.181229709713426,
+          "spinDisplacementM": 0.28496978824995106
+        },
+        {
+          "f": 1219,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.1099959739851215,
+          "axleTranslationM": 4.37318147278868,
+          "vertexShiftM": 4.481405397970611,
+          "spinDisplacementM": 0.10823517001065124
+        },
+        {
+          "f": 1220,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.543321343730803,
+          "axleTranslationM": 4.757586368945182,
+          "vertexShiftM": 5.026280323916023,
+          "spinDisplacementM": 0.2687498017138025
+        },
+        {
+          "f": 1221,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.88231141545954,
+          "axleTranslationM": 5.063795363495839,
+          "vertexShiftM": 5.075770544599419,
+          "spinDisplacementM": 0.0119775755554379
+        },
+        {
+          "f": 1222,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.100820042270854,
+          "axleTranslationM": 5.263304100108028,
+          "vertexShiftM": 5.4521932500905415,
+          "spinDisplacementM": 0.18892063850601698
+        },
+        {
+          "f": 1223,
+          "sol": 264,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        }
+      ],
+      "loadSamples": 36,
+      "lowAt": {
+        "f": 1209,
+        "boardXYZ": [
+          1.05700004,
+          3.270432,
+          0.0245
+        ],
+        "worldXYZ": [
+          113.05700004,
+          0.21450001,
+          -26.33736221
+        ]
+      }
+    },
+    "E08": {
+      "frames": [
+        1464,
+        1525
+      ],
+      "rampVertices": 120,
+      "wheelVertices": [
+        516,
+        516
+      ],
+      "firstRailContact": 1500,
+      "firstBottomBreach": null,
+      "firstHingeBreach": null,
+      "hingeIntrusionM": 0,
+      "minimumRampGapM": 1.2580156028008105e-8,
+      "firstWheelVertexMotion": 1501,
+      "firstAxleMotion": 1501,
+      "firstSpin": 1501,
+      "wheelbaseErrorM": 2.4424906541753444e-15,
+      "trackErrorM": 5.476260878101158e-8,
+      "worstTyrePenetrationM": 5.5282145972057606e-8,
+      "parcelVerticalClearanceM": 0.05271357179756864,
+      "doorSideClearanceM": 0.08899998664855957,
+      "headerClearanceM": 0.29572401046749164,
+      "maxWaitingTranslationM": 1.7763568394002505e-15,
+      "maxWaitingWheelVertexMotionM": 1.7763568394002505e-15,
+      "rayTests": 32264,
+      "rows": [
+        {
+          "f": 1464,
+          "sol": 377,
+          "edgeGapM": 20.568499957203862,
+          "lowM": null,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 0,
+          "vertexShiftM": 0,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1499,
+          "sol": 377,
+          "edgeGapM": 0.03895342226268461,
+          "lowM": 0.03366501131360211,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1500,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1501,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.2780807855193075,
+          "axleTranslationM": 0.0010807855193064597,
+          "vertexShiftM": 0.0021615645488992493,
+          "spinDisplacementM": 0.0010807829844906747
+        },
+        {
+          "f": 1502,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.3398915831481055,
+          "axleTranslationM": 0.0628915831481045,
+          "vertexShiftM": 0.12526471040461598,
+          "spinDisplacementM": 0.06238239722888474
+        },
+        {
+          "f": 1503,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.4883100020923195,
+          "axleTranslationM": 0.21131000209231843,
+          "vertexShiftM": 0.40378331527743344,
+          "spinDisplacementM": 0.19247463941580836
+        },
+        {
+          "f": 1504,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.711667654373592,
+          "axleTranslationM": 0.434667654373591,
+          "vertexShiftM": 0.7193697706132398,
+          "spinDisplacementM": 0.2847031506757486
+        },
+        {
+          "f": 1505,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.9982961520135802,
+          "axleTranslationM": 0.7268602596282632,
+          "vertexShiftM": 0.885674580921186,
+          "spinDisplacementM": 0.15901184532435017
+        },
+        {
+          "f": 1506,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.3365271070339375,
+          "axleTranslationM": 1.1089150705149358,
+          "vertexShiftM": 1.3030298963566849,
+          "spinDisplacementM": 0.21513321785459513
+        },
+        {
+          "f": 1507,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.714692131456303,
+          "axleTranslationM": 1.5335052332530783,
+          "vertexShiftM": 1.7226320906497026,
+          "spinDisplacementM": 0.18913440905455167
+        },
+        {
+          "f": 1508,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.121122837302337,
+          "axleTranslationM": 2.018431643321083,
+          "vertexShiftM": 2.2756764789506096,
+          "spinDisplacementM": 0.2573125653479661
+        },
+        {
+          "f": 1509,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.5441508365936905,
+          "axleTranslationM": 2.5608738998209137,
+          "vertexShiftM": 2.5858057050557215,
+          "spinDisplacementM": 0.02493180772845679
+        },
+        {
+          "f": 1510,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.9721077413520085,
+          "axleTranslationM": 3.11211370724568,
+          "vertexShiftM": 3.385059637278407,
+          "spinDisplacementM": 0.2729591723170015
+        },
+        {
+          "f": 1511,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.393325163598941,
+          "axleTranslationM": 3.656015273408153,
+          "vertexShiftM": 3.82628785673824,
+          "spinDisplacementM": 0.17027293768005597
+        },
+        {
+          "f": 1512,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.796134715356146,
+          "axleTranslationM": 4.081942384921498,
+          "vertexShiftM": 4.28422948326995,
+          "spinDisplacementM": 0.23227623873331404
+        },
+        {
+          "f": 1513,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.168868008645269,
+          "axleTranslationM": 4.424903032464835,
+          "vertexShiftM": 4.584941042118949,
+          "spinDisplacementM": 0.16003837208192492
+        },
+        {
+          "f": 1514,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.499856655487964,
+          "axleTranslationM": 4.718649020937983,
+          "vertexShiftM": 4.998643687959853,
+          "spinDisplacementM": 0.28004145371076405
+        },
+        {
+          "f": 1515,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.777432267905876,
+          "axleTranslationM": 4.968603510847734,
+          "vertexShiftM": 5.082206980989439,
+          "spinDisplacementM": 0.11361306580669926
+        },
+        {
+          "f": 1516,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.98992645792066,
+          "axleTranslationM": 5.161860715649791,
+          "vertexShiftM": 5.255701517246398,
+          "spinDisplacementM": 0.09384930715783552
+        },
+        {
+          "f": 1517,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.125670837553969,
+          "axleTranslationM": 5.2860892104604424,
+          "vertexShiftM": 5.492866026801731,
+          "spinDisplacementM": 0.20678577522859679
+        },
+        {
+          "f": 1518,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1519,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1520,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1521,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1522,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1523,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1524,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1525,
+          "sol": 377,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        }
+      ],
+      "loadSamples": 36,
+      "lowAt": {
+        "f": 1500,
+        "boardXYZ": [
+          1.05700004,
+          3.270432,
+          0.0245
+        ],
+        "worldXYZ": [
+          113.05700004,
+          0.21450001,
+          -26.33736221
+        ]
+      }
+    },
+    "E10": {
+      "frames": [
+        1728,
+        1795
+      ],
+      "rampVertices": 120,
+      "wheelVertices": [
+        516,
+        516
+      ],
+      "firstRailContact": 1764,
+      "firstBottomBreach": null,
+      "firstHingeBreach": null,
+      "hingeIntrusionM": 0,
+      "minimumRampGapM": 1.2580156028008105e-8,
+      "firstWheelVertexMotion": 1765,
+      "firstAxleMotion": 1765,
+      "firstSpin": 1765,
+      "wheelbaseErrorM": 2.9976021664879227e-15,
+      "trackErrorM": 5.4762609114078487e-8,
+      "worstTyrePenetrationM": 0,
+      "parcelVerticalClearanceM": 0.05262052759241187,
+      "doorSideClearanceM": 0.08899998664855957,
+      "headerClearanceM": 0.29572401046749164,
+      "maxWaitingTranslationM": 1.7763568394002505e-15,
+      "maxWaitingWheelVertexMotionM": 1.7763568394002505e-15,
+      "rayTests": 20614,
+      "rows": [
+        {
+          "f": 1728,
+          "sol": 466,
+          "edgeGapM": 20.568499957203862,
+          "lowM": null,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 0,
+          "vertexShiftM": 0,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1763,
+          "sol": 466,
+          "edgeGapM": 0.03895342226268461,
+          "lowM": 0.03366501131360211,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1764,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.277000000000001,
+          "axleTranslationM": 1.3322676295501878e-15,
+          "vertexShiftM": 1.3322676295501878e-15,
+          "spinDisplacementM": 0
+        },
+        {
+          "f": 1765,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.279110271754547,
+          "axleTranslationM": 0.0021102717545460337,
+          "vertexShiftM": 0.004220495275376378,
+          "spinDisplacementM": 0.0021102525802670414
+        },
+        {
+          "f": 1766,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.3530829936045023,
+          "axleTranslationM": 0.07608299360450133,
+          "vertexShiftM": 0.15125675334332234,
+          "spinDisplacementM": 0.07518251732738376
+        },
+        {
+          "f": 1767,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.522613147328123,
+          "axleTranslationM": 0.24561314732812178,
+          "vertexShiftM": 0.4619054564295392,
+          "spinDisplacementM": 0.21631958782849925
+        },
+        {
+          "f": 1768,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 2.773849717519397,
+          "axleTranslationM": 0.496849717519396,
+          "vertexShiftM": 0.7775673148829859,
+          "spinDisplacementM": 0.28076849092075207
+        },
+        {
+          "f": 1769,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.092941688772317,
+          "axleTranslationM": 0.8293422879658863,
+          "vertexShiftM": 0.8947594733734107,
+          "spinDisplacementM": 0.06542297438427273
+        },
+        {
+          "f": 1770,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.466038045680868,
+          "axleTranslationM": 1.266412126887086,
+          "vertexShiftM": 1.5411161451043611,
+          "spinDisplacementM": 0.27594590482726555
+        },
+        {
+          "f": 1771,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 3.8792877728390387,
+          "axleTranslationM": 1.7169698720527466,
+          "vertexShiftM": 1.723912766163312,
+          "spinDisplacementM": 0.006943599793863618
+        },
+        {
+          "f": 1772,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.318839854840821,
+          "axleTranslationM": 2.2715461580285554,
+          "vertexShiftM": 2.5273055940321214,
+          "spinDisplacementM": 0.25581477163116856
+        },
+        {
+          "f": 1773,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 4.770843276280203,
+          "axleTranslationM": 2.8526508949317924,
+          "vertexShiftM": 3.083691367981121,
+          "spinDisplacementM": 0.23105766055085805
+        },
+        {
+          "f": 1774,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.221447021751171,
+          "axleTranslationM": 3.4339558194471067,
+          "vertexShiftM": 3.4745415568599727,
+          "spinDisplacementM": 0.04058659330401499
+        },
+        {
+          "f": 1775,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 5.656800075847716,
+          "axleTranslationM": 3.9448257051220583,
+          "vertexShiftM": 4.223175722309935,
+          "spinDisplacementM": 0.28403774720452196
+        },
+        {
+          "f": 1776,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.063051423163827,
+          "axleTranslationM": 4.331430196950245,
+          "vertexShiftM": 4.394224721745817,
+          "spinDisplacementM": 0.06279707358723108
+        },
+        {
+          "f": 1777,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.426350048293486,
+          "axleTranslationM": 4.65298141767976,
+          "vertexShiftM": 4.937261145606642,
+          "spinDisplacementM": 0.2842798072873618
+        },
+        {
+          "f": 1778,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.732844935830691,
+          "axleTranslationM": 4.9282536807847075,
+          "vertexShiftM": 5.081164951470396,
+          "spinDisplacementM": 0.1529502565514099
+        },
+        {
+          "f": 1779,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 6.968685070369428,
+          "axleTranslationM": 5.1424740203065085,
+          "vertexShiftM": 5.216018006941778,
+          "spinDisplacementM": 0.07355064107035911
+        },
+        {
+          "f": 1780,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.120019436503682,
+          "axleTranslationM": 5.280905936707493,
+          "vertexShiftM": 5.48375092307344,
+          "spinDisplacementM": 0.20285633865148775
+        },
+        {
+          "f": 1781,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1782,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1783,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1784,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1785,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1786,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1787,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1788,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1789,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1790,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1791,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1792,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1793,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1794,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        },
+        {
+          "f": 1795,
+          "sol": 466,
+          "edgeGapM": 3.5311236601387463e-8,
+          "lowM": 1.2580156028008105e-8,
+          "zM": 7.173000000000002,
+          "axleTranslationM": 5.329535275237421,
+          "vertexShiftM": 5.565862737362895,
+          "spinDisplacementM": 0.23636120499031643
+        }
+      ],
+      "loadSamples": 36,
+      "lowAt": {
+        "f": 1764,
+        "boardXYZ": [
+          1.05700004,
+          3.270432,
+          0.0245
+        ],
+        "worldXYZ": [
+          113.05700004,
+          0.21450001,
+          -26.33736221
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,862 @@
+{
+ "057be6cebab244a945510289d3a4991d03a8ff77bdb7aa30c0cb67ca09755059": {
+  "calibration": "4305b629a9b17a29f704f65de89f59b133b9c0dd091e78c9dcaeb1ddf6350dd7",
+  "name": "[240919,520,1890,\"drive\",327,768000,0.31]",
+  "samples": 34080
+ },
+ "072acf9595ccfac1d0f11535df6111049c08409cf7e857bec82e25d3acad7a9c": {
+  "calibration": "2dae766a0ab73780bb02f04368648a944bd231ad91f5cc656d2cec0e208f3977",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"I02\",\"I02 live\",2120000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "07898574a5e56a8e08fec9e28afe52adc714c1df40e7306a671544d2928271c3": {
+  "calibration": "6ab0f885b867716169a6ace19ff1522096ac9f5cb8023dbd540286d5fa323b12",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"T01\",\"T01 contact\",42240,[0.83,1.69,7.115]]",
+  "samples": 68160
+ },
+ "07993761ea4d475063fa0d268dec1183aff0c582f12949ec9850de1f43f4ad66": {
+  "calibration": "44026a14156efbcc68bfedb7e64571e41135328e29fbf09643db27d92382ee44",
+  "name": "[240919,340,1450,\"environment\",1]",
+  "samples": 3668000
+ },
+ "086a2341368c7c03700be6ae07946bb554e1b9dbe9f5f1b89e79792ee29be2c3": {
+  "calibration": "3cdf95cdf621788894e864c79f212d796441f405b4138f0584411dc82edd5f01",
+  "name": "[240919,520,1890,\"drive\",110,1447920,-0.23]",
+  "samples": 53790
+ },
+ "0a315947152e31e7af16025c62cc3fdff61a9cc593256647b1812b6e05694d3c": {
+  "calibration": "2184f752a237f8352a2750ceaffd7ac11bede399f30e77bec6a96edea5fbfcea",
+  "name": "[240919,340,1450,\"environment\",0]",
+  "samples": 3668000
+ },
+ "0bad0471a66dd20ff90a417059600956f7b0cfbc59fb6a93e91615d715a894e9": {
+  "calibration": "8acc53ba054f96c00d6c5d744003d796873476be58ded338912c361aecc5027d",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G03\",\"G03 commissioned\",2121900,[25.55,1.43,-18.4]]",
+  "samples": 68160
+ },
+ "0dd773d58072b9833baafc87f5442ef2c45b6b245d54fbb74d62a4f723804da5": {
+  "calibration": "442a6581964e803483f75ba38d94994af5fd3d9f9551bb5881dc0e7ea03c2c5b",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"T01\",\"T01 guide\",20160,[0.83,1.69,7.115]]",
+  "samples": 68160
+ },
+ "10a67ea2fd21b9734c06e0fd3a5cf86b5cd8d180b48b3fd365f2e24c94da62dd": {
+  "calibration": "37371aac05421f219119817cce2780503ede51d1e74b50bf1aa0c538617df548",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E02 pallet\",1246000,[112,0.357,-24.826999999999998]]",
+  "samples": 68160
+ },
+ "10b45de0399e2a6205fb49d57593736de319b042e5e7288c3392a45f4360fd86": {
+  "calibration": "716d8210fee375bdc706f5cdb8d55d7feb773a6f25c23ba005f1338102f94c31",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"O02\",\"O02 pole 2 seats\",3370000,[-46.12,2.1,3.86]]",
+  "samples": 68160
+ },
+ "13343343afb7e26ec7d4742364139b7bb90bc42fc86c100118acca58ca088a2f": {
+  "calibration": "63e01c800083b66bb1527369444161d399093b6abf6b430d33145c6b2a9da7d9",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",2079840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "1726687bb7504f840a97d93035aa7e732d4212775fd0d3bff1eca858c7a28d06": {
+  "calibration": "6c85f7f9b0c099d0762f1ebb59b3bcc25b5134a7370cecbcdb07c32410a9c005",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"E10 suspension settled\",3526000,[112,1.562,-32]]",
+  "samples": 68160
+ },
+ "1733eea6767c895cf3d43bb383e8c91cfb54aa9b630a7a714a087c8f98ff7bcd": {
+  "calibration": "7ea8ad4b813ad8c57cee034b941f639f63f73f27bab89707a89db91e62414a28",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"O02\",\"O02 limit\",3228000,[-46.3,1.71,3.86]]",
+  "samples": 68160
+ },
+ "1ad017507864e7fd7fe798a538ac5f0e4a46091da934da34ac4d9b0d10f5602b": {
+  "calibration": "eb6458283fd6e962cf3758a47cefa0e3d46a21af7fe9ec7b5886f875c4d00741",
+  "name": "[240919,520,1890,\"drive\",215,912000,-0.3]",
+  "samples": 72960
+ },
+ "1c04e1bd92241eb7029a0e6fcbafb64d4b3b153c15285d12a6a6d33167447b62": {
+  "calibration": "3bd223cc22a5e647f374207d5bd199ce7cc4063c5c3b0d610b229586912eeda7",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"G01\",\"walkway transducer\",1047840,[24,2.5,0]]",
+  "samples": 68160
+ },
+ "1d4c26a41138050759bb4f25c8532c84e12c62e48b75b84cf8aebe1915d1f677": {
+  "calibration": "1ab4d927c18797f4c16b5e93c87a38cfd51ecdf89a8dd9bf9fbb0117c2639904",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O03\",\"O03 response\",3272000,[-72,1.94,3.7]]",
+  "samples": 68160
+ },
+ "205c7af77114f3b57f7fde3eb253fc7fb9ffc3f07da5c125e489b453d238afd3": {
+  "calibration": "53799ffceb530fd00f4cfa15194cf7aa11ff289e67abbf442d0d65bb09e5a2eb",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"B03\",\"B03 commissioned\",3408200,[-57.17,1.69,97.9]]",
+  "samples": 68160
+ },
+ "224d58bc1f7f60eab949d20cf09b8b2fa031258ca8c3c186062cd29040a0aeef": {
+  "calibration": "f01a7c82039d9c695a6977a88708c0c462c330bf49117da92aaf0e8d24ebb2d0",
+  "name": "[240919,33,218,\"flight\",\"E02\"]",
+  "samples": 126240
+ },
+ "239c254859f9e40bb639f2fb98265320d53244aa4c513b6ac93f95c1818d90b8": {
+  "calibration": "7d9acc0075d39283fabf9864cdd11f37bd4b8a0f96a0daface518b7b6813eb5e",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"B02\",\"B02 commissioned\",2227500,[-57.17,1.69,61.9]]",
+  "samples": 68160
+ },
+ "23c9e30f909a2f2c37100ceff6cfab36002d91db15b756570a02d924f98d7704": {
+  "calibration": "23dfb3e34bd2ee08c57bd1dfdc2245c0089b57b65b5b6fb08e301193ee9a2a60",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"P05\",\"P05 commissioned\",3145100,[108,1.5,30.65]]",
+  "samples": 68160
+ },
+ "2594c9e770938a8c717936903430f7ef2ca52fcf2522ffffe25df3be593847b2": {
+  "calibration": "b4343520292ffb459103c818de2dec186697574c75d94d124629bf1f396401cc",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"D01\",\"E04 ramp\",1704000,[112,0.2145,-26.29896285938202]]",
+  "samples": 68160
+ },
+ "290c4922c1acfcc552d20f21d5736a773e2a332853c045e595ef082a22e0a237": {
+  "calibration": "64f314d4141f58ac4aafa9d1140145c417169b6a574ec5058f9843d0e9003801",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G05\",\"G05 commissioned\",3087100,[73.55,1.43,5.6]]",
+  "samples": 68160
+ },
+ "29c3756e6a6715b16afc59a0e697154737daa65dff2d2ac287600a23913335b1": {
+  "calibration": "7e194ea5de39a485cc01e840763438374a50ae5cae19fdcfcfbc4987f0f96c72",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E04 strut 4\",1688000,[108.2735472631469,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "2a9203613c48993d2534a15caa5a6e73cd837345745a378c5641b58077911d24": {
+  "calibration": "b40d19f2589f87925ec066ee7fa8ee42ab846e24f12c81227fcf603a746730b5",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"H01\",\"H01 commissioned\",581500,[0.83,1.69,29.85]]",
+  "samples": 68160
+ },
+ "2b87c6c65ab754420beed65085e79d3ecb0c02d5ee28fd9ad7a9b94c6e54e6f2": {
+  "calibration": "2693d3c475c14aac9304b425f1688bb5401a641ecce1c1c5c193b84961022710",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"E04 suspension settled\",1702000,[112,1.562,-32]]",
+  "samples": 68160
+ },
+ "2e7788b27863f12e51c82f6703fd7f604cbdfc874b5ac73eb2f5e58580b8c09a": {
+  "calibration": "6efc437071f55e0b98e02c739ca3a0d2d8d270765132ccb8d232d2c54f395381",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I01\",\"well piston\",405600,[-48,3.9,-24]]",
+  "samples": 68160
+ },
+ "311a29cddcfcefd8a954251411f22dd344822eeff8f0c59d7519555fd9375b48": {
+  "calibration": "b3ffc490955a4fe4c95005a939633bd57133829bb87899b9805a56f67a4fe3b4",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E10 peak compression\",3512000,[112,1.4809954910178136,-32]]",
+  "samples": 68160
+ },
+ "335b2ed942fdfeaaa83689e5aefc86c0701488296e0b7e92f15a3f567f96832e": {
+  "calibration": "6d97c50a18ed5a0906c1be91219d48c97853adf958ce91ab057f16e9b834c206",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E06 strut 2\",2398000,[115.7264527368531,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "367eb258b285f9cf875325e70be8a4c8b8d27f2b663ecf791f5e6c9449f00bce": {
+  "calibration": "abb2f9ac942c2f088b54a7a7dd40c2396026bcb0feeaf0ebb6987317f2b3c064",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O04\",\"O04 commissioned\",3202000,[-48,1.94,27.66]]",
+  "samples": 68160
+ },
+ "3a6632b2f4a577cefa82dceb26fcdadb899f0e82bbd011b654b691eedae003cf": {
+  "calibration": "de10351e54cc366b83b5d27183c38fd8af3054d048c656ef70ea25dcd1fa913a",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G06\",\"G06 commissioned\",3184000,[73.55,1.43,-18.4]]",
+  "samples": 68160
+ },
+ "3bfec4aa0aeda480f34ea5cd90c01cf3675eb36e5634458019dea3df076a6def": {
+  "calibration": "9de410f8d9df821a48af177abde445d2be5ff45bb0080f17cb76d272b2a301ca",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O01\",\"O01 commissioned\",438600,[-24,1.94,3.66]]",
+  "samples": 68160
+ },
+ "3c918ebd516c9af4feb03ed3839f83eecfc0d04f16c670023befac25a52801da": {
+  "calibration": "c33df47baff26ec24d0d561aa0e5143d9e59f22b33a9d12fc0015d13162cf389",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"H05\",\"H05 commissioned\",3120000,[-23.17,1.69,53.85]]",
+  "samples": 68160
+ },
+ "3cc6a525508acb856b45565654c550e856d60efa1d4296b396bbda57752a5eaa": {
+  "calibration": "0d31d2adccb08c153306885763dc69d650d3e2e6ffce05ec240d14eb27e78518",
+  "name": "[240919,520,1890,\"drive\",143,1688000,0.16]",
+  "samples": 16000
+ },
+ "3fe0adee17590e746d226041287b1fc8b8d9f94e1442b153f53d487a36374bd6": {
+  "calibration": "f0aa6b7541a3ce5985f1aa4657f7b44b01a4000bd9fac9ff8015415321d0cd13",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 rear wheels\",3554000,[112,0.2145,-25.94364995170651]]",
+  "samples": 68160
+ },
+ "4247c4a2b48cc43f5e5af62268d6d1b0dad1845f4a002d9b7dd8457feb3c2b4e": {
+  "calibration": "85efbc4b558c47a185b4bfb60a236c3591e5f4679dc2f006620ccfce1dcb0dde",
+  "name": "[240919,45,366,\"environment\",1]",
+  "samples": 3668000
+ },
+ "44665795c2424c5137ec3bccc3a6f661acae8eb64af9712555f80e6d7f0c4710": {
+  "calibration": "9e51ef6f18a5b293f79af241716570d731015fc60264ac636f0134efbb31348e",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",1983840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "44e0e0b21c1b61df04647cd0feb68541548bc795264a0d8382aa9017e76335bd": {
+  "calibration": "090c398335da4e4c873c5f8707f56237b1d3fd2c3e1dadd8a2ccfcb382096d6c",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 front wheels\",3024000,[112,0.2145,-25.855983645474513]]",
+  "samples": 68160
+ },
+ "45dbee82b202f41376575f1d85026e274faefb6a1ecc965f0d293c18b7a4b514": {
+  "calibration": "6669e9cd6b821eebfdc1f681ae2946c06cbcd3607ea39232d01776c919eb4f00",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E02 strut 4\",1188000,[108.2735472631469,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "46304a9130fcfcc52e0881d2c1257d1b7f34ff392ec9fe0b9217d0378386436c": {
+  "calibration": "fc9d2c60f74ae44532dd38381d65a4eb02799eecafb3c23f3adfd0c96d9b9a70",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O03\",\"O03 response\",3320000,[-72,1.94,3.7]]",
+  "samples": 68160
+ },
+ "46fe75a48dc02a2620ea54d6148699eb5f99252918d119da083552808a367ce2": {
+  "calibration": "84f702cfb1093c875065e17941b05af126ee3cbe88c6daae9570583a54ed5d51",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E04 peak compression\",1688000,[112,1.4809954910178136,-32]]",
+  "samples": 68160
+ },
+ "48c6d16742dfe4fc3cd45db68f072e1112310b09ea4d48e60f06d51c033829be": {
+  "calibration": "681703e061b79ecde8e80cb70c96d3852a97a106cbba4e1237d15371964039e1",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load returns\",2144640,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "4902316b75cf654832d46c8d6fa9dde2872d4073878e923da5b248f8ad3b59bf": {
+  "calibration": "3a759786cf644275564b28134a5843f539505a2cb8be5683a73571953c5fdca5",
+  "name": "[240919,520,1890,\"drive\",240,3360000,0.39]",
+  "samples": 10000
+ },
+ "49b48c02e395faedea47bf30250090f08152cd2e48e97dc22906ea375a50d284": {
+  "calibration": "f4159e950e86babffb0d41e5ab05bdb9e1de11a7c370cb30df2eae8644a3875f",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"L03\",\"L03 commissioned\",2918000,[-20.8,7.1,-24]]",
+  "samples": 68160
+ },
+ "4a3c9aade2007d6e61140b37d8cc4b7c754e252471e0e2103118451cc7652204": {
+  "calibration": "7eda5b9f4e4dc88bfe282cff9d63a9d401f1b0e181303c481597c4e8bbb730e9",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O02\",\"O02 pole 2 opens\",3218000,[-46.12,2.1,3.86]]",
+  "samples": 68160
+ },
+ "4d91c44f21a280487302f97e905e293d69bc17a8dac5352353fd219a3c294aad": {
+  "calibration": "cfe25f6e06130a0b12434c689864837c15e8d1d5096e0385a96c5d2799ba7880",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"E06 suspension settled\",2416000,[112,1.562,-32]]",
+  "samples": 68160
+ },
+ "5124e50340ef46dc6b712246f27af08c89436e20b67e8d8273a76488fe729c7a": {
+  "calibration": "0e1d209df773b5ab57adb04947aac79e871ac81f25c4a9613871af66b4a01e3e",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O03\",\"O03 commissioned\",2482000,[-72,1.94,3.66]]",
+  "samples": 68160
+ },
+ "52bd4e1acb15e0dd76ae6ffbf863aa2acf4ae374d1839e6678ada9923d9282cb": {
+  "calibration": "d94e0043ef67217c584ed5b8dd2efa4cbdee5c9ae0a813dbc4d7f840811f32ae",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E08 peak compression\",2984000,[112,1.4809954910178136,-32]]",
+  "samples": 68160
+ },
+ "53acc8e54103f14bc83bdf5308d29b556d180d952f5ba8aa6aa3c34aaffc8950": {
+  "calibration": "2ed138ef348e38dfd5cae9fa6e9743319c15fa914d36a43185e058860f8bdc05",
+  "name": "[240919,33,218,\"flight\",\"E04\"]",
+  "samples": 98240
+ },
+ "54c1f8962dcd56866fa4ff7bb3af1b9bc63e32ba13fbc023d7a4ff21df24a8b1": {
+  "calibration": "37953840fefa26dbc140d3c0e87ec6d16a5d7813602f3ff6a02fe42a94753677",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O02\",\"O02 pole 1 opens\",3218000,[-46.48,2.1,3.86]]",
+  "samples": 68160
+ },
+ "55bd2ad43422da9ef541f15f96545a1a57ce66cfcd4b44d3047c1fe304e97813": {
+  "calibration": "79b5b7ffe19cbad89472181d15474230b602b53696bab92f98ce91426b2270d9",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 strut 1\",2984000,[115.7264527368531,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "5665fecdd208bcc8480e2787cb395e215e24bd94cde4111fb3e47990de4e6d20": {
+  "calibration": "327c89309e25d27471001e316013763ee08563ba6b68a84dc3b8e45abee9997a",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E10 pallet\",3562000,[112,0.357,-24.826999999999998]]",
+  "samples": 68160
+ },
+ "56c26885ca800cc1ff36551b89abea4840c514c0232fb9abcebdbd017af64f93": {
+  "calibration": "724ceb7104a1c81bcfeab51a45714f103488c70ab0001352784b426d2f34be3d",
+  "name": "[240919,1420,6320,\"weather\",2640000,-0.69]",
+  "samples": 204000
+ },
+ "57861567faad6124aca6016ffb405416f5d1c3748f013615d4d49820033ca165": {
+  "calibration": "a72755e19e41fd729ff50c29a7b3bbd64dab782fe2204f75034c7c8d3e07d29e",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"G04\",\"fourth harvest\",2902000,[53.019999999999996,0.159,-16.6405]]",
+  "samples": 68160
+ },
+ "57ba381a9982871d6a4eaa1ec8e04b1efbf2ca78603847147e474466c45d050b": {
+  "calibration": "5dc15c1d4d1a13882e3fa6aa9f7c1e169eb96c5e7d8a8e3c59fea8d8e219cf14",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"B01\",\"B01 commissioned\",1500500,[-91.17,1.69,61.9]]",
+  "samples": 68160
+ },
+ "57c97fee822141f3741701eed3b34fc99c1b4e1ae20176955b429c8fbc6e5759": {
+  "calibration": "2210b0f0f87d6406115a45e0ba486f2ab77da4e68cae88e87488c911e3cca1d8",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"B01\",\"B01 lift seat\",1501710,[-95.07,-7.47,55.63]]",
+  "samples": 68160
+ },
+ "58bf5894e56481f2b73a27077cb8c966b093473073cdc01328ccb38f0fd566eb": {
+  "calibration": "371b108fd5ce48b71acc39c822d11bf36826470a66753a71bf670bd1ca59344d",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E06 peak compression\",2398000,[112,1.4861218152988354,-32]]",
+  "samples": 68160
+ },
+ "59178e2025880622c3dd1cf9ebc06b2619dbac5ff51c68d2485a79707ae500da": {
+  "calibration": "83804488fb550182861beebc28ca372c567050b290b453b0854f10f7c4c2902a",
+  "name": "[240919,33,218,\"flight\",\"E10\"]",
+  "samples": 98240
+ },
+ "5b8836f41680e942df30600cb374d4b39a4f1b7a38d7fec3c06909980f945a10": {
+  "calibration": "e7d4afaa22133179dc237223885fca64944a26c853434deb150ada56804c4ba1",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I03\",\"I03 commissioned\",2625100,[-48.76,2.48,-45.28]]",
+  "samples": 68160
+ },
+ "5d635f226bac6ec00cee6ae4d4be47c66828a36ee73a068e8547378611c29004": {
+  "calibration": "b4635ad610c50fc4f79af381fc42b6f09f4e7593ec7238d563a9ab2544e9234d",
+  "name": "[240919,33,218,\"flight\",\"E06\"]",
+  "samples": 112240
+ },
+ "6002f32e7629d0dbde4c161badb620eb43a3284cc0b10512394bb6c63ee54cfd": {
+  "calibration": "1190d27c953cee61edd8f34dd023b3b7465477ad98dda87ecf85256fd95c9d78",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"T01\",\"T01 settle\",50256,[0.83,1.69,7.115]]",
+  "samples": 68160
+ },
+ "60c82d1732ab9401366d9c2c4bfa1cf5e2b6e2c0b46c70aba7acea2f1bf32345": {
+  "calibration": "62245b76032388fd6be62e63b9fdc6031cd32a4a6a458dfa0f2e5b64b4d94c4b",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"I02\",\"E05 reclose\",2112000,[-72.76,2.48,-21.28]]",
+  "samples": 68160
+ },
+ "614f712eab85738885dac7a17112caf837bf23c041ad2861221ed2977e9b5b3c": {
+  "calibration": "3be3d7c8865802ae4595e9025c88c6105a9477aa9c3adef8b4fd473c5c46d36f",
+  "name": "[240919,520,1890,\"drive\",143,2984000,0.16]",
+  "samples": 16000
+ },
+ "6284612fc3e0274ab8e7e6ba3574f8729f1e4228e0e800a9179a94ed16549e3b": {
+  "calibration": "6b43877ed8ef9244f67bfb108b7304fc0433360709f1fce00c5bdcc1cb9895e1",
+  "name": "[240919,32,78,\"environment\",1]",
+  "samples": 3668000
+ },
+ "62af428454844691045895c88518b71b73827e16a28b792f237e52b26d350194": {
+  "calibration": "8adf325d1bd128ed7acf59a08c97905de8e5307c46ed7948e7de01a18a31ff76",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"O01\",\"well piston\",451200,[-24,1.94,3.66]]",
+  "samples": 68160
+ },
+ "62d908bf910df28ed8982e228e4a907b9f49b42eee4d7b6c1e27615d6b33cf38": {
+  "calibration": "2d88045b1d764722ecf03bd801775fe44aa4e4650d66eff58f246b1c95a35122",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E02 peak compression\",1190000,[112,1.4849910013870953,-32]]",
+  "samples": 68160
+ },
+ "6315ba75fe81e4630e6a8b2be48fdf13e92db30c4db580445a9c0627b87c2817": {
+  "calibration": "61063a235ce93c80544824cf177af591a6309cbdc51bf5f8ec2785b35ab7f78e",
+  "name": "[240919,70,410,\"weather\",2640000,-0.69]",
+  "samples": 204000
+ },
+ "631b70be71ee95517a8158942fab16b336b301e4f3980cb2c7082b67c5f87ff7": {
+  "calibration": "a4cd150bbba9a7c9759c24a3a42007dfb54969cbad5c52226169b9084ce3cc04",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"L02\",\"L02 commissioned\",2166000,[3.2,7.1,-48]]",
+  "samples": 68160
+ },
+ "64dfdb82000458583b16fe02d42f551f1bc783dd0414a37d089fe2c89100f5b6": {
+  "calibration": "5f3a0f5976597fdfcc9e6aa58e5ceedc0b98eaab174a59bfd5b997f76994a421",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I01\",\"well piston\",362400,[-48,3.9,-24]]",
+  "samples": 68160
+ },
+ "6553a56830f841a33aaa07f9969aeb1f0c670292a931471a687cc89b9a11a985": {
+  "calibration": "1cbd86b0653ea1147603f822685736cd0d06dfb7efb5c642e383771919b9b06e",
+  "name": "[240919,28,55,\"weather\",2640000,-0.69]",
+  "samples": 204000
+ },
+ "65640ce2c9187dd1db287cc817e1edc62278afcfe210c6d6e0626e4045ced235": {
+  "calibration": "d0c837718b35d4591bb2712de983173baa08d73a584d4bc27e6d3e57faf04a82",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 strut 4\",2984000,[108.2735472631469,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "656cd1bfb3d722913619842ebda94983cd59e567bd1a4a9564490654e1fef288": {
+  "calibration": "4d9cd3db42a4561e4cda0288a9323a76ac5d7f4a71e7a375fbb79730270b49b3",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"H04\",\"H04 commissioned\",2546000,[0.83,1.69,53.85]]",
+  "samples": 68160
+ },
+ "66257ef7a8149c0db5666ef463aa083b34526bacdd60938905e136f592699155": {
+  "calibration": "b8a8c5db415558741cd68da3ca73e1e6d37b369071a2f12a57ca92559d9df9f4",
+  "name": "[240919,185,820,\"environment\",1]",
+  "samples": 3668000
+ },
+ "66e5f23e08b868654dc7668124a09caf1e6a981ef032f0f47a88bdf1579f2c05": {
+  "calibration": "bb0850b1e611e12bc9e7df931551f6d6abbc7002687844d4c0fe2bdf3a68982f",
+  "name": "[240919,1420,6320,\"weather\",2640000,0.69]",
+  "samples": 204000
+ },
+ "67689fc0626d9c17852ae8649ea0168e4a259f80828042869f8487ac367da298": {
+  "calibration": "ecddabdcdc5a16ce1b6fe8d8de93ec24b42dbf430cab90a96f2a94ac5b7f820b",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 strut 4\",3512000,[108.2735472631469,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "67ac6f1a485187caf916e07a1d63ff41233ef4a9086261fa5a60c789b4684235": {
+  "calibration": "e1c63f3c98bf881cb5a8ec0136d86586b98168e17a13ee1bb6332a26f9cf151e",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I02\",\"load pulse\",1848000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "6975d259625bb1fc2475f9b85c86b046ad8a4fbb48e7bc167cca682c7c63d948": {
+  "calibration": "b566a335e38d13cf423857e8578aa9175caedd2ad0f1e5fa85fc30945f7e2f32",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"D01\",\"E10 ramp\",3528000,[112,0.2145,-26.29896285938202]]",
+  "samples": 68160
+ },
+ "6a1c27223e41c6fe3baf52f76b09fb710546c9c5ec75e187d460c8a9e49f9e88": {
+  "calibration": "72d3d094d515dadff66c099868ea719e767de8e920be258bb67cb385cba08be3",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 strut 3\",2984000,[108.2735472631469,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "6a6463bb386a3cdd101d33477e2e892889d8bb966d8728a7e7b3902edbec3739": {
+  "calibration": "9bbdce310e183ac9a6e2792b4f01ae0b69b112dc1f769285140415f323e2357f",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load pulse\",1872000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "6aad29720e32078e5a762d4976f9f305dc08122075076fe33b8e39f0a7a8e3a4": {
+  "calibration": "43febc02c1f54ee858ca0cdd5611ed01a7e3c087b1ca8a9262e3bbf88859aed9",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"D01\",\"E08 ramp\",3000000,[112,0.2145,-26.29896285938202]]",
+  "samples": 68160
+ },
+ "6da485bf6caa2639a76c14a1224b1e250b2c2831b669f7b8ee021ed19e9f9f5a": {
+  "calibration": "b5c66e50d75d404109ea5c5cfd3ca76dfcef561631eb6ebcd527f2bb1423a369",
+  "name": "[240919,43,245,\"weather\",2640000]",
+  "samples": 204000
+ },
+ "6daac7b0bcb35b7120a5b56b2afe8e03a7b93a00aa96f04e4dd3a46db9215732": {
+  "calibration": "41d9a64a50aee1b75134ced9def497401394fdd4e551cbf8aa4d0d4889e7e7cf",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"B01\",\"B01 pressure door\",1528990,[-91.603,-5.91,55.63]]",
+  "samples": 68160
+ },
+ "6e25e4b43f687f124872683127d14a5a5fce6f7675f911b08e8f9bc2d87163f5": {
+  "calibration": "6261832309b3a96e9138b9bee29f38117aaf0b1b3210bfe02fa8e017ba70933b",
+  "name": "[240919,285,5250,\"flight\",\"E10\"]",
+  "samples": 98240
+ },
+ "6f9924566747d346c0654d409093f3eaa0fc8cec6aac881af8be675e66bf73dc": {
+  "calibration": "eadeb8d52a349a90e6017065c6214e23270175f638b6cca1b1de9966349a9591",
+  "name": "[240919,285,5250,\"flight\",\"E06\"]",
+  "samples": 112240
+ },
+ "715e8341cc444c8e0b1d8e2405b63497704c4671c7f581c545ca3feae1b5bd0a": {
+  "calibration": "0ecf91cdd346159409a9dfca38a78f7933d0bf8c9049552ca8d5f9a19c34f3f9",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 strut 1\",3512000,[115.7264527368531,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "740998f87f2adbda87d443a42f08617d69894b8433d9098d682832ba1864639c": {
+  "calibration": "ed50e4a5b1f58b74388b0eccd7970484038cb803e220f6f4c5c588e2c85172fb",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"T01\",\"acknowledgement\",87168,[0,2.6,0]]",
+  "samples": 68160
+ },
+ "74eeda9e27fcc6a27b3620f26986ac1556542d63d353293218a6d5814e75e162": {
+  "calibration": "697606123c8ad47a2c2956c67e942733855a6f8db5643dde19780ee46f5ae6bc",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"H02\",\"H02 commissioned\",1302000,[-23.17,1.69,29.85]]",
+  "samples": 68160
+ },
+ "757165e824f2e75f9af71c8420b2fc951a5756ad786ca1770cf6f15dad74ceb1": {
+  "calibration": "15c747aa3a2f15eb3ee6da615d8d4e647a68e7e3b8e898d6a78ba8dd514842a3",
+  "name": "[240919,520,1890,\"drive\",91,3530000,0.03]",
+  "samples": 32000
+ },
+ "77f263a76fd4d96d286284444e99e23bd231a9480acf8cea17eb46ef33350f37": {
+  "calibration": "d06f46782def7348f350429663827f1b34a8f1de52d102399b33be2aa24b10df",
+  "name": "[240919,185,820,\"environment\",0]",
+  "samples": 3668000
+ },
+ "78412e7a5b57c37eb4430dcc472892051be8a72bc4a07e0ff521e0d9047702a2": {
+  "calibration": "4c74f3c1e9ece579c54d95f9e799c9fca91dfcbc9f1ed430d29db499ecb62d7f",
+  "name": "[240919,520,1890,\"drive\",171,2112000,-0.24]",
+  "samples": 66240
+ },
+ "7939dbaf234a033884f1e91a2ac96e162bb371bcd0d3c9b86a285eb67edeba66": {
+  "calibration": "27643419806c79705e12e46448da2b78c1b6945b33b0f49f68f83711248f0674",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 front wheels\",3550000,[112,0.2145,-26.017056416275604]]",
+  "samples": 68160
+ },
+ "7aa2faeca22e951037b1c2f3a209d5cd7196a83ca6a338dd119b99a01d139d66": {
+  "calibration": "ef3bd95ceaaa0e39b1ad51173aca39baae033f2fc7268f5933bd781c2cb27bfb",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E04 strut 2\",1688000,[115.7264527368531,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "7abae2f1d76b1ec9db081077c9dc678559c3a58782397b92603ac682107d2c4e": {
+  "calibration": "bac02e61704405a43d1ac671117d06e3d6e76654c04bc2a6d0ca8364ac10dfce",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"G01\",\"E01 connected\",802080,[25.55,1.43,5.6]]",
+  "samples": 68160
+ },
+ "7d16cb576c5180b6e45a32ba2e75e9293eaf92603efc26b99a8c294e7a927db9": {
+  "calibration": "5753cf83531562a16bba078b5f588d830fd93d026fd689ca6e3d6a4c236fc293",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I01\",\"well piston\",340800,[-48,3.9,-24]]",
+  "samples": 68160
+ },
+ "7d9b73439ba6bcdd7d6b45656413a170556068b3b40dde04f649ad6273c9614c": {
+  "calibration": "47dd3fd011f8adc117412f0d9ea8ada5b8a3e49f8de187429fc8291faa8383e9",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"L01\",\"L01 commissioned\",890000,[3.2,7.1,-24]]",
+  "samples": 68160
+ },
+ "7dc7b671c9cf7400d57fee1147f91a7a67e4aa5ede3479748bd86d67fd83f5d5": {
+  "calibration": "4afd685f7ea29cfa541e8aa0b16bb384841a9df0028ec17ddb729c9d8676a557",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"E02 suspension settled\",1210000,[112,1.562,-32]]",
+  "samples": 68160
+ },
+ "7faeb829f3669f77cf73da0cc91e516be32cd1f10a2600f75b215b6bb2e3e780": {
+  "calibration": "f5e6a909ce15940590975229f8375bd9d31100e6ba31b2d3bf1bb8eff9d48766",
+  "name": "[240919,520,1890,\"drive\",215,2860000,-0.3]",
+  "samples": 40000
+ },
+ "80eb56c62330818e32c94180c382dfcaf2b8cac0aed19b0defbddde0f1c859c2": {
+  "calibration": "bbc01a8b9c922d4e169a0b3e13f20db892136ee49512c1d04eacf11214011755",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",2055840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "83df87c1247f0ae4b43d5e5059f6d7d0111d9cd61aaf5cc1772b49456d53dc30": {
+  "calibration": "750710423520b2b2940bec2752dbafee845a8688626c7431cd15a53842337a30",
+  "name": "[240919,321,1870,\"compressor\",\"O02\"]",
+  "samples": 296000
+ },
+ "84b695b975b2bed1afa61e825401e409778e2c2244df022c2c7f14740ed193bd": {
+  "calibration": "cfee67ed76da99cfa5b39faa0dee20b0218426475fc70216d6804da4980c28aa",
+  "name": "[240919,520,1890,\"drive\",164,432720,-0.055]",
+  "samples": 138960
+ },
+ "8692214d50a0e366bd0d5c510062fcc8eeb58813cf3976b30fe767ebd1cc2713": {
+  "calibration": "511590f758b95b57d8143c1cd00a8f08c38ae49cf2ccfef41e0285308fd7e129",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O03\",\"O03 response\",3344000,[-72,1.94,3.7]]",
+  "samples": 68160
+ },
+ "889f50a76b607399a19fd4a3b1f061be7f938bb5cfd90e7c3b0572daa29bd5da": {
+  "calibration": "db4d2e49ac24a55042b18ba317bbf90de6bbb9ab4931930177a34394e0df3199",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I02\",\"I02 commissioned\",1589100,[-72.76,2.48,-21.28]]",
+  "samples": 68160
+ },
+ "8c87fff10fb9bb7158ab02fe1563b9a14623b6d92cf3d4a959857a7e3dae925d": {
+  "calibration": "014e115ee2033b71c4f981b6cdc95f2de42effbcae2f24e0abb0668ba084b4d8",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E06 pallet\",2446000,[112,0.357,-24.826999999999998]]",
+  "samples": 68160
+ },
+ "8d23df976e31d305811d11afcda08c392faf4203135d279ff9f1f690c74cfcee": {
+  "calibration": "82244db95422dfd1e68179406a23e95d04723d2c3ff800d792cd60416e4851e0",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I02\",\"I02 isolation\",1922000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "8d90923525455cd3ded6f50d321f6a2f7ac1083bb8f57bec533a231bf8bd0d13": {
+  "calibration": "97fd6612e17e8096850d5c1f1105dc37ea7ec8f6f3a500c4e256cb5ca1852435",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 strut 2\",2984000,[115.7264527368531,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "9007b289c093527084f36d60400ddf4b9d25577b0c8e374267b636263ac4c6f4": {
+  "calibration": "92942ea6a74a2029ae901281fea2707bbc12a4077f8f99e6b2271258154b11f9",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G01\",\"G01 commissioned\",795500,[25.55,1.43,5.6]]",
+  "samples": 68160
+ },
+ "9026f99efdb090eed7e6c6cdd4d329f072e4b3afd3a47c843a732be52c128946": {
+  "calibration": "ba522dbdb1385f1633c36ac58dbe06fca701f6ef28ff2a8d8c043fd6c120095b",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"H03\",\"H03 commissioned\",1841100,[24.83,1.69,29.85]]",
+  "samples": 68160
+ },
+ "915a73d9beec9891a4840a45db8e81d3696c606d37c01e43518612f2f720afda": {
+  "calibration": "43d9a4e4628e635e74d7b4d438556f5c17a2226e2f0643b771bebc3e7007ec3c",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load pulse\",1824000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "916fcd75a49df716dc4daf98c52b25d14e9414a464cb19dc3644028eda502fd4": {
+  "calibration": "e00b69c403e47b54039751ac9bb7a5dba430a850ecef5da82f357c760b7bc684",
+  "name": "[240919,520,1890,\"drive\",375,17280,0.06]",
+  "samples": 25920
+ },
+ "921f4fbf2b1de3f211cb702be6add69fd2990a2dea96ffa46098ffabe7ee2dca": {
+  "calibration": "c79a5394208d567b63e26187b99d0a65ed55746d66317459ee133b1db406816e",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E04 strut 3\",1688000,[108.2735472631469,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "935dcd59e5d95d4316fc844bae7268ef82d41c86ef774a28bdd5b92413b91f2c": {
+  "calibration": "587736ec0d525d4a6c9846b7e5981c3206b611a7eaf1ee704aa8c2c121233e85",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",1935840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "93bb17b869b2a6a3ea854c2c60ad65fa50ca5636cc0211deaf1ff3a97d0ba256": {
+  "calibration": "0eac9b050f62232e22346f754475a849dd42c300839d1f9d941e37fb11ad8065",
+  "name": "[240919,33,218,\"flight\",\"E08\"]",
+  "samples": 98240
+ },
+ "98bc8de0ea6ea4d2c90f93b87b01ba2dc68e5fc997ff071d7426fd1d62f62457": {
+  "calibration": "7db3c2c36bf85253ebf1a6657a01a162786575732e3752b9fc17cbe0943f6013",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E02 strut 1\",1188000,[115.7264527368531,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "9a733c38554528c093bc16621d74acb3a363d991bd8080b604fb99a88615c08e": {
+  "calibration": "1b6596e097ebbd247bff6f47c7de45a23864ba4a7594f0285429f7f6cfffb6b2",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"D01\",\"E02 ramp\",1212000,[112,0.2145,-26.29896285938202]]",
+  "samples": 68160
+ },
+ "9b713ef15ecb1936afb7649206d5349debda249ce71f107e87148cccecb178c2": {
+  "calibration": "1ea1a2e1f7bb6b3f5a94bd6a27bfbc62f257db94e11c59980b27443b69f83341",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",1959840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "9dc69aa7b71341b87ce12d5840ca28036d94c577f5090a5c6927648442a6ade3": {
+  "calibration": "9641f1fd879e201db2e2f32fbd1650fd28ba6fc48bdae4319748d0824a7bb3f9",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 strut 3\",3512000,[108.2735472631469,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "9e41ff41a4abed5005eece396727e58d7c39b50ec4d3a53c4e52653dac7ca3bd": {
+  "calibration": "2188bc65a2bbb5903ad76672d5aa27b1f376945ebf9116390792c2ddf235c270",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G02\",\"G02 commissioned\",1383100,[49.55,1.43,5.6]]",
+  "samples": 68160
+ },
+ "9fda428e0a6e228d90704e5554d8d2e7782822e2657e1806526afe43ee134b08": {
+  "calibration": "52e8cbe47d1cfe55eb8eed5b3bf7805b831c8746b5e77d8a21d96242c96acbaa",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"P01\",\"P01 commissioned\",224500,[52,1.5,30.65]]",
+  "samples": 68160
+ },
+ "a155ec76bdef935dacef34f4c0195b3cc0d3dcbc3702cb5c146d7de63f43db8d": {
+  "calibration": "352f065603994e5b6b173d48d1fc262ca88b7ea3904f74bad0abda59495874ac",
+  "name": "[240919,520,1890,\"drive\",91,3002000,0.03]",
+  "samples": 34000
+ },
+ "aa454672b994f24088dd7ffd43414c9c5bd9b004581caea8b2cbf78774a2733b": {
+  "calibration": "68a0fb2716eaaa6b72e04a763a83b60ec199d2cc06fc2d66913811176844b99b",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I01\",\"well piston\",384000,[-48,3.9,-24]]",
+  "samples": 68160
+ },
+ "ab82cfec9feb4ed2e548163d74e05933dc0872f0713e85b2067b093b6dd3fc10": {
+  "calibration": "b77563c121854e1b94438ea9228f72fd4343d861c8c0ea8f49f23f6fc49e8b5a",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E08 pallet\",3036000,[112,0.357,-24.826999999999998]]",
+  "samples": 68160
+ },
+ "ade8ef1f3f814ec828f3ef29f4e5a69b37569df3e02a1f0958ba99cf3b4858af": {
+  "calibration": "8e6f521b6858979585aaeac176f3139dbf381a1032fee89e7c6cde92999e8997",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E06 strut 4\",2398000,[108.2735472631469,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "af162658ff800d5a5bae60174e139cb66f28d50ee308366feae2549947acf726": {
+  "calibration": "0edb68da477295777dbcdf83870e3ed01ee17f46035768b667990e6f798eac39",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O03\",\"O03 response\",3296000,[-72,1.94,3.7]]",
+  "samples": 68160
+ },
+ "b187505bcd9f596ee2f46b851faa251c64c2fcda4232a2bd32cccafbc75aa394": {
+  "calibration": "aa77ebdb4d8efe61eebad3f88e26f98cc7edcf09773a09a5f17bd3877f798fe4",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"D01 commissioned\",862000,[112,1.45,-28.65]]",
+  "samples": 68160
+ },
+ "b27d734a4a89132c34acf8cd312fc9dd52c2341e2ad0c46eb715d32ca71b7f00": {
+  "calibration": "8bdda55995c1aae5126c7150d3b9c02bfdf638ed4f5a1901cb90265864f03baa",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E06 strut 1\",2398000,[115.7264527368531,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "b38ef9b5a4be8a193bf954ea9b6a91382dad5a77d84b8c2f0af1c38103b0b767": {
+  "calibration": "146e8967fae6cc6a671eb62047cf2d1a6260c2656d64ef07a1bd936ab5106f98",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I04\",\"I04 commissioned\",3628000,[-72.76,2.48,-45.28]]",
+  "samples": 68160
+ },
+ "b517b334c484e24e5bf5b62ba101eb73cd41a361cad9c9b9e373223fadcde879": {
+  "calibration": "3f134546c94e7243f032e4d3b46d53a029babbb5e5553b4a6f4588fb5e390140",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"G01\",\"first harvest\",986000,[29.02,0.159,7.3595]]",
+  "samples": 68160
+ },
+ "b5d55b22fff7077499ebc1023eb0937eebf1dab5fcfa57f4f617abc907ba87ce": {
+  "calibration": "4131568226a75ad37ed0f759a3e06dee6f3f2f1e69b0273fa042219a71c20922",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"D01\",\"E08 suspension settled\",2998000,[112,1.562,-32]]",
+  "samples": 68160
+ },
+ "ba23b182d9e127326bc39ce9ce4ab753c2fb00cdfe6da2ac0286226ffd739bcc": {
+  "calibration": "f5163080d891559fbbfcecffe8c0b952ae579e8282d7d49ddd5133de064b3baf",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I02\",\"load pulse\",1896000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "bca7a06bca3576fd88c5f23597a4971b668b238b032d809c30d7a71dfedfac03": {
+  "calibration": "68d8987c970b950f63cf6afea70567e77ed2df7727ee641a78748f3ac082bad0",
+  "name": "[240919,285,5250,\"flight\",\"E02\"]",
+  "samples": 126240
+ },
+ "be583716e3f32864d2f0f735b7e55060ef3eb6139e4b560c2e486664b4fc60a6": {
+  "calibration": "1986cf85208a7fd8f0d31b495c4810824e5912c549acedeec1b3c8da2fb75b80",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E06 strut 3\",2398000,[108.2735472631469,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "becb92926c0eacf6c0614ead6c692f288cdd022cd661af39aa1bdb74c9d92eee": {
+  "calibration": "3430970e96510447e06786b1e6e2f5c79b89e121f0b2b6fb91861079b3eb2889",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"B01\",\"B01 interlock\",1542740,[-91.603,-5.91,55.63]]",
+  "samples": 68160
+ },
+ "c1ee32be29736d2d3dbeaafd9cfdee6787c8029df5418b5166276d874291c7d4": {
+  "calibration": "04323719b89caf39c292e8bf363777df90d3cc850b3ec6fe3b4341c7b5ed2be3",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",2031840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "c4a081a563929cc1877b796d761f22ead311995412d920afa03268b671467abf": {
+  "calibration": "9fa6b437f8545127248c62cc4d0616c4080b39d244af39ea859799f756be92a9",
+  "name": "[240919,32,78,\"environment\",0]",
+  "samples": 3668000
+ },
+ "c4be20474111ae8e660c7cde165d946f955f9676a205e6ebaf5dfe2b5b0628ac": {
+  "calibration": "c3affbcffe552e8ee06099f5e0e36a8d52ea0f506c34b8260534c502075a57ce",
+  "name": "[240919,520,1890,\"drive\",181,1897920,0.18]",
+  "samples": 20880
+ },
+ "c503e8ebdb60a3943c41162351ae675d53c2571d68b9cc4afb3865cf6c32f393": {
+  "calibration": "34d91ef8ea90c39c2a650d8bae180081aec57cc058b496d454dd46b971a05e03",
+  "name": "[240919,70,410,\"weather\",2640000,0.69]",
+  "samples": 204000
+ },
+ "c8a67166adb2f56b80ee307c7ab04e02121e6f884dd28a46ea7c87e865dff6d7": {
+  "calibration": "9d3962d0c072c9d61003db1b0d8eab92fbcba0db18eff9b5c0ed6311ccc94cea",
+  "name": "[240919,520,1890,\"drive\",143,2398000,0.16]",
+  "samples": 20000
+ },
+ "c8bde47d217039b29a4283b8d98054f776d5e13e5aa9cab3115b3cba6a691241": {
+  "calibration": "9811830461cd82d9a9a3b2bd70f28e5a0cbab862e33263f9ee77b020ca588e44",
+  "name": "[240919,45,366,\"environment\",0]",
+  "samples": 3668000
+ },
+ "c8dabc1f544220f5310a0ed4a8c07f6b04236b1560aa4e82aa95408eb51e25b7": {
+  "calibration": "f75244cdecbab42d6e4b130b2c7555e33d47002d5e82fa1623bc9665e83c3656",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"G01\",\"walkway transducer\",994080,[24,2.5,0]]",
+  "samples": 68160
+ },
+ "c9084b076ea75fec8daf6e50878a52892bac0ae382cd9c429fba14b4a00ab918": {
+  "calibration": "5f12a19ce9208aac3634598e07b99888fd875e23ab7f0f8653f92690cd98b458",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"I02\",\"E05 trip\",1916400,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "c911804b465884f47c601b5c5551731afb3853c8318a5eb4dfaf374a8c174619": {
+  "calibration": "0f9e760fd755e37c4c6f8b54fa612e0f3b8c49914f2118d9fbcd08341689c7f7",
+  "name": "[240919,150,11300,\"contact\",\"steel\",\"D01\",\"E04 pallet\",1726000,[112,0.357,-24.826999999999998]]",
+  "samples": 68160
+ },
+ "cc2802a56683ad06b7840102dd6a175010242843cb453d030588e459d815d0af": {
+  "calibration": "35cee6a4a2af8c20093182d32fa25382f4b99dce59711595bf60f513d980b529",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load returns\",2192640,[-72,3.9,-24]]",
+  "samples": 68160
+ },
+ "cd45cc95c3ff1543daa3fb6de6465b82fad8ecfdd370ad6d5dedb7659ca66738": {
+  "calibration": "de65a6b2cee0a9deea10d8ed078dd2bff890c96edac8022ad3354fc7d65c2be1",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I01\",\"well piston\",427200,[-48,3.9,-24]]",
+  "samples": 68160
+ },
+ "cf022d8fbff703aa42f337f2b81a3ba0747f84343c38720a637564ce1b47ebb3": {
+  "calibration": "336e2dd15e88dbf90141003ef696e6698f306b4898b11400fbd736201ffce290",
+  "name": "[240919,520,1890,\"drive\",244,1496320,0.23]",
+  "samples": 32670
+ },
+ "d123564c833988ce2ccb30daa2fab7ad8957f483938d0d436941df32e4434adc": {
+  "calibration": "a789093951312fabd68d6aed958df8d120c8db7025f251660fa66f82b600a778",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load returns\",2168640,[-72,3.9,-24]]",
+  "samples": 68160
+ },
+ "d3f8434f1dd3e895f5fd4f6e5459f830a42548e99ac3683670e59f76df8c0ce8": {
+  "calibration": "7cce7ff3bfb181b52da1dbafb07ecb3b66bb2c1ade39725e542f7f3e372e55c9",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"P03\",\"P03 commissioned\",1883100,[52,1.5,58.65]]",
+  "samples": 68160
+ },
+ "d4da9bfa686a693c5fee2dda259bee9a608c1bd24aa3daf8a8e6743ff4056310": {
+  "calibration": "eb00a89853080ef92e7ff817f7a1b8c2140dfa34df4fd9e898afa4c953161fd6",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I02\",\"load pulse\",1800000,[-72,3.9,-24]]",
+  "samples": 68160
+ },
+ "d59d76c31c728529e5afa7163eaec042b3bad65d9250e1a6870dbc46884f6b81": {
+  "calibration": "e93b0fc52b2c7243a692f197729a18e71e10aa2e6f9952344c7593a1564a0980",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"I02 brake\",1934000,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "d86fe6308e053b88f9546e4ffd5da2b6b83a4e8f807ec24c800812fbdab348aa": {
+  "calibration": "228159604b56bdb3c73f931c858f232876e8906a93f0c6d3cec131ed57c88c41",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load returns\",2120640,[-71.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "d881344811c9703519e70a2206608642fdf695caab36abc8386e2e4e64e338cf": {
+  "calibration": "362951fc42e9a13815fdb2e84b5b5c27bbea6cd8cf3d98f1a35fac00ec556bfe",
+  "name": "[240919,28,55,\"weather\",2640000,0.69]",
+  "samples": 204000
+ },
+ "d8d840192b8a2a2e908be11ae9d0b95c73e8ed3cbbb09e4d77c8fdb3f7a8c02d": {
+  "calibration": "237a99f4e72325cbb7674579c463a15304b86489e6120ca8ad7ab80d5eafe5d3",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",2007840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "db0cbe02501e2d5578869eb37eb5160d4cc02bbf9a4c24078cd687f7f018ed32": {
+  "calibration": "355ceb1182b52c67f98374957feda3b6cff7149ac8feccde02514f2e00521de1",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 pulse\",2103840,[-47.79,2.53,-20.13]]",
+  "samples": 68160
+ },
+ "dea410001c72f60554b57bfae3274c11e26b4831bda3fd7e8805e474fcf13650": {
+  "calibration": "b7ad024b12787f237e1b5ba37ee19e85165144c016693b61a1be6c4c613619af",
+  "name": "[240919,285,5250,\"flight\",\"E08\"]",
+  "samples": 98240
+ },
+ "e011d3462a00de6967b6f5198a12e58bd6f9002c57e91942810307fad355b02b": {
+  "calibration": "0149be66aa98ef9d144e41fd4f6586bcc64d69b3b41969616c82439b454c36eb",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"G01\",\"walkway transducer\",1074720,[24,2.5,0]]",
+  "samples": 68160
+ },
+ "e17ae9efa6a59642534df6a61591366d3c0317763df9ad45b0bbc7c842b86007": {
+  "calibration": "0ded270c6efd46274bacea7b50372e99647bb36fceb3c99cb2d1d44a42b18ce2",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E10 strut 2\",3512000,[115.7264527368531,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "e1ea14c5cc36e5146ef6d7ffc5ce258616537c68ac048455b7c824ac4017c805": {
+  "calibration": "ec5700867917fa6bf029517c79287b5db69e53b6dffdb43347927daacecb66d8",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"G04\",\"G04 commissioned\",2604000,[49.55,1.43,-18.4]]",
+  "samples": 68160
+ },
+ "e3792ccf06e0959d30c44876ec6d86e8b918aa89ab0fa0925a3e97e7532c000e": {
+  "calibration": "a40997af296e0c164a60996eb633e71189b7740ef9d8175fb41ed582b342d50e",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E02 strut 3\",1188000,[108.2735472631469,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ },
+ "e37fd06779294ab63c87098690d6055e7b4176e9496091cd9660c636842751e5": {
+  "calibration": "9abd4300d630769a5a72cb5f84ed710957dcf58001801fc69e75e19bad0c9a44",
+  "name": "[240919,520,1890,\"drive\",143,1188000,0.16]",
+  "samples": 24000
+ },
+ "e5a643a1703fce5c4955d69f6b2d8e1119712958a1f6c19185bf40d0e7758acb": {
+  "calibration": "8f8bf5c81093e86c5039f807dd28ff227b222a66e156e66f84a5fef4890628e1",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"D01\",\"E06 ramp\",2418000,[112,0.2145,-26.29896285938202]]",
+  "samples": 68160
+ },
+ "e638e77561d45c0bbdd01b7aec8fd61008e41ed70b24f215174deb3956f57a51": {
+  "calibration": "d6de6a6312df897a940a4ee72f23352e449919465a3d30f41874616f6ed39c59",
+  "name": "[240919,150,11300,\"contact\",\"clamp\",\"O02\",\"O02 pole 1 seats\",3370000,[-46.48,2.1,3.86]]",
+  "samples": 68160
+ },
+ "e8ceafea65294e64e89ca72db52d1efe3a4642241a58cda6e05e1ba6d632bc35": {
+  "calibration": "ab13d0889ad1a0b88751fa51bc142b9404f36a19e5c8b419b6b13f4699984636",
+  "name": "[240919,385,2380,\"weather\",2640000]",
+  "samples": 204000
+ },
+ "eb4f2fd199ab8151d83eaf34a94a41790a3e8028414339f421d64dec3826ef2d": {
+  "calibration": "2d2aeb4b374b326b544e3468a0eba3ffc0d8991fc480ff996f09f4545d7e240f",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E04 strut 1\",1688000,[115.7264527368531,0.2145,-28.273547263146895]]",
+  "samples": 68160
+ },
+ "f1a84a74771158949fd1ef070a1f747f09f4775e61c9d8c34f07eb5c4357de24": {
+  "calibration": "a2cfcd21172bb7aa67ecc7c8b101c7222cd321b9a14d41a7ff8c0c00d6e4e00b",
+  "name": "[240919,285,5250,\"flight\",\"E04\"]",
+  "samples": 98240
+ },
+ "f1e267a4b9d043e148dbff4f50e0e5718aa91ae06e7418abe8dd0e2d72440a23": {
+  "calibration": "c391bb7f685ebc5b4b5d85f4b0e80d1f9e55c1a023c114e940d5c4aa51577c5c",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E08 rear wheels\",3026000,[112,0.2145,-26.201131991354732]]",
+  "samples": 68160
+ },
+ "f6d82733281e727cd62c221c9bd65453a1c1593967232a0b13052e64514c10e2": {
+  "calibration": "4702e8a01cd412dc4f325a47ccca8e8117c53d5d21f9700f0cb1ad51008f296f",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"G01\",\"walkway transducer\",1101600,[24,2.5,0]]",
+  "samples": 68160
+ },
+ "f7dff8240394ab7a6adc140e8b995c5666a48b9146b0a08856f973ba3f9ba2f2": {
+  "calibration": "ed13a46f8583662a27ea3cadd88875ac5d3916517fbdff4beae7ad8e9a7cd5b3",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"P04\",\"P04 commissioned\",2567100,[80,1.5,58.65]]",
+  "samples": 68160
+ },
+ "f99ca6a5f35986ab9620dd55cf226b86c611848a726c62da11462b6b5af9a16b": {
+  "calibration": "75f4b134a179e83881b887a3c8a179824b78df7b73cbf461fe2a4f814fcb07f5",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"I02\",\"load pulse\",1776000,[-72,3.9,-24]]",
+  "samples": 68160
+ },
+ "f9b73effa3df0135a77d73adf166dafe192a73673bc36cba68636f751391d506": {
+  "calibration": "a4cd98a33e9f6ff40c38c07493a7d970884da2180aad1a4290350744a53f0804",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"G01\",\"walkway transducer\",1020960,[24,2.5,0]]",
+  "samples": 68160
+ },
+ "fa053ca3d4f042f35278528b012af9a729bd7567da0d85502d52dcf2b759ac6d": {
+  "calibration": "0534fa68433350d19f0e26e046b01b64ab1d4a52e9fef6d441952f0a38d1b372",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"P02\",\"P02 commissioned\",1339100,[80,1.5,30.65]]",
+  "samples": 68160
+ },
+ "fa855d1bf571c9d89d1efcc21e700c09a194b1a382f63934b457bb94477c19c9": {
+  "calibration": "4b6b2961fe8eedc49c8738089f3e069fb1f8a8f67d6e92956324e6413b8a1e57",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"O02\",\"O02 commissioned\",1614000,[-48,1.94,3.66]]",
+  "samples": 68160
+ },
+ "fb0924a58eb236d7d5275bb1ee88d2593ef3060bc4ab7262e49a84d1918ed61c": {
+  "calibration": "ffb4889fadbdadddf642be207e4288c72b554ac0db2f124a5404c1a043a5b3ca",
+  "name": "[240919,150,11300,\"contact\",\"relay\",\"I01\",\"I01 commissioned\",345900,[-48.76,2.48,-21.28]]",
+  "samples": 68160
+ },
+ "feda0766d259f1e49ae184d895c44ee1dd93bea79e1506612b89ebd2832e02cd": {
+  "calibration": "472e3ea00c2199cc6a57995a26d55e2004444f324ee4897160224ccdc9a77236",
+  "name": "[240919,520,1890,\"drive\",143,3512000,0.16]",
+  "samples": 16000
+ },
+ "ff8ade3174d911e1b0284dfe6dd2d8569e039f149cfafcf480c4b8bfd38ad6fe": {
+  "calibration": "0442c1232f2cc61e34353a676ec8e4141abde8896ac3cb759970dbd8ad4aa4ca",
+  "name": "[240919,150,11300,\"contact\",\"foot\",\"D01\",\"E02 strut 2\",1188000,[115.7264527368531,0.2145,-35.726452736853105]]",
+  "samples": 68160
+ }
+}
