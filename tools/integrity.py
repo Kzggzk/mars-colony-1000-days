@@ -59,7 +59,7 @@ for(let i=0;i<=last;i++){
  viewMatrix(THREE,cam,m,16/9)
  frames.push({frame:v.frame,seconds:v.seconds,tc:tc(i),sol:v.sol,phase:v.phase,
               shot:s.id,id:s.target,rig:s.rig,eye:m.eye,at:m.at,focus:m.focus,mm:m.mm,
-              aperture:m.aperture,clipNear:cam.near,clipFar:cam.far,back:frameOf(v.sol,v.phase)})
+              aperture:m.aperture,shiftX:cam.filmOffset,clipNear:cam.near,clipFar:cam.far,back:frameOf(v.sol,v.phase)})
 }
 const events=Array.from({length:end},(_,i)=>[frameOf(i+1),frameOf(i+1,.58),frameOf(i+1,1)])
 process.stdout.write(JSON.stringify({frames,FPS,SEED,FRAMES,inputs:graph.metafile.inputs,
@@ -292,6 +292,18 @@ def conform(folder,graph,state,voice):
     c=rows(folder/'frames.csv')
     count=len(graph['frames'])
     need(len(c)==count,f'stale {folder.name}/frames.csv {len(c)} != {count}')
+    shifts=load(folder/'lens-shift.json')
+    need(shifts==[dict(frame=row['frame'],shiftX_mm=row['shiftX']) for row in graph['frames'] if row['shiftX']],
+         'camera shift and optical metadata disagree')
+    bridges=load(folder/'room-bridge.json')
+    for tail in bridges:
+        cut=tail['frame']
+        need(0<cut<count and tail['releaseSamples']==1152 and
+             tail['previous']==c[cut-1]['shot'] and tail['current']==c[cut]['shot'] and
+             tail['emitter']==c[cut-1]['id'] and tail['source']==graph['anchors'][tail['emitter']]['center'] and
+             abs(math.dist(tail['source'],tail['eye'])-tail['source_m'])<1e-6,'room tone cut')
+    need([v['frame'] for v in bridges]==[s['first'] for s in graph['shots'] if s['rig']=='newBerth'],
+         'missing room tone cut')
     need(list(c[0])==('frame tc sol phase shot id rig x y z tx ty tz lens_mm fstop focus_m source_m '
                       'pan people modules event dust oxygen_kg water_kg food_kg energy_kWh').split(),
          'wrong frame CSV header')

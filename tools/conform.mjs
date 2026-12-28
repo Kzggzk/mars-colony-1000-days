@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import {landingPose} from '../scene/motion.js'
+import {lockTable} from '../film/lock.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
@@ -28,10 +29,26 @@ for(let i=0;i<=last;i++){
 csv('frames.csv',[['frame','tc','sol','phase','shot','id','rig','x','y','z','tx','ty','tz','lens_mm','fstop','focus_m','source_m','pan','people','modules','event','dust','oxygen_kg','water_kg','food_kg','energy_kWh'],...frames])
 csv('shots.csv',[['shot','in','out_exclusive','first_sol','last_sol','subject','camera','lens_mm','title','cut'],...shots.filter(s=>s.lo<=through).map(s=>[s.id,tc(s.first),tc(Math.min(s.last,last)+1),s.lo,Math.min(s.hi,through),s.target,s.rig,s.mm,s.title,s.why])])
 csv('events.csv',[['id','start_sol','peak_sol','end_sol','start_tc','peak_tc','out_exclusive','targets','title'],...data.events.map(e=>[e.id,e.start,e.peak,e.end,tc(frameOf(e.start)),tc(frameOf(e.peak,.58)),tc(frameOf(e.end,1)+1),e.targets.join('|'),e.title])])
+write('lock.json',JSON.stringify(lockTable(),null,2)+'\n')
 write('bus.json',JSON.stringify(busTable(data),null,2)+'\n')
 write('terminal.json',JSON.stringify(terminalTable(data),null,2)+'\n')
 write('compressor.json',JSON.stringify(compressorTable(data),null,1)+'\n')
 write('landings.json',JSON.stringify(landingTable(data),null,2)+'\n')
+// The first living-quarters dolly continues to the actual cut. Its outgoing
+// ambience decays over 24 ms, after the cut and without a velocity spike.
+const bridges=[]
+for(const s of shots.filter(s=>s.rig==='newBerth'&&s.first<=last)){
+ const c=atFrame(s.first-1)
+ const tail=directed({...c,frame:s.first,seconds:s.first/FPS})
+ const source=anchors[c.shot.target].center
+ bridges.push({frame:s.first,previous:c.shot.id,current:s.id,emitter:c.shot.target,source,
+   eye:tail.eye,source_m:round(Math.hypot(...source.map((v,i)=>v-tail.eye[i]))),releaseSamples:1152})
+}
+write('room-bridge.json',JSON.stringify(bridges,null,2)+'\n')
+write('lens-shift.json',JSON.stringify(frames.flatMap(([frame])=>{
+ const p=directed(atFrame(frame))
+ return p.shiftX?[{frame,shiftX_mm:p.shiftX}]:[]
+}),null,2)+'\n')
 const plume=[]
 for(const ev of data.events.filter(e=>e.kind==='supply')){
  const id=ev.targets[0],pad=layout[id]

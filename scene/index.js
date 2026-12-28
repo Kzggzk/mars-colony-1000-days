@@ -14,6 +14,7 @@ export {layout,anchors};
 export {cabinView} from './cabin.js';
 export function createWorld(THREE,state){
   const scene=new THREE.Scene(),kit=makeKit(THREE),land=makeTerrain(THREE,scene),wires=service(kit);
+  kit.support=land.support;
   const objects=new Map(),vehicles=new Map(),builders=new Map(),marker=makeHighlight(kit,scene);
   const {people:crewObjects,update:updateCrew}=makeCrew(kit,scene,state,land.support);
   const contacts=makeContacts(THREE,scene,crewObjects,vehicles),disposeSurface=installSurface(THREE,kit.mats);

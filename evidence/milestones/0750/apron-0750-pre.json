@@ -1,0 +1,558 @@
+{
+  "result": "FAIL",
+  "failures": [
+    "T01",
+    "H01",
+    "L01",
+    "H02",
+    "B01",
+    "H03",
+    "L02",
+    "B02",
+    "H04",
+    "L03",
+    "H05",
+    "B03",
+    "H06",
+    "L04",
+    "H07",
+    "H08",
+    "B04",
+    "H09",
+    "L05"
+  ],
+  "hashes": {
+    "data/state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    "scene/terrain.js": "79b18b3956234771232a08a8a8f492a97173bbfdc1f9b17097da7c82c615de1b",
+    "scene/habitat.js": "57618e61c1ee3ecb26f5692bcbecc0a50855eed4f7778732868f9caad23b37bc",
+    "scene/index.js": "2b545b78c700bb369e68d0165eac939cc7e7662c0d819de00783488c072be697",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "film/timeline.js": "58eda6c109376b8dbb3700e8f00ee0c23671f1b8e88562beef091dd147bcb87f",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07"
+  },
+  "axis": [
+    0,
+    -0.38268343236508984,
+    0.9238795325112867
+  ],
+  "pole": {
+    "cableTrianglesInside": 9,
+    "example": [
+      [
+        -5.3079962730407715,
+        0.03393585607409477,
+        5.3079962730407715
+      ],
+      [
+        -3.8089301586151123,
+        1.9339358806610107,
+        3.8089301586151123
+      ],
+      [
+        -5.295334339141846,
+        0.04156986624002457,
+        5.330334186553955
+      ]
+    ],
+    "base": 0.009999999776482582,
+    "groundAtCenter": 0.005097849509548835,
+    "gap": 0.004902150266933747
+  },
+  "list": [
+    {
+      "id": "T01",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033560198246025408,
+        0.0033560084197468143
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1320427205132071,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.02891083137747441,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H01",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845163523,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1447714113317944,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04156541632058364,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845163523,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1329117614600832,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.028082507849893634,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845163523,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.13744906041167293,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.0325731123008689,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.14785590734676068,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.044148366137788164,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845163523,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1326726909920295,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.0294594667068796,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.003355567879665955
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.15270963512340097,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04908785318491771,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.15054044538408728,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04734385284304499,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.003355567879665955
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.13219461003253652,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.02690121710284732,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845163523,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.13239340612556638,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.028427648040550202,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.003355567879665955
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.14552687098836725,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04138937283691302,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845021415,
+        0.003355567879651744
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.14270278216006038,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.038871623846084336,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.003355567879665955
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1450489272717821,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04138976045723419,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.003355567879665955
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.12765721368153404,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.02387681080661974,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845021415,
+        0.003355567879651744
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.1318361193000227,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.02773599842617347,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845021415,
+        0.003355567879651744
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.13788823304094444,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.034653878994792,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845021415,
+        0.003355567879651744
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.14762215818204694,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.04433894793078785,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.0033555792845021415,
+        0.003355567879651744
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.16108737815734941,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.05733057722869628,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "counts": [
+        96,
+        96,
+        96
+      ],
+      "separatingDistanceM": [
+        0.003355579284509247,
+        0.0033555678796588495
+      ],
+      "lowers": [
+        {
+          "floor": 0.14300000667572021,
+          "aboveGroundAtCenter": 0.14317888714732518,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        },
+        {
+          "floor": 0.039000000804662704,
+          "aboveGroundAtCenter": 0.03995940096288986,
+          "otherTrianglesMeetingBox": 10,
+          "topTrimOnly": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,6 @@
 import {C,Q,PI,TWO,clamp,smooth} from './kit.js';
+import {steps,tentLight} from './footing.js';
+import {fitLatch} from './latch.js';
 import {labBench} from './lab.js';
 
 export function casing(b,x,y,z,w,h,d,accent=C.orange){
@@ -51,6 +53,7 @@ export function airlock(k,parent,id,b,depth,accent=C.orange){
   b.ring(-.19,a+.375,z+.14,.365,.026,C.rim,null,'metal',40);
   b.cube(-.12,a-.48,z+.06,.86,.024,.02,accent);
   b.text(id,-.12,a-.34,z+.061,.19,C.dark);
+  if(id==='T01'){steps(k,parent,b,id,z);return fitLatch(k,parent,depth)}
   // Guide plate, retaining bracket, bolt heads and individual rivet sockets.
   const x=.83;
   b.cube(x+.111,a,z+.081,.73,.56,.065,C.foam);
@@ -81,12 +84,9 @@ export function airlock(k,parent,id,b,depth,accent=C.orange){
   indicator.cube(.077,0,0,.214,.034,.014,C.ok,null,'light');indicator.flush();
   const red=k.group(parent,x+.005,a-.185,z+.156),stop=k.batch(red);
   stop.cube(.077,0,0,.214,.034,.014,C.warn,null,'light');stop.flush();
-  for(let i=0;i<3;i++){
-    b.cube(0,.31-i*.104,z+.2+i*.315,1.99,.126,.32,C.dark);
-    b.cube(0,.379-i*.104,z+.30+i*.315,1.97,.018,.054,C.ochre);
-  }
+  steps(k,parent,b,id,z);
   return (day,sec,options)=>{
-    const t=id==='T01'?sec:(day.commissioned?.includes(id)?options.phase*1.35:2.2);
+    const t=day.commissioned?.includes(id)?options.phase*1.35:2.2;
     const dt=Math.max(0,t-.88),rack=smooth((t-.38)/.5);
     arm.rotation.z=(1-rack)*1.23-.059*Math.sin(dt*36)*Math.exp(-dt*12);
     pin.position.x=x-.12*(1-smooth((t-.63)/.25));lamp.visible=t>=.88;red.visible=!lamp.visible;
@@ -151,8 +151,7 @@ function tent(k,rec,root){
     b.pipe([s*1.68,.53,5.42],[s*2.89,.53,5.42],.046,C.mint);
     for(let i=0;i<2;i++)b.drum(s*(2.55+.11*i),2.056,4.35-i*.31,.153,1.51,C.ivory);
   }
-  b.cube(-4.57,1.97,4.51,.091,3.92,.092,C.dark);
-  b.cube(-4.57,3.71,4.51,.18,.47,.17,C.ok,null,'light');
+  tentLight(k,root,b);
   b.flush();
   return (day,sec,opt)=>{shell.visible=!opt.cut;lock(day,sec,opt)};
 }

@@ -34,7 +34,7 @@ for(const term of (arg.ranges||('0-'+max)).split(',')){
  assert(lo>=0&&lo<=hi&&hi<=max,'outside committed state')
  for(let i=lo;i<=hi;i++)wanted.add(i)
 }
-const files=[...fs.readdirSync('scene').filter(s=>s.endsWith('.js')).sort().map(x=>'scene/'+x),'ui/render.js','ui/studio.js','tools/studio.mjs','tools/launch.mjs','tools/render.mjs','node_modules/three/build/three.module.js','node_modules/three/build/three.core.js']
+const files=[...fs.readdirSync('scene').filter(s=>s.endsWith('.js')).sort().map(x=>'scene/'+x),'ui/render.js','ui/polish.js','ui/watch.js','ui/studio.js','film/survey.js','tools/studio.mjs','tools/launch.mjs','tools/render.mjs','node_modules/three/build/three.module.js','node_modules/three/build/three.core.js']
 const inputs=Object.fromEntries([...files,'data/state.json','film/timeline.js','film/camera.js','package-lock.json'].map(k=>[k,sum(k)]))
 const settings={w,h,samples,ext,quality,cinema:true,clock:24,seed:src.seed,three:JSON.parse(fs.readFileSync('node_modules/three/package.json')).version}
 const shared=signature([settings,files.map(k=>inputs[k]),src.modules,src.crew,src.events])
@@ -96,7 +96,12 @@ function verify(report,rec,f,img){
    assert.equal(img.toString('ascii',1,4),'PNG');assert.equal(img.readUInt32BE(16),w);assert.equal(img.readUInt32BE(20),h)
    assert.equal(img.toString('ascii',img.length-8,img.length-4),'IEND')
  }else{assert.equal(img.readUInt16BE(0),0xffd8);assert.equal(img.readUInt16BE(img.length-2),0xffd9)}
- return {sol:c.sol,shot:c.shot.id,target:c.shot.target,cam:pose,frameTime:tc(f),phase:c.phase,crew:report.crew.length,modules:report.visible.length,ships:report.ships,drawCalls:report.drawCalls,triangles:report.triangles,geometries:report.geometries,width:w,height:h}
+ if(c.shot.rig==='latch'){
+   const view=rec.views[0]
+   if(w>=480)assert.ok(view.reflection?.frame===f&&view.reflection.faces===6,'stale mirror')
+   if(f>=11&&f<=26)assert.equal(view.exposures,w>=3000?41:w>=1440?25:13,'shutter subsamples')
+ }
+ return {sol:c.sol,shot:c.shot.id,target:c.shot.target,cam:pose,reflection:rec.views[0].reflection,exposures:rec.views[0].exposures,frameTime:tc(f),phase:c.phase,crew:report.crew.length,modules:report.visible.length,ships:report.ships,drawCalls:report.drawCalls,triangles:report.triangles,geometries:report.geometries,width:w,height:h}
 }
 async function worker(id){
  let render

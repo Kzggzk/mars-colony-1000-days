@@ -20,13 +20,14 @@ export function validateTrack(state,track){
  !['orbit','lock','original','cabin'].includes(style)||!state.days[atFrame(start).sol-1].active.includes(id)||track.sol!==atFrame(start).sol||track.tc!==tc(start)||
  !validVec(origin?.eye)||!validVec(origin?.at)||!inRange(origin.mm,10,200)||!inRange(origin.aperture,.7,40)||!inRange(origin.focus,.005,3000)||typeof origin.section!=='boolean'||
  Math.hypot(...origin.eye.map((x,i)=>x-origin.at[i]))<.01)throw Error('轨迹格式、时码、坐标或已投运目标不符合当前工程。')
+ if(origin.shiftX!==undefined&&!inRange(origin.shiftX,-18,18))throw Error('镜头水平移轴不在 36 mm 画幅内。')
  if(origin.up!==undefined){
    const v=origin.up
    if(!validVec(v)||Math.abs(Math.hypot(...v)-1)>1e-5)throw Error('机位上方向量无效。')
    const f=origin.eye.map((x,i)=>x-origin.at[i])
    if(Math.abs(f.reduce((t,a,i)=>t+a*v[i],0))/Math.hypot(...f)>.9999999)throw Error('机位视线与上方向重合。')
  }
- const take={schema,start,last,id,origin:{eye:origin.eye,at:origin.at,focus:origin.focus,mm:origin.mm,aperture:origin.aperture,section:origin.section,...(origin.up?{up:origin.up}:{})},style,seed,fps,sol:track.sol,tc:tc(start)}
+ const take={schema,start,last,id,origin:{eye:origin.eye,at:origin.at,focus:origin.focus,mm:origin.mm,aperture:origin.aperture,section:origin.section,...(origin.shiftX!==undefined?{shiftX:origin.shiftX}:{}),...(origin.up?{up:origin.up}:{})},style,seed,fps,sol:track.sol,tc:tc(start)}
  if(style==='cabin'){
    const d=state.days[track.sol-1],slot=d.arrivals.indexOf(crewId)
    if(atFrame(last).sol!==track.sol||slot<0||!state.events.some(e=>e.start===d.sol&&e.kind==='supply'&&e.targets[0]===id))throw Error('随船轨迹必须位于该成员的接驳日。')

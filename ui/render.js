@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {createWorld,layout,cabinView} from '../scene/index.js'
+import {livePolish} from './polish.js'
 import {quartet} from './watch.js'
 import {anchors} from '../scene/layout.js'
 import {atFrame,frameOf} from '../film/timeline.js'
@@ -67,10 +68,35 @@ function lens(r,w,h,msaa=2){
   #include <colorspace_fragment>
  }`})
  const quad=new T.Mesh(new T.PlaneGeometry(2,2),shader);stage.add(quad)
- return {draw(scene,cam,preset,pv,prior,ride,body,cargo){
-   r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
-   r.render(scene,cam)
-   const performance={...r.info.render}
+ // A shutter can see two sides of a withdrawing lever. Use actual poses,
+ // including disoccluded surfaces and shadows, for those 16 frames. Sum
+ // linear radiance with half-weights at the two endpoints (trapezoid rule).
+ let acc
+ const weights={raw:{value:rt.texture},coef:{value:1}}
+ const add=new T.ShaderMaterial({uniforms:weights,vertexShader:shader.vertexShader,
+    fragmentShader:'varying vec2 st; uniform sampler2D raw;uniform float coef;void main(){gl_FragColor=vec4(coef*texture2D(raw,st).rgb,0.);}',
+    depthWrite:false,depthTest:false,transparent:true,blending:T.CustomBlending,
+    blendSrc:T.OneFactor,blendDst:T.OneFactor,blendEquation:T.AddEquation})
+ return {draw(scene,cam,preset,pv,prior,ride,body,cargo,motion){
+   const n=motion&&cap?(w>=3000?40:w>=1440?24:12):0
+   let performance
+   if(n){
+    acc??=new T.WebGLRenderTarget(w,h,{type:T.HalfFloatType,depthBuffer:false})
+    r.setRenderTarget(acc);r.setViewport(0,0,w,h);r.clear()
+   }
+   for(let i=n;i>=0;i--){
+    if(n)motion(-.5*i/n)
+    r.setRenderTarget(rt);r.setViewport(0,0,w,h);r.clear()
+    r.render(scene,cam)
+    if(!i)performance={...r.info.render,exposures:n+1}
+    if(n){
+     weights.coef.value=(i===0||i===n?.5:1)/n
+     quad.material=add
+     r.setRenderTarget(acc);r.render(stage,quadCam)
+    }
+   }
+   quad.material=shader
+   uniforms.raw.value=n?acc.texture:rt.texture
    uniforms.inv.value.copy(pv).invert();uniforms.prev.value.copy(prior)
    uniforms.params.value.set(cam.near,cam.far,preset.focus,preset.mm)
    uniforms.cargoMoving.value=!!cargo
@@ -81,7 +107,7 @@ function lens(r,w,h,msaa=2){
    uniforms.stop.value=preset.aperture||6;uniforms.ride.value.copy(ride);uniforms.airframe.value.copy(body)
    r.setRenderTarget(null);r.setViewport(0,0,w,h);r.render(stage,quadCam)
    return performance
- },dispose(){rt.dispose();quad.geometry.dispose();shader.dispose()}}
+ },dispose(){rt.dispose();acc?.dispose();add.dispose();quad.geometry.dispose();shader.dispose()}}
 }
 export function createStage(canvas,state,{cinema=false,msaa=2}={}){
  const r=new T.WebGLRenderer({canvas,alpha:false,antialias:!cinema,preserveDrawingBuffer:true,powerPreference:'high-performance'})
@@ -89,7 +115,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
  r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.autoClear=false
  const gl=r.getContext(), ext=gl.getExtension('WEBGL_debug_renderer_info')
  const renderer=ext?gl.getParameter(ext.UNMASKED_RENDERER_WEBGL):'WebGL2'
- const world=createWorld(T,state)
+ const world=createWorld(T,state),polish=livePolish(r,world,cinema)
  const cam=new T.PerspectiveCamera(),priorCam=new T.PerspectiveCamera(),ray=new T.Raycaster()
  let w=1,h=1,post=null,views=[],last,exportState,mainPass
  function resize(width,height){
@@ -130,7 +156,8 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    }
    world.update(current,clock.seconds,{...options,selected:target,section:!!preset.section,eye:preset.eye})
    const matrix=viewMatrix(T,cam,preset,aspect)
-   const view={x,y,w:cw,h:ch,kind,preset,target,member,aboard,caption:feed?[feed.title,feed.value]:null,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
+   const reflection=polish.update(cam,ch,frame)
+   const view={reflection,x,y,w:cw,h:ch,kind,preset,target,member,aboard,caption:feed?[feed.title,feed.value]:null,camera:cam.clone(),current,options:{...options,selected:target,section:!!preset.section,eye:preset.eye}}
    views.push(view)
    if(!i)mainPass={calls:0,triangles:0,points:0,passes:0}
    let metrics
@@ -154,7 +181,10 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
       ride.y=previous.altitude+previous.suspension-dy
      }
     }
-    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride,body,cargo)
+    const motion=kind==='film'&&clock.shot.rig==='latch'&&clock.frame>=11&&clock.frame<=26?
+      offset=>world.update(current,clock.seconds+offset/24,view.options):null
+    metrics=post.draw(world.scene,cam,preset,matrix,prev,ride,body,cargo,motion)
+    view.exposures=metrics.exposures
    }else{
     r.setScissorTest(true);r.setViewport(x,y,cw,ch);r.setScissor(x,y,cw,ch);r.clear();r.render(world.scene,cam);metrics=r.info.render
    }
@@ -163,7 +193,7 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
   })
   r.setScissorTest(false)
   last={...clock,day,mode,id}
-  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target,member,aboard,caption})=>({preset,kind,target,member,aboard,caption})),width:w,height:h}
+  exportState={sol:day.sol,frame:clock.frame,seconds:clock.seconds,mode,selected:id,phase:clock.phase,views:views.map(({preset,kind,target,member,aboard,caption,reflection,exposures})=>({preset,kind,target,member,aboard,caption,reflection,exposures})),width:w,height:h}
   return exportState
  }
  function pick(x,y) {
@@ -198,5 +228,5 @@ export function createStage(canvas,state,{cinema=false,msaa=2}={}){
    const visible=map=>[...(map??[])].filter(([id,obj])=>{let p=obj;while(p){if(!p.visible)return false;p=p.parent}return true}).map(([id])=>id)
    return {frame:last.frame,sol:last.sol,selected:last.id,mode:last.mode,visible:visible(world.objects),crew:visible(world.crewObjects),ships:visible(world.vehicles),drawCalls:mainPass.calls,triangles:mainPass.triangles,pointSprites:mainPass.points,scenePasses:mainPass.passes,geometries:r.info.memory.geometries,renderer,width:gl.drawingBufferWidth,height:gl.drawingBufferHeight}
  }
- return {resize,draw,pick,project,census,renderer,world,r,cam,get record(){return exportState},dispose(){world.dispose();post?.dispose();r.dispose()}}
+ return {resize,draw,pick,project,census,renderer,world,r,cam,get record(){return exportState},dispose(){polish.dispose();world.dispose();post?.dispose();r.dispose()}}
 }

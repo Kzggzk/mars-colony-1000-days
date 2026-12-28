@@ -143,3 +143,14 @@ body.filming #meta{gap:10px}
 #panel .loadPlot button.chosen span{font-weight:700;color:white}
 #panel #daysLimit summary{cursor:pointer;color:#9cddc6}
 #panel #daysLimit{padding:10px 0;font-size:13px;line-height:1.6}
+.cropRamp,.cropList i{display:block;background:#384643;overflow:hidden;border-radius:1px}
+.cropRamp{height:9px;margin:12px 0 7px}
+.cropRamp i,.cropList i:before{display:block;background:#90d6a2;height:100%}
+.cropRamp i{background:repeating-linear-gradient(90deg,#90d6a2 0 11px,#233834 11px 13px)}
+.cropList i:before{content:'';width:var(--length)}
+#panel .cropList button{display:grid;grid-template-columns:36px auto 72px;align-items:center;gap:10px;width:100%;font:12px/1.5 var(--mono);padding:7px 0;background:none;border-bottom:1px solid #75878133;border-radius:0}
+#panel .cropList button:hover{background:#9addc814}
+.cropList i{height:5px}
+.cropList span{text-align:right}
+#panel .growCard summary{font-size:12px;line-height:1.6;color:var(--mint);cursor:pointer;margin-top:10px}
+#panel #lockRead p,#panel .growCard p{font-size:12px;line-height:1.68}

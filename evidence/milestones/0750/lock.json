@@ -1,0 +1,44 @@
+[
+  {
+    "name": "T01 guide",
+    "t": 0.42,
+    "shape": "relay",
+    "xyz": [
+      0.7819963136823187,
+      1.7749444384776856,
+      7.144
+    ],
+    "gain": 0.117,
+    "sample": 20160,
+    "nearest": 10,
+    "visible": 11
+  },
+  {
+    "name": "T01 contact",
+    "t": 0.88,
+    "shape": "clamp",
+    "xyz": [
+      1.185,
+      1.69,
+      7.144
+    ],
+    "gain": 0.438,
+    "sample": 42240,
+    "nearest": 21,
+    "visible": 22
+  },
+  {
+    "name": "T01 settle",
+    "t": 1.047,
+    "shape": "steel",
+    "xyz": [
+      0.975,
+      1.69,
+      7.242
+    ],
+    "gain": 0.119,
+    "sample": 50256,
+    "nearest": 25,
+    "visible": 26
+  }
+]

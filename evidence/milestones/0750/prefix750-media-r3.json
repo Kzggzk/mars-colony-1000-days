@@ -1,0 +1,352 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    ".cache/conform/frames.csv": "2b7734a9a594208a0332b03875f18556f0b6989864153e33516991c6969f1a09",
+    ".cache/conform/lock.json": "e7bccb59aecb6eff59ed061406950c97da4121893941938c9b8cf545a3c4fcb5",
+    ".cache/sound/mix.json": "f441499f4cd76f993c25b0dcecbcb8e897bbb67e06f2323e32f78e64bffd1595",
+    ".cache/sound/sound-cues.json": "01189001bd872c5bcd0a5c1b3d494ef49c7aa6ecf52c3a15c0c781c2b496f5c9",
+    "film/timeline.js": "0627f64cd0ec1b7c7edc3bba540b0d88fb55cfc1a0c1be7e19f2e7b7f9768130",
+    "film/camera.js": "df702fa600c7d27e36875f6d834f7b1e3a771e024003f6336a0dc1ac2cd77b38",
+    "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+    ".cache/conform/lens-shift.json": "b4e2df5a393979583c130877b9c7f7afa6fed0731854882a9a575dafd1ddfa97",
+    ".cache/conform/room-bridge.json": "25d64a6fa37542ada46ba767fe955f28c886e6c8d1b9fe043753f84606fe8f4b"
+  },
+  "lock": "85b0fc9229268a524de0a0cd0645366e8338e1339d04c439f0d613552e229418",
+  "positions": [
+    {
+      "name": "T01 guide",
+      "sample": 20160,
+      "nearest": 10,
+      "firstExposure": 11,
+      "sourceErrorM": 1.0430811770257395e-10,
+      "dist": 2.2296093700730273,
+      "pan": -0.13165131438555117,
+      "ms": 9.290039041970948,
+      "rms2msBefore": -35.72803142884193,
+      "rms2msAfter": -26.792171452551564
+    },
+    {
+      "name": "T01 contact",
+      "sample": 42240,
+      "nearest": 21,
+      "firstExposure": 22,
+      "sourceErrorM": 1.0728836041806744e-08,
+      "dist": 2.031553420317649,
+      "pan": 0.12755267638918308,
+      "ms": 8.464805917990203,
+      "rms2msBefore": -45.97672488855254,
+      "rms2msAfter": -14.608070295744731
+    },
+    {
+      "name": "T01 settle",
+      "sample": 50256,
+      "nearest": 25,
+      "firstExposure": 26,
+      "sourceErrorM": 1.1730194593440046e-08,
+      "dist": 1.9765821023664798,
+      "pan": -0.045757099319395714,
+      "ms": 8.235758759860333,
+      "rms2msBefore": -27.710107155736434,
+      "rms2msAfter": -21.140150447067583
+    }
+  ],
+  "soloFrames": 2467,
+  "dayCount": 750,
+  "pcmEdits": [
+    "700",
+    "750-base",
+    "750-C",
+    "750-R3"
+  ],
+  "shiftMM": 1.51,
+  "roomTransition": {
+    "frame": 2420,
+    "previous": "31",
+    "current": "31B",
+    "emitter": "H06",
+    "source": [
+      24,
+      2.7,
+      48
+    ],
+    "eye": [
+      46,
+      19.585611908475315,
+      90.69352259491046
+    ],
+    "source_m": 50.910321,
+    "releaseSamples": 1152
+  },
+  "pcmComparison": {
+    "dialogue": {
+      "shaByEdit": [
+        "4102931e111cfbbb147bc5ab9a857f9e9c606517fe8e2f07eda9b38afccc50e7",
+        "fdd14d5f1c7bb2a036bd394f3afa91b9926ab69774757148ea201ec15bd3c50a",
+        "f36841133c79607a7673692d103fb1236b5b6c47eb0c9a6ae2f13d1b07f19c6f",
+        "f36841133c79607a7673692d103fb1236b5b6c47eb0c9a6ae2f13d1b07f19c6f"
+      ],
+      "changedFrames": [
+        [],
+        [
+          [
+            34,
+            38
+          ],
+          [
+            56,
+            61
+          ]
+        ],
+        []
+      ],
+      "common": "7983dbcdfb8ad48f967b49a81773e8fea2cd35c44691d1a2710e8fb6fada9be1",
+      "identicalFirstSampleCount": 4840000,
+      "preCutSha": "84570cf686f49bb8cc8a27ede85b94271ca47c56fb32d195997acc71301c73ea",
+      "firstChangedSample": null
+    },
+    "foley": {
+      "shaByEdit": [
+        "fbef4090c13a4155bdeaee7c6ca640acb03a8b61ed9f46153f815a92c3dd3139",
+        "5de4198a8405eb1e47d29c3720072cc60f791e5e4e1c5aa4f57cc30a31ecd57d",
+        "306815c3f95327592aac709edd7be3a38ebbc83428d12b78f06f9fc90f64db20",
+        "9bfe4f0d154db08ebd267df020a715ec19e273fc5cf3c94c2c7f08ece4790974"
+      ],
+      "changedFrames": [
+        [
+          [
+            2409,
+            2414
+          ]
+        ],
+        [
+          [
+            10,
+            60
+          ]
+        ],
+        [
+          [
+            2420,
+            2466
+          ]
+        ]
+      ],
+      "common": "2e58d22fc625c56a525d160799727589a78b249cf53a0b3bac8a7e6fd7623b27",
+      "identicalFirstSampleCount": 4840000,
+      "preCutSha": "7360b4b4d2f6791505a3002fa5be5798e97a1a91e4ba21bb715004c84c37bcaa",
+      "firstChangedSample": 4840001
+    },
+    "mix": {
+      "shaByEdit": [
+        "c3cb459254d39f58787c3cf2fe1ed25efc100a8c74585798b7453e527f8a3cee",
+        "d3e852ffcf928a726e4b81beddd8081820358c4669c28ef0189e68ed124c47c2",
+        "c477fbdcaae792bdcd3a68fdb5f5c67d434b77dc1a255d319f1f4c273a11907a",
+        "7e1b421cf3ffc55b7ce0f4856a886562cdad77801889965b71530f62822ae63e"
+      ],
+      "changedFrames": [
+        [
+          [
+            2409,
+            2414
+          ]
+        ],
+        [
+          [
+            0,
+            71
+          ]
+        ],
+        [
+          [
+            2420,
+            2466
+          ]
+        ]
+      ],
+      "common": "28bf21286dd8943848a4b203057704423b6ae08b26efd558cdde5caf6394b94e",
+      "identicalFirstSampleCount": 4840000,
+      "preCutSha": "a8a02c1a0f3a430c448c42d11ff9db17cea6cfdf52f46c9d626145a299d4e444",
+      "firstChangedSample": 4840001
+    },
+    "score": {
+      "shaByEdit": [
+        "7451d16dcb1197f7501d882e845bc8b14b89b084e76d5fa0d99fe8e588365241",
+        "02351efeb20cf5618fb2a468d65cc5e70ecfd088986c7f61e017334fe9893ea2",
+        "02351efeb20cf5618fb2a468d65cc5e70ecfd088986c7f61e017334fe9893ea2",
+        "02351efeb20cf5618fb2a468d65cc5e70ecfd088986c7f61e017334fe9893ea2"
+      ],
+      "changedFrames": [
+        [
+          [
+            2409,
+            2414
+          ]
+        ],
+        [],
+        []
+      ],
+      "common": "d937be319bd5b1e60a97b5afae91501e662dde14154fe80c50ca6994ad6accd1",
+      "identicalFirstSampleCount": 4840000,
+      "preCutSha": "dccd383a0c7209429e09a4833ed0ff8e04c6c59ea2a8af1ce9b43880160471ff",
+      "firstChangedSample": null
+    },
+    "ambience": {
+      "shaByEdit": [
+        "6e568497da7a2a0b17dc1bd584a7c49f821075ab6ab2d98116eca8d79004a73c",
+        "fdf241300eaef156c42341ad9f23cce723a11f7d5aa8b6aa14b6a37400425050",
+        "680b015956e00831369dcd65ea29e5b934b5d66b586a3f73b0d5bad14f170258",
+        "df2a6d8d152c6d0fe3bea029efa90bbb47a2438c422ec61568da06398c875a9c"
+      ],
+      "changedFrames": [
+        [
+          [
+            2409,
+            2414
+          ]
+        ],
+        [
+          [
+            0,
+            71
+          ]
+        ],
+        [
+          [
+            2420,
+            2466
+          ]
+        ]
+      ],
+      "common": "13ef09efbbf86504bc983a1c9cebccab960d389683b98b85f8543b3574f39e53",
+      "identicalFirstSampleCount": 4840000,
+      "preCutSha": "b321e3d3bb7d6e5636b90bb5683c2cc9d56e2731a812115dbb398bcc12a5182e",
+      "firstChangedSample": 4840001
+    }
+  },
+  "files": [
+    {
+      "name": "previz-0750.mp4",
+      "sha256": "c24a30dc7eb7ae7a1e7240a948afa8d53c0bfe21fbe3d1d96e232eb5b3073a64",
+      "decodedUnique": 2467,
+      "black": 0,
+      "lowMotionExclusive": [
+        [
+          1283,
+          1291
+        ],
+        [
+          1291,
+          1296
+        ],
+        [
+          1296,
+          1302
+        ],
+        [
+          1302,
+          1307
+        ],
+        [
+          1307,
+          1312
+        ],
+        [
+          1312,
+          1320
+        ]
+      ],
+      "decodedPerChannel": 4934656,
+      "nominal": 4934000,
+      "audioShiftSamples": 0,
+      "monoCorrelation": 0.9999294877052307,
+      "loudness": "Integrated loudness: I: -15.8 LUFS Threshold: -27.7 LUFS Loudness range: LRA: 15.9 LU Threshold: -37.6 LUFS LRA low: -31.0 LUFS LRA high: -15.1 LUFS True peak: Peak: -3.5 dBFS [out#0/null @ 0x113804110] video:0KiB audio:19276KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: u"
+    },
+    {
+      "name": "previz-0750-r3.mp4",
+      "sha256": "9b96b63f75f1ef40e7494e486d733e4365b71ca21933ae68bea9a2b50256c411",
+      "decodedUnique": 2467,
+      "black": 0,
+      "lowMotionExclusive": [
+        [
+          1283,
+          1291
+        ],
+        [
+          1291,
+          1296
+        ],
+        [
+          1296,
+          1302
+        ],
+        [
+          1302,
+          1307
+        ],
+        [
+          1307,
+          1312
+        ],
+        [
+          1312,
+          1320
+        ]
+      ],
+      "decodedPerChannel": 4934656,
+      "nominal": 4934000,
+      "audioShiftSamples": 0,
+      "monoCorrelation": 0.9999286811377693,
+      "loudness": "Integrated loudness: I: -15.8 LUFS Threshold: -27.7 LUFS Loudness range: LRA: 15.9 LU Threshold: -37.6 LUFS LRA low: -31.0 LUFS LRA high: -15.1 LUFS True peak: Peak: -3.5 dBFS [out#0/null @ 0x14ae047e0] video:0KiB audio:19276KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: u",
+      "MAE8bitAbove1": [
+        [
+          0,
+          68
+        ],
+        [
+          2420,
+          2466
+        ]
+      ],
+      "bodyMaxMAE": 21.081041666666668,
+      "bodyMeanMAE": 0.258455552064423,
+      "originalClockSha256": "f4fc379f32085174a98c25d2c7af055254508b8e574bcf6ee358647d8eb03d6f",
+      "clockChanges": {
+        "ty": [
+          [
+            0,
+            70
+          ]
+        ],
+        "focus_m": [
+          [
+            0,
+            70
+          ]
+        ]
+      },
+      "priorPitchSample": {
+        "frame": 41,
+        "ty": [
+          "1.671534",
+          "1.690776"
+        ]
+      },
+      "r2MAE8bitAbove1": [
+        [
+          0,
+          29
+        ]
+      ],
+      "r2Body33Max": 0.32895833333333335,
+      "r1Body72Max": 0.4377083333333333,
+      "r1AfterShiftAbove1": [
+        [
+          33,
+          68
+        ]
+      ],
+      "firstSamePitchAndShift": 71
+    }
+  ]
+}

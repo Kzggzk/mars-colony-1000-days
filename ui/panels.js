@@ -1,3 +1,4 @@
+import {cropCard,foodPanel,lockCard} from './facility.js'
 import {outageView} from './electrical.js'
 import {padReadout} from './pad.js'
 import {waterFrontier,missingPrimary} from './margin.js'
@@ -87,6 +88,7 @@ function daily(d,key){
  ${key==='energy'&&state.days.length>=638?'<div class="gridlink"><button data-grid="636">看电池最低点 · E13</button></div>':''}
  <p>全期库存，竖线指向当前日。${why}</p><h3>日末结算</h3>${fields.map(([t,k])=>row(t,num(r[k],4),k==='close'?'total':'')).join('')}
  ${row('库容',r.cap===null?'随船配给':num(r.cap,1))}<h3>生产条件</h3>${more.map(([k,v])=>row(k,v)).join('')}
+ ${key==='food'?foodPanel(d):''}
  <h3>上游设施</h3>${chips(available(d,inputs))}${key==='water'?'<button class="link" data-tab="test">试改废水回收率</button>':''}
  <div class="hint">收支按未舍入值求和。逐日明细可从这里导出。</div>
  <button class="ghost" data-act="csv">${icons('download')} 导出所有日账</button>`
@@ -123,10 +125,11 @@ function object(d,id,member,frame){
  return `<div class="eyebrow">${id}　/　SOL ${m.sol} → ${d.sol}</div><div class="group"><h2>${m.name}</h2><small class="${off?'bad':'green'}">●　${off?'离线':'已投运'}</small></div>
  <p class="lead">${r[0]}</p>
  ${member?`<div class="em"><strong>${member.id}</strong><p>Sol ${member.sol} · ${from?from.id+' 经 '+from.targets[0]+' 到达':'首批成员'}<br>分配至 ${member.home} ${from&&member.sol===d.sol?'· 当前随船':''}</p><div class="gridlink">${go(member.sol,'看抵达日')}<button data-mode="pov">本人视角</button>${from?`<button data-cabin="${member.id}">随船着陆</button>`:''}</div></div>`:''}
- ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z,1)+' m')}
+ ${detail?row('状态',detail):''}${row('东 / 北',num(p.x,1)+' / '+num(-p.z||0,1)+' m')}
  <div class="gridlink"><button data-mode="inspection">定位</button><button data-mode="section">剖视</button><button data-day="${m.sol}">投运日</button></div>
  ${m.type==='D'&&!member?padReadout(d,id,frame):''}
  ${m.type==='P'?outageView(d,frame):''}
+ ${id==='T01'?lockCard(d,frame):m.type==='G'?cropCard(d,id):''}
  ${ledgerButtons(loopKeys[m.type])}
  ${hours.length?'<h3>相关事件</h3>'+chips(hours,'event'):''}
  ${people.length?'<h3>常住名册</h3>'+chips(people.map(p=>p.id)):''}

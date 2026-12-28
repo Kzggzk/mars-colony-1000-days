@@ -121,6 +121,16 @@ for k,(a,b,at,en,zh) in enumerate(voice):
 music*=((1-.47*duck)*ramp((t-2.5)/.84)*ramp((143.3-t)/2.1))[:,None]
 # Absolute film time, projected distance, occupancy and dust govern the ambience.
 distance=interpolate('source_m')
+tails={q['frame']:q for q in json.loads((args.conform/'room-bridge.json').read_text())}
+for cut,handle in tails.items():
+    edge=cut*spf; stop=edge+handle['releaseSamples']
+    assert handle['previous']==rows[cut-1]['shot'] and handle['current']==rows[cut]['shot']
+    assert abs(math.dist(handle['eye'],handle['source'])-handle['source_m'])<.000001
+    # Last segment goes to the true outgoing lens position at the cut,
+    # never to a listener in another building.
+    distance[edge-spf:edge]=np.interp(t[edge-spf:edge],[(cut-1)/FPS,cut/FPS],
+        [float(rows[cut-1]['source_m']),handle['source_m']])
+    distance[edge:stop]=handle['source_m']+(distance[edge:stop]-handle['source_m'])*ramp(np.arange(stop-edge)/(stop-edge))
 dust=interpolate('dust')
 count=interpolate('modules')
 motor=np.interp(t,np.arange(frames)/FPS,[float(days['days'][int(q['sol'])-1]['ledger']['energy']['produced']) for q in rows])
@@ -138,14 +148,27 @@ while start<frames:
     while end<frames and rows[end]['shot']==rows[start]['shot']:end+=1
     clip=slice(start*spf,end*spf)
     x=np.arange(start*spf,end*spf)
-    dist=np.interp(x,np.arange(start,end)*spf,[float(q['source_m']) for q in rows[start:end]])
-    bridge=ramp((x-start*spf)/(.024*SR))*ramp((end*spf-1-x)/(.024*SR))
+    positions=[float(q['source_m']) for q in rows[start:end]]
+    release=0
+    if end in tails:
+        positions.append(tails[end]['source_m'])
+        release=tails[end]['releaseSamples']
+    dist=np.interp(x,np.arange(start,start+len(positions))*spf,positions)
+    bridge=ramp((x-start*spf)/(.024*SR))*ramp((end*spf+release-1-x)/(.024*SR))
     delayed=x-dist*SR/240
     # Linear interpolation in source time, with no extrapolation before f0.
     base=np.clip(np.floor(delayed).astype('i8'),0,length-2)
     airPath=np.where(delayed>=0,motorSignal[base]+(delayed-base)*(motorSignal[base+1]-motorSignal[base]),0)
     low[clip]+=.31*bridge*(airPath-low[clip])
     start=end
+# Incoming and outgoing propagation are evaluated separately. Add the
+# decaying tail after the new listener's 24 ms fade-in has been calculated.
+for cut,handle in tails.items():
+    n=handle['releaseSamples']; k=cut*spf
+    x=np.arange(k,k+n); u=x-handle['source_m']*SR/240
+    arrival=np.interp(u,np.arange(int(u[0])-1,int(u[-1])+3),
+        motorSignal[int(u[0])-1:int(u[-1])+3])
+    low[k:k+n]+=.31*ramp((k+n-1-x)/n)*(arrival-motorSignal[k:k+n])
 close=1/(1+distance/47)
 wind=(.73+.14*osc(t*.071)+.1*osc(.234*t+.1))*(.0037+(.019*dust**1.2))*outside
 for ch in range(2):
@@ -405,9 +428,10 @@ def compressor(ev):
 
 # Opening latch and a return in the far field at the close.
 servo(.36,.9,.021,.06,375)
-hit(.42,'relay',.117,-.12,'macro','T01 guide')
-hit(.88,'clamp',.438,.08,'macro','T01 contact')
-hit(1.047,'steel',.119,-.09,'macro','T01 settle')
+for stroke in json.loads((args.conform/'lock.json').read_text()):
+    assert round(stroke['t']*SR)==stroke['sample']
+    hit(stroke['t'],stroke['shape'],stroke['gain'],0,stroke['xyz'],stroke['name'],1.,'T01')
+    cue[-1].update(emissionSample=stroke['sample'],firstExposure=stroke['visible'])
 hit(1.816,'relay',.045,-.43,'center','acknowledgement')
 span={}
 for i,row in enumerate(rows):

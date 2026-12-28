@@ -1,0 +1,340 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    "scene/terrain.js": "79b18b3956234771232a08a8a8f492a97173bbfdc1f9b17097da7c82c615de1b",
+    "scene/habitat.js": "3c38116597ae48bc8110ce80ce9ace99b331cbab122710c1842f28c10893ba06",
+    "scene/index.js": "9841f9b3f80e4adc502646debf92204944244cbc6a9e276f87c4209e2404add1",
+    "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "scene/footing.js": "2e8423306d02481a427d2a397ef278dc703f3b8e711a8f17325955e8b9670776",
+    "film/timeline.js": "0627f64cd0ec1b7c7edc3bba540b0d88fb55cfc1a0c1be7e19f2e7b7f9768130",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07"
+  },
+  "through": 750,
+  "sites": 19,
+  "units": 172,
+  "stats": {
+    "solePoints": 4560,
+    "treadPoints": 4590,
+    "maxSoleGapM": 1.8575040394708253e-9,
+    "maxTreadGapM": 6.6757201988565384e-9,
+    "maxAreaError": 4.5871742307412866e-8,
+    "minimumHeightM": 0.02289775120236001,
+    "independentSoles": 354
+  },
+  "measurements": [
+    {
+      "stayPoints": 76,
+      "mastPoints": 96,
+      "projectedClearanceM": 0.18955022496853055
+    },
+    {
+      "stayPoints": 76,
+      "mastPoints": 96,
+      "projectedClearanceM": 0.18955022496853055
+    },
+    {
+      "stayPoints": 76,
+      "mastPoints": 96,
+      "projectedClearanceM": 0.18955022496853055
+    }
+  ],
+  "checks": [
+    {
+      "id": "T01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "T01",
+      "name": "beacon shoe",
+      "count": 1,
+      "minTop": 0.0960999645233187,
+      "minBase": 0.09609996452331872
+    },
+    {
+      "id": "H01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H05",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H06",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H07",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H08",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H09",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L05",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.037200038719177535,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "T01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "T01",
+      "name": "beacon shoe",
+      "count": 1,
+      "minTop": 0.0960999645233187,
+      "minBase": 0.09609996452331872
+    },
+    {
+      "id": "T01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "T01",
+      "name": "beacon shoe",
+      "count": 1,
+      "minTop": 0.0960999645233187,
+      "minBase": 0.09609996452331872
+    },
+    {
+      "id": "H01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B01",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B02",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H05",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B03",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H06",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H07",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "H08",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "B04",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03719996480941745,
+      "minBase": 0.03719996480941745
+    },
+    {
+      "id": "H09",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.03720003871917754,
+      "minBase": 0.03720003871917754
+    },
+    {
+      "id": "L05",
+      "name": "stair shoes",
+      "count": 9,
+      "minTop": 0.037200038719177535,
+      "minBase": 0.03720003871917754
+    }
+  ],
+  "issues": []
+}

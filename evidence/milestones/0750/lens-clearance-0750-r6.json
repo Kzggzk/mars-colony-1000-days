@@ -1,0 +1,941 @@
+{
+  "result": "PASS",
+  "first": 0,
+  "last": 2466,
+  "casts": 2641882,
+  "scope": "visible non-instanced hardware and personnel; straight relative camera centre chord within each shot; near-plane corner sphere at every actual frame; 10 m capped search",
+  "shifted": [
+    {
+      "f": 0,
+      "offsetMM": 1.51,
+      "legacy": 0.02607033359613212,
+      "radius": 0.026389905679130517,
+      "direct": 0.026389905679131027
+    },
+    {
+      "f": 1,
+      "offsetMM": 1.51,
+      "legacy": 0.026051724748165476,
+      "radius": 0.02637106872252518,
+      "direct": 0.02637106872252565
+    },
+    {
+      "f": 2,
+      "offsetMM": 1.51,
+      "legacy": 0.026028418960823696,
+      "radius": 0.02634747725111345,
+      "direct": 0.02634747725111395
+    },
+    {
+      "f": 3,
+      "offsetMM": 1.51,
+      "legacy": 0.026000567106752377,
+      "radius": 0.026319283986949,
+      "direct": 0.026319283986949018
+    },
+    {
+      "f": 4,
+      "offsetMM": 1.51,
+      "legacy": 0.025968322289776274,
+      "radius": 0.026286643910614634,
+      "direct": 0.026286643910614364
+    },
+    {
+      "f": 5,
+      "offsetMM": 1.51,
+      "legacy": 0.025931839612706425,
+      "radius": 0.026249714026183146,
+      "direct": 0.026249714026182463
+    },
+    {
+      "f": 6,
+      "offsetMM": 1.51,
+      "legacy": 0.025891275954873606,
+      "radius": 0.026208653136023788,
+      "direct": 0.02620865313602437
+    },
+    {
+      "f": 7,
+      "offsetMM": 1.51,
+      "legacy": 0.02584678975829612,
+      "radius": 0.026163621624348873,
+      "direct": 0.026163621624349553
+    },
+    {
+      "f": 8,
+      "offsetMM": 1.51,
+      "legacy": 0.025798540821487633,
+      "radius": 0.026114781248494107,
+      "direct": 0.026114781248494343
+    },
+    {
+      "f": 9,
+      "offsetMM": 1.51,
+      "legacy": 0.025746690100001843,
+      "radius": 0.026062294937018293,
+      "direct": 0.026062294937018376
+    },
+    {
+      "f": 10,
+      "offsetMM": 1.51,
+      "legacy": 0.025691399512895063,
+      "radius": 0.026006326593793563,
+      "direct": 0.026006326593793913
+    },
+    {
+      "f": 11,
+      "offsetMM": 1.51,
+      "legacy": 0.025632831754367452,
+      "radius": 0.025947040907337633,
+      "direct": 0.025947040907338424
+    },
+    {
+      "f": 12,
+      "offsetMM": 1.487820811419985,
+      "legacy": 0.025580210338704876,
+      "radius": 0.025888910673567137,
+      "direct": 0.025888910673567092
+    },
+    {
+      "f": 13,
+      "offsetMM": 1.4523681442524417,
+      "legacy": 0.025530048098914793,
+      "radius": 0.025830399497038553,
+      "direct": 0.025830399497039067
+    },
+    {
+      "f": 14,
+      "offsetMM": 1.4049693463561232,
+      "legacy": 0.025481961302287207,
+      "radius": 0.0257714438747167,
+      "direct": 0.02577144387471741
+    },
+    {
+      "f": 15,
+      "offsetMM": 1.346951765589782,
+      "legacy": 0.02543556853406701,
+      "radius": 0.025711982810094444,
+      "direct": 0.025711982810094715
+    },
+    {
+      "f": 16,
+      "offsetMM": 1.2796427498121714,
+      "legacy": 0.025390489626847368,
+      "radius": 0.02565195501122344,
+      "direct": 0.0256519550112237
+    },
+    {
+      "f": 17,
+      "offsetMM": 1.2043696468820437,
+      "legacy": 0.02534634471801867,
+      "radius": 0.025591296412457547,
+      "direct": 0.025591296412458192
+    },
+    {
+      "f": 18,
+      "offsetMM": 1.1224598046581518,
+      "legacy": 0.025302753438529838,
+      "radius": 0.025529938016248116,
+      "direct": 0.025529938016248213
+    },
+    {
+      "f": 19,
+      "offsetMM": 1.0352405709992487,
+      "legacy": 0.02525933423533407,
+      "radius": 0.02546780405335172,
+      "direct": 0.02546780405335109
+    },
+    {
+      "f": 20,
+      "offsetMM": 0.944039293764087,
+      "legacy": 0.025215703829159063,
+      "radius": 0.025404810461502083,
+      "direct": 0.02540481046150224
+    },
+    {
+      "f": 21,
+      "offsetMM": 0.85018332081142,
+      "legacy": 0.025171476808661757,
+      "radius": 0.02534086368397409,
+      "direct": 0.02534086368397398
+    },
+    {
+      "f": 22,
+      "offsetMM": 0.755,
+      "legacy": 0.025126265361609265,
+      "radius": 0.02527585979054496,
+      "direct": 0.025275859790544315
+    },
+    {
+      "f": 23,
+      "offsetMM": 0.65981667918858,
+      "legacy": 0.02507967914347352,
+      "radius": 0.02520968392413687,
+      "direct": 0.02520968392413695
+    },
+    {
+      "f": 24,
+      "offsetMM": 0.5659607062359127,
+      "legacy": 0.0250313252837436,
+      "radius": 0.025142210076907572,
+      "direct": 0.025142210076908297
+    },
+    {
+      "f": 25,
+      "offsetMM": 0.47475942900075124,
+      "legacy": 0.024980808530354108,
+      "radius": 0.02507330119973873,
+      "direct": 0.025073301199739106
+    },
+    {
+      "f": 26,
+      "offsetMM": 0.38754019534184814,
+      "legacy": 0.024927731532904757,
+      "radius": 0.0250028096489517,
+      "direct": 0.025002809648952143
+    },
+    {
+      "f": 27,
+      "offsetMM": 0.30563035311795633,
+      "legacy": 0.024871695265815615,
+      "radius": 0.024930577973657792,
+      "direct": 0.024930577973658174
+    },
+    {
+      "f": 28,
+      "offsetMM": 0.23035725018782885,
+      "legacy": 0.02481229959323276,
+      "radius": 0.02485644004642969,
+      "direct": 0.024856440046429104
+    },
+    {
+      "f": 29,
+      "offsetMM": 0.16304823441021774,
+      "legacy": 0.02474914397838233,
+      "radius": 0.024780222538972423,
+      "direct": 0.02478022253897224
+    },
+    {
+      "f": 30,
+      "offsetMM": 0.1050306536438766,
+      "legacy": 0.024658239157458045,
+      "radius": 0.024678138522844194,
+      "direct": 0.024678138522844596
+    },
+    {
+      "f": 31,
+      "offsetMM": 0.05763185574755828,
+      "legacy": 0.024517060882458926,
+      "radius": 0.02452789649451776,
+      "direct": 0.024527896494517254
+    },
+    {
+      "f": 32,
+      "offsetMM": 0.022179188580014875,
+      "legacy": 0.024327415501184044,
+      "radius": 0.02433154726336059,
+      "direct": 0.02433154726336066
+    }
+  ],
+  "stats": {
+    "10": {
+      "first": 720,
+      "last": 815,
+      "rig": "cut",
+      "rays": 7102,
+      "nearestM": 0.8074820487782265,
+      "minClearanceM": 0.6193229964919502,
+      "at": 752,
+      "nearSphereM": 0.18815905228627622,
+      "closest": "B01 / B • underground pressure corridor / Basalt • exposed section"
+    },
+    "11": {
+      "first": 816,
+      "last": 863,
+      "rig": "dock",
+      "rays": 14880,
+      "nearestM": 10,
+      "minClearanceM": 9.475525995668992,
+      "at": 842,
+      "nearSphereM": 0.5244740043310077,
+      "closest": "beyond search radius"
+    },
+    "31": {
+      "first": 2384,
+      "last": 2419,
+      "rig": "homes",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.09769916722854,
+      "at": 2384,
+      "nearSphereM": 0.9023008327714594,
+      "closest": "beyond search radius"
+    },
+    "01": {
+      "first": 0,
+      "last": 71,
+      "rig": "latch",
+      "rays": 338066,
+      "nearestM": 0.6080669710833941,
+      "minClearanceM": 0.5847139090551732,
+      "at": 71,
+      "nearSphereM": 0.02335306202822096,
+      "closest": "T01 / T01 • latch / T01 • polished face"
+    },
+    "02": {
+      "first": 72,
+      "last": 167,
+      "rig": "front",
+      "rays": 462,
+      "nearestM": 6.680853741213072,
+      "minClearanceM": 6.431828850119235,
+      "at": 167,
+      "nearSphereM": 0.24902489109383735,
+      "closest": "P01 / P01 • umbilical"
+    },
+    "03": {
+      "first": 168,
+      "last": 215,
+      "rig": "front",
+      "rays": 11446,
+      "nearestM": 8.064689846509031,
+      "minClearanceM": 7.743710511100349,
+      "at": 215,
+      "nearSphereM": 0.3209793354086824,
+      "closest": "I01 / I01 • umbilical"
+    },
+    "04": {
+      "first": 216,
+      "last": 287,
+      "rig": "machine",
+      "rays": 128830,
+      "nearestM": 2.076891752530194,
+      "minClearanceM": 2.044831337368295,
+      "at": 287,
+      "nearSphereM": 0.032060415161898885,
+      "closest": "O01 / O • front casing / O • intake running"
+    },
+    "05": {
+      "first": 288,
+      "last": 383,
+      "rig": "street",
+      "rays": 536,
+      "nearestM": 10,
+      "minClearanceM": 9.67285723620711,
+      "at": 288,
+      "nearSphereM": 0.3271427637928908,
+      "closest": "beyond search radius"
+    },
+    "06A": {
+      "first": 384,
+      "last": 409,
+      "rig": "switch",
+      "rays": 10692,
+      "nearestM": 1.1423550506102322,
+      "minClearanceM": 1.1059137776464114,
+      "at": 400,
+      "nearSphereM": 0.036441272963820846,
+      "closest": "G01"
+    },
+    "06B": {
+      "first": 410,
+      "last": 446,
+      "rig": "garden",
+      "rays": 1767,
+      "nearestM": 7.9577823543767625,
+      "minClearanceM": 7.630900048634371,
+      "at": 419,
+      "nearSphereM": 0.32688230574239174,
+      "closest": "P01"
+    },
+    "07A": {
+      "first": 447,
+      "last": 494,
+      "rig": "harvest",
+      "rays": 3305,
+      "nearestM": 0.9707440402820343,
+      "minClearanceM": 0.9022112315174783,
+      "at": 494,
+      "nearSphereM": 0.06853280876455603,
+      "closest": "P01 / P01 • umbilical"
+    },
+    "07B": {
+      "first": 495,
+      "last": 551,
+      "rig": "aisle",
+      "rays": 32031,
+      "nearestM": 0.8485204481466896,
+      "minClearanceM": 0.6850517572922707,
+      "at": 496,
+      "nearSphereM": 0.1898423644888595,
+      "closest": "G01"
+    },
+    "08": {
+      "first": 552,
+      "last": 623,
+      "rig": "landing",
+      "rays": 34720,
+      "nearestM": 10,
+      "minClearanceM": 9.41632184444432,
+      "at": 570,
+      "nearSphereM": 0.5836781555556786,
+      "closest": "beyond search radius"
+    },
+    "09A": {
+      "first": 624,
+      "last": 650,
+      "rig": "residents",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.769538930214733,
+      "at": 624,
+      "nearSphereM": 0.23046106978526826,
+      "closest": "beyond search radius"
+    },
+    "09B": {
+      "first": 651,
+      "last": 695,
+      "rig": "bunks",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.754844203700229,
+      "at": 651,
+      "nearSphereM": 0.24515579629977136,
+      "closest": "beyond search radius"
+    },
+    "09C": {
+      "first": 696,
+      "last": 719,
+      "rig": "twoHomes",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.380021809264623,
+      "at": 719,
+      "nearSphereM": 0.6199781907353782,
+      "closest": "beyond search radius"
+    },
+    "12A": {
+      "first": 864,
+      "last": 911,
+      "rig": "wellOpen",
+      "rays": 3743,
+      "nearestM": 5.550710257036898,
+      "minClearanceM": 5.193414711585634,
+      "at": 864,
+      "nearSphereM": 0.3572955454512642,
+      "closest": "O02"
+    },
+    "12B": {
+      "first": 912,
+      "last": 959,
+      "rig": "clutch",
+      "rays": 948472,
+      "nearestM": 4.926169958977,
+      "minClearanceM": 4.84197739991615,
+      "at": 959,
+      "nearSphereM": 0.08419255906085026,
+      "closest": "I02"
+    },
+    "13A": {
+      "first": 960,
+      "last": 983,
+      "rig": "clutch",
+      "rays": 108250,
+      "nearestM": 4.798772343698889,
+      "minClearanceM": 4.71653944522554,
+      "at": 983,
+      "nearSphereM": 0.08223289847334905,
+      "closest": "I02"
+    },
+    "13B": {
+      "first": 984,
+      "last": 1055,
+      "rig": "reserve",
+      "rays": 63012,
+      "nearestM": 2.1289261746292096,
+      "minClearanceM": 2.0639463856546993,
+      "at": 1055,
+      "nearSphereM": 0.06497978897451022,
+      "closest": "I02"
+    },
+    "14A": {
+      "first": 1056,
+      "last": 1079,
+      "rig": "clutch",
+      "rays": 355640,
+      "nearestM": 4.798772343698889,
+      "minClearanceM": 4.71653944522554,
+      "at": 1056,
+      "nearSphereM": 0.08223289847334905,
+      "closest": "I02"
+    },
+    "14B": {
+      "first": 1080,
+      "last": 1163,
+      "rig": "wells",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.366119786090689,
+      "at": 1080,
+      "nearSphereM": 0.6338802139093113,
+      "closest": "beyond search radius"
+    },
+    "15A": {
+      "first": 1164,
+      "last": 1187,
+      "rig": "cabin",
+      "rays": 3444,
+      "nearestM": 0.1663076187714848,
+      "minClearanceM": 0.129040518042045,
+      "at": 1165,
+      "nearSphereM": 0.03726710072943982,
+      "closest": "C034"
+    },
+    "15B": {
+      "first": 1188,
+      "last": 1223,
+      "rig": "tower",
+      "rays": 27280,
+      "nearestM": 10,
+      "minClearanceM": 9.488139657274846,
+      "at": 1188,
+      "nearSphereM": 0.5118603427251532,
+      "closest": "beyond search radius"
+    },
+    "16A": {
+      "first": 1224,
+      "last": 1282,
+      "rig": "rack",
+      "rays": 372,
+      "nearestM": 10,
+      "minClearanceM": 9.589761989231707,
+      "at": 1224,
+      "nearSphereM": 0.4102380107682929,
+      "closest": "beyond search radius"
+    },
+    "16B": {
+      "first": 1283,
+      "last": 1319,
+      "rig": "storm",
+      "rays": 20364,
+      "nearestM": 10,
+      "minClearanceM": 9.603649267092184,
+      "at": 1283,
+      "nearSphereM": 0.3963507329078155,
+      "closest": "beyond search radius"
+    },
+    "17A": {
+      "first": 1320,
+      "last": 1346,
+      "rig": "storm",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.603649267092184,
+      "at": 1320,
+      "nearSphereM": 0.3963507329078155,
+      "closest": "beyond search radius"
+    },
+    "17B": {
+      "first": 1347,
+      "last": 1382,
+      "rig": "power",
+      "rays": 29,
+      "nearestM": 10,
+      "minClearanceM": 9.838617380425285,
+      "at": 1347,
+      "nearSphereM": 0.16138261957471506,
+      "closest": "beyond search radius"
+    },
+    "17C": {
+      "first": 1383,
+      "last": 1391,
+      "rig": "storm",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.603649267092184,
+      "at": 1383,
+      "nearSphereM": 0.3963507329078155,
+      "closest": "beyond search radius"
+    },
+    "18A": {
+      "first": 1392,
+      "last": 1421,
+      "rig": "storm",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.603649267092184,
+      "at": 1392,
+      "nearSphereM": 0.3963507329078155,
+      "closest": "beyond search radius"
+    },
+    "18B": {
+      "first": 1422,
+      "last": 1429,
+      "rig": "storm",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.603649267092184,
+      "at": 1422,
+      "nearSphereM": 0.3963507329078155,
+      "closest": "beyond search radius"
+    },
+    "18C": {
+      "first": 1430,
+      "last": 1463,
+      "rig": "harvest",
+      "rays": 13619,
+      "nearestM": 2.852978348031823,
+      "minClearanceM": 2.784445539267267,
+      "at": 1463,
+      "nearSphereM": 0.06853280876455607,
+      "closest": "G04 / Harvest • extraction deck"
+    },
+    "19A": {
+      "first": 1464,
+      "last": 1496,
+      "rig": "approach",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.45165961373044,
+      "at": 1464,
+      "nearSphereM": 0.5483403862695598,
+      "closest": "beyond search radius"
+    },
+    "19B": {
+      "first": 1497,
+      "last": 1525,
+      "rig": "freight",
+      "rays": 34312,
+      "nearestM": 0.8774999994039536,
+      "minClearanceM": 0.7719892019761427,
+      "at": 1525,
+      "nearSphereM": 0.10551079742781089,
+      "closest": "D01"
+    },
+    "20A": {
+      "first": 1526,
+      "last": 1579,
+      "rig": "front",
+      "rays": 13864,
+      "nearestM": 6.828528060782204,
+      "minClearanceM": 6.511567292379133,
+      "at": 1526,
+      "nearSphereM": 0.3169607684030707,
+      "closest": "H02"
+    },
+    "20B": {
+      "first": 1580,
+      "last": 1607,
+      "rig": "rotor",
+      "rays": 57090,
+      "nearestM": 3.902920787774738,
+      "minClearanceM": 3.8454921734005447,
+      "at": 1607,
+      "nearSphereM": 0.05742861437419297,
+      "closest": "O02 / O • front casing / O • intake running"
+    },
+    "21A": {
+      "first": 1608,
+      "last": 1634,
+      "rig": "rotor",
+      "rays": 25767,
+      "nearestM": 3.874818919146393,
+      "minClearanceM": 3.817836559296986,
+      "at": 1634,
+      "nearSphereM": 0.056982359849407076,
+      "closest": "O02 / O • front casing"
+    },
+    "21B": {
+      "first": 1635,
+      "last": 1655,
+      "rig": "oxygenLine",
+      "rays": 8472,
+      "nearestM": 5.689960441487984,
+      "minClearanceM": 5.519392442654734,
+      "at": 1655,
+      "nearSphereM": 0.17056799883325005,
+      "closest": "O02"
+    },
+    "21C": {
+      "first": 1656,
+      "last": 1679,
+      "rig": "oxygenGrid",
+      "rays": 54423,
+      "nearestM": 5.399091225281684,
+      "minClearanceM": 5.315978837547401,
+      "at": 1656,
+      "nearSphereM": 0.08311238773428331,
+      "closest": "O03 / O • front casing"
+    },
+    "22A": {
+      "first": 1680,
+      "last": 1695,
+      "rig": "rotor",
+      "rays": 14610,
+      "nearestM": 3.874818919146393,
+      "minClearanceM": 3.817836559296986,
+      "at": 1680,
+      "nearSphereM": 0.056982359849407076,
+      "closest": "O02 / O • front casing"
+    },
+    "22B": {
+      "first": 1696,
+      "last": 1727,
+      "rig": "oxygenGrid",
+      "rays": 72949,
+      "nearestM": 5.399091225281684,
+      "minClearanceM": 5.315978837547401,
+      "at": 1696,
+      "nearSphereM": 0.08311238773428331,
+      "closest": "O03 / O • front casing"
+    },
+    "23A": {
+      "first": 1728,
+      "last": 1762,
+      "rig": "manifest",
+      "rays": 5642,
+      "nearestM": 6.096534879537133,
+      "minClearanceM": 5.963720080854988,
+      "at": 1758,
+      "nearSphereM": 0.13281479868214477,
+      "closest": "D01 / Orbital courier • D01 / D • sprung cabin / Cargo guides"
+    },
+    "23B": {
+      "first": 1763,
+      "last": 1795,
+      "rig": "waybill",
+      "rays": 57864,
+      "nearestM": 1.0922416318728845,
+      "minClearanceM": 0.9972720704955543,
+      "at": 1787,
+      "nearSphereM": 0.09496956137733015,
+      "closest": "D01 / Orbital courier • D01 / D • sprung cabin / Cargo pallet / Cargo tie downs"
+    },
+    "24A": {
+      "first": 1796,
+      "last": 1833,
+      "rig": "laboratory",
+      "rays": 36114,
+      "nearestM": 7.362851148440716,
+      "minClearanceM": 7.029032579240533,
+      "at": 1796,
+      "nearSphereM": 0.3338185692001826,
+      "closest": "T01"
+    },
+    "24B": {
+      "first": 1834,
+      "last": 1871,
+      "rig": "earthwork",
+      "rays": 720,
+      "nearestM": 10,
+      "minClearanceM": 8.43152612109676,
+      "at": 1834,
+      "nearSphereM": 1.56847387890324,
+      "closest": "beyond search radius"
+    },
+    "25A": {
+      "first": 1872,
+      "last": 1896,
+      "rig": "connect",
+      "rays": 1203,
+      "nearestM": 1.7835238962089206,
+      "minClearanceM": 1.723509109883693,
+      "at": 1896,
+      "nearSphereM": 0.060014786325227575,
+      "closest": "D02"
+    },
+    "25B": {
+      "first": 1897,
+      "last": 1928,
+      "rig": "beacons",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.440873158905426,
+      "at": 1897,
+      "nearSphereM": 0.5591268410945748,
+      "closest": "beyond search radius"
+    },
+    "25C": {
+      "first": 1929,
+      "last": 1967,
+      "rig": "dualPads",
+      "rays": 536,
+      "nearestM": 10,
+      "minClearanceM": 7.317553749200228,
+      "at": 1929,
+      "nearSphereM": 2.6824462507997717,
+      "closest": "beyond search radius"
+    },
+    "26A": {
+      "first": 1968,
+      "last": 1987,
+      "rig": "padShadow",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.30764046856204,
+      "at": 1970,
+      "nearSphereM": 0.6923595314379603,
+      "closest": "beyond search radius"
+    },
+    "26B": {
+      "first": 1988,
+      "last": 2019,
+      "rig": "shoe",
+      "rays": 29888,
+      "nearestM": 0.6414999994039535,
+      "minClearanceM": 0.5291038270332271,
+      "at": 1988,
+      "nearSphereM": 0.11239617237072635,
+      "closest": "D02"
+    },
+    "26C": {
+      "first": 2020,
+      "last": 2053,
+      "rig": "billSide",
+      "rays": 3772,
+      "nearestM": 1.3375000048875807,
+      "minClearanceM": 1.3097058353135045,
+      "at": 2053,
+      "nearSphereM": 0.027794169574076225,
+      "closest": "D02"
+    },
+    "27A": {
+      "first": 2054,
+      "last": 2115,
+      "rig": "rack",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.585826872311975,
+      "at": 2054,
+      "nearSphereM": 0.4141731276880254,
+      "closest": "beyond search radius"
+    },
+    "27B": {
+      "first": 2116,
+      "last": 2135,
+      "rig": "tripBank",
+      "rays": 3575,
+      "nearestM": 4.972432672625253,
+      "minClearanceM": 4.899709378948096,
+      "at": 2135,
+      "nearSphereM": 0.07272329367715734,
+      "closest": "P07 / P07 • seven feeders"
+    },
+    "28A": {
+      "first": 2136,
+      "last": 2155,
+      "rig": "tripBank",
+      "rays": 6280,
+      "nearestM": 4.9014027667952265,
+      "minClearanceM": 4.829906715977008,
+      "at": 2155,
+      "nearSphereM": 0.07149605081821842,
+      "closest": "P07 / P07 • seven feeders"
+    },
+    "28B": {
+      "first": 2156,
+      "last": 2195,
+      "rig": "busBank",
+      "rays": 24,
+      "nearestM": 10,
+      "minClearanceM": 9.819432216306883,
+      "at": 2156,
+      "nearSphereM": 0.18056778369311716,
+      "closest": "beyond search radius"
+    },
+    "28C": {
+      "first": 2196,
+      "last": 2255,
+      "rig": "storage",
+      "rays": 17486,
+      "nearestM": 6.344920038530584,
+      "minClearanceM": 6.257116315405393,
+      "at": 2255,
+      "nearSphereM": 0.08780372312519132,
+      "closest": "P07 / P07 • seven feeders"
+    },
+    "29A": {
+      "first": 2256,
+      "last": 2269,
+      "rig": "tripBank",
+      "rays": 6926,
+      "nearestM": 4.9014027667952265,
+      "minClearanceM": 4.829906715977008,
+      "at": 2256,
+      "nearSphereM": 0.07149605081821842,
+      "closest": "P07 / P07 • seven feeders"
+    },
+    "29B": {
+      "first": 2270,
+      "last": 2327,
+      "rig": "storage",
+      "rays": 35864,
+      "nearestM": 6.344920038530584,
+      "minClearanceM": 6.257116315405393,
+      "at": 2327,
+      "nearSphereM": 0.08780372312519132,
+      "closest": "P07 / P07 • seven feeders"
+    },
+    "30A": {
+      "first": 2328,
+      "last": 2350,
+      "rig": "roster",
+      "rays": 7740,
+      "nearestM": 8.66470134305851,
+      "minClearanceM": 8.529640912724606,
+      "at": 2350,
+      "nearSphereM": 0.13506043033390497,
+      "closest": "C083 / Helmet"
+    },
+    "30B": {
+      "first": 2351,
+      "last": 2383,
+      "rig": "verge",
+      "rays": 14779,
+      "nearestM": 5.5972929560516596,
+      "minClearanceM": 5.315784879158928,
+      "at": 2371,
+      "nearSphereM": 0.28207247274658825,
+      "closest": "D02"
+    },
+    "31B": {
+      "first": 2420,
+      "last": 2442,
+      "rig": "newBerth",
+      "rays": 0,
+      "nearestM": 10,
+      "minClearanceM": 9.743746875548176,
+      "at": 2420,
+      "nearSphereM": 0.2562531244518247,
+      "closest": "beyond search radius"
+    },
+    "31C": {
+      "first": 2443,
+      "last": 2466,
+      "rig": "nursery",
+      "rays": 3920,
+      "nearestM": 6.918241526737196,
+      "minClearanceM": 6.642652981949533,
+      "at": 2443,
+      "nearSphereM": 0.2755885447876632,
+      "closest": "G06"
+    }
+  },
+  "issues": [],
+  "hashes": {
+    "data/state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    "scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+    "scene/industry.js": "6993dd4dde36addeabe856cadec995b0bf49efa463fc16b0d0af2755b00e5967",
+    "scene/crew.js": "cd3de2539aa6df586965593ad4f58b058eb7833df7ca49bda2cf2d44ff08c11b",
+    "scene/pad.js": "c56ee44e20a321eb813975f7ea022dc0fb9a31f3833b4269c4d28b0de0a6b665",
+    "scene/cabin.js": "416e945f7b9f5c26d6822d21802ebeae2ffae4cec694cdc4b0fa149333444511",
+    "scene/index.js": "9841f9b3f80e4adc502646debf92204944244cbc6a9e276f87c4209e2404add1",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07",
+    "scene/footing.js": "2e8423306d02481a427d2a397ef278dc703f3b8e711a8f17325955e8b9670776",
+    "scene/habitat.js": "3c38116597ae48bc8110ce80ce9ace99b331cbab122710c1842f28c10893ba06",
+    "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+    ".cache/conform/lens-shift.json": "b4e2df5a393979583c130877b9c7f7afa6fed0731854882a9a575dafd1ddfa97",
+    "film/camera.js": "df702fa600c7d27e36875f6d834f7b1e3a771e024003f6336a0dc1ac2cd77b38",
+    "film/timeline.js": "0627f64cd0ec1b7c7edc3bba540b0d88fb55cfc1a0c1be7e19f2e7b7f9768130"
+  }
+}

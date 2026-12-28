@@ -2,6 +2,8 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
+import {lockTable} from '../film/lock.js'
+import {latchPose} from '../scene/latch.js'
 import {busTable} from '../film/bus.js'
 import {terminalTable} from '../film/terminal.js'
 import {compressorTable} from '../film/compressor.js'
@@ -14,6 +16,25 @@ const table=landingTable(load('data/state.json'))
 assert.deepEqual(load(dir+'/conform/landings.json'),table)
 const path=dir+'/sound/sound-cues.json',cues=load(path)
 const exact=[]
+const lock=load(dir+'/conform/lock.json')
+assert.deepEqual(lock,lockTable())
+assert.deepEqual(lock.map(k=>k.sample),[20160,42240,50256])
+assert.deepEqual(lock.map(k=>k.visible),[11,22,26])
+for(const k of lock){
+ const lines=cues.filter(x=>x.name===k.name)
+ assert.equal(lines.length,1)
+ const c=lines[0]
+ assert.equal(c.emitter,'T01')
+ assert.equal(c.t,k.t);assert.equal(c.frame,k.nearest);assert.equal(c.firstExposure,k.visible)
+ assert.deepEqual(c.source_xyz_m,k.xyz)
+ assert.equal(c.emissionSample,k.sample)
+ assert.equal(Math.round(c.t*48000),k.sample)
+ assert.ok((c.firstExposure-1)*2000<k.sample&&c.firstExposure*2000>=k.sample)
+ exact.push([c.name,c.frame,c.emitter,c.emissionSample,c.firstExposure])
+}
+assert.ok(latchPose(21/24).gap>0&&!latchPose(21/24).locked)
+assert.ok(latchPose(22/24).gap===0&&latchPose(22/24).locked)
+assert.ok(latchPose(42239/48000).gap>0&&latchPose(42240/48000).gap===0)
 function match(name,frame,id,location){
  const list=cues.filter(c=>c.name===name&&c.frame===frame)
  assert.equal(list.length,1,name+' at '+frame)

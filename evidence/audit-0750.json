@@ -1,0 +1,367 @@
+{
+  "auditVersion": "1.0",
+  "scope": "ledger, registry and CSV only",
+  "result": "PASS",
+  "inputSha256": {
+    "state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    "ledger.csv": "ca4ab10fe505acdbec7302ee35a5ab984559f597a2b184ce85cde21327486e73",
+    "modules.csv": "fde726fb89ca7566d000ec51fa8edcc3103a3108d172c195b41f2f7fdf2ccd65",
+    "events.csv": "74dd7bfb971cd318f6c7dbaf5de984c1b0326beb7745af70ca388ff8902b2c5f",
+    "crew.csv": "7c5a2486a2580690d60128dbd36dc3e5445e465edbb6cf8b65dad84108a902a7"
+  },
+  "checkerSha256": "455d219540c10f3d36b654b16217a4e52f9ee9239c7fd292796bcca0f267a5da",
+  "csvRows": {
+    "ledger.csv": 750,
+    "modules.csv": 48,
+    "events.csv": 14,
+    "crew.csv": 84
+  },
+  "housing": {
+    "T01": 4,
+    "H01": 12,
+    "H02": 12,
+    "H03": 12,
+    "H04": 12,
+    "H05": 12,
+    "H06": 12,
+    "H07": 8
+  },
+  "base": {
+    "days": 750,
+    "resourceRows": 3000,
+    "resourceFields": 33000,
+    "rate": 0.93,
+    "maxAbsError": "7.100000000000000000000E-11",
+    "firstShortfall": {},
+    "checks": {
+      "1": [
+        4,
+        1
+      ],
+      "100": [
+        12,
+        8
+      ],
+      "200": [
+        24,
+        14
+      ],
+      "250": [
+        24,
+        18
+      ],
+      "300": [
+        36,
+        20
+      ],
+      "400": [
+        48,
+        26
+      ],
+      "500": [
+        60,
+        32
+      ],
+      "600": [
+        72,
+        38
+      ],
+      "700": [
+        84,
+        44
+      ],
+      "750": [
+        84,
+        48
+      ]
+    },
+    "eventDurations": {
+      "E01": 1,
+      "E02": 1,
+      "E03": 1,
+      "E04": 1,
+      "E05": 8,
+      "E06": 1,
+      "E07": 18,
+      "E08": 1,
+      "E09": 9,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E13": 6,
+      "E14": 1
+    },
+    "snapshots": [
+      {
+        "sol": 250,
+        "population": 24,
+        "modules": 18,
+        "beds": 40,
+        "offline": [],
+        "close": {
+          "oxygen": 620.0,
+          "water": 1600.0,
+          "food": 1247.8168956,
+          "energy": 4800.0
+        }
+      },
+      {
+        "sol": 500,
+        "population": 60,
+        "modules": 32,
+        "beds": 64,
+        "offline": [],
+        "close": {
+          "oxygen": 980.0,
+          "water": 2400.0,
+          "food": 4672.022105,
+          "energy": 7200.0
+        }
+      },
+      {
+        "sol": 750,
+        "population": 84,
+        "modules": 48,
+        "beds": 112,
+        "offline": [],
+        "close": {
+          "oxygen": 1160.0,
+          "water": 2800.0,
+          "food": 5155.571717,
+          "energy": 10800.0
+        }
+      }
+    ],
+    "minimumClose": {
+      "oxygen": {
+        "value": 139.0647486,
+        "sol": 12
+      },
+      "water": {
+        "value": 410.8,
+        "sol": 7
+      },
+      "food": {
+        "value": 444.8716468,
+        "sol": 87
+      },
+      "energy": {
+        "value": 786.0,
+        "sol": 3
+      }
+    },
+    "totals": {
+      "oxygen": {
+        "produced": 28314.5141223,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 27334.5141223,
+        "used": 27334.5141223,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "water": {
+        "produced": 52196.8,
+        "delivered": 0.0,
+        "recycled": 596167.2,
+        "demand": 646014.0,
+        "used": 646014.0,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "food": {
+        "produced": 3824.1244349,
+        "delivered": 21100.0,
+        "recycled": 0.0,
+        "demand": 20418.5527179,
+        "used": 20418.5527179,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "energy": {
+        "produced": 2946753.13844,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 2027704.5294682,
+        "used": 2027704.5294682,
+        "spill": 909448.6089718,
+        "loss": 0.0,
+        "shortfall": 0.0
+      }
+    }
+  },
+  "variant": {
+    "days": 750,
+    "resourceRows": 3000,
+    "resourceFields": 33000,
+    "rate": 0.9,
+    "maxAbsError": "7.100000000000000000000E-11",
+    "firstShortfall": {
+      "water": 498
+    },
+    "checks": {
+      "1": [
+        4,
+        1
+      ],
+      "100": [
+        12,
+        8
+      ],
+      "200": [
+        24,
+        14
+      ],
+      "250": [
+        24,
+        18
+      ],
+      "300": [
+        36,
+        20
+      ],
+      "400": [
+        48,
+        26
+      ],
+      "500": [
+        60,
+        32
+      ],
+      "600": [
+        72,
+        38
+      ],
+      "700": [
+        84,
+        44
+      ],
+      "750": [
+        84,
+        48
+      ]
+    },
+    "eventDurations": {
+      "E01": 1,
+      "E02": 1,
+      "E03": 1,
+      "E04": 1,
+      "E05": 8,
+      "E06": 1,
+      "E07": 18,
+      "E08": 1,
+      "E09": 9,
+      "E10": 1,
+      "E11": 1,
+      "E12": 1,
+      "E13": 6,
+      "E14": 1
+    },
+    "snapshots": [
+      {
+        "sol": 250,
+        "population": 24,
+        "modules": 18,
+        "beds": 40,
+        "offline": [],
+        "close": {
+          "oxygen": 620.0,
+          "water": 1600.0,
+          "food": 1247.8168956,
+          "energy": 4800.0
+        }
+      },
+      {
+        "sol": 500,
+        "population": 60,
+        "modules": 32,
+        "beds": 64,
+        "offline": [],
+        "close": {
+          "oxygen": 980.0,
+          "water": 0.0,
+          "food": 4672.022105,
+          "energy": 7200.0
+        }
+      },
+      {
+        "sol": 750,
+        "population": 84,
+        "modules": 48,
+        "beds": 112,
+        "offline": [],
+        "close": {
+          "oxygen": 1160.0,
+          "water": 0.0,
+          "food": 5155.571717,
+          "energy": 10800.0
+        }
+      }
+    ],
+    "minimumClose": {
+      "oxygen": {
+        "value": 139.0647486,
+        "sol": 12
+      },
+      "water": {
+        "value": 0.0,
+        "sol": 497
+      },
+      "food": {
+        "value": 444.8716468,
+        "sol": 87
+      },
+      "energy": {
+        "value": 786.0,
+        "sol": 3
+      }
+    },
+    "totals": {
+      "oxygen": {
+        "produced": 28314.5141223,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 27334.5141223,
+        "used": 27334.5141223,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "water": {
+        "produced": 65086.0,
+        "delivered": 0.0,
+        "recycled": 545058.0,
+        "demand": 646014.0,
+        "used": 610594.0,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 35420.0
+      },
+      "food": {
+        "produced": 3824.1244349,
+        "delivered": 21100.0,
+        "recycled": 0.0,
+        "demand": 20418.5527179,
+        "used": 20418.5527179,
+        "spill": 0.0,
+        "loss": 0.0,
+        "shortfall": 0.0
+      },
+      "energy": {
+        "produced": 2946753.13844,
+        "delivered": 0.0,
+        "recycled": 0.0,
+        "demand": 2056060.7694682,
+        "used": 2056060.7694682,
+        "spill": 881092.3689718,
+        "loss": 0.0,
+        "shortfall": 0.0
+      }
+    },
+    "feasiblePower": true
+  },
+  "variantSha256": "a0af277dbcc2e3a9765db628726970d6214566586933f8b570f4bdb652e0f2b7"
+}

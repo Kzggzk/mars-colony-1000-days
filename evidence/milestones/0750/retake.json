@@ -1,0 +1,63 @@
+{
+  "result": "PASS",
+  "frames": 2467,
+  "pictures": {
+    "count": 119,
+    "spans": [
+      [
+        0,
+        71
+      ],
+      [
+        2420,
+        2466
+      ]
+    ],
+    "shaOfSequentialDigests": [
+      "af8061a0b800389bcdc3ac8026a7c6c6af81514f4a8b8e0cad32a41b355528e2",
+      "4fec3a7d5a4d35c97bf591b41b5352b2f860ceecbf2959c21d054bbbca1ac866"
+    ]
+  },
+  "sound": {
+    "mix": {
+      "count": 47,
+      "spans": [
+        [
+          2420,
+          2466
+        ]
+      ],
+      "sharedPcmSha256": "a8a02c1a0f3a430c448c42d11ff9db17cea6cfdf52f46c9d626145a299d4e444"
+    },
+    "dialogue": {
+      "count": 0,
+      "spans": [],
+      "sharedPcmSha256": "776838f363e03c51628dc30dacbbfb51552e9a92bbd2d56b0e051dd3ceb184c1"
+    },
+    "foley": {
+      "count": 47,
+      "spans": [
+        [
+          2420,
+          2466
+        ]
+      ],
+      "sharedPcmSha256": "7360b4b4d2f6791505a3002fa5be5798e97a1a91e4ba21bb715004c84c37bcaa"
+    },
+    "ambience": {
+      "count": 47,
+      "spans": [
+        [
+          2420,
+          2466
+        ]
+      ],
+      "sharedPcmSha256": "b321e3d3bb7d6e5636b90bb5683c2cc9d56e2731a812115dbb398bcc12a5182e"
+    },
+    "score": {
+      "count": 0,
+      "spans": [],
+      "sharedPcmSha256": "a3892290cf3c4f4372d2795c90a9670ecb8241422acb355967c1c0f7198dc47b"
+    }
+  }
+}

@@ -12,7 +12,7 @@ const {createWorld}=await mod('scene/index.js'),{atFrame,frameOf}=await mod('fil
 const T=createRequire(src('package.json'))('three'),v=(...a)=>new T.Vector3(...a)
 const w=createWorld(T,state),cam=new T.PerspectiveCamera(),aspect=16/9,first=+from,last=+through
 check(first>=0&&first<=last&&last<=frameOf(+end,1),'invalid interval')
-const files=['data/state.json','scene/oxygen.js','scene/industry.js','scene/crew.js','scene/pad.js','scene/cabin.js','scene/index.js','scene/layout.js','film/camera.js','film/timeline.js']
+const files=['data/state.json','scene/oxygen.js','scene/industry.js','scene/crew.js','scene/pad.js','scene/cabin.js','scene/habitat.js','scene/latch.js','scene/footing.js','scene/index.js','scene/layout.js','film/camera.js','film/timeline.js']
 const sha=k=>createHash('sha256').update(read(k)).digest('hex')
 const hashes=Object.fromEntries(files.map(k=>[k,sha(k)]))
 const stats={},old=new Map(),issues=[]
@@ -27,7 +27,10 @@ for(let f=first;f<=last;f++){
  const t=atFrame(f),c=directed(t),d=state.days[t.sol-1]
  w.update(d,t.seconds,{quality:'film',selected:t.shot.target,phase:t.phase,eye:c.eye,section:!!c.section})
  viewMatrix(T,cam,c,aspect)
- const shot=t.shot.id,eye=cam.position,radius=cam.near*Math.hypot(1,Math.sqrt(1+aspect**2)*Math.tan(T.MathUtils.degToRad(cam.fov/2)))
+ const shot=t.shot.id,eye=cam.position
+ const symmetric=cam.near*Math.hypot(1,Math.sqrt(1+aspect**2)*Math.tan(T.MathUtils.degToRad(cam.fov/2)))
+ const corners=[[-1,-1],[-1,1],[1,-1],[1,1]].map(([x,y])=>v(x,y,-1).applyMatrix4(cam.projectionMatrixInverse).length())
+ const radius=Math.max(symmetric,...corners)
  const s=stats[shot]??={first:f,last:f,rig:t.shot.rig,rays:0,nearestM:Infinity,minClearanceM:Infinity}
  s.last=f
  let best=maxSeek,closest='beyond search radius'

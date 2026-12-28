@@ -1,0 +1,89 @@
+{
+  "result": "PASS",
+  "frames": 2467,
+  "rate": 48000,
+  "expectedSamples": 4934000,
+  "ffmpeg": "ffmpeg version 7.1",
+  "nullPeakLSB": 0,
+  "pcm24Sha256": {
+    "mix": "7e1b421cf3ffc55b7ce0f4856a886562cdad77801889965b71530f62822ae63e",
+    "dialogue": "f36841133c79607a7673692d103fb1236b5b6c47eb0c9a6ae2f13d1b07f19c6f",
+    "foley": "9bfe4f0d154db08ebd267df020a715ec19e273fc5cf3c94c2c7f08ece4790974",
+    "ambience": "df2a6d8d152c6d0fe3bea029efa90bbb47a2438c422ec61568da06398c875a9c",
+    "score": "02351efeb20cf5618fb2a468d65cc5e70ecfd088986c7f61e017334fe9893ea2"
+  },
+  "waveform": {
+    "samples": 4934000,
+    "channels": 2,
+    "dc": [
+      0.0005979,
+      0.0006291
+    ],
+    "samplePeak_dBFS": -3.53644,
+    "rms_dBFS": -20.03331,
+    "correlation": 0.98053,
+    "windowMs": 400,
+    "stepMs": 100,
+    "rmsGate_dBFS": -60,
+    "minCorrAt_s": 29.2,
+    "windowCorrelation": [
+      0.00942,
+      0.26223,
+      0.48943,
+      0.98738,
+      0.99924,
+      0.99972
+    ],
+    "percentiles": [
+      0,
+      1,
+      5,
+      50,
+      95,
+      100
+    ],
+    "belowMinusHalf": 0,
+    "windows": 1024,
+    "equalPower_dBFS": -1.41728
+  },
+  "meters": {
+    "stereo": {
+      "LUFS": -15.84,
+      "truePeak_dBTP": -3.54,
+      "range_LU": 18.3,
+      "threshold_LUFS": -27.83
+    },
+    "arithmeticMono": {
+      "LUFS": -18.88,
+      "truePeak_dBTP": -4.07,
+      "range_LU": 17.6,
+      "threshold_LUFS": -30.88
+    },
+    "equalPower": {
+      "LUFS": -15.87,
+      "truePeak_dBTP": -1.06,
+      "range_LU": 17.6,
+      "threshold_LUFS": -27.87
+    },
+    "smallSpeaker": {
+      "LUFS": -20.39,
+      "truePeak_dBTP": -3.32,
+      "range_LU": 18.0,
+      "threshold_LUFS": -32.54
+    },
+    "crossfeed": {
+      "LUFS": -15.85,
+      "truePeak_dBTP": -3.74,
+      "range_LU": 18.6,
+      "threshold_LUFS": -27.85
+    }
+  },
+  "auditionFilters": {
+    "stereo": "anull",
+    "arithmeticMono": "pan=mono|c0=0.5*c0+0.5*c1",
+    "equalPower": "pan=mono|c0=0.7071067812*c0+0.7071067812*c1",
+    "smallSpeaker": "pan=mono|c0=0.5*c0+0.5*c1,highpass=f=180:p=2,lowpass=f=7700:p=2",
+    "crossfeed": "pan=stereo|c0=0.88*c0+0.12*c1|c1=0.88*c1+0.12*c0"
+  },
+  "scope": "Digital playback simulations, no physical loudspeaker or headphone measurement."
+}

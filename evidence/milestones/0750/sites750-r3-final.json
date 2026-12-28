@@ -1,0 +1,165 @@
+{
+  "result": "PASS",
+  "hashes": {
+    "data/state.json": "59b0f389621ba0a05ce7eb9f7f0ec4f8f5ccc735969ef620350d5610465c9b86",
+    "scene/habitat.js": "3c38116597ae48bc8110ce80ce9ace99b331cbab122710c1842f28c10893ba06",
+    "scene/index.js": "9841f9b3f80e4adc502646debf92204944244cbc6a9e276f87c4209e2404add1",
+    "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+    "scene/footing.js": "2e8423306d02481a427d2a397ef278dc703f3b8e711a8f17325955e8b9670776",
+    "scene/power.js": "4fdecea7530630c2e03d817aac6a5f0932eb7f75a1ed2a21539c8ba06b17d2f0",
+    "scene/industry.js": "6993dd4dde36addeabe856cadec995b0bf49efa463fc16b0d0af2755b00e5967",
+    "scene/layout.js": "9fbca0cb6096a4a087ceb9b4fcf56273ca80535d2135e24772a143b82b21dc07",
+    "scene/service.js": "0ab78959cd00ed3a7fd81dfe7cbc95bbb3f6237d595f88247cfa5f86a8a66a33",
+    "film/timeline.js": "0627f64cd0ec1b7c7edc3bba540b0d88fb55cfc1a0c1be7e19f2e7b7f9768130",
+    "film/camera.js": "df702fa600c7d27e36875f6d834f7b1e3a771e024003f6336a0dc1ac2cd77b38"
+  },
+  "first": 2414,
+  "last": 2466,
+  "status": {
+    "checks": 4894,
+    "roundTrip": 53,
+    "umbilicals": 230,
+    "bedSight": 4140,
+    "bedCount": 276,
+    "fullBerth": [
+      2436,
+      2437,
+      2438,
+      2439,
+      2440,
+      2441,
+      2442
+    ],
+    "occluded": [
+      {
+        "f": 2420,
+        "b": "H • berth 10",
+        "hits": 0
+      },
+      {
+        "f": 2421,
+        "b": "H • berth 10",
+        "hits": 0
+      },
+      {
+        "f": 2422,
+        "b": "H • berth 10",
+        "hits": 0
+      },
+      {
+        "f": 2423,
+        "b": "H • berth 10",
+        "hits": 0
+      },
+      {
+        "f": 2424,
+        "b": "H • berth 10",
+        "hits": 1
+      },
+      {
+        "f": 2425,
+        "b": "H • berth 10",
+        "hits": 1
+      },
+      {
+        "f": 2426,
+        "b": "H • berth 10",
+        "hits": 2
+      },
+      {
+        "f": 2427,
+        "b": "H • berth 10",
+        "hits": 3
+      },
+      {
+        "f": 2428,
+        "b": "H • berth 10",
+        "hits": 5
+      },
+      {
+        "f": 2429,
+        "b": "H • berth 10",
+        "hits": 6
+      },
+      {
+        "f": 2430,
+        "b": "H • berth 10",
+        "hits": 8
+      },
+      {
+        "f": 2431,
+        "b": "H • berth 10",
+        "hits": 9
+      },
+      {
+        "f": 2432,
+        "b": "H • berth 10",
+        "hits": 11
+      },
+      {
+        "f": 2433,
+        "b": "H • berth 10",
+        "hits": 12
+      },
+      {
+        "f": 2434,
+        "b": "H • berth 10",
+        "hits": 14
+      },
+      {
+        "f": 2435,
+        "b": "H • berth 10",
+        "hits": 14
+      }
+    ],
+    "maxFootGap": 0,
+    "digits": 864,
+    "frames": 53
+  },
+  "by": {
+    "H09": {
+      "first": 2420,
+      "s": 706,
+      "mm": 33,
+      "site": [
+        24,
+        0,
+        72
+      ],
+      "meshes": 64
+    },
+    "P08": {
+      "first": 2433,
+      "s": 718,
+      "mm": 33,
+      "site": [
+        136,
+        0,
+        52
+      ],
+      "meshes": 18
+    },
+    "G09": {
+      "first": 2443,
+      "s": 728,
+      "mm": 33,
+      "site": [
+        72,
+        0,
+        -48
+      ],
+      "meshes": 31
+    },
+    "L05": {
+      "first": 2457,
+      "s": 742,
+      "mm": 33,
+      "site": [
+        0,
+        0,
+        -72
+      ],
+      "meshes": 14
+    }
+  }
+}

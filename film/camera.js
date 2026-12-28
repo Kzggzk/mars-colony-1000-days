@@ -20,7 +20,18 @@ export function directed(clock){
  const move=(lo,hi,look=c,ap=6,section=false)=>point(lerp(lo,hi,s),look,ap,section)
  const rel=(lo,hi,look=c,ap=6)=>move(add(c,lo),add(c,hi),look,ap)
  switch(rig){
-  case 'latch':return move(add(a.close,[.04,.055,.31]),add(a.close,[-.18,.043,.11]),add(a.macro,[.085,.057,.01]),5.6)
+  case 'latch':{
+   // First read the grip, then the lock sensor. Rack focus to the crown
+   // only after the handgrip has stopped moving.
+   const time=clock.frame,f=pace(Math.min(1,Math.max(0,(time-11)/22)))
+   const t=Math.max(0,(time-29)/42),push=t*t*(3-2*t)
+   const p=point([1.825-.51*s-.384*push,1.98-.24*s,9.14-.205*s-1.028*push],
+      [1.041-.007*f-.183*push,1.746-.058*f+.014*push,7.264-.043*f+.074*push],7.1)
+   // Move the sensor, not the microphone axis. A positive gate shift
+   // excludes the trailing digit of the hatch's other ID from the frame.
+   p.shiftX=1.51*(1-f)
+   return p
+  }
   case 'machine':{
     const aim=add(a.axis,[.132,.024,.174])
     return move(add(a.close,[-.89,.086,.79]),add(a.close,[-.186,-.104,.165]),aim,4.5)
@@ -132,7 +143,9 @@ export function directed(clock){
   case 'water':return rel([-9,6,22],[11,7.5,23],add(c,[0,-.6,0]))
   case 'laboratory':return point(lerp(add(c,[18,5,15]),add(c,[7,9,19]),pace((clock.frame-1796)/75)),c,5)
   case 'earthwork':return move([57,59,101],[60,58.8,98],[132,0,64],9)
-  case 'homes':return move([46,18,101],[46,24,62],[1,5,57],9)
+  case 'homes':return point(lerp([46,18,101],[46,24,62],pace((clock.frame-2384)/111)),[1,5,57],9)
+  case 'newBerth':return point(lerp(add(c,[4.3,5.6,16.5]),add(c,[2.28,5.32,15.7]),s),add(c,[0,.25,-.25]),8,true)
+  case 'nursery':return point(lerp(add(c,[4.7,8.34,17.9]),add(c,[-4.2,8.95,17.3]),s),add(c,[.4,-1.66,1.76]),8,true)
   case 'line':return move([13,4,123],[13,10,101],[2,3,57],8)
   case 'reveal':return move([102,135,282],[-7,161,318],[14,0,11],11)
   default:throw Error('Unknown rig '+rig)
@@ -158,6 +171,8 @@ export function viewMatrix(three,cam,preset,aspect){
  cam.position.fromArray(preset.eye)
  cam.up.fromArray(preset.up??[0,1,0])
  cam.aspect=aspect
+ cam.filmGauge=36
+ cam.filmOffset=preset.shiftX??0
  // A portrait device uses the 20.25 mm side of the 16:9 gate.
  const gate=36/Math.max(1,aspect)
  cam.fov=2*Math.atan(gate/(2*preset.mm))*180/Math.PI

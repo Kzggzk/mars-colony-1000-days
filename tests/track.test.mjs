@@ -56,3 +56,13 @@ test('a free rig can orbit, lock or return to the current shot with true clock',
    if(style==='lock')assert.deepEqual(clipAt(t,frame+20).eye,preset.eye)
  }
 })
+
+test('principal point offsets survive camera export and reject nonfinite optics',()=>{
+ const frame=0,preset=directed(atFrame(frame))
+ const taken=trackFromView(data,{frame,sol:1,views:[{target:'T01',preset}]},'lock',2)
+ assert.equal(taken.origin.shiftX,1.51)
+ assert.deepEqual(clipAt(JSON.parse(JSON.stringify(taken)),30),preset)
+ for(const shiftX of [18.01,-21,Infinity,null,'1.5',NaN]){
+   assert.throws(()=>validateTrack(data,{...taken,origin:{...preset,shiftX}}))
+ }
+})

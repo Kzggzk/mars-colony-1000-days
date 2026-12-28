@@ -709,3 +709,61 @@ if (end >= 700) test('07 | E14 D02 intake, simultaneous crew and food receipt, s
   closeTo(high.days.at(-1).ledger.water.close,difference(90515));
   assert.deepEqual(simulate(700,.93).days,state.days.slice(0,700));
 });
+
+if (end >= 750) test('08A | H09 beds, P08 storage fill and G09 pre-harvest loads, no repeat cargo', () => {
+  const section=state.days.slice(700,750);
+  assert.deepEqual(section.flatMap(d=>d.commissioned.map(id=>[d.sol,id])),
+                   [[706,'H09'],[718,'P08'],[728,'G09'],[742,'L05']]);
+  for(const d of section){
+    const t=d.sol, count=44+[706,718,728,742].filter(day=>day<=t).length;
+    const farms=t<728?8:9, batteries=t<718?7:8, cap=1200*(1+batteries);
+    const {water,food,oxygen,energy}=d.ledger;
+    assert.deepEqual([d.arrivals,d.offline,d.eventIds],[[],[],[]]);
+    assert.deepEqual([d.population,d.beds,d.moduleCount,d.mature],[84,t<706?100:112,count,8]);
+    assert.deepEqual(d.active.filter(id=>id.startsWith('D')),['D01','D02']);
+    assert.equal(d.feasible,true);
+    assert.equal(food.delivered,0);
+    closeTo(food.produced,16*.62*DAY);
+    closeTo(food.close,sol(700).ledger.food.close-(t-700)*68*.62*DAY);
+    closeTo(oxygen.close,1160);
+    closeTo(water.close,2800);
+    closeTo(water.recycled,84*20*.93);
+    closeTo(water.produced,84*20*.07+1.5*farms);
+    closeTo(d.powerLoads.greenhouse,120*farms);
+    closeTo(d.powerLoads.standby,count*6);
+    closeTo(energy.produced,batteries*(34.4*HOUR+114.4));
+    closeTo(energy.close,cap);
+    closeTo(energy.spill,energy.produced-energy.demand-(t===718?1200:0));
+  }
+  closeTo(sol(718).ledger.energy.spill,1348.8139286);
+  closeTo(sol(728).ledger.energy.demand-sol(727).ledger.energy.demand,6+120+1.5*2.2);
+  closeTo(sol(742).ledger.energy.demand-sol(741).ledger.energy.demand,6);
+  const withoutE14=t=>sol(669).ledger.food.close-(t-669)*68*.62*DAY;
+  assert.ok(withoutE14(743)>0 && withoutE14(744)<0);
+  closeTo(withoutE14(750),sol(750).ledger.food.close-5450);
+  assert.deepEqual(simulate(750,.93).days,state.days.slice(0,750));
+});
+
+if (end >= 750) test('08A | greenhouse priority changes water gaps and the binding interval ends at 750', () => {
+  const alt=simulate(750,.90);
+  for(const d of alt.days.slice(700,750)){
+    const farm=d.sol<728?12:13.5;
+    closeTo(d.ledger.water.produced,160);
+    closeTo(d.ledger.water.close,0);
+    closeTo(d.waterGreenhouseUsed,farm);
+    closeTo(d.waterResidentUsed,(160-farm)*10);
+    closeTo(d.ledger.water.shortfall,d.sol<728?200:215);
+    closeTo(d.cumulativeShortfall.water,25075+200*(d.sol-700)+15*Math.max(0,d.sol-727));
+    assert.equal(d.ledger.energy.shortfall,0);
+  }
+  const interval=state.days.slice(263,750);
+  const gross=interval.reduce((sum,d)=>sum+20*d.population,0);
+  const available=1600+interval.reduce((sum,d)=>sum+d.waterCapacity-d.waterGreenhouseUsed,0);
+  assert.deepEqual([gross,available],[570960,53554]);
+  const slack=ticks=>(available*100000-gross*(100000-ticks))/100000;
+  const low=simulate(750,.90620),high=simulate(750,.90621);
+  assert.equal(low.days.find(d=>!d.feasible).sol,750);
+  assert.equal(high.days.at(-1).feasible,true);
+  closeTo(low.days.at(-1).ledger.water.shortfall*(1-.90620),-slack(90620));
+  closeTo(high.days.at(-1).ledger.water.close,slack(90621));
+});

@@ -36,8 +36,21 @@ try{app=createStage(canvas,state)}catch(e){
 }
 const isTest=()=>ui.tab==='test'
 const isFilm=()=>ui.mode==='film'&&!isTest()
+function spaceAxis(){
+ const ticks=Array.from(by('ticks').querySelectorAll('b'))
+ for(const b of ticks)b.style.visibility=''
+ const shown=ticks.map(b=>[b,b.getBoundingClientRect()]).filter(([,r])=>r.width)
+ if(shown.length<3)return
+ let edge=shown[0][1].right
+ const last=shown.at(-1)[1].left
+ for(const [b,box] of shown.slice(1,-1)){
+   if(box.left-edge<10||last-box.right<10)b.style.visibility='hidden'
+   else edge=box.right
+ }
+}
 function resize(){
  if(ui.recording)return
+ spaceAxis()
  const r=stage.getBoundingClientRect(),scale=Math.min(2,devicePixelRatio||1,2260/Math.max(r.width,1),1490/Math.max(r.height,1))
  app.resize(Math.max(4,Math.round(r.width*scale/2)*2),Math.max(4,Math.round(r.height*scale/2)*2))
  draw()
@@ -51,7 +64,7 @@ by('ticks').innerHTML=axis.map((d,i)=>`<b style="left:${i===axis.length-1?100:fr
 by('marks').innerHTML=state.events.map(e=>`<button style="left:${100*frameOf(e.start)/max}%;--tint:${kinds[e.kind][1]}" title="${e.id} · Sol ${e.start} · ${e.title}" aria-label="${e.id} ${e.title}" data-event="${e.id}"><i></i></button>`).join('')
 let panelHash=''
 function panel(reset=false,force=false){
- const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent,ui.tab==='object'&&['D','P'].includes(ui.id[0])&&!ui.member?ui.frame:''].join('/')
+ const key=[ui.tab,ui.loop,ui.id,ui.member?.id,ui.rate,ui.day.sol,ui.runningEvent,ui.tab==='object'&&['D','P','T'].includes(ui.id[0])&&!ui.member?ui.frame:''].join('/')
  if(!force&&key===panelHash)return
  const p=by('panel'),scroll=reset?0:p.scrollTop,old=by('rate'),focus=document.activeElement
  const hadFocus=p.contains(focus),idx=hadFocus?[...p.querySelectorAll('button,input')].indexOf(focus):-1
@@ -162,7 +175,7 @@ function draw(){
     if(ui.id!==expected){ui.id=expected;ui.mode=onboard?'section':'inspection';ui.free=null}
  }
  if(isTest()&&!ui.id.startsWith('I')){ui.id=d.active.find(x=>x.startsWith('I'))??ui.id}
- const rec=app.draw(ui.frame,{mode:ui.mode,selected:ui.id,member:ui.member?.id,free:ui.free,compare:isTest()?ui.variant:null,film:ui.mode==='film'})
+ const rec=app.draw(ui.frame,{mode:ui.mode,selected:ui.id,member:ui.member?.id,free:ui.free,compare:isTest()?ui.variant:null,film:ui.mode==='film'||(ui.mode==='free'&&ui.id==='T01')})
  const v=rec.views[0],film=isFilm(),multi=ui.mode==='multi'
  document.body.classList.toggle('filming',film)
  document.body.classList.toggle('multiple',multi||isTest())
@@ -420,6 +433,12 @@ document.addEventListener('click',e=>{
    if(ui.tab!=='object')showTab('object',{keep:true})
    else draw()
  }
+ else if(a.mirror){
+   const sol=+a.mirror
+   if(!state.days[sol-1])return
+   pause();ui.shot=null;ui.member=null;ui.id='T01';ui.locked=true
+   ui.frame=frameOf(sol,1);ui.mode='free';ui.free=directed(atFrame(71));draw()
+ }
  else if(a.scope){
    const c=atFrame(+a.scope)
    if(c.frame>max||!state.days[c.sol-1]?.active.includes(c.shot.target))return
@@ -519,6 +538,7 @@ window.addEventListener('hashchange',route)
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();pause();notice('图形上下文已丢失，重新载入后可用时间码回到当前帧。',18000)})
 resize()
 new ResizeObserver(resize).observe(stage)
+new ResizeObserver(spaceAxis).observe(by('transport'))
 showTab('life')
 route()
 visible(by('loading'),false)

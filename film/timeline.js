@@ -96,6 +96,10 @@ export const shots=spans.flatMap(s=>s.id==='15'?[
 ]:s.id==='30'?[
   {...s,id:'30A',last:2350,end:2351/FPS,rig:'roster',mm:35,title:'12 名新成员',why:'从仓内约束位看 12 人与空余的 4 席，核对名单。'},
   {...s,id:'30B',first:2351,start:2351/FPS,rig:'verge',mm:33,title:'第 84 位居民',why:'切到灯带旁，先见脚下余隙，再看接地和卸货。'}
+]:s.id==='31'?[
+  {...s,hi:705,last:2419,end:2420/FPS,title:'旧住区的边界',why:'沿 H06 向南看，保留旧驻地的排列和下一处空地。'},
+  {...s,id:'31B',lo:706,hi:727,first:2420,last:2442,start:2420/FPS,end:2443/FPS,target:'H09',rig:'newBerth',mm:33,title:'第 112 张床',why:'投运日切到新增 H09 的双排铺位，参照上期的常住舱。'},
+  {...s,id:'31C',lo:728,first:2443,start:2443/FPS,target:'G09',rig:'nursery',mm:33,title:'要再等 35 日',why:'从一排新床切到一排新苗，试种期已经开始用电，追到第一批庄稼成熟。'}
 ]:s.id==='09'?[
   {...s,id:'09A',hi:105,last:650,end:651/FPS,rig:'residents',target:'H01',mm:33,title:'12 人在地面',why:'第一批新成员在 H01 门廊聚齐，装货声延续至场内。'},
   {...s,id:'09B',lo:106,hi:134,first:651,last:695,start:651/FPS,end:696/FPS,rig:'bunks',target:'H02',mm:36,title:'空出的 12 张床',why:'剖开 H02，左右各两列三层铺位。先有床位，人员随后抵达。'},
