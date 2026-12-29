@@ -1,0 +1,322 @@
+{
+  "status": "PASS",
+  "source": {
+    "count": 599,
+    "table": "f915e44669ddcd7d2e6b25af0dcffbc8d572004df59938ea1b031eabfc7fa147",
+    "files": {
+      "red-day-source.zip": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+      "red-day-offline-deps.zip": "47d1089fa1c49da20fb6f48579a74b2698825a37f3ba13f99e65a97c892df237",
+      "red-day-editorial.zip": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f",
+      "red-day-tracks.zip": "af453152282e0f040585725c36cc61ca7877d409ccebcbe4df199756614179b7",
+      "赤昼-离线演示器.html": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415"
+    }
+  },
+  "networkUsed": false,
+  "ffmpeg": "ffmpeg version 7.1",
+  "camera": {
+    "track": {
+      "schema": "sol1000.camera.1",
+      "start": 2252,
+      "last": 2299,
+      "id": "P07",
+      "origin": {
+        "eye": [
+          152,
+          11,
+          44
+        ],
+        "at": [
+          136,
+          1.8,
+          24
+        ],
+        "focus": 27.21470190907848,
+        "mm": 28,
+        "aperture": 6,
+        "section": false
+      },
+      "style": "orbit",
+      "seed": 240919,
+      "fps": 24,
+      "sol": 636,
+      "tc": "00:01:33:20"
+    },
+    "trackSHA256": "12def4a12cbeaddddb3f8a2d32a128abaa859d1f73d893399b1e4af0cabcbb60",
+    "trackOriginTCFromJSON": true,
+    "webCodecs": null,
+    "webExportSHA256": "c74ee06bb64a027275595ab113b80ab44687d40bd68a0960fab5309a0bc0cba7",
+    "browserFormat": "1280x720 24p; browser audio intentionally omitted",
+    "replacementTMCD": "00:01:33:20",
+    "normalizedSHA256": "e561373e77e608ea23cc8a9aa8a6a9fbbb513b15165e7347c11953f3ae7a2c45",
+    "normalizeFilter": "colorspace=all=bt709:range=tv:format=yuv420p,scale=1920:1080:flags=lanczos,setsar=1"
+  },
+  "range": {
+    "start": 2252,
+    "startTC": "00:01:33:20",
+    "last": 2299,
+    "outExclusive": 2300,
+    "outExclusiveTC": "00:01:35:20",
+    "firstAudioSample": 4504000,
+    "endAudioSampleExclusive": 4600000
+  },
+  "timeline": {
+    "Mars-Edit": {
+      "V1clips": 94,
+      "originalCutsPreserved": 92,
+      "V2clipsUnchanged": 92,
+      "unchangedWAV": [
+        "dialogue",
+        "foley",
+        "ambience",
+        "score"
+      ],
+      "replacement": [
+        {
+          "shot": "28C",
+          "record": [
+            2252,
+            2256
+          ],
+          "media": [
+            0,
+            4
+          ]
+        },
+        {
+          "shot": "29A",
+          "record": [
+            2256,
+            2270
+          ],
+          "media": [
+            4,
+            18
+          ]
+        },
+        {
+          "shot": "29B",
+          "record": [
+            2270,
+            2300
+          ],
+          "media": [
+            18,
+            48
+          ]
+        }
+      ],
+      "sourceRate": 24,
+      "durationFrames": 3456,
+      "sourceSHA256": "dd4fd22ea09335b0e0fb0e3b9c86d5425663ec2838e82008b79f6757af72406c",
+      "reconformedSHA256": "30136bb0d6d3f0eeb647c0610de721aa088c0cc1e50fc6101fd916ef27b28bbc"
+    },
+    "Mars-Mix": {
+      "V1clips": 94,
+      "originalCutsPreserved": 92,
+      "V2clipsUnchanged": 92,
+      "unchangedWAV": [
+        "mix"
+      ],
+      "replacement": [
+        {
+          "shot": "28C",
+          "record": [
+            2252,
+            2256
+          ],
+          "media": [
+            0,
+            4
+          ]
+        },
+        {
+          "shot": "29A",
+          "record": [
+            2256,
+            2270
+          ],
+          "media": [
+            4,
+            18
+          ]
+        },
+        {
+          "shot": "29B",
+          "record": [
+            2270,
+            2300
+          ],
+          "media": [
+            18,
+            48
+          ]
+        }
+      ],
+      "sourceRate": 24,
+      "durationFrames": 3456,
+      "sourceSHA256": "6ccad2f49a684cccda03f676d0e8639a93dfc34d0b8ca635881f9528fcee98fd",
+      "reconformedSHA256": "36fd2d800f1473f02a1f579ff6e0958a70684dcdc4548043ce46923fdefe9a74"
+    }
+  },
+  "unfilteredPackets": {
+    "packetOrder": [
+      "picture",
+      "mix",
+      "dialogue",
+      "foley",
+      "ambience",
+      "score"
+    ],
+    "unfilteredCounts": [
+      3456,
+      6750,
+      6750,
+      6750,
+      6750,
+      6750
+    ],
+    "unfilteredEndExclusivePTS": [
+      6912000,
+      6912000,
+      6912000,
+      6912000,
+      6912000,
+      6912000
+    ],
+    "gapCount": 0,
+    "overlapCount": 0,
+    "timeBase": "1/48000"
+  },
+  "video": {
+    "pictures": 3456,
+    "timeBase": "1/48000",
+    "dtsEqualsPts": true,
+    "step": 2000,
+    "durationSeconds": 144,
+    "width": 1920,
+    "height": 1080,
+    "pixelFormat": "yuv420p",
+    "sourceSHA256": "c7166539313f89ee5a66ed546a8dea9a8cb4edd474bae438ec74eb605e65fb16",
+    "titlesUnchangedSHA256": "feb1c612e406773be82a19e8cf5b9b86396459972fb6ab5dfceb38edb052a3af",
+    "before": "64d2245d54c20cf8081955245eaed34fbdc5a60459ae344945e99d715a1f75b9",
+    "after": "608759117a2d3f3ade1d2ec770fc6763caf8461ae2ea9c62f840a2b761f4fab7",
+    "otioPrediction": "608759117a2d3f3ade1d2ec770fc6763caf8461ae2ea9c62f840a2b761f4fab7",
+    "outsideCount": 3408,
+    "outsideChanged": 0,
+    "outsideOriginal": "983aa3a6cc5495d1edd4a67c87fe197bc889b979c4b08b30431a49901ea15231",
+    "outsideReturned": "983aa3a6cc5495d1edd4a67c87fe197bc889b979c4b08b30431a49901ea15231",
+    "newFrameCount": 48,
+    "newFrameDeltaCount": 48,
+    "normalizedCameraPixels": "25f4b5aa1979ef8c0d4c1b0d4b777bf1d7504ec07699b597e58f9b3e0f49e811",
+    "insertPixels": "25f4b5aa1979ef8c0d4c1b0d4b777bf1d7504ec07699b597e58f9b3e0f49e811",
+    "mismatchCount": 0,
+    "boundaryFrames": [
+      {
+        "f": 2251,
+        "tc": "00:01:33:19",
+        "sol": 636,
+        "shot": "28C",
+        "source": "media/Colony-HD.mp4",
+        "decodedIndex": 2251,
+        "original": "1d788d81bd9a04d3092dda23dbd0642cbd0cda1d1d179107e521185860c6c2e4",
+        "actual": "1d788d81bd9a04d3092dda23dbd0642cbd0cda1d1d179107e521185860c6c2e4"
+      },
+      {
+        "f": 2252,
+        "tc": "00:01:33:20",
+        "sol": 636,
+        "shot": "28C",
+        "source": "media/Pickup.mov",
+        "decodedIndex": 0,
+        "original": "0bb8a7d9c0e7e3947bf8355b6204ca0f88d2bdda574c9287aeaf68b8a07555f8",
+        "actual": "0178aa612523ad4e0b68e83354d818bbea6912e73cdc24a71cf0c76afbfa9098"
+      },
+      {
+        "f": 2299,
+        "tc": "00:01:35:19",
+        "sol": 646,
+        "shot": "29B",
+        "source": "media/Pickup.mov",
+        "decodedIndex": 47,
+        "original": "b0c4b4c513fbec88252781eb7edc324dd58832bde29a386d6d519402395a8cfe",
+        "actual": "5db01211107828fe02f491eaed53715a15a5cd596d15cae747d31d41e8bf7716"
+      },
+      {
+        "f": 2300,
+        "tc": "00:01:35:20",
+        "sol": 647,
+        "shot": "29B",
+        "source": "media/Colony-HD.mp4",
+        "decodedIndex": 2300,
+        "original": "fea89f93a2a4e205cd5b63b868fbb16088dc6031e2de030d93935bc783bf1f13",
+        "actual": "fea89f93a2a4e205cd5b63b868fbb16088dc6031e2de030d93935bc783bf1f13"
+      }
+    ]
+  },
+  "sound": {
+    "rate": 48000,
+    "channels": 2,
+    "bits": 24,
+    "block": 2000,
+    "blocksPerTrack": 3456,
+    "samplesPerChannel": 6912000,
+    "tracks": {
+      "mix": {
+        "wavSHA256": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+        "sourceBlocksSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1",
+        "movieBlocksSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1",
+        "wrongBlocks": 0,
+        "startPTS": 0,
+        "endExclusivePTS": 6912000,
+        "editBlocksSHA256": "38ae865ed0d4c25dc323a9a85a0da2fb3ceace7a4b9267aa94cc66b42e54095d"
+      },
+      "dialogue": {
+        "wavSHA256": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+        "sourceBlocksSHA256": "a6dc95545f9eb8c62c85a3277a31cf078adb7995f63c94fc26d976427c2fd36a",
+        "movieBlocksSHA256": "a6dc95545f9eb8c62c85a3277a31cf078adb7995f63c94fc26d976427c2fd36a",
+        "wrongBlocks": 0,
+        "startPTS": 0,
+        "endExclusivePTS": 6912000,
+        "editBlocksSHA256": "23c144abb8717f03ab0cf900dcef86cccbcf4da10dfef31e4ad61ed431d47b85"
+      },
+      "foley": {
+        "wavSHA256": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+        "sourceBlocksSHA256": "4e0cffc251c1fb7d983f7ed98ecff1007eb77f94e5fa809348a7e9fca09c1d69",
+        "movieBlocksSHA256": "4e0cffc251c1fb7d983f7ed98ecff1007eb77f94e5fa809348a7e9fca09c1d69",
+        "wrongBlocks": 0,
+        "startPTS": 0,
+        "endExclusivePTS": 6912000,
+        "editBlocksSHA256": "ca7e1c935e5d64348b717f4ead2579e8c0c24347130ca1d36f7eadbbb95b7519"
+      },
+      "ambience": {
+        "wavSHA256": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+        "sourceBlocksSHA256": "462d076a328b85405d31d72f8ac9e5f905929cce7c73d96b2fe8e33fd2657e30",
+        "movieBlocksSHA256": "462d076a328b85405d31d72f8ac9e5f905929cce7c73d96b2fe8e33fd2657e30",
+        "wrongBlocks": 0,
+        "startPTS": 0,
+        "endExclusivePTS": 6912000,
+        "editBlocksSHA256": "4ec6ca3abd60ef9d7bdf912d5cd9a04c8eff4e1f65acc1f3392230cdb0ef0409"
+      },
+      "score": {
+        "wavSHA256": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+        "sourceBlocksSHA256": "673e9fb154936868decc493d2c6212d9b78c5086ba8f3bd29950b3d1faee64b4",
+        "movieBlocksSHA256": "673e9fb154936868decc493d2c6212d9b78c5086ba8f3bd29950b3d1faee64b4",
+        "wrongBlocks": 0,
+        "startPTS": 0,
+        "endExclusivePTS": 6912000,
+        "editBlocksSHA256": "b9f476598fb33f7a1836222e48f1962184492d82e886d1dfcf16681032376d9f"
+      }
+    },
+    "clipAudioUsed": false,
+    "editMixModesMutuallyExclusive": true
+  },
+  "acceptanceMovie": {
+    "name": "check.mov",
+    "bytes": 1633846277,
+    "sha256": "a0a3da087c56f99c4e0c5f294143115f92f70e34476fd575339f5598d5262e2e",
+    "tmcd": "00:00:00:00",
+    "purpose": "verification only, V1 rendered, V2 retained unflattened, five reference PCM tracks, mix default"
+  },
+  "limits": "HD proxy reconform. OTIO route read back from JSON; no DCC import or 4K relink. Source transfer is converted to Rec.709 for timeline comparison.",
+  "hashRecipe": "SHA-256 of lines each containing decimal ordinal, ASCII space, SHA-256 of decoded packet and LF; all collections indexed locally from zero."
+}

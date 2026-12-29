@@ -1,0 +1,132 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><title>赤昼 · 同一秒，换一个机位</title>
+<style>
+:root{--bg:#f6f3ec;--ink:#202523;--mute:#5a605e;--rule:#d4d1c6;--rust:#a83d21;--green:#12564f;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.56 -apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}main{max-width:1360px;margin:auto;padding:clamp(15px,3vw,44px)}
+header,.flex,.title,.controls,.rail,.row,.options{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header{border-top:3px solid var(--ink);padding:12px 0 8px;font-size:13px;letter-spacing:.04em}header b{font:700 13px var(--mono);color:var(--rust);letter-spacing:.1em}header b:before{content:'';display:inline-block;background:var(--rust);width:11px;height:11px;margin-right:10px;border-radius:50%;vertical-align:-1px}
+h1{font-size:clamp(27px,3vw,46px);line-height:1.28;letter-spacing:-.03em;margin:12px 0 5px}h2{font-size:22px;margin:0 0 7px}p{margin:4px 0 12px}.muted,small{color:var(--mute)}.tc{font:600 clamp(22px,2.4vw,34px)/1.3 var(--mono);color:var(--green);letter-spacing:-.06em}.title>div:last-child{text-align:right}
+.screen{width:100%;overflow:hidden;position:relative}.duo.meter #new{transform-origin:0 0;transform:translate(50%,50%) scale(4) translate(-34.5%,-70%)}.duo.meter figure+figure .screen::after{content:'f2270 · 局部 4×';position:absolute;right:8px;top:8px;padding:3px 7px;background:#152724cf;color:#fff;font:12px/1.5 var(--mono);pointer-events:none}#meter[aria-pressed=true]{color:white;background:var(--green)}#duo{scroll-margin:8px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 0}figure{min-width:0;margin:0}canvas{display:block;width:100%;aspect-ratio:16/9;background:#211e1a}figcaption{display:flex;justify-content:space-between;align-items:baseline;color:#fdf9ef;background:#202523;padding:7px 12px;gap:8px;font-size:13px}figcaption small{color:#dfdbd3;font-family:var(--mono);white-space:nowrap}figure+figure figcaption{background:var(--green)}
+button,input,select,summary{touch-action:manipulation;font:inherit;cursor:pointer}button,select{border:1px solid #c9c6bb;border-radius:5px;background:transparent;color:var(--ink);padding:7px 13px;min-height:40px;white-space:nowrap}
+button:hover,button.active,select:hover{background:#e7e2d7}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #257c78;outline-offset:2px}.cta{background:var(--rust);color:#fff;border-color:var(--rust);font-weight:600}.cta:hover{background:#82351f}
+.controls{gap:8px;padding:8px 0 13px;border-bottom:1px solid var(--rule)}.row,.options{gap:7px;justify-content:flex-start}.row button{font-size:14px}.rail{padding:13px 0 0;gap:0}.bar{margin-top:7px;height:26px;position:relative;display:grid;grid-template-columns:1fr 2fr 1fr;gap:1px;align-items:center}.bar div{height:7px;background:#c9c5b9}.bar div:nth-of-type(2){background:#b24c27}
+input[type=range]{position:absolute;display:block;inset:0;top:0;margin:0;width:100%;height:26px;appearance:none;-webkit-appearance:none;background:transparent;accent-color:#202523}input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:6px;height:22px;background:var(--ink);border:1px solid var(--bg);box-shadow:0 0 0 1px #202523;border-radius:1px}input[type=range]::-moz-range-thumb{height:22px;width:6px;border-radius:1px;background:var(--ink);border:1px solid var(--bg)}.rulers{display:grid;grid-template-columns:1fr 2fr 1fr;text-align:center;color:var(--mute);font-size:12px}.rulers span:nth-child(2){color:var(--rust);font-weight:650}
+#frame,#readout,#cut{font:600 14px var(--mono)}#cut{color:var(--rust)}.jump{margin:14px 0 24px;display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.jump button{white-space:normal;text-align:left;line-height:1.5;background:#fbfaf6}.jump button:hover,.jump button.active{background:#e8ede8;border-color:#37625e}.jump span{display:block;font:12px var(--mono);color:var(--mute);margin-bottom:2px}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:42px;border-top:2px solid;padding-top:17px}.notes p{max-width:43em;margin-bottom:14px}.notes a,footer a{color:var(--green);font-weight:600;text-underline-offset:3px}code{font-family:var(--mono);overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#eae6dd;padding:12px;font-size:13px;overflow-wrap:anywhere}details{border-top:1px solid var(--rule);margin-top:14px}summary{padding:12px 0;font-weight:650}.hint{color:var(--green);font-size:13px}footer{padding:18px 0 0;margin-top:20px;border-top:1px solid var(--rule);color:var(--mute);font-size:13px}#warn{color:var(--rust)}.off{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}figure+figure #newname{color:white}
+@media(min-width:821px){.duo.one{grid-template-columns:1fr;max-width:920px;margin:14px auto 0}.duo.one figure:first-child{display:none}}
+@media(max-width:820px){.title{gap:6px}.title>div:last-child{display:flex;gap:12px;text-align:left;align-items:center}.jump{grid-template-columns:repeat(3,1fr)}.notes{grid-template-columns:1fr;gap:15px}.controls{align-items:start}.duo{grid-template-columns:1fr;gap:5px}.duo.one figure:first-child{display:none}.duo figure{width:100%;max-width:min(66vh,650px);margin:0 auto}.duo.one figure{max-width:none}figcaption{padding:4px 8px}.title p{margin-bottom:2px}.tc{font-size:19px}header{font-size:12px}.muted{font-size:13px}}
+@media(max-width:500px){.title h1{font-size:26px;margin:7px 0}.title>div:last-child{width:100%;justify-content:space-between}.rail{font-size:12px;gap:4px}#cut,#readout,#frame{font-size:12px}.jump button,button,select{font-size:13px;padding:6px 8px}.jump{gap:4px;margin:10px 0 15px}.row,.options{gap:5px}.controls{padding-bottom:8px}.muted{font-size:12px}.notes p{font-size:14px}main{padding:12px}.duo{margin-top:8px}}
+</style></head>
+<body><main>
+<header><b>SOL 1000 &nbsp; / &nbsp; P07</b><span>赤昼　·　剪辑复验　 /　24 fps</span></header>
+<div class="title"><div><h1>同一秒，换一个机位</h1><p class="muted">从储电表切到整座电站。只换 48 帧画面，原声不断。</p></div>
+<div><div class="tc" id="tc">00:01:34:14</div><span id="frame">f2270</span></div></div>
+<video class="off" preload="auto" playsinline id="video" src="__VIDEO__"></video>
+<div class="duo" id="duo">
+<figure><figcaption><b>原片　/　画面轨 V1</b><small id="shot">29B</small></figcaption><canvas aria-label="原始镜头" width="960" height="540" id="orig"></canvas></figure>
+<figure><figcaption><b id="newname">新机位　/　P07 环绕</b><small id="cutframe"></small></figcaption><div class="screen"><canvas aria-label="接回后的镜头" width="960" height="540" id="new"></canvas></div></figure>
+</div>
+<p id="warn" role="status" hidden></p>
+<div class="rail"><span id="readout"></span><span id="cut"></span></div>
+<div class="bar"><div></div><div></div><div></div><input type="range" aria-label="原片帧号" min="2228" max="2323" step="1" value="2270" id="scrub"></div>
+<div class="rulers"><span>接入前 1 秒</span><span>新机位 2 秒</span><span>接回后 1 秒</span></div>
+<div class="controls"><div class="row">
+<button id="play" class="cta">从头看 4 秒</button><button id="back" aria-label="上一帧">−1 帧</button><button id="forward" aria-label="下一帧">+1 帧</button><button id="replay">重播</button></div>
+<div class="options"><button id="audio" aria-pressed="false">静音</button><select id="speed" aria-label="播放速度"><option value=".25">0.25 倍</option><option value=".5">0.5 倍</option><option value="1" selected>原速</option></select><button id="mode" aria-pressed="false">只看新机位</button><button id="meter" aria-pressed="false">电表特写</button></div></div>
+<div class="jump" id="jump">
+<button data-f="2251"><span>f2251</span>接入前一帧</button><button data-f="2252"><span>f2252</span>新机位首帧</button><button data-f="2256"><span>f2256</span>供电恢复日</button><button data-f="2270"><span>f2270</span>对照表盘</button><button data-f="2299"><span>f2299</span>新机位末帧</button><button data-f="2300"><span>f2300</span>回到原片</button>
+</div>
+<div class="notes">
+<section><h2>读数相同，视野不同</h2>
+<p>停在 f2270，第 637 日。原镜头能辨认电表上的 <b>7,474.6 kWh</b>，环绕镜头能看到光伏阵列、后排温室和发射坪。两边都取这一天的日末储电。这个数字无法告诉你当天几点恢复供电。</p>
+<p>手机上点“电表特写”可放大环绕镜头中的电表。按左右方向键逐帧检查。接入点为 <code>00:01:33:20</code>，出点为 <code>00:01:35:20</code>。出点这一帧已回到原片。接片横跨 28C、29A、29B，各覆盖 4、14、30 帧。</p>
+<p class="muted">这里同步播放同一个有声对照文件。画面取两版 1080p 代理，每幅缩到 960 × 540。原混音只播 1 次。字幕层留在剪辑工程里，便于检查实物读数。</p></section>
+<section><h2>自己换一段</h2><p>在离线演示器选时刻和机位，保持设置不变，先导出轨迹 JSON，再导出 MP4。用 JSON 里的 <code>start</code> 对齐原片，<code>last + 1</code> 接回。关闭新片段自带的音频。</p>
+<p>实测成片共 3,456 帧。替换区外的 3,408 帧解码像素完全相同。5 条音轨共核对 17,280 个采样块，差异为 0。已核对时间线文件和 HD 代理，未验证商业剪辑软件导入或 4K 回套。</p>
+__LINKS__</section></div>
+<details><summary>两份研究页为何有不同的文件摘要</summary>
+<p>初版风尘文档的一条本地链接从 <code>sol-0900/weather.json</code> 更新为 <code>../evidence/09/weather.json</code>。两版研究页都能重建。23 项输入只变了这个文档的摘要，51 条资料卡和 7 张导出表相同。</p>
+<p>水回收率降到 91.012% 时，2.2848 kg 指末日净补水缺口。换算成居民用水未满足量为 25.4206 kg。补给对照只撤第 872 日干粮，保留当日 16 名新成员。逐日记录在 <code>analysis/samples/cargo-E16-0.tsv</code>，<code>cargo.csv</code> 按批汇总。</p>
+</details>
+<footer>模拟重建　·　时码从第 0 帧起算　·　演示区间 [2228, 2324)　·　原始轨迹和两套可编辑时间线见接片与复算包。</footer>
+</main>
+<script>
+'use strict';
+const M=__DATA__;
+const $=id=>document.getElementById(id), video=$('video'), cells=[...document.querySelectorAll('canvas')].map(x=>x.getContext('2d',{alpha:false})), keys=[...document.querySelectorAll('[data-f]')];
+const first=M.sourceFrames[0], last=M.sourceFrames[1]-1;
+let shown=2270, pristine=true, seekAt=null;
+function centerView(){
+ const el=$('duo'),view=el.getBoundingClientRect();
+ if(view.top<0||view.bottom>innerHeight||innerWidth<=820)el.scrollIntoView({block:'start',behavior:'instant'})
+}
+function meter(value){
+ $('duo').classList.toggle('meter',value);
+ $('meter').setAttribute('aria-pressed',String(value));
+ $('meter').textContent=value?'还原画面':'电表特写'
+}
+function single(value){
+ $('duo').classList.toggle('one',value);
+ $('mode').setAttribute('aria-pressed',String(value));
+ $('mode').textContent=value?'双画面对照':'只看新机位';
+}
+const bound=f=>Math.max(first,Math.min(last,Math.round(f)));
+const format=x=>x.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+const paint=f=>{
+ if(video.readyState<2||video.seeking)return;
+ shown=bound(f); const data=M.frames[shown-first], live=shown>=2252&&shown<2300;
+ cells.forEach((ctx,i)=>ctx.drawImage(video,i*960,0,960,540,0,0,960,540));
+ $('tc').textContent=data.tc; $('frame').textContent='f'+shown; $('shot').textContent=data.shot;
+ $('newname').textContent=live?'新机位　/　P07 环绕':'原镜头　/　'+data.shot;
+ $('cutframe').textContent=live?(shown-2251)+' / 48':'V1';
+ $('cut').textContent=live?'替换中':shown<2252?'接入前':'已接回';
+ $('readout').textContent='Sol '+data.sol+'　日末储电 '+format(data.energy)+' kWh';
+ $('scrub').value=shown;
+ keys.forEach(b=>b.classList.toggle('active',+b.dataset.f===shown));
+};
+const now=()=>bound(first+Math.floor(video.currentTime*24+0.0002));
+function warning(message){$('warn').textContent=message;$('warn').hidden=false}
+function refresh(){ $('play').textContent=!video.paused?'暂停':pristine?'从头看 4 秒':shown===last?'从头播放':'继续播放' }
+function seek(n,initial=false){
+ if(!initial)pristine=false;
+ if(n!==2270)meter(false);
+ video.pause();seekAt=bound(n);
+ video.currentTime=(seekAt-first+0.25)/24;refresh()
+}
+video.addEventListener('loadedmetadata',()=>{if(Math.abs(video.duration-4)>.00001||video.videoWidth!==1920||video.videoHeight!==540)warning('对照片尺寸或时长异常。'); if(pristine)seek(2270,true)},{once:true});
+video.addEventListener('error',()=>warning('无法解码 H.264 对照片。请使用桌面版 Chrome 打开完整文件。'));
+video.addEventListener('seeked',()=>{if(!video.seeking){paint(seekAt??now());seekAt=null;refresh()}});
+video.addEventListener('loadeddata',()=>{if(!video.seeking&&seekAt===null)paint(now())});
+video.addEventListener('play',refresh);
+video.addEventListener('pause',()=>{if(!video.seeking&&seekAt===null)paint(now());refresh()});
+video.addEventListener('ended',()=>{paint(last);refresh()});
+if(video.requestVideoFrameCallback){
+ const draw=(_,d)=>{if(!video.paused&&!video.seeking)paint(first+Math.round(d.mediaTime*24));video.requestVideoFrameCallback(draw)};
+ video.requestVideoFrameCallback(draw)
+}else{const draw=()=>{if(!video.paused)paint(now());requestAnimationFrame(draw)};draw()}
+function play(fromTop=false){
+ meter(false);
+ if(!fromTop&&!video.paused){video.pause();return}
+ if(pristine||fromTop||shown===last||video.ended){seekAt=null;video.currentTime=0}
+ pristine=false; video.play().catch(e=>{if(e.name!=='AbortError')warning('播放受限。请点击重播。')})
+}
+$('scrub').oninput=e=>seek(+e.target.value); keys.forEach(b=>b.onclick=()=>{meter(false);seek(+b.dataset.f);centerView()});
+$('back').onclick=()=>seek((seekAt??shown)-1); $('forward').onclick=()=>seek((seekAt??shown)+1);
+$('play').onclick=()=>play(); $('replay').onclick=()=>play(true);
+$('speed').onchange=e=>video.playbackRate=+e.target.value;
+$('audio').onclick=e=>{video.muted=!video.muted;e.target.textContent=video.muted?'打开声音':'静音';e.target.setAttribute('aria-pressed',String(video.muted))};
+$('mode').onclick=()=>{meter(false);single(!$('duo').classList.contains('one'));centerView()};
+$('meter').onclick=()=>{
+ const enabled=!$('duo').classList.contains('meter');
+ if(enabled){seek(2270);single(true)}
+ meter(enabled);centerView()
+};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek((seekAt??shown)+(e.key==='ArrowRight'?1:-1))}
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();play()}
+});
+if(video.readyState>=1&&pristine)seek(2270,true);
+</script></body></html>

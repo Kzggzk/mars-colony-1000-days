@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "inventory": "f915e44669ddcd7d2e6b25af0dcffbc8d572004df59938ea1b031eabfc7fa147",
+  "sourceCommit": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+  "originalDocumentCommit": "a42304dc7ef3b34bcf09b38b0f87e84c270ee11d",
+  "published": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+  "rebuiltCurrent": "b480e05da699190c62e1c2fb472f09715b93c81c2c27e5a5f70352725c95a2ed",
+  "inputsChecked": 23,
+  "singleDifference": {
+    "file": "docs/DUST.md",
+    "original": "611ad7908067569084985c79bbd797b2dfc5b224e9261b6bb483b7dfd2df3d69",
+    "source": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb",
+    "referenceBefore": "sol-0900/weather.json",
+    "referenceAfter": "../evidence/09/weather.json",
+    "linkTargetSHA256": "b1a2e6be76d6412dfabe67eba39a643e836b1a75307aaf07ffcb9bcb0a28ed96"
+  },
+  "identicalSourceCards": 51,
+  "identicalTables": {
+    "ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "cargo.csv": "893d440cc6f3b08cf52b709c7f22835ad84222fa285a230bedbb8798b944a5d7",
+    "whole-batches.csv": "778a10863e27e5dc5fcfc777c768132fff54bb5464879d0f377050a5cef22d4f",
+    "water-bounds.csv": "263f0d7d0eed1df92ba72cf429d66ab2b34b193b4e049a74f1117546c31e813b"
+  },
+  "sampleCopies": {
+    "analysis/samples/cargo-E16-0.tsv": "f32cd978e0cc86e5b214aa9ed2daad9018cbfe14e0c4a629a73cab8b944879b2",
+    "analysis/samples/cargo-E16-475.tsv": "0aec4a877c4cb35a96fb4d21d332d25a4a60bf022f40b32d2cffe0bcbc576aa2",
+    "analysis/samples/cargo-E16-476.tsv": "e44497a2babcef14932ce929e887f69ebe3ddd6e4831ce90c3a1d7b90f70748b",
+    "analysis/samples/index.tsv": "add693bc3a939eaf2b55e260cfa50775a6eca343f3a7cbb643681f232dd7e361",
+    "analysis/samples/receipt.json": "c6690a387eb5fffa2331907a8873844efe8262790ef59018028726228abee207",
+    "analysis/samples/restore-644.tsv": "43ffc728933c63d00231002ed3811e3554cd81a4ab7a187e7af305df4f4a5263",
+    "analysis/samples/restore-645.tsv": "70fb50be91090ef06e11a61d9b11e318a21c91ffbb25bc3a42af25adff7cf3bf",
+    "analysis/samples/water-90.tsv": "9ede949cd836988f2ed96f322b1858fe8d09cee663531f9cd68750515ed82f2d",
+    "analysis/samples/water-91.012.tsv": "c2019b30fe57baffcbd207b793bb2b5c72cd3394f4582b57d2e82129544334a2",
+    "analysis/samples/water-91.013.tsv": "c4e6e98ab0000a0386f0a3bfa766bcf8dc9964b6d771763856693c9adba3f3db"
+  },
+  "guideOnlyLine": [
+    96
+  ],
+  "originalDocumentRestored": true
+}

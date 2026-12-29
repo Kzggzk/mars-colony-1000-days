@@ -1,0 +1,27 @@
+{
+  "schema": "sol1000.camera.1",
+  "start": 2252,
+  "last": 2299,
+  "id": "P07",
+  "origin": {
+    "eye": [
+      152,
+      11,
+      44
+    ],
+    "at": [
+      136,
+      1.8,
+      24
+    ],
+    "focus": 27.21470190907848,
+    "mm": 28,
+    "aperture": 6,
+    "section": false
+  },
+  "style": "orbit",
+  "seed": 240919,
+  "fps": 24,
+  "sol": 636,
+  "tc": "00:01:33:20"
+}

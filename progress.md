@@ -30,4 +30,5 @@
 |P05|12 座温室两端重接。横版、竖版各 3,456 帧重新核验。汇报片 720 帧|[装配](evidence/release/geometry/installation.json) · [底片](evidence/release/plates) · [汇报](evidence/release/brief) · 转独立验片、压包与公开下载复核|
 |P06 · 3e97d2a|4 个离线入口、授权和计量首发。已独立复审 7 部长片和 30 秒汇报|[审片记录](evidence/release/final-review/REPORT.md) · [交接复查](evidence/release/handoff/FINDINGS.md) · 转独立解包和复印|
 |P07 · 04ad971|解包复印两组 3,456 帧，先交 4K 有字与手机竖版。无字版见 P08 独立复印。13 个查证项、4,176 个时标、12 组故障注入。便携包 449 项|[全长复建](evidence/release/archive/rebuild-full.json) · [导览](evidence/release/guide/findings.md) · [编辑](post/editorial/recipes) · 转完整归档与异地下载校验|
-|P08|分两次复印，3 部与原片逐字节一致。修复独立抽帧、样例重建及跨剪点的证据日。重装带断点续传的交接包。|[复印](evidence/release/restore/replicas.json) · [便携包复验](evidence/release/restore/reader/notes.md) · [故障恢复](evidence/release/restore/recovery-reader/README.md) · [单命令](evidence/release/restore/verification.json) · 转发布下载和档案终审|
+|P08 · 613cb53|分两次复印，3 部与原片逐字节一致。修复独立抽帧、样例重建及跨剪点的证据日。重装带断点续传的交接包。|[复印](evidence/release/restore/replicas.json) · [便携包复验](evidence/release/restore/reader/notes.md) · [故障恢复](evidence/release/restore/recovery-reader/README.md) · [单命令](evidence/release/restore/verification.json) · 转发布下载和档案终审|
+|P09|从独立下载的 Git 树重制 P08 源码 ZIP。补入第 600 项。接片示例 48 帧，原始画面保留 3,408 帧。复算、9 项破坏测试、96 帧比较及窄屏均复验|[交付核验](evidence/release/delivery) · [接片步骤](post/guide/handoff) · 转 4K 回套与公开取件复核|

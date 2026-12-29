@@ -1,0 +1,940 @@
+{
+  "status": "PASS",
+  "sha256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+  "timing": {
+    "sha256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+    "timeScale": 1000,
+    "movieTicks": 4000,
+    "tracks": {
+      "vide": {
+        "clock": 48000,
+        "mediaDuration": 192000,
+        "visibleTicks": 192000,
+        "start": 4000,
+        "packets": 96,
+        "lastPacket": 2000,
+        "first": 0,
+        "last": 190000,
+        "framesPerSecond": 24
+      },
+      "soun": {
+        "clock": 48000,
+        "mediaDuration": 193024,
+        "visibleTicks": 192000,
+        "start": 1024,
+        "packets": 189,
+        "lastPacket": 512
+      }
+    }
+  },
+  "sourceFrames": [
+    2228,
+    2324
+  ],
+  "changedFrames": [
+    2252,
+    2300
+  ],
+  "compare": [
+    {
+      "side": "original",
+      "minPSNR": 44.591814,
+      "meanPSNR": 47.289285,
+      "pictures": 96
+    },
+    {
+      "side": "replacement",
+      "minPSNR": 42.827771,
+      "meanPSNR": 46.084453,
+      "pictures": 96
+    }
+  ],
+  "meanLumaAbsoluteDifference": {
+    "maxHandles": 0.67054,
+    "minInsert": 55.641069
+  },
+  "audio": {
+    "source": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "sampleInterval": [
+      4456000,
+      4648000
+    ],
+    "aacDecodedFrames": 192512,
+    "lagAndCorrelation": [
+      [
+        0,
+        0.99978
+      ],
+      [
+        0,
+        0.999782
+      ]
+    ]
+  },
+  "frames": [
+    {
+      "frame": 2228,
+      "tc": "00:01:32:20",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2229,
+      "tc": "00:01:32:21",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2230,
+      "tc": "00:01:32:22",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2231,
+      "tc": "00:01:32:23",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2232,
+      "tc": "00:01:33:00",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2233,
+      "tc": "00:01:33:01",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2234,
+      "tc": "00:01:33:02",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2235,
+      "tc": "00:01:33:03",
+      "sol": 635,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 6018.962894,
+      "people": 72
+    },
+    {
+      "frame": 2236,
+      "tc": "00:01:33:04",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2237,
+      "tc": "00:01:33:05",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2238,
+      "tc": "00:01:33:06",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2239,
+      "tc": "00:01:33:07",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2240,
+      "tc": "00:01:33:08",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2241,
+      "tc": "00:01:33:09",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2242,
+      "tc": "00:01:33:10",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2243,
+      "tc": "00:01:33:11",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2244,
+      "tc": "00:01:33:12",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2245,
+      "tc": "00:01:33:13",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2246,
+      "tc": "00:01:33:14",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2247,
+      "tc": "00:01:33:15",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2248,
+      "tc": "00:01:33:16",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2249,
+      "tc": "00:01:33:17",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2250,
+      "tc": "00:01:33:18",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2251,
+      "tc": "00:01:33:19",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2252,
+      "tc": "00:01:33:20",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2253,
+      "tc": "00:01:33:21",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2254,
+      "tc": "00:01:33:22",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2255,
+      "tc": "00:01:33:23",
+      "sol": 636,
+      "shot": "28C",
+      "target": "P07",
+      "energy": 5302.755473,
+      "people": 72
+    },
+    {
+      "frame": 2256,
+      "tc": "00:01:34:00",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2257,
+      "tc": "00:01:34:01",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2258,
+      "tc": "00:01:34:02",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2259,
+      "tc": "00:01:34:03",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2260,
+      "tc": "00:01:34:04",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2261,
+      "tc": "00:01:34:05",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2262,
+      "tc": "00:01:34:06",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2263,
+      "tc": "00:01:34:07",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2264,
+      "tc": "00:01:34:08",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2265,
+      "tc": "00:01:34:09",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2266,
+      "tc": "00:01:34:10",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2267,
+      "tc": "00:01:34:11",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2268,
+      "tc": "00:01:34:12",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2269,
+      "tc": "00:01:34:13",
+      "sol": 637,
+      "shot": "29A",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2270,
+      "tc": "00:01:34:14",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2271,
+      "tc": "00:01:34:15",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2272,
+      "tc": "00:01:34:16",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2273,
+      "tc": "00:01:34:17",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2274,
+      "tc": "00:01:34:18",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2275,
+      "tc": "00:01:34:19",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2276,
+      "tc": "00:01:34:20",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2277,
+      "tc": "00:01:34:21",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2278,
+      "tc": "00:01:34:22",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2279,
+      "tc": "00:01:34:23",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2280,
+      "tc": "00:01:35:00",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2281,
+      "tc": "00:01:35:01",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2282,
+      "tc": "00:01:35:02",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2283,
+      "tc": "00:01:35:03",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2284,
+      "tc": "00:01:35:04",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2285,
+      "tc": "00:01:35:05",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2286,
+      "tc": "00:01:35:06",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2287,
+      "tc": "00:01:35:07",
+      "sol": 637,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 7474.63838,
+      "people": 72
+    },
+    {
+      "frame": 2288,
+      "tc": "00:01:35:08",
+      "sol": 638,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2289,
+      "tc": "00:01:35:09",
+      "sol": 638,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2290,
+      "tc": "00:01:35:10",
+      "sol": 639,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2291,
+      "tc": "00:01:35:11",
+      "sol": 640,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2292,
+      "tc": "00:01:35:12",
+      "sol": 641,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2293,
+      "tc": "00:01:35:13",
+      "sol": 642,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2294,
+      "tc": "00:01:35:14",
+      "sol": 642,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2295,
+      "tc": "00:01:35:15",
+      "sol": 643,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2296,
+      "tc": "00:01:35:16",
+      "sol": 644,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2297,
+      "tc": "00:01:35:17",
+      "sol": 645,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2298,
+      "tc": "00:01:35:18",
+      "sol": 646,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2299,
+      "tc": "00:01:35:19",
+      "sol": 646,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2300,
+      "tc": "00:01:35:20",
+      "sol": 647,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2301,
+      "tc": "00:01:35:21",
+      "sol": 648,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2302,
+      "tc": "00:01:35:22",
+      "sol": 649,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2303,
+      "tc": "00:01:35:23",
+      "sol": 650,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2304,
+      "tc": "00:01:36:00",
+      "sol": 650,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2305,
+      "tc": "00:01:36:01",
+      "sol": 651,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2306,
+      "tc": "00:01:36:02",
+      "sol": 652,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2307,
+      "tc": "00:01:36:03",
+      "sol": 653,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2308,
+      "tc": "00:01:36:04",
+      "sol": 654,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2309,
+      "tc": "00:01:36:05",
+      "sol": 654,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2310,
+      "tc": "00:01:36:06",
+      "sol": 655,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2311,
+      "tc": "00:01:36:07",
+      "sol": 656,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2312,
+      "tc": "00:01:36:08",
+      "sol": 657,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2313,
+      "tc": "00:01:36:09",
+      "sol": 658,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2314,
+      "tc": "00:01:36:10",
+      "sol": 658,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2315,
+      "tc": "00:01:36:11",
+      "sol": 659,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2316,
+      "tc": "00:01:36:12",
+      "sol": 660,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2317,
+      "tc": "00:01:36:13",
+      "sol": 661,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2318,
+      "tc": "00:01:36:14",
+      "sol": 662,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2319,
+      "tc": "00:01:36:15",
+      "sol": 662,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2320,
+      "tc": "00:01:36:16",
+      "sol": 663,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2321,
+      "tc": "00:01:36:17",
+      "sol": 664,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2322,
+      "tc": "00:01:36:18",
+      "sol": 665,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    },
+    {
+      "frame": 2323,
+      "tc": "00:01:36:19",
+      "sol": 666,
+      "shot": "29B",
+      "target": "P07",
+      "energy": 9600.0,
+      "people": 72
+    }
+  ]
+}

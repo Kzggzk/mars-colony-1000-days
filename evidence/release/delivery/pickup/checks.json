@@ -1,0 +1,704 @@
+{
+  "input": {
+    "manifestCount": 600,
+    "manifestSha256": "a32b90f1f19efeb5e07a29edcaef1f493562aaeb18ed3b40b555a9fa58b46758",
+    "inputs": [
+      {
+        "file": "赤昼-接片与复算.zip",
+        "archive": "接片与复算.zip",
+        "bytes": 48329148,
+        "sha256": "c3f18f0183fcce61e97a290d5f673f902adaa37e6e3a37045fc4ddc244c0e512",
+        "entries": 37
+      },
+      {
+        "file": "赤昼-完整剪辑工程.zip",
+        "archive": "red-day-editorial.zip",
+        "bytes": 359701634,
+        "sha256": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f",
+        "entries": 111
+      }
+    ],
+    "comparison": {
+      "name": "赤昼-剪辑对照.html",
+      "sha256": "1cc5e86dbd0f5529ed328fa2a87a779e8c286051b7f8db929cc1770067a2bdd8",
+      "packedSha256": "0660830dbaffe26ea5841ba16b08b7fa9f7767e68f7602fadac6d0fdd487e1c8"
+    }
+  },
+  "install": {
+    "python": "3.9.6",
+    "steps": [
+      {
+        "step": "check-kit.py",
+        "message": "PASS 36 files 51161288 bytes",
+        "exit": 0
+      },
+      {
+        "step": "install.py",
+        "message": "PASS · 2 套新时间线，保留 2 套原版。接入 2252，接回 2300。3,456 帧，原 V2 与声音引用不变。",
+        "exit": 0
+      },
+      {
+        "step": "--verify",
+        "message": "PASS · 2 套新时间线，保留 2 套原版。接入 2252，接回 2300。3,456 帧，原 V2 与声音引用不变。",
+        "exit": 0
+      }
+    ],
+    "bytes": 457544314
+  },
+  "timeline": [
+    {
+      "name": "Mars-Edit",
+      "originalClips": 92,
+      "newClips": 94,
+      "v2": 92,
+      "audio": 4,
+      "unchanged": 3408,
+      "segments": [
+        [
+          2252,
+          2256,
+          0,
+          4
+        ],
+        [
+          2256,
+          2270,
+          4,
+          18
+        ],
+        [
+          2270,
+          2300,
+          18,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "Mars-Mix",
+      "originalClips": 92,
+      "newClips": 94,
+      "v2": 92,
+      "audio": 1,
+      "unchanged": 3408,
+      "segments": [
+        [
+          2252,
+          2256,
+          0,
+          4
+        ],
+        [
+          2256,
+          2270,
+          4,
+          18
+        ],
+        [
+          2270,
+          2300,
+          18,
+          48
+        ]
+      ]
+    }
+  ],
+  "validationErrors": [],
+  "observedIssues": [
+    "MP4_VIDEO_LAST_SAMPLE",
+    "MOBILE_OFFSCREEN_390",
+    "MOBILE_OFFSCREEN_320"
+  ],
+  "container": {
+    "compareSha256": "295a56cb4e9729ca2630ef309cf7792901d07eb4219c62dff2e75a1c7911bbbb",
+    "comparison": [
+      {
+        "kind": "vide",
+        "unitsPerSecond": 48000,
+        "trackUnits": 190000,
+        "movieUnits": 1000,
+        "editUnits": 3959,
+        "mediaStart": 4000,
+        "samples": 96,
+        "sampleDurations": [
+          [
+            95,
+            2000
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "averageRate": 24.25263158
+      },
+      {
+        "kind": "soun",
+        "unitsPerSecond": 48000,
+        "trackUnits": 193024,
+        "movieUnits": 1000,
+        "editUnits": 4000,
+        "mediaStart": 1024,
+        "samples": 189,
+        "sampleDurations": [
+          [
+            188,
+            1024
+          ],
+          [
+            1,
+            512
+          ]
+        ],
+        "averageRate": 46.99933687
+      }
+    ],
+    "pickup": [
+      {
+        "kind": "vide",
+        "unitsPerSecond": 48000,
+        "trackUnits": 96000,
+        "movieUnits": 1000,
+        "editUnits": 2000,
+        "mediaStart": 0,
+        "samples": 48,
+        "sampleDurations": [
+          [
+            48,
+            2000
+          ]
+        ],
+        "averageRate": 24.0
+      },
+      {
+        "kind": "tmcd",
+        "unitsPerSecond": 48000,
+        "trackUnits": 96000,
+        "movieUnits": 1000,
+        "editUnits": 2000,
+        "mediaStart": 0,
+        "samples": 1,
+        "sampleDurations": [
+          [
+            1,
+            96000
+          ]
+        ],
+        "averageRate": 0.5
+      }
+    ],
+    "ptsCount": 96
+  },
+  "pictures": {
+    "leftMinPSNR": 44.5918,
+    "rightMinPSNR": 42.868,
+    "maxHandlesMAD": 0.67054,
+    "minInsertMAD": 55.64107,
+    "edgeFrames": [
+      {
+        "frame": 2250,
+        "leftClosest": 2250,
+        "rightClosest": 2250,
+        "psnrLeft": 46.4614,
+        "psnrRight": 46.1898,
+        "sidesLumaDifference": 0.592
+      },
+      {
+        "frame": 2251,
+        "leftClosest": 2251,
+        "rightClosest": 2251,
+        "psnrLeft": 46.1379,
+        "psnrRight": 45.9327,
+        "sidesLumaDifference": 0.627
+      },
+      {
+        "frame": 2252,
+        "leftClosest": 2252,
+        "rightClosest": 2252,
+        "psnrLeft": 50.7679,
+        "psnrRight": 51.5216,
+        "sidesLumaDifference": 55.976
+      },
+      {
+        "frame": 2253,
+        "leftClosest": 2253,
+        "rightClosest": 2253,
+        "psnrLeft": 48.7758,
+        "psnrRight": 45.1384,
+        "sidesLumaDifference": 56.024
+      },
+      {
+        "frame": 2255,
+        "leftClosest": 2255,
+        "rightClosest": 2255,
+        "psnrLeft": 47.2457,
+        "psnrRight": 43.8666,
+        "sidesLumaDifference": 56.135
+      },
+      {
+        "frame": 2256,
+        "leftClosest": 2256,
+        "rightClosest": 2256,
+        "psnrLeft": 47.8446,
+        "psnrRight": 47.2087,
+        "sidesLumaDifference": 57.542
+      },
+      {
+        "frame": 2265,
+        "leftClosest": 2265,
+        "rightClosest": 2265,
+        "psnrLeft": 45.3931,
+        "psnrRight": 43.599,
+        "sidesLumaDifference": 58.679
+      },
+      {
+        "frame": 2269,
+        "leftClosest": 2269,
+        "rightClosest": 2269,
+        "psnrLeft": 44.9629,
+        "psnrRight": 43.2126,
+        "sidesLumaDifference": 58.382
+      },
+      {
+        "frame": 2270,
+        "leftClosest": 2270,
+        "rightClosest": 2270,
+        "psnrLeft": 47.1592,
+        "psnrRight": 44.5119,
+        "sidesLumaDifference": 56.115
+      },
+      {
+        "frame": 2298,
+        "leftClosest": 2298,
+        "rightClosest": 2298,
+        "psnrLeft": 45.7811,
+        "psnrRight": 42.868,
+        "sidesLumaDifference": 56.095
+      },
+      {
+        "frame": 2299,
+        "leftClosest": 2299,
+        "rightClosest": 2299,
+        "psnrLeft": 45.8181,
+        "psnrRight": 43.0174,
+        "sidesLumaDifference": 56.125
+      },
+      {
+        "frame": 2300,
+        "leftClosest": 2300,
+        "rightClosest": 2300,
+        "psnrLeft": 51.3078,
+        "psnrRight": 51.3988,
+        "sidesLumaDifference": 0.297
+      },
+      {
+        "frame": 2301,
+        "leftClosest": 2301,
+        "rightClosest": 2301,
+        "psnrLeft": 46.9824,
+        "psnrRight": 47.0718,
+        "sidesLumaDifference": 0.463
+      },
+      {
+        "frame": 2323,
+        "leftClosest": 2323,
+        "rightClosest": 2323,
+        "psnrLeft": 45.8606,
+        "psnrRight": 45.8779,
+        "sidesLumaDifference": 0.66
+      }
+    ],
+    "otherNearest": []
+  },
+  "audio": {
+    "aacRaw": 192512,
+    "sourceSamples": [
+      4456000,
+      4648000
+    ],
+    "lagAndCorrelation": [
+      [
+        0,
+        0.9997797
+      ],
+      [
+        0,
+        0.9997817
+      ]
+    ]
+  },
+  "clock": [
+    [
+      2228,
+      "00:01:32:20",
+      635,
+      "28C",
+      6018.962893999997
+    ],
+    [
+      2236,
+      "00:01:33:04",
+      636,
+      "28C",
+      5302.755472799996
+    ],
+    [
+      2251,
+      "00:01:33:19",
+      636,
+      "28C",
+      5302.755472799996
+    ],
+    [
+      2252,
+      "00:01:33:20",
+      636,
+      "28C",
+      5302.755472799996
+    ],
+    [
+      2256,
+      "00:01:34:00",
+      637,
+      "29A",
+      7474.638379599997
+    ],
+    [
+      2270,
+      "00:01:34:14",
+      637,
+      "29B",
+      7474.638379599997
+    ],
+    [
+      2288,
+      "00:01:35:08",
+      638,
+      "29B",
+      9600.0
+    ],
+    [
+      2290,
+      "00:01:35:10",
+      639,
+      "29B",
+      9600.0
+    ],
+    [
+      2291,
+      "00:01:35:11",
+      640,
+      "29B",
+      9600.0
+    ],
+    [
+      2292,
+      "00:01:35:12",
+      641,
+      "29B",
+      9600.0
+    ],
+    [
+      2293,
+      "00:01:35:13",
+      642,
+      "29B",
+      9600.0
+    ],
+    [
+      2295,
+      "00:01:35:15",
+      643,
+      "29B",
+      9600.0
+    ],
+    [
+      2296,
+      "00:01:35:16",
+      644,
+      "29B",
+      9600.0
+    ],
+    [
+      2297,
+      "00:01:35:17",
+      645,
+      "29B",
+      9600.0
+    ],
+    [
+      2298,
+      "00:01:35:18",
+      646,
+      "29B",
+      9600.0
+    ],
+    [
+      2299,
+      "00:01:35:19",
+      646,
+      "29B",
+      9600.0
+    ],
+    [
+      2300,
+      "00:01:35:20",
+      647,
+      "29B",
+      9600.0
+    ],
+    [
+      2301,
+      "00:01:35:21",
+      648,
+      "29B",
+      9600.0
+    ],
+    [
+      2302,
+      "00:01:35:22",
+      649,
+      "29B",
+      9600.0
+    ],
+    [
+      2303,
+      "00:01:35:23",
+      650,
+      "29B",
+      9600.0
+    ],
+    [
+      2305,
+      "00:01:36:01",
+      651,
+      "29B",
+      9600.0
+    ],
+    [
+      2306,
+      "00:01:36:02",
+      652,
+      "29B",
+      9600.0
+    ],
+    [
+      2307,
+      "00:01:36:03",
+      653,
+      "29B",
+      9600.0
+    ],
+    [
+      2308,
+      "00:01:36:04",
+      654,
+      "29B",
+      9600.0
+    ],
+    [
+      2310,
+      "00:01:36:06",
+      655,
+      "29B",
+      9600.0
+    ],
+    [
+      2311,
+      "00:01:36:07",
+      656,
+      "29B",
+      9600.0
+    ],
+    [
+      2312,
+      "00:01:36:08",
+      657,
+      "29B",
+      9600.0
+    ],
+    [
+      2313,
+      "00:01:36:09",
+      658,
+      "29B",
+      9600.0
+    ],
+    [
+      2315,
+      "00:01:36:11",
+      659,
+      "29B",
+      9600.0
+    ],
+    [
+      2316,
+      "00:01:36:12",
+      660,
+      "29B",
+      9600.0
+    ],
+    [
+      2317,
+      "00:01:36:13",
+      661,
+      "29B",
+      9600.0
+    ],
+    [
+      2318,
+      "00:01:36:14",
+      662,
+      "29B",
+      9600.0
+    ],
+    [
+      2320,
+      "00:01:36:16",
+      663,
+      "29B",
+      9600.0
+    ],
+    [
+      2321,
+      "00:01:36:17",
+      664,
+      "29B",
+      9600.0
+    ],
+    [
+      2322,
+      "00:01:36:18",
+      665,
+      "29B",
+      9600.0
+    ],
+    [
+      2323,
+      "00:01:36:19",
+      666,
+      "29B",
+      9600.0
+    ]
+  ],
+  "browser": [
+    {
+      "tag": "web1440",
+      "viewport": [
+        1440,
+        940
+      ],
+      "jumpFrames": [
+        2251,
+        2252,
+        2256,
+        2270,
+        2299,
+        2300
+      ],
+      "manual": 96,
+      "replayFrames": 96,
+      "labelChecks": 15,
+      "browser": "159.0.8154.113"
+    },
+    {
+      "tag": "kit390",
+      "viewport": [
+        390,
+        844
+      ],
+      "jumpFrames": [
+        2251,
+        2252,
+        2256,
+        2270,
+        2299,
+        2300
+      ],
+      "manual": 96,
+      "replayFrames": 96,
+      "labelChecks": 13,
+      "browser": "159.0.8154.113"
+    },
+    {
+      "tag": "web320",
+      "viewport": [
+        320,
+        640
+      ],
+      "jumpFrames": [
+        2251,
+        2252,
+        2256,
+        2270,
+        2299,
+        2300
+      ],
+      "manual": 15,
+      "replayFrames": 96,
+      "labelChecks": 13,
+      "browser": "159.0.8154.113"
+    },
+    {
+      "tag": "kit1280",
+      "viewport": [
+        1280,
+        800
+      ],
+      "jumpFrames": [
+        2251,
+        2252,
+        2256,
+        2270,
+        2299,
+        2300
+      ],
+      "manual": 0,
+      "replayFrames": 0,
+      "labelChecks": 13,
+      "browser": "159.0.8154.113"
+    }
+  ],
+  "modeChange": [
+    {
+      "width": 390,
+      "before": [
+        366,
+        -4,
+        202
+      ],
+      "after": [
+        366,
+        -244,
+        -38
+      ]
+    },
+    {
+      "width": 320,
+      "before": [
+        296,
+        -3,
+        163
+      ],
+      "after": [
+        296,
+        -204,
+        -37
+      ]
+    },
+    {
+      "width": 1440,
+      "before": [
+        632,
+        243,
+        598
+      ],
+      "after": [
+        920,
+        243,
+        761
+      ]
+    }
+  ],
+  "result": "REVIEW"
+}

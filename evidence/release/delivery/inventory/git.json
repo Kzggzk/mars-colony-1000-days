@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "clone": [
+    {
+      "utc": "2026-12-29T03:02:28+00:00",
+      "action": "start",
+      "head": "04ad97102b649e15205d05616a515cbe72f98ed9",
+      "missing": 2721,
+      "batches": 49,
+      "rawBytes": 582611348
+    },
+    {
+      "utc": "2026-12-29T04:21:58+00:00",
+      "action": "verified",
+      "commit": "04ad97102b649e15205d05616a515cbe72f98ed9",
+      "tree": "3116644562160337011f8151a0589ccdc1fec24d",
+      "shallow": "false",
+      "count": 33,
+      "fsck": 0,
+      "files": 2376,
+      "lsTreeSHA256": "51b04afed5576dfc7db89f7d7aaef41593931375c4c1282f2956a387652f8839",
+      "missing": 0
+    },
+    {
+      "utc": "2026-12-29T04:22:41+00:00",
+      "action": "start",
+      "head": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+      "missing": 121,
+      "batches": 1,
+      "rawBytes": 7572743
+    },
+    {
+      "utc": "2026-12-29T04:25:52+00:00",
+      "action": "verified",
+      "commit": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+      "tree": "0ff5ebbe0680af780cf357f866ea25b34a7a74b0",
+      "shallow": "false",
+      "count": 34,
+      "fsck": 0,
+      "files": 2489,
+      "lsTreeSHA256": "970cd28de78f7c70b2ea9182f2d5664bbd3a973c64328486fad5ed911431071f",
+      "missing": 0
+    }
+  ],
+  "archive": {
+    "local": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+    "remoteGit": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+    "remoteRelease": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+    "remoteFileId": 962667148,
+    "serverReadUTC": "2026-12-29T04:28:36.002+00:00",
+    "bytes": 457200616
+  },
+  "zipPrefix": "mars-colony-1000-days/",
+  "scope": "Git without object alternates. Release binary fetched separately under draft access. No anonymous release claim."
+}

@@ -1,0 +1,609 @@
+{
+  "status": "PASS",
+  "network": false,
+  "mergedProRes": false,
+  "scope": "600-item 4s revision; no publication, network or scene rendering",
+  "sha256": {
+    "resume": "893ed4365546baa93f9b9309344c46af1bfad1040601907544763b5dc2d3b692",
+    "catalog": "026013fba52f685c57971e15cec182a9eb91c8738a66883f4e982aef47eadc3e",
+    "reader": "f03b281a33c0a7451e9ef9d9b0a7685e4eafee46769dae8206db800a094a5c8f",
+    "manifest": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f"
+  },
+  "split": {
+    "red-day-clean-4k.mov": {
+      "parts": 23,
+      "bytes": 572150257,
+      "sha256": "d6061b0f9e893a90a25a4c1dda1dce5d6d74f0092a4ee39e5d8a1ea64f248451",
+      "lastBytes": 18502129,
+      "offsets": [
+        [
+          1,
+          0,
+          25165824
+        ],
+        [
+          2,
+          25165824,
+          50331648
+        ],
+        [
+          3,
+          50331648,
+          75497472
+        ],
+        [
+          4,
+          75497472,
+          100663296
+        ],
+        [
+          5,
+          100663296,
+          125829120
+        ],
+        [
+          6,
+          125829120,
+          150994944
+        ],
+        [
+          7,
+          150994944,
+          176160768
+        ],
+        [
+          8,
+          176160768,
+          201326592
+        ],
+        [
+          9,
+          201326592,
+          226492416
+        ],
+        [
+          10,
+          226492416,
+          251658240
+        ],
+        [
+          11,
+          251658240,
+          276824064
+        ],
+        [
+          12,
+          276824064,
+          301989888
+        ],
+        [
+          13,
+          301989888,
+          327155712
+        ],
+        [
+          14,
+          327155712,
+          352321536
+        ],
+        [
+          15,
+          352321536,
+          377487360
+        ],
+        [
+          16,
+          377487360,
+          402653184
+        ],
+        [
+          17,
+          402653184,
+          427819008
+        ],
+        [
+          18,
+          427819008,
+          452984832
+        ],
+        [
+          19,
+          452984832,
+          478150656
+        ],
+        [
+          20,
+          478150656,
+          503316480
+        ],
+        [
+          21,
+          503316480,
+          528482304
+        ],
+        [
+          22,
+          528482304,
+          553648128
+        ],
+        [
+          23,
+          553648128,
+          572150257
+        ]
+      ]
+    },
+    "red-day-critique.zip": {
+      "parts": 40,
+      "bytes": 981939740,
+      "sha256": "7f9cdeb9ecb648f0bf99b723db216c368358d8293e9620e88d5e21b50fa3251e",
+      "lastBytes": 472604,
+      "offsets": [
+        [
+          1,
+          0,
+          25165824
+        ],
+        [
+          2,
+          25165824,
+          50331648
+        ],
+        [
+          3,
+          50331648,
+          75497472
+        ],
+        [
+          4,
+          75497472,
+          100663296
+        ],
+        [
+          5,
+          100663296,
+          125829120
+        ],
+        [
+          6,
+          125829120,
+          150994944
+        ],
+        [
+          7,
+          150994944,
+          176160768
+        ],
+        [
+          8,
+          176160768,
+          201326592
+        ],
+        [
+          9,
+          201326592,
+          226492416
+        ],
+        [
+          10,
+          226492416,
+          251658240
+        ],
+        [
+          11,
+          251658240,
+          276824064
+        ],
+        [
+          12,
+          276824064,
+          301989888
+        ],
+        [
+          13,
+          301989888,
+          327155712
+        ],
+        [
+          14,
+          327155712,
+          352321536
+        ],
+        [
+          15,
+          352321536,
+          377487360
+        ],
+        [
+          16,
+          377487360,
+          402653184
+        ],
+        [
+          17,
+          402653184,
+          427819008
+        ],
+        [
+          18,
+          427819008,
+          452984832
+        ],
+        [
+          19,
+          452984832,
+          478150656
+        ],
+        [
+          20,
+          478150656,
+          503316480
+        ],
+        [
+          21,
+          503316480,
+          528482304
+        ],
+        [
+          22,
+          528482304,
+          553648128
+        ],
+        [
+          23,
+          553648128,
+          578813952
+        ],
+        [
+          24,
+          578813952,
+          603979776
+        ],
+        [
+          25,
+          603979776,
+          629145600
+        ],
+        [
+          26,
+          629145600,
+          654311424
+        ],
+        [
+          27,
+          654311424,
+          679477248
+        ],
+        [
+          28,
+          679477248,
+          704643072
+        ],
+        [
+          29,
+          704643072,
+          729808896
+        ],
+        [
+          30,
+          729808896,
+          754974720
+        ],
+        [
+          31,
+          754974720,
+          780140544
+        ],
+        [
+          32,
+          780140544,
+          805306368
+        ],
+        [
+          33,
+          805306368,
+          830472192
+        ],
+        [
+          34,
+          830472192,
+          855638016
+        ],
+        [
+          35,
+          855638016,
+          880803840
+        ],
+        [
+          36,
+          880803840,
+          905969664
+        ],
+        [
+          37,
+          905969664,
+          931135488
+        ],
+        [
+          38,
+          931135488,
+          956301312
+        ],
+        [
+          39,
+          956301312,
+          981467136
+        ],
+        [
+          40,
+          981467136,
+          981939740
+        ]
+      ]
+    }
+  },
+  "groups": {
+    "index": 1,
+    "start": 1,
+    "movies": 6,
+    "editing": 5,
+    "research": 6,
+    "source": 3,
+    "shared": 3,
+    "master": 61,
+    "clean": 61
+  },
+  "offsetNotation": "[one-based part, byte start inclusive, byte end exclusive]",
+  "carrierOnly": {
+    "nativeReader": "inside(create=True)",
+    "extractedListedFiles": 454,
+    "withoutDirectFilesRejected": true,
+    "conflictingFileKeptAndRejected": true,
+    "removedSupplementRecovered": true,
+    "firstUnavailable": "red-day-1080p.mp4"
+  },
+  "index": {
+    "bytes": 158266640,
+    "sha256": "08b0b16ee5d2a2c33a1ab101a1dc62236e9275fc898308bb515a96034503c0bd",
+    "expandedBytes": 199170401,
+    "signedFiles": 454,
+    "extraMember": "SHA256SUMS",
+    "totalMembers": 455
+  },
+  "accounting": {
+    "transportFiles": 208,
+    "transportBytes": 29391181789,
+    "logicalProducts": 147,
+    "directArchiveFiles": 146,
+    "listedArchiveFiles": 600,
+    "listedBytes": 29432023359,
+    "manifestBytes": 62191,
+    "keptPartBytes": 1554089997,
+    "restoredBytesWithTransport": 31144442187
+  },
+  "masterOffsetCheck": {
+    "master": {
+      "parts": 61,
+      "endExclusive": 12199141366
+    },
+    "clean": {
+      "parts": 61,
+      "endExclusive": 12192311856
+    }
+  },
+  "supplement": {
+    "path": "接片与复算.zip",
+    "signedEntry": 600,
+    "bytes": 48346950,
+    "sha256": "a39e3e09dbe934b75a89fdaca41dc0d1e033f7322d8252f2ea155e60114c30d6",
+    "readFrom": "red-day-archive-index.zip",
+    "archiveAndRestoredMatch": true,
+    "nestedSHA256SUMS": "f4c5079aa2bb42ed67cb97206314a90c4b42bbd106ae8a6e7d0290ba2a2babc6",
+    "verifiedNestedEntries": 40,
+    "cameraFramesInclusive": [
+      2252,
+      2299
+    ],
+    "pickupSHA256": "e561373e77e608ea23cc8a9aa8a6a9fbbb513b15165e7347c11953f3ae7a2c45",
+    "listedInEditingOnly": false
+  },
+  "editionCheck": {
+    "legacy": {
+      "resume": "f7b662ab722874b3ef9b57f77dae37ed397178fc676ec14b75d0c0ddb5287fc1",
+      "catalog": "1795704325053477e677bd7d9aefbf8829333fe991a7af736ff78e9118e67ba9",
+      "index": "c7798a5eb28f7549ab5f96238e710ef9e4d2a34efd13547b751b8d8e5dbd888b",
+      "manifest": "a32b90f1f19efeb5e07a29edcaef1f493562aaeb18ed3b40b555a9fa58b46758",
+      "supplement": "c3f18f0183fcce61e97a290d5f673f902adaa37e6e3a37045fc4ddc244c0e512",
+      "verifiedNestedEntries": 36,
+      "clip": {
+        "movieMs": 4000,
+        "sha256": "295a56cb4e9729ca2630ef309cf7792901d07eb4219c62dff2e75a1c7911bbbb",
+        "bytes": 5114644,
+        "tracks": {
+          "vide": {
+            "editMs": 3959,
+            "mediaTicks": 190000,
+            "scale": 48000,
+            "start": 4000,
+            "packets": 96,
+            "zeroDurations": 1,
+            "lastPacket": 0,
+            "first": 0,
+            "last": 190000,
+            "everyPTSVerified": 96
+          },
+          "soun": {
+            "editMs": 4000,
+            "mediaTicks": 193024,
+            "scale": 48000,
+            "start": 1024,
+            "packets": 189,
+            "zeroDurations": 0,
+            "lastPacket": 512
+          }
+        }
+      }
+    },
+    "sameFirst599SHA256": "f915e44669ddcd7d2e6b25af0dcffbc8d572004df59938ea1b031eabfc7fa147",
+    "unchangedDirectFiles": 146,
+    "added": [
+      "comparison.html",
+      "issue.py",
+      "test-browser.mjs",
+      "timing.py"
+    ],
+    "changed": [
+      "README.md",
+      "compare.py",
+      "index.html",
+      "take/compare.json",
+      "take/compare.mp4"
+    ],
+    "finalPreview": {
+      "movieMs": 4000,
+      "sha256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+      "bytes": 5115935,
+      "tracks": {
+        "vide": {
+          "editMs": 4000,
+          "mediaTicks": 192000,
+          "scale": 48000,
+          "start": 4000,
+          "packets": 96,
+          "zeroDurations": 0,
+          "lastPacket": 2000,
+          "first": 0,
+          "last": 190000,
+          "everyPTSVerified": 96
+        },
+        "soun": {
+          "editMs": 4000,
+          "mediaTicks": 193024,
+          "scale": 48000,
+          "start": 1024,
+          "packets": 189,
+          "zeroDurations": 0,
+          "lastPacket": 512
+        }
+      }
+    },
+    "timingMatchesReceipt": true,
+    "previewRange": [
+      2228,
+      2324
+    ],
+    "replacementRange": [
+      2252,
+      2300
+    ],
+    "audio": {
+      "source": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+      "sampleInterval": [
+        4456000,
+        4648000
+      ],
+      "aacDecodedFrames": 192512,
+      "lagAndCorrelation": [
+        [
+          0,
+          0.99978
+        ],
+        [
+          0,
+          0.999782
+        ]
+      ]
+    },
+    "reproduction": {
+      "sourceMovieSHA256": "a0a3da087c56f99c4e0c5f294143115f92f70e34476fd575339f5598d5262e2e",
+      "ffmpeg": "ffmpeg version 7.1",
+      "movieSHA256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+      "compareJSONSHA256": "1d5d76419d77b696c3f9fd29f35e3af14af15f9db21878f9e5027e0f5efc804e",
+      "indexHTMLSHA256": "7591e252d21fe18265dbd53ad7563db4237d9710930290eac4c4f403bf4f79f4",
+      "embeddedMovieMatches": true,
+      "entries": 41,
+      "archiveSHA256": "a39e3e09dbe934b75a89fdaca41dc0d1e033f7322d8252f2ea155e60114c30d6",
+      "allBytesMatch": true
+    }
+  },
+  "resumeResponse": {
+    "method": "local byte stream, simulated HTTP 206, no server",
+    "part": "red-day-clean-4k.mov.part023",
+    "offset": 1234567,
+    "offsetPlusOneRejected": true,
+    "badResponseKeptPrefix": true,
+    "resumedSHA256": "7064986a2feb0deb9baa5e7419f106a783b585465cd3cfa6e51726cf4146922f"
+  },
+  "join": {
+    "name": "red-day-clean-4k.mov",
+    "parts": 23,
+    "bytes": 572150257,
+    "sha256": "d6061b0f9e893a90a25a4c1dda1dce5d6d74f0092a4ee39e5d8a1ea64f248451",
+    "outputRegionsVerified": 23,
+    "negativeByteOffset": 289406976,
+    "archiveAndRestoredMatch": true
+  },
+  "rejections": [
+    {
+      "test": "changed one byte of the outer kit",
+      "exit": 1,
+      "detected": "接片与复算.zip"
+    },
+    {
+      "test": "changed one byte of the inner camera file",
+      "exit": 1,
+      "detected": "different file take/take.camera.json"
+    },
+    {
+      "test": "new reader and legacy catalog",
+      "exit": 2,
+      "detected": "清单指纹不符"
+    },
+    {
+      "test": "legacy reader and new catalog",
+      "exit": 2,
+      "detected": "清单指纹不符"
+    },
+    {
+      "test": "new reader and legacy carrier",
+      "exit": 2,
+      "detected": "缺失或损坏 red-day-archive-index.zip"
+    },
+    {
+      "test": "legacy reader and new carrier",
+      "exit": 2,
+      "detected": "缺失或损坏 red-day-archive-index.zip"
+    },
+    {
+      "test": "legacy kit and new manifest",
+      "exit": 1,
+      "detected": "接片与复算.zip"
+    },
+    {
+      "test": "new kit and legacy manifest",
+      "exit": 1,
+      "detected": "接片与复算.zip"
+    },
+    {
+      "test": "old preview under new timing rules",
+      "exit": 1,
+      "detected": "wrong edit window vide"
+    },
+    {
+      "test": "missing final part",
+      "exit": 2,
+      "detected": "red-day-clean-4k.mov.part023"
+    },
+    {
+      "test": "same-size bad part 12",
+      "exit": 2,
+      "detected": "red-day-clean-4k.mov.part012"
+    }
+  ],
+  "readOnlyVerification": {
+    "catalogEntries": 147,
+    "signedEntries": 600,
+    "result": "PASS all"
+  },
+  "verifierSHA256": "f987e6d8857473eac52b34857c2eb9e13545453ae4ae58c23e17fc9c99f7a6a9"
+}

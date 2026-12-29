@@ -1,0 +1,416 @@
+{
+  "input": {
+    "sha256": "a39e3e09dbe934b75a89fdaca41dc0d1e033f7322d8252f2ea155e60114c30d6",
+    "bytes": 48346950,
+    "web": "b0bde483dd0498f40c85eb2d9fb4c61b44b2e889829cb8dbf314948a6c62e0cd",
+    "kit": "7591e252d21fe18265dbd53ad7563db4237d9710930290eac4c4f403bf4f79f4",
+    "manifest": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f",
+    "prior": "43169930c977d57b7f9b431ccaa9127f6d02693632d9b7858e8884c5fbfe71db"
+  },
+  "validationErrors": [],
+  "observedIssues": [],
+  "inheritedFiles": {
+    "take/Pickup.mov": "e561373e77e608ea23cc8a9aa8a6a9fbbb513b15165e7347c11953f3ae7a2c45",
+    "take/frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+    "take/Mars-Edit-Pickup.otio": "30136bb0d6d3f0eeb647c0610de721aa088c0cc1e50fc6101fd916ef27b28bbc",
+    "take/Mars-Mix-Pickup.otio": "36fd2d800f1473f02a1f579ff6e0958a70684dcdc4548043ce46923fdefe9a74",
+    "install.py": "81738cd1b4063492e25daa3340ed12cf912a34a9719bc57ad161d37b452f3740"
+  },
+  "container": {
+    "compareSha256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+    "comparison": [
+      {
+        "kind": "vide",
+        "unitsPerSecond": 48000,
+        "trackUnits": 192000,
+        "movieUnits": 1000,
+        "editUnits": 4000,
+        "mediaStart": 4000,
+        "samples": 96,
+        "sampleDurations": [
+          [
+            96,
+            2000
+          ]
+        ],
+        "averageRate": 24.0
+      },
+      {
+        "kind": "soun",
+        "unitsPerSecond": 48000,
+        "trackUnits": 193024,
+        "movieUnits": 1000,
+        "editUnits": 4000,
+        "mediaStart": 1024,
+        "samples": 189,
+        "sampleDurations": [
+          [
+            188,
+            1024
+          ],
+          [
+            1,
+            512
+          ]
+        ],
+        "averageRate": 46.99933687
+      }
+    ],
+    "pickup": [
+      {
+        "kind": "vide",
+        "unitsPerSecond": 48000,
+        "trackUnits": 96000,
+        "movieUnits": 1000,
+        "editUnits": 2000,
+        "mediaStart": 0,
+        "samples": 48,
+        "sampleDurations": [
+          [
+            48,
+            2000
+          ]
+        ],
+        "averageRate": 24.0
+      },
+      {
+        "kind": "tmcd",
+        "unitsPerSecond": 48000,
+        "trackUnits": 96000,
+        "movieUnits": 1000,
+        "editUnits": 2000,
+        "mediaStart": 0,
+        "samples": 1,
+        "sampleDurations": [
+          [
+            1,
+            96000
+          ]
+        ],
+        "averageRate": 0.5
+      }
+    ],
+    "ptsCount": 96
+  },
+  "pictures": {
+    "leftMinPSNR": 44.5918,
+    "rightMinPSNR": 42.8278,
+    "maxHandlesMAD": 0.67054,
+    "minInsertMAD": 55.64107,
+    "edgeFrames": [
+      {
+        "frame": 2250,
+        "leftClosest": 2250,
+        "rightClosest": 2250,
+        "psnrLeft": 46.429,
+        "psnrRight": 46.2371,
+        "sidesLumaDifference": 0.591
+      },
+      {
+        "frame": 2251,
+        "leftClosest": 2251,
+        "rightClosest": 2251,
+        "psnrLeft": 46.1606,
+        "psnrRight": 46.011,
+        "sidesLumaDifference": 0.628
+      },
+      {
+        "frame": 2252,
+        "leftClosest": 2252,
+        "rightClosest": 2252,
+        "psnrLeft": 50.7679,
+        "psnrRight": 51.5216,
+        "sidesLumaDifference": 55.976
+      },
+      {
+        "frame": 2253,
+        "leftClosest": 2253,
+        "rightClosest": 2253,
+        "psnrLeft": 48.7758,
+        "psnrRight": 45.1384,
+        "sidesLumaDifference": 56.024
+      },
+      {
+        "frame": 2255,
+        "leftClosest": 2255,
+        "rightClosest": 2255,
+        "psnrLeft": 47.2457,
+        "psnrRight": 43.8666,
+        "sidesLumaDifference": 56.135
+      },
+      {
+        "frame": 2256,
+        "leftClosest": 2256,
+        "rightClosest": 2256,
+        "psnrLeft": 47.8446,
+        "psnrRight": 47.2087,
+        "sidesLumaDifference": 57.542
+      },
+      {
+        "frame": 2265,
+        "leftClosest": 2265,
+        "rightClosest": 2265,
+        "psnrLeft": 45.3947,
+        "psnrRight": 43.5994,
+        "sidesLumaDifference": 58.679
+      },
+      {
+        "frame": 2269,
+        "leftClosest": 2269,
+        "rightClosest": 2269,
+        "psnrLeft": 44.963,
+        "psnrRight": 43.2116,
+        "sidesLumaDifference": 58.383
+      },
+      {
+        "frame": 2270,
+        "leftClosest": 2270,
+        "rightClosest": 2270,
+        "psnrLeft": 47.1538,
+        "psnrRight": 44.5126,
+        "sidesLumaDifference": 56.116
+      },
+      {
+        "frame": 2298,
+        "leftClosest": 2298,
+        "rightClosest": 2298,
+        "psnrLeft": 45.7736,
+        "psnrRight": 42.8278,
+        "sidesLumaDifference": 56.093
+      },
+      {
+        "frame": 2299,
+        "leftClosest": 2299,
+        "rightClosest": 2299,
+        "psnrLeft": 45.8256,
+        "psnrRight": 43.0223,
+        "sidesLumaDifference": 56.125
+      },
+      {
+        "frame": 2300,
+        "leftClosest": 2300,
+        "rightClosest": 2300,
+        "psnrLeft": 51.3078,
+        "psnrRight": 51.3988,
+        "sidesLumaDifference": 0.297
+      },
+      {
+        "frame": 2301,
+        "leftClosest": 2301,
+        "rightClosest": 2301,
+        "psnrLeft": 46.9824,
+        "psnrRight": 47.0718,
+        "sidesLumaDifference": 0.463
+      },
+      {
+        "frame": 2323,
+        "leftClosest": 2323,
+        "rightClosest": 2323,
+        "psnrLeft": 45.8606,
+        "psnrRight": 45.8779,
+        "sidesLumaDifference": 0.66
+      }
+    ],
+    "otherNearest": []
+  },
+  "audio": {
+    "aacRaw": 192512,
+    "sourceSamples": [
+      4456000,
+      4648000
+    ],
+    "lagAndCorrelation": [
+      [
+        0,
+        0.9997797
+      ],
+      [
+        0,
+        0.9997817
+      ]
+    ]
+  },
+  "viewports": [
+    {
+      "page": "web",
+      "viewport": [
+        320,
+        640
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 14,
+      "singled": [
+        12,
+        37.28,
+        296,
+        166.5
+      ],
+      "meter": [
+        12,
+        37.28,
+        296,
+        166.5
+      ],
+      "canvas": [
+        -248.48,
+        -345.67,
+        1184,
+        666
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 0,
+      "screenshotSHA256": "1adffbf8d653a8199792564e9eabeb2d4e1933723aac0858d8b8c58cae264429"
+    },
+    {
+      "page": "web",
+      "viewport": [
+        390,
+        844
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 14,
+      "singled": [
+        12,
+        37.28,
+        366,
+        205.88
+      ],
+      "meter": [
+        12,
+        37.28,
+        366,
+        205.88
+      ],
+      "canvas": [
+        -310.08,
+        -436.23,
+        1464,
+        823.5
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 0,
+      "screenshotSHA256": "5df513a36a3c531e657ed4beec3a95e67e736de51e29cbb7534652d47a9348cd"
+    },
+    {
+      "page": "web",
+      "viewport": [
+        1440,
+        940
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 13,
+      "singled": [
+        260,
+        243.03,
+        920,
+        517.5
+      ],
+      "meter": [
+        260,
+        243.03,
+        920,
+        517.5
+      ],
+      "canvas": [
+        -549.6,
+        -947.22,
+        3680,
+        2070
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 0,
+      "screenshotSHA256": "25c4142b5d1297f757160a329ac57777effc99b302a7a8b625a5a70f7a102241"
+    },
+    {
+      "page": "kit",
+      "viewport": [
+        320,
+        640
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 14,
+      "singled": [
+        12,
+        37.28,
+        296,
+        166.5
+      ],
+      "meter": [
+        12,
+        37.28,
+        296,
+        166.5
+      ],
+      "canvas": [
+        -248.48,
+        -345.67,
+        1184,
+        666
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 0,
+      "screenshotSHA256": "4afd028d1408599d33a5c652901876f422f4283928587d3bea096fff110b3a34"
+    },
+    {
+      "page": "kit",
+      "viewport": [
+        390,
+        844
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 15,
+      "singled": [
+        12,
+        37.28,
+        366,
+        205.88
+      ],
+      "meter": [
+        12,
+        37.28,
+        366,
+        205.88
+      ],
+      "canvas": [
+        -310.08,
+        -436.23,
+        1464,
+        823.5
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 96,
+      "screenshotSHA256": "dcba2ac9b26b3c23f2460c9484349936290b61b4b4e317bdf4ee173c1bdbf206"
+    },
+    {
+      "page": "kit",
+      "viewport": [
+        1440,
+        940
+      ],
+      "chrome": "159.0.8154.113",
+      "clicks": 13,
+      "singled": [
+        260,
+        243.03,
+        920,
+        517.5
+      ],
+      "meter": [
+        260,
+        243.03,
+        920,
+        517.5
+      ],
+      "canvas": [
+        -549.6,
+        -947.22,
+        3680,
+        2070
+      ],
+      "label": "Sol 637　日末储电 7,474.6 kWh",
+      "playedFrames": 0,
+      "screenshotSHA256": "25c4142b5d1297f757160a329ac57777effc99b302a7a8b625a5a70f7a102241"
+    }
+  ],
+  "result": "PASS"
+}

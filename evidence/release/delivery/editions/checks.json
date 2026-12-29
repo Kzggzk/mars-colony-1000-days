@@ -1,0 +1,183 @@
+{
+  "inventory": {
+    "prior599SHA": "f915e44669ddcd7d2e6b25af0dcffbc8d572004df59938ea1b031eabfc7fa147",
+    "entries": 600,
+    "kitSHA": "a39e3e09dbe934b75a89fdaca41dc0d1e033f7322d8252f2ea155e60114c30d6",
+    "manifestSHA": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f",
+    "checkedOuter": [
+      "red-day-source.zip",
+      "red-day-lab.zip",
+      "赤昼-研究与反证.html",
+      "research/docs/DUST.md",
+      "research/evidence/09/weather.json",
+      "接片与复算.zip",
+      "index.html",
+      "赤昼-一页查证.html",
+      "research/evidence/milestones/1000/brief.md"
+    ],
+    "kitFilesChecked": 40
+  },
+  "git": [
+    "a42304dc7ef3b34bcf09b38b0f87e84c270ee11d",
+    "04ad97102b649e15205d05616a515cbe72f98ed9",
+    "613cb53c0512df04dd1ce16c2a92846f26d250fc"
+  ],
+  "python": "3.9.6",
+  "negative": [
+    {
+      "probe": "kit-receipt-byte",
+      "exit": 1,
+      "rejection": "different file research/editions.json"
+    },
+    {
+      "probe": "base-row-invalid-character",
+      "exit": 1,
+      "rejection": "invalid row"
+    },
+    {
+      "probe": "base-manifest-byte",
+      "exit": 1,
+      "rejection": "unrecognized base edition"
+    },
+    {
+      "probe": "kit-missing-tail",
+      "exit": 1,
+      "rejection": "unverified addendum"
+    },
+    {
+      "probe": "component-byte red-day-source.zip",
+      "exit": 1,
+      "rejection": "different or missing component red-day-source.zip"
+    },
+    {
+      "probe": "component-byte red-day-lab.zip",
+      "exit": 1,
+      "rejection": "different or missing component red-day-lab.zip"
+    },
+    {
+      "probe": "component-byte 赤昼-研究与反证.html",
+      "exit": 1,
+      "rejection": "different or missing component 赤昼-研究与反证.html"
+    },
+    {
+      "probe": "component-byte research/docs/DUST.md",
+      "exit": 1,
+      "rejection": "different or missing component research/docs/DUST.md"
+    },
+    {
+      "probe": "component-byte research/evidence/09/weather.json",
+      "exit": 1,
+      "rejection": "different or missing component research/evidence/09/weather.json"
+    }
+  ],
+  "history": {
+    "changedLine": 51,
+    "old": "611ad7908067569084985c79bbd797b2dfc5b224e9261b6bb483b7dfd2df3d69",
+    "new": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb",
+    "oldTargetExistedInGit": false,
+    "oldHref": "sol-0900/weather.json",
+    "newHref": "../evidence/09/weather.json",
+    "table": "evidence/09/weather.json",
+    "tableSHA": "b1a2e6be76d6412dfabe67eba39a643e836b1a75307aaf07ffcb9bcb0a28ed96"
+  },
+  "onePage": {
+    "gitPin": "04ad97102b649e15205d05616a515cbe72f98ed9",
+    "claims": 13,
+    "verifiedLines": 28
+  },
+  "previewTimingOnly": {
+    "sha256": "28fa585928b25c82867943b24775398b9d0a3b0c849bc608b05ded5ddbb1b7ab",
+    "timeScale": 1000,
+    "movieTicks": 4000,
+    "tracks": {
+      "vide": {
+        "clock": 48000,
+        "mediaDuration": 192000,
+        "visibleTicks": 192000,
+        "start": 4000,
+        "packets": 96,
+        "lastPacket": 2000,
+        "first": 0,
+        "last": 190000,
+        "framesPerSecond": 24
+      },
+      "soun": {
+        "clock": 48000,
+        "mediaDuration": 193024,
+        "visibleTicks": 192000,
+        "start": 1024,
+        "packets": 189,
+        "lastPacket": 512
+      }
+    }
+  },
+  "inputKitResearch": {
+    "editions.py": "6a275ef8bd9ed31b38338f0228e577ab7e9e3109d394ca555d4e472245cd6dc1",
+    "research/archive-replay.py": "088a13d1e9a0013dbf0e371c0ec461c97910311892f9a5be522754a0d072d046",
+    "research/checks.json": "3b2117bebb2cdc5203cee5caa79dff1d13b7b6643150ca036ac66df88b684dbe",
+    "research/editions.json": "6d70927599e1bce7e361776efbdc0d5f6e7038d40d2d276e13d1c4d4814f974d",
+    "research/notes.md": "294b06539c00d2ab38d108f8249f11b34dfab2d6891c21b2c186c6857e289a65"
+  },
+  "readers": {
+    "originalHTML": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+    "currentHTML": "b480e05da699190c62e1c2fb472f09715b93c81c2c27e5a5f70352725c95a2ed",
+    "onlyPayloadDifference": [
+      "fingerprints"
+    ],
+    "receiptMatches": true,
+    "sources": 51,
+    "csv": 7,
+    "inputs": 23,
+    "weatherRestoredInBoth": true,
+    "localDocumentLinksPerVersion": 4
+  },
+  "lab": {
+    "originalArchiveGuideBrokenLinks": 2,
+    "linksRestoredPerCopy": 2,
+    "differentGuideLines": [
+      96
+    ],
+    "identicalExamples": 10
+  },
+  "labels": {
+    "originalLabelsRetained": true,
+    "clarifiedIn": [
+      "README.md",
+      "index.html"
+    ],
+    "cargoBatchRows": 10,
+    "dailyRows": 1000,
+    "actualMissDays": [
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966
+    ],
+    "foodKg": "19028304362059/40000000000",
+    "waterGrossKg": "2720/107",
+    "waterNetKg": "1428/625"
+  },
+  "validAgainAfterRepair": true,
+  "comparison": {
+    "previousReceipt": "1ff64eff3cb65a4b2b3375c11601a9c1767ea366e3afc5fcfeb71a09f9d4dcdb",
+    "previousKit": "c3f18f0183fcce61e97a290d5f673f902adaa37e6e3a37045fc4ddc244c0e512",
+    "sameResultBlocks": [
+      "git",
+      "history",
+      "onePage",
+      "readers",
+      "lab",
+      "labels",
+      "negative",
+      "validAgainAfterRepair"
+    ],
+    "priorInputsUnchanged": true,
+    "rejected": 9
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,759 @@
+{
+  "scope": "Archive-only, offline. No program inside the archive executed. No claim on media, web availability, a real browser or live spacecraft.",
+  "inputs": {
+    "SOURCES.md": "93740fedcc9756d34c72053e387ce902f345da00e75ebd30b72b4fa7be5faf0e",
+    "index.html": "03dc8dde08bd89b56b962e1454be0211f3a9d28b84eafbd3b0abac5b7844ed98",
+    "red-day-food.zip": "e9b61d8c5297b216a0a394712ded46221e5dd020b72f7a8dd9759cc0a938e529",
+    "red-day-interactive.zip": "6484e496a1b0a16b2365b827f5a1da18b6d888263f9d22bed1d25998ab627de5",
+    "red-day-lab.zip": "9432ba0ee1aae135ffff4aeb8667f5c2b0bdbe170bf1e9f437e699dd16e0609a",
+    "red-day-source.zip": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+    "red-day-start.zip": "c63ab2a7bec1beeec56615b2c1b870d1ce7a47ae26d59bbadaf0637855d2e9dc",
+    "research/SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "research/analysis/SOL-1000.ods": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a",
+    "research/data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "research/data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "research/data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "research/data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "research/docs/DUST.md": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb",
+    "赤昼-一页查证.html": "b3b0135b1ae4f3057ccfaa942ec83c0dd89aad2781b2941c7aad65682f07be02",
+    "赤昼-决策实验台.html": "7c5cee8723e2d7acb28ce7f20f3a15be705ca3d6b71f2e9922138c4b7246f685",
+    "赤昼-研究与反证.html": "bcf5721bb013bf38d55204209db0f49b6d9e1addaace83636605b0f3ead0eff6",
+    "赤昼-离线演示器.html": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+    "赤昼-补给推演.html": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c"
+  },
+  "manifestEntriesChecked": 446,
+  "warnings": [
+    {
+      "code": "reportDigest",
+      "detail": {
+        "file": "docs/DUST.md",
+        "published": "611ad7908067569084985c79bbd797b2dfc5b224e9261b6bb483b7dfd2df3d69",
+        "archive": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb",
+        "source": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb"
+      }
+    },
+    {
+      "code": "smallLabGuide",
+      "detail": {
+        "lines": [
+          96
+        ],
+        "missingRelativeLinks": [
+          "samples/index.tsv",
+          "samples/receipt.json"
+        ],
+        "correctFolder": "examples/",
+        "substituteAvailable": true
+      }
+    },
+    {
+      "code": "batchLabel",
+      "detail": "brief.md L19 links to 10 batch rows, not daily curves. Daily E16 omissions: red-day-lab.zip/examples/cargo-E16-0.tsv."
+    },
+    {
+      "code": "waterLabel",
+      "detail": "Single-page shorthand omits net qualifier for 2.2848 kg. Gross demand unserved is 2720/107 kg."
+    }
+  ],
+  "sourceSnapshot": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+  "snapshot": {
+    "differentFromLiveSource": [
+      "evidence/release/source.json",
+      "progress.md"
+    ],
+    "exactFrozenCopy": true,
+    "source": "post/guide/README.md L39",
+    "earlierList": 306,
+    "sourceList": 314,
+    "commonInputsIdentical": true
+  },
+  "researchMirrors": {
+    "filesComparedToZip": 433,
+    "sameInStart": 433,
+    "sameHTMLinBothExtraZips": 4
+  },
+  "onePageReference": {
+    "sourceZip": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+    "onlinePins": [
+      "04ad97102b649e15205d05616a515cbe72f98ed9"
+    ],
+    "offlineLinesMatch": 28,
+    "versionRule": "post/guide/README.md L53"
+  },
+  "localEvidenceLinks": 179,
+  "citations": {
+    "sourceCards": 51,
+    "urls": 75,
+    "cuts": 13,
+    "indexLines": 28,
+    "onePageLines": 28,
+    "docs": {
+      "S01": [
+        "SOURCES.md",
+        13
+      ],
+      "S02": [
+        "SOURCES.md",
+        14
+      ],
+      "S03": [
+        "SOURCES.md",
+        15
+      ],
+      "S04": [
+        "SOURCES.md",
+        16
+      ],
+      "S05": [
+        "SOURCES.md",
+        17
+      ],
+      "S06": [
+        "SOURCES.md",
+        18
+      ],
+      "S07": [
+        "SOURCES.md",
+        24
+      ],
+      "S08": [
+        "SOURCES.md",
+        25
+      ],
+      "S09": [
+        "SOURCES.md",
+        26
+      ],
+      "S10": [
+        "SOURCES.md",
+        27
+      ],
+      "S11": [
+        "SOURCES.md",
+        28
+      ],
+      "S12": [
+        "SOURCES.md",
+        29
+      ],
+      "S13": [
+        "SOURCES.md",
+        35
+      ],
+      "S14": [
+        "SOURCES.md",
+        36
+      ],
+      "S15": [
+        "SOURCES.md",
+        37
+      ],
+      "S16": [
+        "SOURCES.md",
+        38
+      ],
+      "S17": [
+        "SOURCES.md",
+        39
+      ],
+      "S18": [
+        "SOURCES.md",
+        40
+      ],
+      "S19": [
+        "SOURCES.md",
+        41
+      ],
+      "A01": [
+        "SOURCES.md",
+        49
+      ],
+      "A02": [
+        "SOURCES.md",
+        50
+      ],
+      "A03": [
+        "SOURCES.md",
+        51
+      ],
+      "A04": [
+        "SOURCES.md",
+        52
+      ],
+      "A05": [
+        "SOURCES.md",
+        53
+      ],
+      "A06": [
+        "SOURCES.md",
+        54
+      ],
+      "W01": [
+        "SOURCES.md",
+        64
+      ],
+      "W02": [
+        "SOURCES.md",
+        65
+      ],
+      "W03": [
+        "SOURCES.md",
+        66
+      ],
+      "W04": [
+        "SOURCES.md",
+        67
+      ],
+      "W05": [
+        "SOURCES.md",
+        68
+      ],
+      "W06": [
+        "SOURCES.md",
+        74
+      ],
+      "W07": [
+        "SOURCES.md",
+        75
+      ],
+      "W08": [
+        "SOURCES.md",
+        76
+      ],
+      "W09": [
+        "SOURCES.md",
+        77
+      ],
+      "W10": [
+        "SOURCES.md",
+        78
+      ],
+      "W11": [
+        "SOURCES.md",
+        79
+      ],
+      "W12": [
+        "SOURCES.md",
+        85
+      ],
+      "W13": [
+        "SOURCES.md",
+        86
+      ],
+      "W14": [
+        "SOURCES.md",
+        87
+      ],
+      "W15": [
+        "SOURCES.md",
+        88
+      ],
+      "W16": [
+        "SOURCES.md",
+        89
+      ],
+      "A20": [
+        "SOURCES.md",
+        93
+      ],
+      "A21": [
+        "SOURCES.md",
+        94
+      ],
+      "A22": [
+        "SOURCES.md",
+        95
+      ],
+      "D1": [
+        "docs/DUST.md",
+        22
+      ],
+      "D2": [
+        "docs/DUST.md",
+        24
+      ],
+      "D3": [
+        "docs/DUST.md",
+        26
+      ],
+      "D4": [
+        "docs/DUST.md",
+        28
+      ],
+      "D5": [
+        "docs/DUST.md",
+        30
+      ],
+      "D6": [
+        "docs/DUST.md",
+        34
+      ],
+      "D7": [
+        "docs/DUST.md",
+        36
+      ]
+    }
+  },
+  "baseline": {
+    "exactModelVsLedgerFields": 44000,
+    "maxAbsError": 1.6370904631912708e-10,
+    "field": [
+      922,
+      "food_close"
+    ],
+    "dayStocks": 4000,
+    "dialogCells": 572,
+    "foodConversionKgPerPersonSol": "0.637044575",
+    "rawSolLengthSeconds": "88775.244",
+    "finalStock": {
+      "oxygen": "1520",
+      "water": "3600",
+      "food": "6371.702773748525",
+      "energy": "13200"
+    }
+  },
+  "ods": {
+    "cachedFieldsCompared": 44000,
+    "sheetsChecked": [
+      "供电",
+      "干粮",
+      "氧气",
+      "用水"
+    ],
+    "formulaCount": 112288,
+    "maxAbsError": 1.6370904631912708e-10,
+    "liveRecalculation": false
+  },
+  "food": {
+    "sol872ArrivingPeopleKept": 16,
+    "allOrNoneTested": 1024,
+    "allOrNonePass": [
+      [],
+      [
+        "E18"
+      ]
+    ],
+    "independentCumulativeChecks": 1024000,
+    "dailyWithoutE16": [
+      {
+        "sol": 871,
+        "actualCloseKg": "5018.348274586125",
+        "signedCloseKg": "5018.348274586125",
+        "unservedKg": "0",
+        "cumulativeKg": "0"
+      },
+      {
+        "sol": 872,
+        "actualCloseKg": "4961.014262836125",
+        "signedCloseKg": "4961.014262836125",
+        "unservedKg": "0",
+        "cumulativeKg": "0"
+      },
+      {
+        "sol": 957,
+        "actualCloseKg": "30.105783498525",
+        "signedCloseKg": "30.105783498525",
+        "unservedKg": "0",
+        "cumulativeKg": "0"
+      },
+      {
+        "sol": 958,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-27.228228251475",
+        "unservedKg": "27.228228251475",
+        "cumulativeKg": "27.228228251475"
+      },
+      {
+        "sol": 959,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-83.288150851475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "83.288150851475"
+      },
+      {
+        "sol": 960,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-139.348073451475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "139.348073451475"
+      },
+      {
+        "sol": 961,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-195.407996051475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "195.407996051475"
+      },
+      {
+        "sol": 962,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-251.467918651475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "251.467918651475"
+      },
+      {
+        "sol": 963,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-307.527841251475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "307.527841251475"
+      },
+      {
+        "sol": 964,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-363.587763851475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "363.587763851475"
+      },
+      {
+        "sol": 965,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-419.647686451475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "419.647686451475"
+      },
+      {
+        "sol": 966,
+        "actualCloseKg": "0",
+        "signedCloseKg": "-475.707609051475",
+        "unservedKg": "56.0599226",
+        "cumulativeKg": "475.707609051475"
+      },
+      {
+        "sol": 967,
+        "actualCloseKg": "2933.7473642",
+        "signedCloseKg": "2458.039755148525",
+        "unservedKg": "0",
+        "cumulativeKg": "475.707609051475"
+      },
+      {
+        "sol": 1000,
+        "actualCloseKg": "747.4103828",
+        "signedCloseKg": "271.702773748525",
+        "unservedKg": "0",
+        "cumulativeKg": "475.707609051475"
+      }
+    ],
+    "massAtE16": {
+      "sol": 872,
+      "nominalKg": 6100,
+      "firstMissIfNone": 958,
+      "latestThrough1000": 958,
+      "rightCensored": false,
+      "minimumKg": "475.707609051475",
+      "integerKg": 476,
+      "binding": 966
+    },
+    "massAtE18": {
+      "sol": 967,
+      "nominalKg": 3000,
+      "firstMissIfNone": null,
+      "latestThrough1000": 1000,
+      "rightCensored": true,
+      "minimumKg": "0",
+      "integerKg": 0,
+      "binding": null
+    },
+    "delayMatrixRows": 4776,
+    "integerCases": 13333526,
+    "fullSupplyCases": 1962071,
+    "adjacentColumns": [
+      "firstMiss",
+      "unservedKg",
+      "actualClosureKg"
+    ],
+    "adjacent": {
+      "E16@475": [
+        966,
+        "0.707609051475",
+        "747.4103828"
+      ],
+      "E16@476": [
+        null,
+        "0",
+        "747.702773748525"
+      ],
+      "E16@958Full": [
+        null,
+        "0",
+        "6371.702773748525"
+      ],
+      "E16@959Full": [
+        958,
+        "27.228228251475",
+        "6398.931002"
+      ],
+      "E18@0": [
+        null,
+        "0",
+        "3371.702773748525"
+      ]
+    }
+  },
+  "water": {
+    "continuousWindows": 500500,
+    "bindingUnique": [
+      573,
+      1000
+    ],
+    "openingLimitKg": 2400,
+    "iceAtCapacityKg": 75744,
+    "greenhouseNetKg": "6156",
+    "netAvailableKg": 71988,
+    "residentGrossKg": 800960,
+    "exactRate": "182243/200240",
+    "requiredPercent": "91.012285257690771074710348",
+    "replay": {
+      "atLimit": {
+        "rate": "182243/200240",
+        "first": null,
+        "missDays": 0,
+        "closingKg": "0",
+        "grossGapKg": "0",
+        "grossFraction": "0",
+        "netGapKg": "0",
+        "energyFull": true
+      },
+      "onePartPerMillionLower": {
+        "rate": "2278034997/2503000000",
+        "first": 1000,
+        "missDays": 1,
+        "closingKg": "0",
+        "grossGapKg": "8.91162115558036375995781",
+        "grossFraction": "2004802880/224965003",
+        "netGapKg": "0.80096",
+        "energyFull": true
+      },
+      "91.012%": {
+        "rate": "22753/25000",
+        "first": 1000,
+        "missDays": 1,
+        "closingKg": "0",
+        "grossGapKg": "25.420560747663551401869159",
+        "grossFraction": "2720/107",
+        "netGapKg": "2.2848",
+        "energyFull": true
+      },
+      "91.013%": {
+        "rate": "91013/100000",
+        "first": null,
+        "missDays": 0,
+        "closingKg": "5.7248",
+        "grossGapKg": "0",
+        "grossFraction": "0",
+        "netGapKg": "0",
+        "energyFull": true
+      },
+      "90%": {
+        "rate": "9/10",
+        "first": 498,
+        "missDays": 444,
+        "closingKg": "0",
+        "grossGapKg": "106535",
+        "grossFraction": "106535",
+        "netGapKg": "10653.5",
+        "energyFull": true
+      }
+    }
+  },
+  "power": {
+    "unit": "kWh per balance day",
+    "restoresTested": 369,
+    "firstAndLastFull": [
+      632,
+      644
+    ],
+    "failCount": 356,
+    "criticalRows": [
+      {
+        "restored": 644,
+        "sol": 641,
+        "open": "2437.925788",
+        "produced": "3850.787104",
+        "demand": "4566.9945252",
+        "shortfall": "0",
+        "close": "1721.7183668"
+      },
+      {
+        "restored": 644,
+        "sol": 642,
+        "open": "1721.7183668",
+        "produced": "3850.787104",
+        "demand": "4676.8345252",
+        "shortfall": "0",
+        "close": "895.6709456"
+      },
+      {
+        "restored": 644,
+        "sol": 643,
+        "open": "895.6709456",
+        "produced": "3850.787104",
+        "demand": "4676.8345252",
+        "shortfall": "0",
+        "close": "69.6235244"
+      },
+      {
+        "restored": 644,
+        "sol": 644,
+        "open": "69.6235244",
+        "produced": "6738.877432",
+        "demand": "4676.8345252",
+        "shortfall": "0",
+        "close": "2131.6664312"
+      },
+      {
+        "restored": 645,
+        "sol": 641,
+        "open": "2437.925788",
+        "produced": "3850.787104",
+        "demand": "4566.9945252",
+        "shortfall": "0",
+        "close": "1721.7183668"
+      },
+      {
+        "restored": 645,
+        "sol": 642,
+        "open": "1721.7183668",
+        "produced": "3850.787104",
+        "demand": "4676.8345252",
+        "shortfall": "0",
+        "close": "895.6709456"
+      },
+      {
+        "restored": 645,
+        "sol": 643,
+        "open": "895.6709456",
+        "produced": "3850.787104",
+        "demand": "4676.8345252",
+        "shortfall": "0",
+        "close": "69.6235244"
+      },
+      {
+        "restored": 645,
+        "sol": 644,
+        "open": "69.6235244",
+        "produced": "3850.787104",
+        "demand": "4676.8345252",
+        "shortfall": "756.4238968",
+        "close": "0"
+      }
+    ]
+  },
+  "samples": {
+    "rows": 7644,
+    "overlapFieldsPerRow": 17,
+    "cases": [
+      {
+        "kind": "E13",
+        "value": 637,
+        "units": "kWh",
+        "checkedTSV": null,
+        "through": 1000,
+        "first": null,
+        "unserved": "0",
+        "net": "0",
+        "close": "13200"
+      },
+      {
+        "kind": "E13",
+        "value": 644,
+        "units": "kWh",
+        "checkedTSV": "restore-644.tsv",
+        "through": 1000,
+        "first": null,
+        "unserved": "0",
+        "net": "0",
+        "close": "13200"
+      },
+      {
+        "kind": "E13",
+        "value": 645,
+        "units": "kWh",
+        "checkedTSV": "restore-645.tsv",
+        "through": 644,
+        "first": 644,
+        "unserved": "756.4238968",
+        "net": "0",
+        "close": "0"
+      },
+      {
+        "kind": "W",
+        "value": 91013,
+        "units": "kg",
+        "checkedTSV": "water-91.013.tsv",
+        "through": 1000,
+        "first": null,
+        "unserved": "0",
+        "net": "0",
+        "close": "5.7248"
+      },
+      {
+        "kind": "W",
+        "value": 91012,
+        "units": "kg",
+        "checkedTSV": "water-91.012.tsv",
+        "through": 1000,
+        "first": 1000,
+        "unserved": "25.420560747663551401869159",
+        "net": "2.2848",
+        "close": "0"
+      },
+      {
+        "kind": "W",
+        "value": 90000,
+        "units": "kg",
+        "checkedTSV": "water-90.tsv",
+        "through": 1000,
+        "first": 498,
+        "unserved": "106535",
+        "net": "10653.5",
+        "close": "0"
+      },
+      {
+        "kind": "E16",
+        "value": 476,
+        "units": "kg",
+        "checkedTSV": "cargo-E16-476.tsv",
+        "through": 1000,
+        "first": null,
+        "unserved": "0",
+        "net": "0",
+        "close": "747.702773748525"
+      },
+      {
+        "kind": "E16",
+        "value": 475,
+        "units": "kg",
+        "checkedTSV": "cargo-E16-475.tsv",
+        "through": 1000,
+        "first": 966,
+        "unserved": "0.707609051475",
+        "net": "0",
+        "close": "747.4103828"
+      },
+      {
+        "kind": "E16",
+        "value": 0,
+        "units": "kg",
+        "checkedTSV": "cargo-E16-0.tsv",
+        "through": 1000,
+        "first": 958,
+        "unserved": "475.707609051475",
+        "net": "0",
+        "close": "747.4103828"
+      },
+      {
+        "kind": "E18",
+        "value": 0,
+        "units": "kg",
+        "checkedTSV": null,
+        "through": 1000,
+        "first": null,
+        "unserved": "0",
+        "net": "0",
+        "close": "3371.702773748525"
+      }
+    ]
+  },
+  "status": "NUMERIC_PASS_WITH_VERSION_NOTES"
+}

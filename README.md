@@ -12,6 +12,8 @@
 
 解压开箱包，双击 `SOL1000/index.html`。可从 13 个结论定位镜头、查看对应日的 4 环明细与原文、进入同一帧的三维现场。[逐帧与原声复核](post/guide/review/findings.md) · [浏览器复看](evidence/release/restore/reader/notes.md) · [7 部长片与汇报片审查](evidence/release/final-review/REPORT.md) · [下载与合并 4K 母版](post/guide/MASTERS.md)
 
+**试着换一个镜头**　[4 秒对照](post/guide/handoff/take/compare.mp4) · [接片与复算](post/guide/handoff/README.md) · [独立复核](evidence/release/delivery/README.md)。第 636 日换到 P07 从侧面看，跨到第 637 日，电表回到 7,474.6 kWh。第 2,300 帧按零基序号接回原片，后面的声音和画面不挪动。
+
 **直接用源码**　下载演示器的原始 HTML，用带 WebGL 2 的桌面 Chrome 打开，点“观看正片”。运行时不访网。GitHub 文件页只显示源码。把决策实验台和演示器放在同一个目录，保留两个中文文件名，试验后可回看原版同日场景。无需先安装依赖。
 
 ## 成绩账

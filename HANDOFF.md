@@ -24,6 +24,18 @@
 
 **有意改动**　试验先用 [scenario-lab.py](analysis/scenario-lab.py) 或决策实验台，在实验副本内做单因素变更。需修改世界本身时，另建分支或副本。先复核末 10 日，再查看 [接口](docs/INTERFACE.md)、[阶段表](PLAN.md)、[决定](DECISIONS.md) 和 [失败记录](FAILURES.md)。对改动点前后一帧、后续日账与相关里程碑重复检查。保留原 `SPEC.md`、原状态、验收脚本和出片记录，用新场景名和新输出目录记录差异。现有锁表用于逐项复现旧版，不能拿旧验收为改版背书。
 
+## 在现成时间线上换机位
+
+从完整归档根目录解开 `接片与复算.zip`。单独取件时下载 [red-day-kit.zip](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-kit.zip) 及 [red-day-editorial.zip](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-editorial.zip)。单取 `editing` 组的 5 件不含接片包，取 `all` 时已包括。解压接片包，打开 `SOL1000-kit/index.html`，先看 4 秒的同帧对照。进入该文件夹，原剪辑工程 ZIP 留在上一层。
+
+```sh
+python3 -IBS check-kit.py
+python3 -IBS install.py ../red-day-editorial.zip ../P07-edit
+python3 -IBS install.py ../red-day-editorial.zip ../P07-edit --verify
+```
+
+打开 `P07-edit/Mars-Edit-Pickup.otio` 可修改 4 条分轨，使用总混时改开 `Mars-Mix-Pickup.otio`。请保留与媒体的相对目录。原版与换镜版分开。[自己导出新画面和相机](post/guide/handoff/README.md) · [逐帧和逐轨核对](evidence/release/delivery/picture/report.md) · [独立收件记录及版本说明](evidence/release/delivery/README.md)
+
 ## 尚未验证的事
 
 - 现场无实测矿床、洞穴、产率、住人安全、舱体承压、辐射屏蔽或运输可行性证据。日期和补给来自假想预置船队。日级账目不验证小时级峰值和控制稳定性。末日之后没有模拟。

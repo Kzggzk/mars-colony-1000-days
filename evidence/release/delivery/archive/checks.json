@@ -1,0 +1,509 @@
+{
+  "archive": {
+    "manifestSha256": "f915e44669ddcd7d2e6b25af0dcffbc8d572004df59938ea1b031eabfc7fa147",
+    "listed": 599,
+    "matched": 599,
+    "bytes": 29383676409,
+    "source": {
+      "revision": "613cb53c0512df04dd1ce16c2a92846f26d250fc",
+      "zipBytes": 457200616,
+      "zipSha256": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+      "localZipSha256": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+      "gitBlobs": 2489,
+      "members": 2489,
+      "different": 0
+    },
+    "issues": []
+  },
+  "priorLeafAudit": {
+    "sha256": "ce6762350522fead07bb140603444c80109adc460cc8392138e6b450aa6c3d5a",
+    "inherited": "13 selected JPEGs, print layout, targets, and visible line marks. No duplicate FFmpeg decode.",
+    "leafByteSubstitutions": [
+      "先看这里.html → index.html",
+      "href=\"mars-colony-1000-days/ → href=\"research/"
+    ],
+    "pdf": 29,
+    "movieSha256": "323b9920a5ce379396ac900a5a8734b65358141cd15e01c285ad85d84bf53220"
+  },
+  "parts": [
+    {
+      "file": "赤昼-4K母版.mov",
+      "number": 61,
+      "partBytes": 12199141366
+    },
+    {
+      "file": "赤昼-4K剪辑底片.mov",
+      "number": 61,
+      "partBytes": 12192311856
+    }
+  ],
+  "guides": [
+    {
+      "guide": "index.html",
+      "documents": {
+        "index.html": "03dc8dde08bd89b56b962e1454be0211f3a9d28b84eafbd3b0abac5b7844ed98",
+        "赤昼-一页查证.html": "b3b0135b1ae4f3057ccfaa942ec83c0dd89aad2781b2941c7aad65682f07be02",
+        "赤昼-一页查证.pdf": "2d128a3fbd89ed1f977dd552e7fd659871ca31b6c837a0b2cf073c897060a6c7"
+      },
+      "browser": "159.0.8154.113",
+      "viewportWidth": 1440,
+      "onlineRequests": 0,
+      "localLinks": 34,
+      "files": [
+        "red-day-1080p.mp4",
+        "red-day-4k.mov",
+        "red-day-brief-project.zip",
+        "red-day-brief.mp4",
+        "red-day-clean-4k.mov",
+        "red-day-clean-hd.mp4",
+        "red-day-critique.zip",
+        "red-day-editorial.zip",
+        "red-day-hardware.zip",
+        "red-day-native-coverage.zip",
+        "red-day-offline-deps.zip",
+        "red-day-portrait.mp4",
+        "red-day-python-rebuild.zip",
+        "red-day-source.zip",
+        "red-day-tracks.zip",
+        "red-day-visible.zip",
+        "research/SCORE.md",
+        "research/SOURCES.md",
+        "research/SPEC.md",
+        "research/analysis/SOL-1000.ods",
+        "research/data/ledger.csv",
+        "母版分卷/README.md",
+        "赤昼-一页查证.html",
+        "赤昼-一页查证.pdf",
+        "赤昼-决策实验台.html",
+        "赤昼-研究与反证.html",
+        "赤昼-离线演示器.html",
+        "赤昼-补给推演.html"
+      ],
+      "entriesWithExactSize": 25,
+      "sourceLabel": "源码与历史验收\n457.2 MB\n含冻结规格和 10 个阶段\n↗",
+      "entryTargets": [
+        {
+          "goal": "赤昼-一页查证.pdf",
+          "name": "赤昼-一页查证.pdf",
+          "sameFolder": true,
+          "type": "application/pdf",
+          "count": 0
+        },
+        {
+          "goal": "赤昼-一页查证.html",
+          "name": "赤昼-一页查证.html",
+          "sameFolder": true,
+          "type": "text/html",
+          "count": 13
+        }
+      ],
+      "clicked": [
+        {
+          "cue": "setup",
+          "seconds": 2.2125,
+          "frame": 53,
+          "day": 1,
+          "source": "research/SPEC.md",
+          "lines": [
+            7,
+            14,
+            31
+          ],
+          "sha256": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67"
+        },
+        {
+          "cue": "grow",
+          "seconds": 16.8375,
+          "frame": 404,
+          "day": 40,
+          "source": "research/evidence/01/gate.md",
+          "lines": [
+            6
+          ],
+          "sha256": "eead017ef019e782a61c66002b03c634bdbf970e631a00d30f8871ae40c43fb0"
+        },
+        {
+          "cue": "cave",
+          "seconds": 30.879166,
+          "frame": 741,
+          "day": 151,
+          "source": "research/evidence/02/gate.md",
+          "lines": [
+            5
+          ],
+          "sha256": "fd046cb77ca29fbc1943421dd0667e88ed25d136607dd19703d493051186c160"
+        },
+        {
+          "cue": "mine",
+          "seconds": 43.8375,
+          "frame": 1052,
+          "day": 235,
+          "source": "research/evidence/milestones/0250/brief.md",
+          "lines": [
+            7,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "sha256": "a8be3352a0d20387f1cca3539f72e9db4adb0755aed9d1a1299d8ad4b9286f2b"
+        },
+        {
+          "cue": "dust",
+          "seconds": 57.795833,
+          "frame": 1387,
+          "day": 355,
+          "source": "research/docs/DUST.md",
+          "lines": [
+            46,
+            56
+          ],
+          "sha256": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb"
+        },
+        {
+          "cue": "gas",
+          "seconds": 67.254166,
+          "frame": 1614,
+          "day": 446,
+          "source": "research/evidence/05/gate.md",
+          "lines": [
+            9,
+            12,
+            16
+          ],
+          "sha256": "fabfbed18aad8cdceb7758f4b8cc8bd53e9ca4d91e54e742f2ce4798f7644c60"
+        },
+        {
+          "cue": "pad",
+          "seconds": 78.129166,
+          "frame": 1875,
+          "day": 535,
+          "source": "research/evidence/06/gate.md",
+          "lines": [
+            7,
+            15
+          ],
+          "sha256": "93d07cf903f4a02a3eba84e5a452dac062607582860f36e0afda419dcd7bbbe8"
+        },
+        {
+          "cue": "power",
+          "seconds": 93.837499,
+          "frame": 2252,
+          "day": 636,
+          "source": "research/analysis/LAB-GUIDE.md",
+          "lines": [
+            3
+          ],
+          "sha256": "e89c8d4b98811b3eb8272f0d4c7887161665da27798d8dad8b3191871be8686f"
+        },
+        {
+          "cue": "water",
+          "seconds": 108.670833,
+          "frame": 2608,
+          "day": 798,
+          "source": "research/evidence/milestones/1000/brief.md",
+          "lines": [
+            20
+          ],
+          "sha256": "f383732241a4aa4629507f8388d49bde6c53e875f58395194fc21fc824b6b1be"
+        },
+        {
+          "cue": "food",
+          "seconds": 114.587499,
+          "frame": 2750,
+          "day": 872,
+          "source": "research/analysis/arrival-margin.md",
+          "lines": [
+            11,
+            21,
+            30
+          ],
+          "sha256": "3a0167058e34979cf34c929188b23bec60d0924a7a4cef7e774045f3497bfeea"
+        },
+        {
+          "cue": "lastdust",
+          "seconds": 120.545833,
+          "frame": 2893,
+          "day": 936,
+          "source": "research/evidence/milestones/1000/storm-load.md",
+          "lines": [
+            3,
+            7
+          ],
+          "sha256": "e3c31ccc779d8c00cd84462a9b523cb8bf1485e029a72a52d2c8df60178b65ff"
+        },
+        {
+          "cue": "pov",
+          "seconds": 128.3375,
+          "frame": 3080,
+          "day": 967,
+          "source": "research/evidence/10/gate.md",
+          "lines": [
+            15
+          ],
+          "sha256": "926567dcd86e2d7811669e39ecfa2376c97e5b4193564660a09ad048e3eb5afa"
+        },
+        {
+          "cue": "last",
+          "seconds": 136.004166,
+          "frame": 3264,
+          "day": 1000,
+          "source": "research/evidence/milestones/1000/brief.md",
+          "lines": [
+            3,
+            19
+          ],
+          "sha256": "f383732241a4aa4629507f8388d49bde6c53e875f58395194fc21fc824b6b1be"
+        }
+      ],
+      "quoteCount": 28,
+      "ledgerCount": 52,
+      "trialTargets": [
+        "#E13=645&sol=644&span=focus",
+        "#W=91.012&sol=1000&span=focus",
+        "#E16=0&sol=958&span=focus",
+        "#E18=0&sol=1000&span=focus"
+      ],
+      "headings": [
+        2750,
+        3264
+      ]
+    },
+    {
+      "guide": "先看这里.html",
+      "documents": {
+        "先看这里.html": "7556193ade440136167b1dbd85de1e198286a558acc0d12913809de0f25daa11",
+        "赤昼-一页查证.html": "e231b910619336b1a1416aba8d7b69ed85254d04ca66471123420dbe94487db3",
+        "赤昼-一页查证.pdf": "2d128a3fbd89ed1f977dd552e7fd659871ca31b6c837a0b2cf073c897060a6c7"
+      },
+      "browser": "159.0.8154.113",
+      "viewportWidth": 390,
+      "onlineRequests": 0,
+      "localLinks": 35,
+      "files": [
+        "mars-colony-1000-days/SCORE.md",
+        "mars-colony-1000-days/SOURCES.md",
+        "mars-colony-1000-days/SPEC.md",
+        "mars-colony-1000-days/analysis/SOL-1000.ods",
+        "mars-colony-1000-days/data/ledger.csv",
+        "赤昼-1080p无字有声代理.mp4",
+        "赤昼-1080p正片.mp4",
+        "赤昼-30秒汇报.mp4",
+        "赤昼-4K剪辑底片.mov",
+        "赤昼-4K可见面全证据.zip",
+        "赤昼-4K可见面复核.zip",
+        "赤昼-4K无字版.mov",
+        "赤昼-4K正片.mov",
+        "赤昼-4K母版.mov",
+        "赤昼-Python复建工具.zip",
+        "赤昼-一页查证.html",
+        "赤昼-一页查证.pdf",
+        "赤昼-事件独立复验.zip",
+        "赤昼-决策实验台.html",
+        "赤昼-可编辑模型.zip",
+        "赤昼-声音字幕与章节.zip",
+        "赤昼-完整剪辑工程.zip",
+        "赤昼-工程源码.zip",
+        "赤昼-手机版.mp4",
+        "赤昼-汇报版工程.zip",
+        "赤昼-研究与反证.html",
+        "赤昼-离线构建依赖.zip",
+        "赤昼-离线演示器.html",
+        "赤昼-补给推演.html"
+      ],
+      "entriesWithExactSize": 26,
+      "sourceLabel": "源码与历史验收\n457.2 MB\n含冻结规格和 10 个阶段\n↗",
+      "entryTargets": [
+        {
+          "goal": "赤昼-一页查证.pdf",
+          "name": "赤昼-一页查证.pdf",
+          "sameFolder": true,
+          "type": "application/pdf",
+          "count": 0
+        },
+        {
+          "goal": "赤昼-一页查证.html",
+          "name": "赤昼-一页查证.html",
+          "sameFolder": true,
+          "type": "text/html",
+          "count": 13
+        }
+      ],
+      "clicked": [
+        {
+          "cue": "setup",
+          "seconds": 2.2125,
+          "frame": 53,
+          "day": 1,
+          "source": "mars-colony-1000-days/SPEC.md",
+          "lines": [
+            7,
+            14,
+            31
+          ],
+          "sha256": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67"
+        },
+        {
+          "cue": "grow",
+          "seconds": 16.8375,
+          "frame": 404,
+          "day": 40,
+          "source": "mars-colony-1000-days/evidence/01/gate.md",
+          "lines": [
+            6
+          ],
+          "sha256": "eead017ef019e782a61c66002b03c634bdbf970e631a00d30f8871ae40c43fb0"
+        },
+        {
+          "cue": "cave",
+          "seconds": 30.879166,
+          "frame": 741,
+          "day": 151,
+          "source": "mars-colony-1000-days/evidence/02/gate.md",
+          "lines": [
+            5
+          ],
+          "sha256": "fd046cb77ca29fbc1943421dd0667e88ed25d136607dd19703d493051186c160"
+        },
+        {
+          "cue": "mine",
+          "seconds": 43.8375,
+          "frame": 1052,
+          "day": 235,
+          "source": "mars-colony-1000-days/evidence/milestones/0250/brief.md",
+          "lines": [
+            7,
+            9,
+            11,
+            12,
+            13,
+            14
+          ],
+          "sha256": "a8be3352a0d20387f1cca3539f72e9db4adb0755aed9d1a1299d8ad4b9286f2b"
+        },
+        {
+          "cue": "dust",
+          "seconds": 57.795833,
+          "frame": 1387,
+          "day": 355,
+          "source": "mars-colony-1000-days/docs/DUST.md",
+          "lines": [
+            46,
+            56
+          ],
+          "sha256": "6851f40719eb08dc6c2f2613fbedd4cc112a4e477b08205119a2084825f0cceb"
+        },
+        {
+          "cue": "gas",
+          "seconds": 67.254166,
+          "frame": 1614,
+          "day": 446,
+          "source": "mars-colony-1000-days/evidence/05/gate.md",
+          "lines": [
+            9,
+            12,
+            16
+          ],
+          "sha256": "fabfbed18aad8cdceb7758f4b8cc8bd53e9ca4d91e54e742f2ce4798f7644c60"
+        },
+        {
+          "cue": "pad",
+          "seconds": 78.129166,
+          "frame": 1875,
+          "day": 535,
+          "source": "mars-colony-1000-days/evidence/06/gate.md",
+          "lines": [
+            7,
+            15
+          ],
+          "sha256": "93d07cf903f4a02a3eba84e5a452dac062607582860f36e0afda419dcd7bbbe8"
+        },
+        {
+          "cue": "power",
+          "seconds": 93.837499,
+          "frame": 2252,
+          "day": 636,
+          "source": "mars-colony-1000-days/analysis/LAB-GUIDE.md",
+          "lines": [
+            3
+          ],
+          "sha256": "e89c8d4b98811b3eb8272f0d4c7887161665da27798d8dad8b3191871be8686f"
+        },
+        {
+          "cue": "water",
+          "seconds": 108.670833,
+          "frame": 2608,
+          "day": 798,
+          "source": "mars-colony-1000-days/evidence/milestones/1000/brief.md",
+          "lines": [
+            20
+          ],
+          "sha256": "f383732241a4aa4629507f8388d49bde6c53e875f58395194fc21fc824b6b1be"
+        },
+        {
+          "cue": "food",
+          "seconds": 114.587499,
+          "frame": 2750,
+          "day": 872,
+          "source": "mars-colony-1000-days/analysis/arrival-margin.md",
+          "lines": [
+            11,
+            21,
+            30
+          ],
+          "sha256": "3a0167058e34979cf34c929188b23bec60d0924a7a4cef7e774045f3497bfeea"
+        },
+        {
+          "cue": "lastdust",
+          "seconds": 120.545833,
+          "frame": 2893,
+          "day": 936,
+          "source": "mars-colony-1000-days/evidence/milestones/1000/storm-load.md",
+          "lines": [
+            3,
+            7
+          ],
+          "sha256": "e3c31ccc779d8c00cd84462a9b523cb8bf1485e029a72a52d2c8df60178b65ff"
+        },
+        {
+          "cue": "pov",
+          "seconds": 128.3375,
+          "frame": 3080,
+          "day": 967,
+          "source": "mars-colony-1000-days/evidence/10/gate.md",
+          "lines": [
+            15
+          ],
+          "sha256": "926567dcd86e2d7811669e39ecfa2376c97e5b4193564660a09ad048e3eb5afa"
+        },
+        {
+          "cue": "last",
+          "seconds": 136.004166,
+          "frame": 3264,
+          "day": 1000,
+          "source": "mars-colony-1000-days/evidence/milestones/1000/brief.md",
+          "lines": [
+            3,
+            19
+          ],
+          "sha256": "f383732241a4aa4629507f8388d49bde6c53e875f58395194fc21fc824b6b1be"
+        }
+      ],
+      "quoteCount": 28,
+      "ledgerCount": 52,
+      "trialTargets": [
+        "#E13=645&sol=644&span=focus",
+        "#W=91.012&sol=1000&span=focus",
+        "#E16=0&sol=958&span=focus",
+        "#E18=0&sol=1000&span=focus"
+      ],
+      "headings": [
+        2750,
+        3264
+      ]
+    }
+  ],
+  "problems": [],
+  "result": "PASS"
+}

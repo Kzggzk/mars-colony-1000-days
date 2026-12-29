@@ -1,0 +1,1208 @@
+{
+  "schema": "sol1000/release-1",
+  "tag": "v1.0.0",
+  "checksum": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f",
+  "items": [
+    {
+      "path": "red-day-archive-index.zip",
+      "group": "index",
+      "bytes": 158266640,
+      "sha256": "08b0b16ee5d2a2c33a1ab101a1dc62236e9275fc898308bb515a96034503c0bd"
+    },
+    {
+      "path": "red-day-start.zip",
+      "group": "start",
+      "bytes": 210579292,
+      "sha256": "c63ab2a7bec1beeec56615b2c1b870d1ce7a47ae26d59bbadaf0637855d2e9dc"
+    },
+    {
+      "path": "red-day-brief.mp4",
+      "group": "movies",
+      "bytes": 36439468,
+      "sha256": "f368a59ddd56dfd7d52f03391c6c2b8d7d96eb83e24f39f3e29ef12a44262bba"
+    },
+    {
+      "path": "red-day-preview.mp4",
+      "group": "movies",
+      "bytes": 67206211,
+      "sha256": "e05728cc56a161618e88de51662f753c6b6bfbfbaf1abcae79f55a69461c7b32"
+    },
+    {
+      "path": "red-day-1080p.mp4",
+      "group": "movies",
+      "bytes": 191139416,
+      "sha256": "323b9920a5ce379396ac900a5a8734b65358141cd15e01c285ad85d84bf53220"
+    },
+    {
+      "path": "red-day-portrait.mp4",
+      "group": "movies",
+      "bytes": 188073134,
+      "sha256": "47dddae6c37412cf69ce7a51acca070412b50880f2744a44821db72a38433be0"
+    },
+    {
+      "path": "red-day-4k.mov",
+      "group": "movies",
+      "bytes": 559820999,
+      "sha256": "92da0cb700e4a9a8e38fc8aa991523aa276393e1d9e2442db59171ae3e96dc50"
+    },
+    {
+      "path": "red-day-clean-4k.mov",
+      "group": "movies",
+      "bytes": 572150257,
+      "sha256": "d6061b0f9e893a90a25a4c1dda1dce5d6d74f0092a4ee39e5d8a1ea64f248451",
+      "parts": [
+        {
+          "name": "red-day-clean-4k.mov.part001",
+          "bytes": 25165824,
+          "sha256": "ef428701ac21b88b43d299d64d17990dcb2225e4b94e51f5cd187a54b06f1cee"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part002",
+          "bytes": 25165824,
+          "sha256": "f18d1c65e2991c38afa6c21fe433cb11f47e5367ab49b794668d58fb4e2ada39"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part003",
+          "bytes": 25165824,
+          "sha256": "d6c1b271e7153714a25a2a097ed8fe22f4b75976fea9ff595471a624fd511d95"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part004",
+          "bytes": 25165824,
+          "sha256": "84c97e5bb7e2b9b7a592357c5adfd5593dd8cc351d9c9f20a3666d7e27aa11f7"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part005",
+          "bytes": 25165824,
+          "sha256": "7f34caff55f4bc303e7662bdac855dbd9cb28addd68fdcb28d1507f401cb9988"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part006",
+          "bytes": 25165824,
+          "sha256": "7255bc0c7279abe1a1ac3629e734faf0dd4364cbb01a3adcd81b48c28b861242"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part007",
+          "bytes": 25165824,
+          "sha256": "4b9a3030fba71d8933b2357f9cc7ee1f3da418b89526cc3420a500c8a5e81d4f"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part008",
+          "bytes": 25165824,
+          "sha256": "08c1655bd38ce5e9e5c0e861b0aff1ec2a6926f9b915e5c6843b9238bbb1a5f8"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part009",
+          "bytes": 25165824,
+          "sha256": "9609abc8002db731d05aa3e27e8484f326ca5ed0edbf235dc00bc36a817d2489"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part010",
+          "bytes": 25165824,
+          "sha256": "c72e09eabb089abd4bdfa940e78c8dd8a0fab0baca8dfc27641fec33637b3358"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part011",
+          "bytes": 25165824,
+          "sha256": "c20fd1139b6718a4fc3e9f4c7f57f923c50dd993a75d415bd89413992bfcb724"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part012",
+          "bytes": 25165824,
+          "sha256": "bc8f55a069fe0ca74e20360a2c5f4a48cc1594865c00145efcd1e17f555cf3da"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part013",
+          "bytes": 25165824,
+          "sha256": "09edb005403b3d8a94b09e02cf78480e6c507e1cbdae70febb1f717f5685d854"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part014",
+          "bytes": 25165824,
+          "sha256": "04e3d830ca0505bb83ce724dfc1c7a04666d10088712a8211d8833d72736bef9"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part015",
+          "bytes": 25165824,
+          "sha256": "b15da7c341fd647bb6bdd27d19c32ed22ab65d3c9f8f75b9751c9089ce32ec5e"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part016",
+          "bytes": 25165824,
+          "sha256": "f3dbe3c603e8349750c7d0221ed77ec1ecf72335f856b85c2ec6c83230032f41"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part017",
+          "bytes": 25165824,
+          "sha256": "a78a3ae76bf2b47eb8036137d5d3169142d968a14a82e68a12cfe2d4becfa010"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part018",
+          "bytes": 25165824,
+          "sha256": "b90dbb03e7d20379baf73d2b3fa0b00e3243a77fa304e07e20602f23d87fdedb"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part019",
+          "bytes": 25165824,
+          "sha256": "1c2ce7d6a117c5518e3ccde29abdd2e42332ce7abaaa7bb7edf2aa4c87276cb4"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part020",
+          "bytes": 25165824,
+          "sha256": "d04b58533689968aae65e28c2cdd66f6405c8439cac56f9670868c6788bf6333"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part021",
+          "bytes": 25165824,
+          "sha256": "110e7602c83e2b3503615bf57c11d2252db50f68c0eec5ca23295bb16cd0f023"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part022",
+          "bytes": 25165824,
+          "sha256": "b9bd57a2ed09b8e89696185200afcaae0ea795650b1feaabaa770ad69ba453b8"
+        },
+        {
+          "name": "red-day-clean-4k.mov.part023",
+          "bytes": 18502129,
+          "sha256": "7064986a2feb0deb9baa5e7419f106a783b585465cd3cfa6e51726cf4146922f"
+        }
+      ]
+    },
+    {
+      "path": "red-day-clean-hd.mp4",
+      "group": "editing",
+      "bytes": 193154070,
+      "sha256": "631a042135339028946f3647667aa4685ea4d63b0e48cf35540e5dc976889c9f"
+    },
+    {
+      "path": "red-day-editorial.zip",
+      "group": "editing",
+      "bytes": 359701634,
+      "sha256": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f"
+    },
+    {
+      "path": "red-day-tracks.zip",
+      "group": "editing",
+      "bytes": 143827000,
+      "sha256": "af453152282e0f040585725c36cc61ca7877d409ccebcbe4df199756614179b7"
+    },
+    {
+      "path": "red-day-hardware.zip",
+      "group": "editing",
+      "bytes": 104831369,
+      "sha256": "e18c37b71101f1d6aca8c4f9c972885ffe740bdb78a2c24b78c4a14e36bb4751"
+    },
+    {
+      "path": "red-day-brief-project.zip",
+      "group": "editing",
+      "bytes": 105574641,
+      "sha256": "1c0d8a0bd6bf7e178fe12cc307acd7c77e2c08c33cc3cc8336333f8094921adc"
+    },
+    {
+      "path": "red-day-interactive.zip",
+      "group": "research",
+      "bytes": 5182007,
+      "sha256": "6484e496a1b0a16b2365b827f5a1da18b6d888263f9d22bed1d25998ab627de5"
+    },
+    {
+      "path": "red-day-visible.zip",
+      "group": "research",
+      "bytes": 93312217,
+      "sha256": "269d31694f8642769a17d51ab2a693f4150b892891747769d7fce6cab493974f"
+    },
+    {
+      "path": "red-day-native-coverage.zip",
+      "group": "research",
+      "bytes": 545504727,
+      "sha256": "e6eb3093c637154325d7b7ca82b4e329ee61e78eeedc31a65a8939cb96df09e5"
+    },
+    {
+      "path": "red-day-critique.zip",
+      "group": "research",
+      "bytes": 981939740,
+      "sha256": "7f9cdeb9ecb648f0bf99b723db216c368358d8293e9620e88d5e21b50fa3251e",
+      "parts": [
+        {
+          "name": "red-day-critique.zip.part001",
+          "bytes": 25165824,
+          "sha256": "ce403dc1e3fce7d9bab4c15aaf06ef2bfde1a7b86a89198c0139fe07aa2917ae"
+        },
+        {
+          "name": "red-day-critique.zip.part002",
+          "bytes": 25165824,
+          "sha256": "f6555ec473b1696ddaff4499c2419f6bb03d0c0385394907d5012748a5a6d996"
+        },
+        {
+          "name": "red-day-critique.zip.part003",
+          "bytes": 25165824,
+          "sha256": "e055a44d81098edce2dc6c97d523e01fae850f60344616781ab267eaf94eb08b"
+        },
+        {
+          "name": "red-day-critique.zip.part004",
+          "bytes": 25165824,
+          "sha256": "06d54befa722d6c8667898bb9fab981f48143898e6192be7b5a43e95db03f7f9"
+        },
+        {
+          "name": "red-day-critique.zip.part005",
+          "bytes": 25165824,
+          "sha256": "48f71df83068a42275c634427da8092ede8cec4651658258dcd891a9d4da9d57"
+        },
+        {
+          "name": "red-day-critique.zip.part006",
+          "bytes": 25165824,
+          "sha256": "ecd4a067a2d06dad915abfa15e15f22ecd9a63bd9f22f4ac9f5eb037cc008bc7"
+        },
+        {
+          "name": "red-day-critique.zip.part007",
+          "bytes": 25165824,
+          "sha256": "904ad31e1764c774eb7802cde2532fbd8735b6e8a6d3352ddc8dde7c484117e7"
+        },
+        {
+          "name": "red-day-critique.zip.part008",
+          "bytes": 25165824,
+          "sha256": "e7b4348ecbd0b095e2c8ba9e0206bd0771eaca9006831ca1b82c406e49e0ae5c"
+        },
+        {
+          "name": "red-day-critique.zip.part009",
+          "bytes": 25165824,
+          "sha256": "5b18cfcaba7ed8cca385688a702d7ed0c8ad5f950a5c11396b8539c43789f669"
+        },
+        {
+          "name": "red-day-critique.zip.part010",
+          "bytes": 25165824,
+          "sha256": "b2744a4fc904083dc1a21cd76d8b3ae586da5fdf3cc025924dd02b7777e55181"
+        },
+        {
+          "name": "red-day-critique.zip.part011",
+          "bytes": 25165824,
+          "sha256": "38b5e7649029514f759d705603d6b7b2fc9d47ac41857fa7b1785f330b3e2b58"
+        },
+        {
+          "name": "red-day-critique.zip.part012",
+          "bytes": 25165824,
+          "sha256": "937fdd5d16d34aae98ba65e2f383b24fe9a9a34dafb13c6dbcd2e7994a4eb9f3"
+        },
+        {
+          "name": "red-day-critique.zip.part013",
+          "bytes": 25165824,
+          "sha256": "21b61e3589c731c75a010897badc15d41862b8de718e614a6e0e77c372d7bd49"
+        },
+        {
+          "name": "red-day-critique.zip.part014",
+          "bytes": 25165824,
+          "sha256": "d8ecc1551ccfe9ad300f6b30ee4a639809e5513755a1a8935732a460457e5991"
+        },
+        {
+          "name": "red-day-critique.zip.part015",
+          "bytes": 25165824,
+          "sha256": "1e8b1534053f373242291723034f5a0196f4317f56d9f01ed902d48a91249d25"
+        },
+        {
+          "name": "red-day-critique.zip.part016",
+          "bytes": 25165824,
+          "sha256": "af2c36e4db024acf7a9440ce952c0a7f3e680f89bc273239d379431009961366"
+        },
+        {
+          "name": "red-day-critique.zip.part017",
+          "bytes": 25165824,
+          "sha256": "727d7a7e48d0c55e4ae4f2202da90e855c5141b386eb17ab8d67e3c8602b2f5a"
+        },
+        {
+          "name": "red-day-critique.zip.part018",
+          "bytes": 25165824,
+          "sha256": "412b9521c7749f893a6fde8e7b2895ec70246d7fd66c9433248f767abc71eb29"
+        },
+        {
+          "name": "red-day-critique.zip.part019",
+          "bytes": 25165824,
+          "sha256": "2948662866a94210a45124afe8ca2b5a027582e9f6f758845bb85eb73b7d356f"
+        },
+        {
+          "name": "red-day-critique.zip.part020",
+          "bytes": 25165824,
+          "sha256": "cb23b99ab09f14ebe4bedaee674bdf4bb58201aab8087e533282ff90e2367505"
+        },
+        {
+          "name": "red-day-critique.zip.part021",
+          "bytes": 25165824,
+          "sha256": "8da006b1360c9fcf216692b0faa8273cf73292928d9293ac9396aefabc78b392"
+        },
+        {
+          "name": "red-day-critique.zip.part022",
+          "bytes": 25165824,
+          "sha256": "42ffa3116a0c320a648bfb6ef0aa5d6a465ff1c688cb31603a220129ce7364ef"
+        },
+        {
+          "name": "red-day-critique.zip.part023",
+          "bytes": 25165824,
+          "sha256": "0307c2992daff97cb3a10707b88895f3a0129eee286ab596f147c4e3826e61dc"
+        },
+        {
+          "name": "red-day-critique.zip.part024",
+          "bytes": 25165824,
+          "sha256": "13d67c71dbac919daa97fd0a492497e1abecf55faea5023344eab5c1212616ad"
+        },
+        {
+          "name": "red-day-critique.zip.part025",
+          "bytes": 25165824,
+          "sha256": "fce2172265ff68116dc68eb23c40ca1280c9cb2caba820f27af7242375b36713"
+        },
+        {
+          "name": "red-day-critique.zip.part026",
+          "bytes": 25165824,
+          "sha256": "d8b5c8dae6001494348f3898b4d12fc36beae3e9f271374bb361f3d31784ff2b"
+        },
+        {
+          "name": "red-day-critique.zip.part027",
+          "bytes": 25165824,
+          "sha256": "a0945c37eb8f8f0cc31420b3ca067d5ce657c678b1f85df2f4dfccea92bd81f7"
+        },
+        {
+          "name": "red-day-critique.zip.part028",
+          "bytes": 25165824,
+          "sha256": "124d2e3f471f85e331bd03083342219a0b8bd88681aa706f5d910012004cc64e"
+        },
+        {
+          "name": "red-day-critique.zip.part029",
+          "bytes": 25165824,
+          "sha256": "cc32869aa3f38363d4067e3c14b5087926bc4ea114782d1167ceeff2b0d089e6"
+        },
+        {
+          "name": "red-day-critique.zip.part030",
+          "bytes": 25165824,
+          "sha256": "dcd23b7ba11278dbbccd017f79457c13aa959be896fa85b3ff4c7806e7e5c817"
+        },
+        {
+          "name": "red-day-critique.zip.part031",
+          "bytes": 25165824,
+          "sha256": "d36828e0875f9ee1c52cc923900b45b062d258e1f9695be0897db7e45ee678b7"
+        },
+        {
+          "name": "red-day-critique.zip.part032",
+          "bytes": 25165824,
+          "sha256": "d706f284cb6d9cdd282a3342b835b9d3c85caeec5ea1382c221ff7ac37572b5e"
+        },
+        {
+          "name": "red-day-critique.zip.part033",
+          "bytes": 25165824,
+          "sha256": "10d94e53ff88c43f8221f3a45d05b63864163e99b129c4da7b42563a0fd16e5f"
+        },
+        {
+          "name": "red-day-critique.zip.part034",
+          "bytes": 25165824,
+          "sha256": "e2e7561c5612cc4ca12b74264f48f4b305c0ceab6a215cc6d1beca4120484d90"
+        },
+        {
+          "name": "red-day-critique.zip.part035",
+          "bytes": 25165824,
+          "sha256": "2044e6d6b417d93a7f1b8b789380f97d63eaa337ade8f87d351ddaf36f99bfb4"
+        },
+        {
+          "name": "red-day-critique.zip.part036",
+          "bytes": 25165824,
+          "sha256": "e6850083a98363709fd4cc1105beb5fe1051cb88609f542888b8b593cf2ada43"
+        },
+        {
+          "name": "red-day-critique.zip.part037",
+          "bytes": 25165824,
+          "sha256": "9bd84f3a08032054faf79e960aef39fd9e351a4ae8aa3dee4d72b803ff3d1c56"
+        },
+        {
+          "name": "red-day-critique.zip.part038",
+          "bytes": 25165824,
+          "sha256": "7a7351722c25d09bdbe908d5efc33d8341a536d78a25d78f9565b75b86313dd6"
+        },
+        {
+          "name": "red-day-critique.zip.part039",
+          "bytes": 25165824,
+          "sha256": "df5c92a2c09c21d9223970bad48b05b94b1c763e2f17f506abcab9bd9a0e9dc1"
+        },
+        {
+          "name": "red-day-critique.zip.part040",
+          "bytes": 472604,
+          "sha256": "157dd923c570e3198feb2da2c2ba1fc2f5d9b2d1a18d5666dc3f7c7c7b056557"
+        }
+      ]
+    },
+    {
+      "path": "red-day-lab.zip",
+      "group": "research",
+      "bytes": 150549,
+      "sha256": "9432ba0ee1aae135ffff4aeb8667f5c2b0bdbe170bf1e9f437e699dd16e0609a"
+    },
+    {
+      "path": "red-day-food.zip",
+      "group": "research",
+      "bytes": 202210,
+      "sha256": "e9b61d8c5297b216a0a394712ded46221e5dd020b72f7a8dd9759cc0a938e529"
+    },
+    {
+      "path": "red-day-source.zip",
+      "group": "source",
+      "bytes": 457200616,
+      "sha256": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad"
+    },
+    {
+      "path": "red-day-offline-deps.zip",
+      "group": "source",
+      "bytes": 25210186,
+      "sha256": "47d1089fa1c49da20fb6f48579a74b2698825a37f3ba13f99e65a97c892df237"
+    },
+    {
+      "path": "red-day-python-rebuild.zip",
+      "group": "source",
+      "bytes": 225401,
+      "sha256": "9160f005df5d7b4d4570eb3cb1259da40c941ed53c6c7a8e49373eadbf1b8615"
+    },
+    {
+      "path": "母版分卷/join-masters.py",
+      "group": "shared",
+      "bytes": 6773,
+      "sha256": "91716c43b1f78140299bcb426b21249780091bec0d1c157eba60e1e8b213716f"
+    },
+    {
+      "path": "母版分卷/README.md",
+      "group": "shared",
+      "bytes": 3033,
+      "sha256": "16bfb2d01228777ea22e6c60d8add7806c0d653b9092268f85933636d8bc0630"
+    },
+    {
+      "path": "母版分卷/red-day-masters.json",
+      "group": "shared",
+      "bytes": 26977,
+      "sha256": "30968256c91b260221571f49ea4676b95ee2d62f627e6b20a8c17d9b80baeb6c"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.001",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "2ccdf9020569a220e1fcb4c3cfe81d9f05a6667082b568a9d6246729c5fac8a7"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.002",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "5e09aee939d203b3252f13452253edbebf80833e467dbb0086da23dbeaad61c6"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.003",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "67282838dd06e8f7a9977bde1208b4086a440a60df685ac41a39bcfd870c38c0"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.004",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "3b95698518045f4efaa67e660a8c62995e3afa8853c114ba02eea097d9899acf"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.005",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "4bc231d012817c2d216e6e63837fdfa84f153dac32752e35338fc784157afcaf"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.006",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "64cda941e76f9e4d12221834d85058530163b694eac1cadd88b00647b8c71452"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.007",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "dd97a2114f5b5ebdf8175466cc0a096d7c7f8a8101660633ccda9ae5bef69d75"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.008",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "85a9c04563f7cb4ba0e3787dd51b57aeee661647202f4cd4c72cc2b5884651e4"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.009",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "6b569f5265ff62396b17a352cd32524e057c5bbd09e1b98c3f44d3332d19d334"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.010",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "1dbdffc3a6840f5c0cb0fa9c0c8483c44e00ce9074d077d40eef2a8393e0b557"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.011",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "02daf2caa2f06b59036838cac1a7fdb5da21dcebb5164a7aa9d3f194765585ed"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.012",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "60676999084768a639536673fda8303f6e7fcd85a1df5d5cc0861ed0f990f89a"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.013",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "4d14b6b6240fa97822991b6be09c61c31b2d7970de5bcfcb3f1ad1a313d1dd5a"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.014",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "ff5eec77ec2762e885f5cf04ff184ce0f94844b89a5646b524ba1316083afd60"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.015",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "54a8c6a46c7419dd635444b7605616624a668847b868d9cf7e5751efdfc83e84"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.016",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "c21a9913ac7e79b223c0454ff06630f32ebf56257f661ab27290d30bd603f375"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.017",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "348569e1ee60e37631a8e38eec78ade099ff3107831617b0947c376f3841f209"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.018",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "11801eadfaef615d3a90b51d1ab1367a82b17e6dfff2f1d24e4d0dbbbf67e3e1"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.019",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "dd9097a6594969e32e2c49b33b6b1770e46f1982a37d181442e3cf7c544087a8"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.020",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "6a6765c89b497309efa064d924530ba73a2a3248f724b5e4f0263aacc7b5a977"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.021",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "22ee7b2516f1536bda4edd49f81652c6a5946ff2562c0b917759a28471cccbb1"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.022",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "8843fc0b744ae653428bd8ca92e8f3c23e284c3397651f33bd6f2c9988d5713b"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.023",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "e2e9134915ffa75953c21be905dc65bd80fa362b6ecfb8dc25d8ca75d4579bc0"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.024",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "02528a4646e19640e85fa94de9361f22f830e2fc18a11d34110e00cd368d9628"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.025",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "12025651c1ab683bf9c23211a1b29ef8129b683857d308cff2a8a5489d2c5741"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.026",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "cf5d0c86ba9d7dce4b96a678f96a1f88b2c0ca36b0688f11c5c085433e4da795"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.027",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "7f33c4df08787ded05992579771dd068a1cbe544704a19e69a685ab2017ad0a2"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.028",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "eab6426c8ef0b3350db5c9ca403736e8a176958dba03dd0d4b42d0c9bbe43536"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.029",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "44af594e9c0f7e7cf08db857808d58f81d2c0ba35e1ac5afae5de3ab16b25ac4"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.030",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "78598d051a84ca6dc3aa2f0ee145fe31b9363e3f4f9e0745dd7d2a20f2c98f52"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.031",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "881d626e581a167beef04351feecc49e2d59ca479cb0f0a6a85123dbd1cfefe0"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.032",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "c1ff95db2d2ef4e674dcf4a9629b7773af13fc6d3dbf4ad7954610456adc1747"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.033",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "b406cbb11a19d186832f5a876d9bdb437f738ff2fed0f868febb77e13f997cef"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.034",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "8f3f40d8f84298f1fb1c25256962b623877619685b7d2a267d6032b74264c544"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.035",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "45f418c17d82c2a46e34023cef2106cfa39937c499935579940dac6cd96d319a"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.036",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "a980e60c0c896e213ddad4cfa2da01cf740b1688907492f7192d36a49a593a66"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.037",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "9f405423f088b376de85143ad5c04b5548a5b1d74febf330d8f87eeb7e44af8b"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.038",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "401aa1536c7e009381b64e56f2959e552a51c022b8229d65bea800b1654e15c0"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.039",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "d6852891ab4a01e890324c9ce4b2863d31fbd7976b5d6afd2e77d3a886642fa2"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.040",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "cea1caeb7bd67328b1bb024bf71a13f048431c97f75725583759dcebaa4730ff"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.041",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "a63c1285f4aada505e876cb439497561d405133193e3a33b34536e0d7569d7ad"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.042",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "d3c828af5992e1afa651f605fd8cbda55cbc2c0a9888d371ef33c181e33c32a0"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.043",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "9182c7898b9b61285e4015b38d4cd5f291a0076390d56584ebcdfd0601661186"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.044",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "f2d19640fc795626a83c6ace8f63225f99203125fc0a683d18f3903fa77f2af8"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.045",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "41e92082b3cb7a02d4a16cb5f1b9fa8e8d6f687eac6768e0c9fcd2bfa9641f3a"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.046",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "3abb1a7bed322ec559ad9967d5035f8c21d8a55b49c85cc53d857d0f47cc6813"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.047",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "d16fca3f8eef6c3c26d547137dacd07e1f488f818f3c858a40901edea5a9bb69"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.048",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "bf0beaa4aeb74d2f79dc847c42f536fe4f5dadd0b24080eced1fea364154ff13"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.049",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "c42de0ce0ab6f4830aea4968dbb2d6f605b65e3c729f6e5c5c3b6f08c72a12f6"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.050",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "786a1798567b120704dce6913491b2010530914dd6684b68ca1e20c8925f04c8"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.051",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "be5c9fe80166be703a68949b82d12354eff18216e989d87702190759ecc0479a"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.052",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "369512fb46368d1fbb05b3f72c4fac535c1327704ccd0e84d623da026b926864"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.053",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "7b692a7f7b3c8600c31eece672bce8547a797778f1ea49041b8c3d19f26587fc"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.054",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "4a70ffabc02fe1c6d3537262159a4be5e0b4bf8a2bed6df039acff9ecd1d0545"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.055",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "6d87fef3741fcc0af8b532469fd5c2c20a545b9b4467f97b687d1034e6521c01"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.056",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "fe32f20dfffc0c79981dcb1c6a92ec57b338d45b1eb76dbce530f950bbe9b117"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.057",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "3ad9798db43e3943a24859fb0797dac723b1fe067c24aa0cb62a92e9fc13c570"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.058",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "99f361170a872b6870efea5edf563a58ba4cd33f23abae2c8d366afb82b90f8b"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.059",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "59db4bcc24b1ea26f2bbd0aa2750f39f6ec05e74dcbbcfb29054afb5bb73f0c5"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.060",
+      "group": "master",
+      "bytes": 201326592,
+      "sha256": "00c667fc3607e8dbbc76dc6c08e633466a87e80798ef6b5da49e0d1059708e37"
+    },
+    {
+      "path": "母版分卷/SOL1000-master.mov.061",
+      "group": "master",
+      "bytes": 119545846,
+      "sha256": "602090b8d793951848dc42a1f2780678f8ea0a1a6aef4e52fd152ac400ca58db"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.001",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "f7885847cd8a9cf87357aec1a9b875dd1edfe713650062e20cc22d152cd88ef3"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.002",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "9054851b4cff27ba748d1449d597f650ee801b23b0ecbfbea7d35a16b0fc6e2e"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.003",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "8b2def9904d1cc83f2d3d3c16a9b82aa210243a833789a4e5eb7349213921e07"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.004",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "db2ea0e44a18d290ada2d5d6e2b41fd7ca0b4c0d1920e39a2227833bcf6abcb9"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.005",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "08a5af05be852f505f689630ad028a179e77f00efb420afff658e528c69db1f1"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.006",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "d1df534c7f180b00f007348d39c7d8ace3b90e6c37e166919436eeeb6e77b143"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.007",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "d2d627c243ea7fffce23a87eef3b5f56243b8b993b8a88dfe4d002ec18b6c888"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.008",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "ebbf2788ef717c3ecf90091e51e87a229987a947214f3894527d7578ca063c24"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.009",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "c33dbe6dcd07a1241d3d776dce70e87f1ffedcbcf22d18639bab76348ecec887"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.010",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "f4031c372dfa9cf43518201df5a1b6ebad43e4ec889e6acd032ca131a8bbf76e"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.011",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "e1906415fb913934af5825c68e5ab3cc363ef869c978cda78999ef99bf0f4a02"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.012",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "d7982267e07665e9ef1b912cdd03496e3dce4dab72a46895158aef6bd1efc7e6"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.013",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "aa627b59b1384ccea9b2afa15c558165ccecd35f0ab23c508f3fdb39dcb84847"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.014",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "c8155e7a6873bf84757272f1b6aa9d7c50d6b189bdedd08f7fd2a387dc5c59f7"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.015",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "abdff3a2e9aab31f89a9d639c6ef6092e20b24908b311e7edeb7165d3373be60"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.016",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "d64366058965de7c0d9717c5e7c4ec403d8f268b76fa7603db58d81ff98efb43"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.017",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "000e6e4b94cff4e80b0c3e842cb12ad804fe1f9211a7fdbdf3b29dec81034bc6"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.018",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "05c9727ee590ca44c8e52d699acf9e9c925f9a913731093bc85d7c6ebc7d4c13"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.019",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "a66a5f8e1868486b336b39b646ddcd6f181876217896d29adab1137bd4524e5e"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.020",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "68fef30f0322b7c30c0587fc741963f036a1f4f3ef084bfd6ee39767561ce3ce"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.021",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1be15fdcbdf9de592e3842a160ea53198e3f457cdf5d159f594d8cb2e08a80ce"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.022",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "ead20c22ac341f244fa6c3b599737d2b87c722ecc171b0ab0b6e2e8077c8c3bc"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.023",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "6dc46f9455f09ac66d52d7ff397246729373b3d38014d15f0d2a62d20badc5b9"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.024",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "f035c64b2eb1466e30719cc7adadb6d44014620e5836572e7bff35f67d0cc46d"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.025",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "be46a6f9ad0e1b96c3495fc781d62d32a8b880f8fcd42761fa422ba7aa6c399a"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.026",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "f4f86590f602fdf346b488cbc01940af746cc5b91989a587b5c2a353c4abd73c"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.027",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "4b1e0613ad27fc1a8f1dffe799bed5ff57a1499cac0ca84f94bb6b5eece39c51"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.028",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "cbed5567f383d19b4f0cc8828f8dd7c517b4b414bd49afc3a0a7e6241b251b67"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.029",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1c27cef27997d3f07d084fcf16f5f0fc991e99f0152541b62a5d1c354cb92058"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.030",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1edfe8c85597e9e0b398921e74179fa348ecfbe67b980f961426779e98af60bf"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.031",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "e580a7c182cb0ad9d07cd52e8d000cdb7b7105f730b4f5b53b67c5fce0e566e4"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.032",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1605f66a678482a1f5b3bcaf4670230ae370841904a79bbecd8e6d94af908efb"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.033",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "2ec9d98945bb01643c8028c91ea4f7c7bd464e3d1fb6564ee182ec0b1d41e6d1"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.034",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "cef9af9d6b6cb3adf80f205a5011f2a19899bdb3e7dff8f2919c6303ae1bd94c"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.035",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "16018d006ce27376133d3aee7d6fb4f40709fd8c0f0c2bcf7743c7af06732625"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.036",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "8ca95594f2212d91f681b4b3cdc037d3d561ce2f2646da74ac7898114dff4075"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.037",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "bd7246cfd8da228477df9fb85d1aa6e15ffa110a88915edda1905280d83318cd"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.038",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "16b471faa9717d3ca8c46ef6ff4b0efb3d26d8fb3c0648dfe0466a02703dd9a3"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.039",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "87dce4e5c6a52097c62d8057eb1dd1c82bb18f637d7e0a3ce69780b8ccbf9174"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.040",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "70f6d5d4e533adb5565b3b0dcf78bc4f0e9a53c2dffb1cb16fc6d3d60108a67c"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.041",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "96b9446db3d87f95138801f48082652ac992abebc4e0c0d834d3308b15f08bf4"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.042",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "e031d9fef1d24dcbb14817b4473fa32a1139db772249d323f103819c29b7af2c"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.043",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "b81097f0d42128201994833ee338d850d4d9a342e88ecadb12f88b3f8b93ebc7"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.044",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "a6038c469436807aacc72339de96897430df7e40a4d2a9f9375c722d163b247b"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.045",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "9b17a99ffefa9079ed1668fa09dc192667bd76d2a31dec39043897b4f184c9d2"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.046",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "4738a725f6ed2ffde7166251ce224b4f240e4abef99279bf757a38145635b291"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.047",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1c79697e5cf9f387228e4dc36f1ce5c140c7e4091c4b99d78a0e2831fd478dbe"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.048",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "76023a6b90391b066d1b666c74e12ba53671cd7448945f7ff60666bb87d6c281"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.049",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "af5136f46392b00e7fac536d039777266f331119be1171d1c856a51bb0c260c8"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.050",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "e5be4ba2264b47e68a76113984cd2df86b0968badf95f84e9eed49b300c71f2b"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.051",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "af4fc80fe2dc37c3c015da51d05d61f2884f9fb20d15b7d90c6d59d9172ae52e"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.052",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "6ed60721b6f1cb19838a389f63e1ad0615a3c4fd17df72cf99d050683e829195"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.053",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "dc5253003ecc4e67b4a13def6ebe2f5752e318a4862cbd2e0c2876892508139f"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.054",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "b4e8feaba4905af26d1c239ad71c49ce209ea5734b07f53d29e8c624f7d64b9e"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.055",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "2d946dccaa22a468aa3896ac81d0c6296752780882da5b9b61b70527b7f6d0c8"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.056",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "647affddc168a1bd7a812db94de9c66262b932058c9b6ad7c0a2e3c713c68c93"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.057",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "1397881b6b8dc68bc0b50ac5c0734e5c7b2b60e9aab4659655d94f17ee3ec4b5"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.058",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "ed848f2bc2b0379b5aed8f64b42fa2e7c01ea3834bd3f2bf851bbc191f3c2029"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.059",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "cf9da90f12a559ef26268536c054936d143a75551321fe96de6f7b6af1d30e67"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.060",
+      "group": "clean",
+      "bytes": 201326592,
+      "sha256": "ace22d013b5a7e91d60401aeb950a7b9da24be860aeca2aee4a0536c1e385b4c"
+    },
+    {
+      "path": "母版分卷/SOL1000-clean.mov.061",
+      "group": "clean",
+      "bytes": 112716336,
+      "sha256": "8869be8935ccbc6deab755ff6df89c0ed019be32ddd672d036ccc5bf24ce09dd"
+    }
+  ]
+}
