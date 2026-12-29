@@ -46,6 +46,7 @@
     "analysis/reproduce.py": "705551a657507c5837ebd3c8f41bacf7263393782df10f6599e501c008dcaaf4",
     "analysis/scenario-lab.py": "ab23538b9d1c26e455c9199aae48ebca02b17061d72f521feee6a3650e49440a",
     "analysis/summary.py": "aa7e6c6cd2833ff3f871e7e44a0d26a047fe21c09b177976d8b889a7679ee87b",
+    "analysis/verify-samples.py": "132587c6362b617e96e07a2d212c4c5076031293201c770de888848c8d440faa",
     "analysis/verify.py": "9baa50c409909c4c466782a240d49707fd57832f495564c4c941e80646d05442",
     "analysis/weather.py": "e06921c9515b4d51381268cc7a190344ee493abf936d9e7701b78c18593a481d",
     "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
@@ -168,6 +169,7 @@
     "tools/cross0900.mjs": "f0b73bc04be22c70525af2cdd6ecf2c0e13fc2eb88c2ac97198ff4c713714b24",
     "tools/cross1000.mjs": "0a71c6e8fe229fe5a40f68ca38f93ee7009535e0a49d00549055c71789b11298",
     "tools/dailies.mjs": "5c54a2be8d40a4a768ac594f3127caf9f90cae9506a7019ca5a5f78f8bfd3d45",
+    "tools/delivery-time.py": "4e534ac61dd6be10bcfb2ab007ff5ee3c8fc95c3730145ebe094850edb1df75d",
     "tools/events750-audit.py": "664bd2f5a33b674ce1cc6c64ae8c83b3539c741e69ef8731d1210b5773b8ca15",
     "tools/exports0900.py": "caf8eac3c03ac882c48921f17d146410329fee00df3efd017030a36e60c85dc9",
     "tools/field-browser.mjs": "79e6fdf76ea8982b445297847fe690b87ff48d5cf0d7181ab51770e39413b773",
@@ -249,6 +251,7 @@
     "tools/reels.mjs": "a556e5955bc179a3e9821e208fd4613c60112606ea449836a573a18440397d5e",
     "tools/relay1000.py": "8a60c5bc186e89708c427a10d95859548ea2281250d99decf6752df1f2f276b9",
     "tools/render.mjs": "ac646626e5ed02908b07475474af613f8c2a6ce7ac9668696afccf7f7ab2c1f1",
+    "tools/restore-release.py": "ccb8c0e8692aae9c40273cfe4347967bc5d9b07ab8d89f75e94e579a887c82d6",
     "tools/restraint-audit.mjs": "89ea544fc6052bc8eb6a450056af849a01d1bfd226c591b1e4cc4b946799cbe3",
     "tools/restraint0800.mjs": "4e697ac19a60fe8d87af7e1a2283a5a0f904612d24de03f1b1c04b66eb62c4a8",
     "tools/restraint0900-full.mjs": "3de0ef60e67962fa28cb9850c3cadc1e4198fb4353e5986003744e2a615895ec",
@@ -293,6 +296,7 @@
     "tools/truss1000.mjs": "cd81b28a2b6ef8850997bcf62acdcb0686bf6b4ecc964514f4981b600477e1f8",
     "tools/variant0900.py": "8ebc283a232297b3e9e39d2100ab800a653ad73e286b1a2478e9e86ac96ae66c",
     "tools/variant1000.py": "47bcc86cfeef87af57ae1d10703ed37f1934b31b455e2998d5a96dd99dcbf0ea",
+    "tools/verify-release.py": "db3af0b66e94be781a4ae7d5ab14f8dacd4b18e0865fbe9e27ea968d09f9718f",
     "tools/volumes.py": "1fd0996fc27447f84b5de028c19dee9c6d9eb93478f7e8444ef33a6670d0de14",
     "tools/wedge.mjs": "429d2b541b4ac09d0bcfab54e297735491c1b9368cc210568030ba28b101b070",
     "tools/wheelcheck.mjs": "712d763fe214d85820f48fdd3fb766e5dca0285a99dc8b9590f3e0cb86c91a11",
@@ -327,10 +331,10 @@
     "ui/weather.js": "371c8df9cd1149bb72f54ab8d64136943c17f10b42f4f8538f99fa68501a95ac"
   },
   "git": {
-    "trackedInputs": 310,
+    "trackedInputs": 314,
     "untrackedInputs": []
   },
-  "sourceCount": 310,
+  "sourceCount": 314,
   "audioSources": {
     "film/sources/dialogue.flac": {
       "seconds": 96,

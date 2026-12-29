@@ -1,0 +1,29 @@
+[
+  {
+    "file": "赤昼-4K母版.mov",
+    "profile": "prores",
+    "bytes": 12199141366,
+    "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+    "sourceChecks": "3e97d2a",
+    "evidence": "archive/rebuild-full.json",
+    "elapsed": 1049.954
+  },
+  {
+    "file": "赤昼-手机版.mp4",
+    "profile": "phone",
+    "bytes": 188073134,
+    "sha256": "47dddae6c37412cf69ce7a51acca070412b50880f2744a44821db72a38433be0",
+    "sourceChecks": "3e97d2a",
+    "evidence": "archive/rebuild-full.json",
+    "elapsed": 1049.954
+  },
+  {
+    "file": "赤昼-4K剪辑底片.mov",
+    "profile": "prores",
+    "bytes": 12192311856,
+    "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "sourceChecks": "04ad971",
+    "evidence": "restore/rebuild-clean.json",
+    "elapsed": 340.257
+  }
+]

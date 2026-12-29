@@ -1,0 +1,297 @@
+{
+  "status": "FAIL",
+  "started": "2026-12-29T02:59:41.016+00:00",
+  "auditOnly": false,
+  "lockSHA256": "d6fe944a7dcfe088a57670616420c2f9b92d6d9d104d219eedece243c66e6b54",
+  "ranges": "53,2252,3264",
+  "requested": 3,
+  "framesOnly": true,
+  "clean": false,
+  "view": "both",
+  "wideProfile": "prores-sw",
+  "workers": 2,
+  "segments": {
+    "wide": {
+      "lock": "33402e4f9d8bb6eea2adc0eb07c6617441dabfeb0f6a38b2dfc5b6135eac53ea",
+      "settings": {
+        "w": 3840,
+        "h": 2160,
+        "samples": 4,
+        "ext": "png",
+        "quality": 0.985,
+        "cinema": true,
+        "portrait": false,
+        "clock": 24,
+        "seed": 240919,
+        "three": "0.180.0"
+      },
+      "entryFaults": {
+        "missing": 3
+      },
+      "firstAffected": [
+        53,
+        2252,
+        3264
+      ],
+      "created": 3,
+      "reused": 0,
+      "retries": 0,
+      "browsers": [
+        "159.0.8154.113"
+      ],
+      "devices": [
+        "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)"
+      ],
+      "selectionSHA256": "ad3c06cc7066eae3ed806019df22010c70d326b97ccfbbecc414df4034a3fa6f",
+      "mismatchedCount": 0,
+      "mismatchedExamples": [],
+      "verifiedRows": 3,
+      "sample": [
+        {
+          "f": 53,
+          "sol": 1,
+          "shot": "01",
+          "frameTime": "00:00:02:05",
+          "target": "T01",
+          "crew": 4,
+          "modules": 1,
+          "cam": {
+            "eye": [
+              1.1743215022680238,
+              1.7833809298959797,
+              8.34866095828032
+            ],
+            "at": [
+              0.9230262390670554,
+              1.6964897959183673,
+              7.2658746355685135
+            ],
+            "mm": 58,
+            "aperture": 7.1,
+            "section": false,
+            "focus": 1.1149554247246458,
+            "shiftX": 0
+          },
+          "exposures": 1,
+          "sha256": "4516db15578d4af175ff29f88e13ffb1eb1b4d2eb7575b540aeb48f49f92b43f"
+        },
+        {
+          "f": 2252,
+          "sol": 636,
+          "shot": "28C",
+          "frameTime": "00:01:33:20",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              139.37131401555172,
+              2.0123843878877583,
+              39.91349142512136
+            ],
+            "at": [
+              139.139,
+              1.905,
+              33.26
+            ],
+            "mm": 32.8,
+            "aperture": 9,
+            "section": false,
+            "focus": 6.658411924231426
+          },
+          "exposures": 1,
+          "sha256": "d14b5f89b5e8174a8c18674d5e972e07ade692704377f9e3164fb2118ff370ee"
+        },
+        {
+          "f": 3264,
+          "sol": 1000,
+          "shot": "41A",
+          "frameTime": "00:02:16:00",
+          "target": "T01",
+          "crew": 128,
+          "modules": 62,
+          "cam": {
+            "eye": [
+              52,
+              200,
+              334
+            ],
+            "at": [
+              33,
+              1,
+              2
+            ],
+            "mm": 35,
+            "aperture": 11,
+            "section": false,
+            "focus": 387.53838519558286
+          },
+          "exposures": 1,
+          "sha256": "41186422401a527c4231b3470b6e9c7c81bd802e2e1a126cb1898f26cb96d2b3"
+        }
+      ]
+    },
+    "phone": {
+      "lock": "ff2c05a77be42797fc0b7ec50ee593774fdb4fe1e8839f6a1adb05c6238201b4",
+      "settings": {
+        "w": 1080,
+        "h": 1920,
+        "samples": 4,
+        "ext": "png",
+        "quality": 0.985,
+        "cinema": true,
+        "portrait": true,
+        "clock": 24,
+        "seed": 240919,
+        "three": "0.180.0"
+      },
+      "entryFaults": {
+        "missing": 3
+      },
+      "firstAffected": [
+        53,
+        2252,
+        3264
+      ],
+      "created": 3,
+      "reused": 0,
+      "retries": 0,
+      "browsers": [
+        "159.0.8154.113"
+      ],
+      "devices": [
+        "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)"
+      ],
+      "selectionSHA256": "5d8ec71d9692d44836baa1b35550d2c9f77b1313a076445cdf1b3d116133eec4",
+      "mismatchedCount": 1,
+      "mismatchedExamples": [
+        3264
+      ]
+    }
+  },
+  "prints": [],
+  "steps": [
+    {
+      "name": "conform",
+      "started": "2026-12-29T02:59:41.730+00:00",
+      "status": "PASS",
+      "seconds": 0.097,
+      "code": 0
+    },
+    {
+      "name": "sound",
+      "started": "2026-12-29T02:59:41.830+00:00",
+      "status": "PASS",
+      "seconds": 4.882,
+      "code": 0
+    },
+    {
+      "name": "check-mix",
+      "started": "2026-12-29T02:59:46.789+00:00",
+      "status": "PASS",
+      "seconds": 2.683,
+      "code": 0
+    },
+    {
+      "name": "render-wide",
+      "started": "2026-12-29T02:59:49.492+00:00",
+      "status": "PASS",
+      "seconds": 25.099,
+      "code": 0
+    },
+    {
+      "name": "recheck-wide",
+      "started": "2026-12-29T03:00:14.593+00:00",
+      "status": "PASS",
+      "seconds": 0.197,
+      "code": 0
+    },
+    {
+      "name": "render-phone",
+      "started": "2026-12-29T03:00:14.798+00:00",
+      "status": "PASS",
+      "seconds": 4.123,
+      "code": 0
+    },
+    {
+      "name": "recheck-phone",
+      "started": "2026-12-29T03:00:18.923+00:00",
+      "status": "PASS",
+      "seconds": 0.166,
+      "code": 0
+    }
+  ],
+  "tools": {
+    "node": "v26.8.1",
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pillow": "11.3.0",
+    "fonttools": "4.60.2",
+    "ffmpeg": "ffmpeg version 7.1"
+  },
+  "sourceInputsVerified": 86,
+  "conform": {
+    "files": 30,
+    "invalidOnEntry": [
+      "bus.json",
+      "chapters.ffmeta",
+      "chapters.txt",
+      "compressor.json",
+      "en.srt",
+      "en.vtt",
+      "events.csv",
+      "finale.json",
+      "frames.csv",
+      "identities.json",
+      "landings.json",
+      "last-permit.json",
+      "layout.json",
+      "lens-shift.json",
+      "lock.json",
+      "permit.json",
+      "plume.json",
+      "portrait.csv",
+      "read-en.srt",
+      "read-en.vtt",
+      "read-zh-Hans.srt",
+      "read-zh-Hans.vtt",
+      "receipt.json",
+      "room-bridge.json",
+      "sections.json",
+      "shots.csv",
+      "terminal.json",
+      "water-pair.json",
+      "zh-Hans.srt",
+      "zh-Hans.vtt"
+    ],
+    "regenerated": true,
+    "verified": true,
+    "manifestSHA256": "3e7d965bdf9dd1a7d64f87ed507ba9c81d721fd8254c465853fc2d4d0e65c5df"
+  },
+  "seconds": 38.076,
+  "sound": {
+    "files": 10,
+    "invalidOnEntry": [
+      "ambience.wav",
+      "dialogue.wav",
+      "flight.json",
+      "foley.wav",
+      "mix.json",
+      "mix.wav",
+      "score.wav",
+      "site.json",
+      "sound-cues.json",
+      "streams.json"
+    ],
+    "regenerated": true,
+    "verified": true,
+    "manifestSHA256": "2b972599050ae8699e5ae323ed0b9492e1ca006a279c916bc701069b90750232",
+    "mixSHA256": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "nullPeakLSB": 0,
+    "LUFS": -15.95,
+    "samplesPerChannel": 6912000
+  },
+  "error": "Rendered PNG differs from released print in phone [3264]. Check the original Chrome version, GPU, driver and projection. No render substitutions permitted.",
+  "finished": "2026-12-29T03:00:19.092+00:00"
+}

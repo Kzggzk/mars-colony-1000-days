@@ -1,0 +1,11 @@
+清单 SHA-256 73562b99ea1764510980b0d4ca77138a17a2ab89871c552bde7bbb7b2917a645
+成品 1 件，下载文件 7 个，合计 210563017 字节。
+合并为 start 210563017 red-day-start.zip 07a16d74b38460435e49a825ca93df529a43c1f2270016a71838b3bfd6f82be4
+分组 字节数 保存路径 SHA-256
+start 33554432 parts/red-day-start.zip.part001 ba476bcc0902ba8a19f3a6eedbb349a4c9a8a0caf8a4fe0cdba784f7619da0cd
+start 33554432 parts/red-day-start.zip.part002 062d9849d25ec2c46d672d543398f009c1710f64aa26bac16bed1a6c2b4a313f
+start 33554432 parts/red-day-start.zip.part003 8a1a803e9f7b94a991d4e33740a9d1913d670bc77af5a43ae191c08807a65b3b
+start 33554432 parts/red-day-start.zip.part004 334060e4a3dd8da06cb9908bef1ea74163c35803d8e7ee094510aa1bad323a3c
+start 33554432 parts/red-day-start.zip.part005 c6f82376c1635c093be79ed13648971f1150916784fd031127af63e2151aadf0
+start 33554432 parts/red-day-start.zip.part006 53cf6d5b68000b2feed78ee0acfe2c8d6af0540421e0dc41b871d6b2d40c333e
+start 9236425 parts/red-day-start.zip.part007 2d3616100e9ef1424ebaa6969311686f4abee89ba54a25877eb6c9ce2ee5d72d

@@ -41,6 +41,9 @@ def research(dest):
     code=ast.parse((HERE/'build.py').read_text(encoding='utf-8'))
     values=next(ast.literal_eval(n.value)for n in code.body if isinstance(n,ast.Assign)and getattr(n.targets[0],'id','')=='cues')
     pending+=[Path(k[6]) for k in values]
+    # These are historical records, not the current distribution ledger. Later editions
+    # of the live handoff link to entire editing packages that are outside the reader.
+    history={Path(f):HERE/'snapshot'/name for f,name in [('progress.md','progress.txt'),('SCORE.md','score.txt'),('evidence/release/source.json','source.json')]}
     done=set();dirs=set()
     while pending:
         name=pending.pop()
@@ -48,10 +51,11 @@ def research(dest):
         p=(ROOT/name).resolve()
         need(p.relative_to(ROOT)==name,'scope')
         if p.is_dir():dirs.add(name);continue
-        place(p,dest/name)
+        source=history.get(name,p)
+        place(source,dest/name)
         done.add(name)
         if p.suffix!='.md':continue
-        for h in re.findall(r'\]\(([^\s()]+)\)',p.read_text(encoding='utf-8')):
+        for h in re.findall(r'\]\(([^\s()]+)\)',source.read_text(encoding='utf-8')):
             if ':' in h or h.startswith('#'):continue
             loc=unquote(h.split('#')[0].split('?')[0])
             need(not loc.startswith('/'),'absolute link')
@@ -119,6 +123,9 @@ def main():
     for p in (ROOT/'docs/licenses').glob('*.txt'):place(p,dest/'docs/licenses'/p.name)
     place(HERE/('POCKET.md'if pocket else 'ARCHIVE.md'),dest/'README.md')
     subprocess.run([sys.executable,'-IB',str(HERE/'build.py'),'--kind',o.kind,'--out',str(dest/'index.html'),'--conform',str(o.conform)],check=True)
+    if not pocket:
+        place(ROOT/'docs/赤昼-一页查证.pdf',dest/'赤昼-一页查证.pdf')
+        subprocess.run([sys.executable,'-IB',str(HERE/'map.py'),str(dest/'index.html'),str(dest/'赤昼-一页查证.html')],check=True)
     print('verified entries and manifest SHA-256',*checks(dest))
     if o.zip:pack(dest,o.zip)
 if __name__=='__main__':main()

@@ -1,0 +1,1364 @@
+{
+  "clock": "P05 | 24 fps | frame numbers from zero | out exclusive | daily post-close snapshots",
+  "entries": {
+    "local": {
+      "sha256": "23547f221ba708f159524a427b85714ac4cee8e4693384e1989edc34dc8d510d",
+      "catalog": 26,
+      "priorChecks": {
+        "dialogValidation": {
+          "physicalLines": 28,
+          "uniqueDocuments": 12,
+          "perCue": 44,
+          "total": 572,
+          "scalar": 559,
+          "unboundedFoodCap": 13,
+          "resources": [
+            "oxygen",
+            "water",
+            "food",
+            "energy"
+          ],
+          "ledgerKeys": [
+            "open",
+            "delivered",
+            "produced",
+            "recycled",
+            "demand",
+            "used",
+            "loss",
+            "spill",
+            "close",
+            "shortfall",
+            "cap"
+          ]
+        },
+        "daily": {
+          "ledgerFields": 44000,
+          "numericFields": 43000,
+          "nullFoodCaps": 1000,
+          "stateCSVMaxError": 0.0,
+          "rationalRecomputeMaxError": 1.6370904631912708e-10,
+          "fullSupplyDays": 1000
+        },
+        "clock": {
+          "main": 3456,
+          "short": 720,
+          "shots": 92,
+          "fps": 24,
+          "frameMaxError": 4.999999418942025e-07
+        },
+        "interval": {
+          "tested": 500500,
+          "binding": [
+            573,
+            1000
+          ],
+          "waterFraction": "182243/200240",
+          "waterPercent": 91.01228525769078
+        },
+        "trials": {
+          "restore644": {
+            "first": null,
+            "close": 13200
+          },
+          "restore645": {
+            "first": 644,
+            "gap": 756.4238968,
+            "open": 69.6235244
+          },
+          "rateLower": {
+            "first": 1000,
+            "netGap": 2.2848,
+            "grossGap": 25.420560747664,
+            "close": 0
+          },
+          "rateUpper": {
+            "first": null,
+            "netGap": 0.0,
+            "grossGap": 0.0,
+            "close": 5.7248
+          },
+          "cancelE16": {
+            "first": 958,
+            "firstGap": 27.228228251475,
+            "total": 475.707609051475,
+            "last": 966,
+            "close": 747.4103828
+          },
+          "keep475": {
+            "first": 966,
+            "firstGap": 0.707609051475,
+            "total": 0.707609051475,
+            "last": 966,
+            "close": 747.4103828
+          },
+          "keep476": {
+            "first": null,
+            "firstGap": 0,
+            "total": 0,
+            "last": null,
+            "close": 747.702773748525
+          },
+          "cancelE18": {
+            "first": null,
+            "firstGap": 0,
+            "total": 0,
+            "last": null,
+            "close": 3371.702773748525
+          }
+        }
+      }
+    },
+    "pocket": {
+      "sha256": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+      "catalog": 10,
+      "priorChecks": {
+        "dialogValidation": {
+          "physicalLines": 28,
+          "uniqueDocuments": 12,
+          "perCue": 44,
+          "total": 572,
+          "scalar": 559,
+          "unboundedFoodCap": 13,
+          "resources": [
+            "oxygen",
+            "water",
+            "food",
+            "energy"
+          ],
+          "ledgerKeys": [
+            "open",
+            "delivered",
+            "produced",
+            "recycled",
+            "demand",
+            "used",
+            "loss",
+            "spill",
+            "close",
+            "shortfall",
+            "cap"
+          ]
+        },
+        "daily": {
+          "ledgerFields": 44000,
+          "numericFields": 43000,
+          "nullFoodCaps": 1000,
+          "stateCSVMaxError": 0.0,
+          "rationalRecomputeMaxError": 1.6370904631912708e-10,
+          "fullSupplyDays": 1000
+        },
+        "clock": {
+          "main": 3456,
+          "short": 720,
+          "shots": 92,
+          "fps": 24,
+          "frameMaxError": 4.999999418942025e-07
+        },
+        "interval": {
+          "tested": 500500,
+          "binding": [
+            573,
+            1000
+          ],
+          "waterFraction": "182243/200240",
+          "waterPercent": 91.01228525769078
+        },
+        "trials": {
+          "restore644": {
+            "first": null,
+            "close": 13200
+          },
+          "restore645": {
+            "first": 644,
+            "gap": 756.4238968,
+            "open": 69.6235244
+          },
+          "rateLower": {
+            "first": 1000,
+            "netGap": 2.2848,
+            "grossGap": 25.420560747664,
+            "close": 0
+          },
+          "rateUpper": {
+            "first": null,
+            "netGap": 0.0,
+            "grossGap": 0.0,
+            "close": 5.7248
+          },
+          "cancelE16": {
+            "first": 958,
+            "firstGap": 27.228228251475,
+            "total": 475.707609051475,
+            "last": 966,
+            "close": 747.4103828
+          },
+          "keep475": {
+            "first": 966,
+            "firstGap": 0.707609051475,
+            "total": 0.707609051475,
+            "last": 966,
+            "close": 747.4103828
+          },
+          "keep476": {
+            "first": null,
+            "firstGap": 0,
+            "total": 0,
+            "last": null,
+            "close": 747.702773748525
+          },
+          "cancelE18": {
+            "first": null,
+            "firstGap": 0,
+            "total": 0,
+            "last": null,
+            "close": 3371.702773748525
+          }
+        }
+      }
+    }
+  },
+  "inputs": {
+    "film/voice.json": "b775a501b28e61e3d5ea599342e3ca288a3fa8740ae876eadeadf6ff180df5d9",
+    "film/reading.json": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+    "post/brief/edit.json": "20611f8e3346aa925653ffec302f723e66ba5f4ee5cafa005b79c7ce74548606",
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "scene/ice.js": "3ea331ee51a7ef7750e887e8174e3ecbdcd17fba9f6dd16fd621e34ad699bbfa",
+    "film/timeline.js": "f41ca73fee60cbedf17bbbd3eabb2a9dfe1b963bf9cf2229687fdc505051e4be",
+    "SPEC.md": "8054a32bae0c32679a8d28aab535ef4a8933b8024926f7d4bdb8b5df2a261a67",
+    "evidence/release/audio/sound-cues.json": "19343574526cfcdb57ddb0cd3c3d378e53cb01d528c9305a3ec6c118719877ce",
+    "evidence/release/brief/accept.json": "b204e14047f5b2cba0a96b9893af1f9b8adf615a0f37458d6970bb25b188f56a",
+    "evidence/release/brief/frames.csv": "f0d9247fb5ae22dda4147644430d5f760475f0e27421a48062abbab290e3ca6e",
+    "conform/frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+    "conform/shots.csv": "648bb8a051f717739e994fc70906ddecb805022d505b56fae76aa8f1c20b75cd",
+    "conform/bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+    "conform/landings.json": "2309b09b1f5f4affaad91abf716e36652e76768ff7fb6c68ba54da4eff562ade",
+    "conform/permit.json": "0beb7e4466ab672843ab5363d7c39fd6d79e31afe838b92aa686e5511d773b65",
+    "conform/last-permit.json": "0a1648da3cc46e7bd2beae5586793141d651cc46bbf7e147d7220e75675a850a",
+    "conform/compressor.json": "cb7b9f407fe2899e2bb37543b2eb8c7e28b3a45d21431aaa217d54eb25df190c",
+    "conform/water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981",
+    "conform/finale.json": "9c1d15a506f27355d638f098e61f5d308335b4adf78340c942c1d57370523046"
+  },
+  "clockChecks": {
+    "scope": "Executed HTML script with simulated event loop and media controls. Actual decode checked separately.",
+    "starts": [
+      0,
+      384,
+      720,
+      864,
+      1283,
+      1526,
+      1872,
+      2116,
+      2590,
+      2682,
+      2828,
+      3048,
+      3144
+    ],
+    "ends": [
+      384,
+      552,
+      816,
+      1164,
+      1464,
+      1728,
+      2054,
+      2328,
+      2682,
+      2770,
+      3013,
+      3144,
+      3456
+    ],
+    "CA": [
+      53,
+      404,
+      741,
+      1052,
+      1387,
+      1614,
+      1875,
+      2252,
+      2608,
+      2750,
+      2893,
+      3080,
+      3264
+    ],
+    "CS": [
+      1,
+      40,
+      151,
+      235,
+      355,
+      446,
+      535,
+      636,
+      798,
+      872,
+      936,
+      967,
+      1000
+    ],
+    "alt": [
+      [
+        1,
+        494,
+        75,
+        "07A",
+        "G01",
+        "harvest",
+        "第 75 日首收"
+      ],
+      [
+        3,
+        960,
+        228,
+        "13A",
+        "I02",
+        "clutch",
+        "I02 停机过程"
+      ],
+      [
+        3,
+        1056,
+        236,
+        "14A",
+        "I02",
+        "clutch",
+        "第 236 日复机过程"
+      ],
+      [
+        5,
+        1656,
+        451,
+        "21C",
+        "O03",
+        "oxygenGrid",
+        "制氧全网"
+      ],
+      [
+        5,
+        1680,
+        455,
+        "22A",
+        "O02",
+        "rotor",
+        "O02 复机过程"
+      ],
+      [
+        6,
+        1968,
+        573,
+        "26A",
+        "D02",
+        "padShadow",
+        "第 573 日进场"
+      ],
+      [
+        7,
+        2137,
+        631,
+        "28A",
+        "P07",
+        "tripBank",
+        "三路触点初分"
+      ],
+      [
+        7,
+        2266,
+        637,
+        "29A",
+        "P07",
+        "tripBank",
+        "触点合闸"
+      ],
+      [
+        7,
+        2288,
+        638,
+        "29B",
+        "P07",
+        "storage",
+        "第 638 日末满电"
+      ],
+      [
+        8,
+        2635,
+        825,
+        "33B",
+        "I06",
+        "water",
+        "93% 与 90% 水量卡"
+      ],
+      [
+        9,
+        2682,
+        872,
+        "34A",
+        "D02",
+        "roster",
+        "第 872 日名册"
+      ],
+      [
+        11,
+        3088,
+        967,
+        "39C",
+        "D02",
+        "freight",
+        "坡板接通"
+      ],
+      [
+        11,
+        3124,
+        967,
+        "39D",
+        "D02",
+        "permit",
+        "尚未许可"
+      ],
+      [
+        11,
+        3125,
+        967,
+        "39D",
+        "D02",
+        "permit",
+        "许可接通"
+      ],
+      [
+        12,
+        3366,
+        1000,
+        "41B",
+        "T01",
+        "crown",
+        "发信完毕，等待回灯"
+      ]
+    ],
+    "counts": [
+      {
+        "short": false,
+        "total": 3456,
+        "dayDiff": 2786,
+        "本镜查证": 605,
+        "关联查证": 1893,
+        "前段回看": 958
+      },
+      {
+        "short": true,
+        "total": 720,
+        "dayDiff": 340,
+        "本镜查证": 250,
+        "关联查证": 470
+      }
+    ],
+    "switches": [
+      [
+        false,
+        404,
+        2,
+        494
+      ],
+      [
+        false,
+        1052,
+        4,
+        960
+      ],
+      [
+        false,
+        1052,
+        4,
+        1056
+      ],
+      [
+        false,
+        1614,
+        6,
+        1656
+      ],
+      [
+        false,
+        1614,
+        6,
+        1680
+      ],
+      [
+        false,
+        1875,
+        7,
+        1968
+      ],
+      [
+        false,
+        2252,
+        8,
+        2137
+      ],
+      [
+        false,
+        2252,
+        8,
+        2266
+      ],
+      [
+        false,
+        2252,
+        8,
+        2288
+      ],
+      [
+        false,
+        2608,
+        9,
+        2635
+      ],
+      [
+        false,
+        2750,
+        10,
+        2682
+      ],
+      [
+        false,
+        3080,
+        12,
+        3088
+      ],
+      [
+        false,
+        3080,
+        12,
+        3124
+      ],
+      [
+        false,
+        3080,
+        12,
+        3125
+      ],
+      [
+        false,
+        3264,
+        13,
+        3366
+      ],
+      [
+        true,
+        168,
+        8,
+        2137
+      ],
+      [
+        true,
+        168,
+        8,
+        2266
+      ],
+      [
+        true,
+        168,
+        8,
+        2288
+      ],
+      [
+        true,
+        357,
+        12,
+        3088
+      ],
+      [
+        true,
+        357,
+        12,
+        3124
+      ],
+      [
+        true,
+        357,
+        12,
+        3125
+      ],
+      [
+        true,
+        453,
+        13,
+        3366
+      ]
+    ],
+    "drive": [
+      {
+        "f": 959,
+        "sol": 227,
+        "gap_m": 0,
+        "speed": 1,
+        "closed": true,
+        "online": true
+      },
+      {
+        "f": 960,
+        "sol": 228,
+        "gap_m": 0,
+        "speed": 1,
+        "closed": true,
+        "online": false
+      },
+      {
+        "f": 961,
+        "sol": 228,
+        "gap_m": 0.0765625,
+        "speed": 0.8571428571428572,
+        "closed": false,
+        "online": false
+      },
+      {
+        "f": 964,
+        "sol": 228,
+        "gap_m": 0.49,
+        "speed": 0.4285714285714286,
+        "closed": false,
+        "online": false
+      },
+      {
+        "f": 967,
+        "sol": 228,
+        "gap_m": 0.49,
+        "speed": 0,
+        "closed": false,
+        "online": false
+      },
+      {
+        "f": 1055,
+        "sol": 235,
+        "gap_m": 0.49,
+        "speed": 0,
+        "closed": false,
+        "online": false
+      },
+      {
+        "f": 1056,
+        "sol": 236,
+        "gap_m": 0.49,
+        "speed": 0,
+        "closed": false,
+        "online": true
+      },
+      {
+        "f": 1060,
+        "sol": 236,
+        "gap_m": 0,
+        "speed": 0,
+        "closed": true,
+        "online": true
+      },
+      {
+        "f": 1065,
+        "sol": 236,
+        "gap_m": 0,
+        "speed": 1,
+        "closed": true,
+        "online": true
+      }
+    ],
+    "endChecks": [
+      {
+        "short": false,
+        "frame": 3143,
+        "src": 3143,
+        "day": 967,
+        "shot": "39D",
+        "cue": "12 / 13　·　关联查证 SOL 0967",
+        "key": "pov"
+      },
+      {
+        "short": false,
+        "frame": 3144,
+        "src": 3144,
+        "day": 968,
+        "shot": "40A",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": false,
+        "frame": 3189,
+        "src": 3189,
+        "day": 980,
+        "shot": "40B",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": false,
+        "frame": 3219,
+        "src": 3219,
+        "day": 988,
+        "shot": "40C",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": false,
+        "frame": 3263,
+        "src": 3263,
+        "day": 999,
+        "shot": "40C",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": false,
+        "frame": 3264,
+        "src": 3264,
+        "day": 1000,
+        "shot": "41A",
+        "cue": "13 / 13　·　本镜查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": true,
+        "frame": 452,
+        "src": 3143,
+        "day": 967,
+        "shot": "39D",
+        "cue": "12 / 13　·　关联查证 SOL 0967",
+        "key": "pov"
+      },
+      {
+        "short": true,
+        "frame": 453,
+        "src": 3189,
+        "day": 980,
+        "shot": "40B",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": true,
+        "frame": 482,
+        "src": 3218,
+        "day": 987,
+        "shot": "40B",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": true,
+        "frame": 483,
+        "src": 3219,
+        "day": 988,
+        "shot": "40C",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": true,
+        "frame": 527,
+        "src": 3263,
+        "day": 999,
+        "shot": "40C",
+        "cue": "13 / 13　·　关联查证 SOL 1000",
+        "key": "last"
+      },
+      {
+        "short": true,
+        "frame": 528,
+        "src": 3264,
+        "day": 1000,
+        "shot": "41A",
+        "cue": "13 / 13　·　本镜查证 SOL 1000",
+        "key": "last"
+      }
+    ],
+    "R4cutNegative": {
+      "method": "Reinsert original last cut 3264 in memory; unchanged anchor.",
+      "rejected": [
+        120,
+        75
+      ]
+    },
+    "status": "PASS"
+  },
+  "mediaSHA256": "5fc7b69220798f60c49c0936c2f6136d9fc26bf7f9b868b0fde0a3eb9ef7d165",
+  "bus": [
+    {
+      "f": 2136,
+      "sol": 631,
+      "gap": 0,
+      "closed": true,
+      "close": 8883.7925788,
+      "delta": -716.2074212000007
+    },
+    {
+      "f": 2137,
+      "sol": 631,
+      "gap": 0.013440000000000002,
+      "closed": false,
+      "close": 8883.7925788,
+      "delta": -716.2074212000007
+    },
+    {
+      "f": 2146,
+      "sol": 631,
+      "gap": 0.48,
+      "closed": false,
+      "close": 8883.7925788,
+      "delta": -716.2074212000007
+    },
+    {
+      "f": 2252,
+      "sol": 636,
+      "gap": 0.48,
+      "closed": false,
+      "close": 5302.755472799996,
+      "delta": -716.2074212000007
+    },
+    {
+      "f": 2256,
+      "sol": 637,
+      "gap": 0.48,
+      "closed": false,
+      "close": 7474.638379599997,
+      "delta": 2171.8829068000014
+    },
+    {
+      "f": 2265,
+      "sol": 637,
+      "gap": 0.013440000000000011,
+      "closed": false,
+      "close": 7474.638379599997,
+      "delta": 2171.8829068000014
+    },
+    {
+      "f": 2266,
+      "sol": 637,
+      "gap": 0,
+      "closed": true,
+      "close": 7474.638379599997,
+      "delta": 2171.8829068000014
+    },
+    {
+      "f": 2288,
+      "sol": 638,
+      "gap": 0,
+      "closed": true,
+      "close": 9600,
+      "delta": 2125.3616204000027
+    }
+  ],
+  "snapshots": [
+    {
+      "sol": 967,
+      "beds": 136,
+      "population": 128,
+      "modules": 61,
+      "new": [],
+      "food": 15.2890698
+    },
+    {
+      "sol": 968,
+      "beds": 136,
+      "population": 128,
+      "modules": 61,
+      "new": [],
+      "food": 15.2890698
+    },
+    {
+      "sol": 980,
+      "beds": 136,
+      "population": 128,
+      "modules": 61,
+      "new": [],
+      "food": 15.2890698
+    },
+    {
+      "sol": 987,
+      "beds": 136,
+      "population": 128,
+      "modules": 61,
+      "new": [],
+      "food": 15.2890698
+    },
+    {
+      "sol": 988,
+      "beds": 148,
+      "population": 128,
+      "modules": 62,
+      "new": [
+        "H12"
+      ],
+      "food": 15.2890698
+    },
+    {
+      "sol": 1000,
+      "beds": 148,
+      "population": 128,
+      "modules": 62,
+      "new": [],
+      "food": 15.2890698
+    }
+  ],
+  "readings": [
+    {
+      "line": 1,
+      "voice": 1,
+      "long": [
+        30,
+        81
+      ],
+      "sol": [
+        1,
+        2
+      ],
+      "en": "Seal confirmed.",
+      "zh": "密封确认。",
+      "brief": [
+        30,
+        81
+      ]
+    },
+    {
+      "line": 2,
+      "voice": 2,
+      "long": [
+        97,
+        166
+      ],
+      "sol": [
+        3,
+        7
+      ],
+      "en": "Four of us, one shelter.",
+      "zh": "地面只有 4 个人、1 顶帐篷。",
+      "brief": [
+        97,
+        166
+      ]
+    },
+    {
+      "line": 3,
+      "voice": 2,
+      "long": [
+        170,
+        230
+      ],
+      "sol": [
+        8,
+        14
+      ],
+      "en": "How many more can we bring down?",
+      "zh": "还能接多少人下来？"
+    },
+    {
+      "line": 4,
+      "voice": 3,
+      "long": [
+        249,
+        290
+      ],
+      "sol": [
+        18,
+        24
+      ],
+      "en": "Ice gives us water.",
+      "zh": "从冰里取水。"
+    },
+    {
+      "line": 5,
+      "voice": 3,
+      "long": [
+        301,
+        386
+      ],
+      "sol": [
+        26,
+        40
+      ],
+      "en": "Splitting carbon dioxide gives us oxygen.",
+      "zh": "从二氧化碳里分离出氧。"
+    },
+    {
+      "line": 6,
+      "voice": 4,
+      "long": [
+        405,
+        517
+      ],
+      "sol": [
+        40,
+        80
+      ],
+      "en": "The greenhouse draws power for thirty-five days before the first harvest.",
+      "zh": "温室先耗电 35 个火星日，才有第一批收成。"
+    },
+    {
+      "line": 7,
+      "voice": 5,
+      "long": [
+        555,
+        627
+      ],
+      "sol": [
+        88,
+        90
+      ],
+      "en": "The next crew was waiting in orbit.",
+      "zh": "这批人此前在近火轨道等候。"
+    },
+    {
+      "line": 8,
+      "voice": 5,
+      "long": [
+        642,
+        691
+      ],
+      "sol": [
+        100,
+        131
+      ],
+      "en": "They brought their own food.",
+      "zh": "他们自带干粮。"
+    },
+    {
+      "line": 9,
+      "voice": 6,
+      "long": [
+        725,
+        777
+      ],
+      "sol": [
+        151,
+        152
+      ],
+      "en": "We count the cave as shelter.",
+      "zh": "模型把洞穴算作避险处。"
+    },
+    {
+      "line": 10,
+      "voice": 6,
+      "long": [
+        781,
+        836
+      ],
+      "sol": [
+        155,
+        177
+      ],
+      "en": "It adds no permanent beds.",
+      "zh": "常住床位却一个也没多。"
+    },
+    {
+      "line": 11,
+      "voice": 7,
+      "long": [
+        950,
+        986
+      ],
+      "sol": [
+        222,
+        230
+      ],
+      "en": "Hear that gap?",
+      "zh": "听见空出来的那一拍了吗？"
+    },
+    {
+      "line": 12,
+      "voice": 7,
+      "long": [
+        997,
+        1051
+      ],
+      "sol": [
+        231,
+        235
+      ],
+      "en": "The second ice pump has stopped.",
+      "zh": "2 号取冰泵停了。"
+    },
+    {
+      "line": 13,
+      "voice": 8,
+      "long": [
+        1059,
+        1160
+      ],
+      "sol": [
+        236,
+        263
+      ],
+      "en": "The tank covered the difference for eight days.",
+      "zh": "水罐补了整整 8 天的差额。"
+    },
+    {
+      "line": 14,
+      "voice": 9,
+      "long": [
+        1312,
+        1389
+      ],
+      "sol": [
+        341,
+        355
+      ],
+      "en": "Dust takes nine tenths of the solar output.",
+      "zh": "尘暴最强时，光伏少发了 90% 的电。"
+    },
+    {
+      "line": 15,
+      "voice": 9,
+      "long": [
+        1397,
+        1449
+      ],
+      "sol": [
+        357,
+        367
+      ],
+      "en": "The steady supply stays on.",
+      "zh": "基荷电源仍在运行。"
+    },
+    {
+      "line": 16,
+      "voice": 10,
+      "long": [
+        1611,
+        1659
+      ],
+      "sol": [
+        446,
+        451
+      ],
+      "en": "One compressor is down.",
+      "zh": "1 台压缩机停了。"
+    },
+    {
+      "line": 17,
+      "voice": 10,
+      "long": [
+        1665,
+        1718
+      ],
+      "sol": [
+        452,
+        462
+      ],
+      "en": "The other units can keep up.",
+      "zh": "其余机组能接手。"
+    },
+    {
+      "line": 18,
+      "voice": 11,
+      "long": [
+        1876,
+        1925
+      ],
+      "sol": [
+        535,
+        546
+      ],
+      "en": "Two landing pads now.",
+      "zh": "现在有 2 座着陆坪。"
+    },
+    {
+      "line": 19,
+      "voice": 11,
+      "long": [
+        1931,
+        1990
+      ],
+      "sol": [
+        550,
+        573
+      ],
+      "en": "Same limit on what we can carry.",
+      "zh": "每艘船仍最多载 16 人。"
+    },
+    {
+      "line": 20,
+      "voice": 12,
+      "long": [
+        2137,
+        2197
+      ],
+      "sol": [
+        631,
+        634
+      ],
+      "en": "Three feeds just dropped out.",
+      "zh": "3 路供电同时中断。",
+      "brief": [
+        189,
+        249
+      ]
+    },
+    {
+      "line": 21,
+      "voice": 12,
+      "long": [
+        2205,
+        2256
+      ],
+      "sol": [
+        634,
+        636
+      ],
+      "en": "We're drawing on the batteries.",
+      "zh": "基地正在用储备电。",
+      "brief": [
+        257,
+        308
+      ]
+    },
+    {
+      "line": 22,
+      "voice": 13,
+      "long": [
+        2266,
+        2301
+      ],
+      "sol": [
+        637,
+        647
+      ],
+      "en": "Power is back.",
+      "zh": "供电恢复了。",
+      "brief": [
+        318,
+        353
+      ]
+    },
+    {
+      "line": 23,
+      "voice": 14,
+      "long": [
+        2621,
+        2682
+      ],
+      "sol": [
+        811,
+        871
+      ],
+      "en": "Reclaiming water buys us room.",
+      "zh": "回收用过的水，就有了余量。"
+    },
+    {
+      "line": 24,
+      "voice": 14,
+      "long": [
+        2702,
+        2756
+      ],
+      "sol": [
+        872,
+        872
+      ],
+      "en": "A few points decide how much.",
+      "zh": "回收率相差几个百分点，余量就变了。"
+    },
+    {
+      "line": 25,
+      "voice": 15,
+      "long": [
+        2806,
+        2874
+      ],
+      "sol": [
+        907,
+        936
+      ],
+      "en": "Less light means a smaller harvest,",
+      "zh": "光照变弱，收成减少。"
+    },
+    {
+      "line": 26,
+      "voice": 15,
+      "long": [
+        2877,
+        2936
+      ],
+      "sol": [
+        936,
+        939
+      ],
+      "en": "just as heating takes more power.",
+      "zh": "保温却要多耗电。"
+    },
+    {
+      "line": 27,
+      "voice": 16,
+      "long": [
+        3042,
+        3075
+      ],
+      "sol": [
+        963,
+        967
+      ],
+      "en": "Last landing.",
+      "zh": "最后一艘船。",
+      "brief": [
+        357,
+        390
+      ]
+    },
+    {
+      "line": 28,
+      "voice": 16,
+      "long": [
+        3080,
+        3152
+      ],
+      "sol": [
+        967,
+        969
+      ],
+      "en": "Sixteen people and three tonnes of food.",
+      "zh": "16 个人，3 吨干粮。",
+      "brief": [
+        395,
+        467
+      ]
+    },
+    {
+      "line": 29,
+      "voice": 17,
+      "long": [
+        3222,
+        3284
+      ],
+      "sol": [
+        988,
+        1000
+      ],
+      "en": "We're a hundred and twenty-eight now.",
+      "zh": "现在地面有 128 人。",
+      "brief": [
+        486,
+        548
+      ]
+    },
+    {
+      "line": 30,
+      "voice": 17,
+      "long": [
+        3310,
+        3366
+      ],
+      "sol": [
+        1000,
+        1000
+      ],
+      "en": "We still need the next shipment.",
+      "zh": "下一批补给，依然少不了。",
+      "brief": [
+        574,
+        637
+      ]
+    }
+  ],
+  "status": "PASS"
+}

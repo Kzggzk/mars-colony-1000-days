@@ -43,12 +43,12 @@ cues=[
  (1387,355,'光伏跌去 90%，电力仍有余量','同一个山脊被尘雾遮住，留意运转中的基荷设备。','光伏降至 45.76 kWh。当日发电仍比用量多 713.25 kWh。','风尘曲线是情景输入。全天有余量不保证小时级峰值。','docs/DUST.md','dust','S09'),
  (1614,446,'一台停转，制氧仍够用','O02 的转子制动。检查其他站的运行状态和供氧需求。','其余设备的制氧上限为 73.979 kg，当日 48 人所需 40.935 kg。','制氧上限与实际产量分列。系统尺寸来自设计假设。','evidence/05/gate.md','gas','S15'),
  (1875,535,'两个发射坪，共用一本日账','先看 D02 接电与自检，再看新坪首航和旧坪。','D02 在第 535 日投运。第 573 日迎来第一批 12 人，D01 仍保留。','接驳来自预置轨道库存，不代表地火发射周期。','evidence/06/gate.md','pad',''),
- (2252,636,'再晚 1 日，少 756.424 kWh','P07 的表上看三路隔离。第 636 日结束时只剩 5,302.755 kWh。','原案第 637 日恢复。试验最晚可推至第 644 日，再晚 1 日，第 644 日便缺电。','储量按日末统计。试验没有临时降载或增开电源。','analysis/LAB-GUIDE.md','power','S12'),
- (2608,798,'回收率相差 0.001 个百分点','片中水表比较 93% 与 90%。进实验台，再把回收率调到临界线两侧。','93% 的原案全程满足用水。第 1,000 日，91.012% 时净水缺 2.2848 kg，91.013% 时尚余 5.7248 kg。','本案精确下限约 91.012285%。这是给定采水、库容与需求下的结果。','evidence/milestones/1000/brief.md','water','S18'),
+ (2252,636,'再晚 1 日，少 756.424 kWh','P07 表上的全站储电在第 636 日末为 5,302.755 kWh。回看三路隔离，再逐帧看合闸。','原案第 637 日恢复。试验最晚可推至第 644 日，再晚 1 日，第 644 日便缺电。','储量按日末统计。试验没有临时降载或增开电源。','analysis/LAB-GUIDE.md','power','S12'),
+ (2608,798,'回收率相差 0.001 个百分点','这里是 I06 供水表。下一镜水量卡比较 93% 与 90%。进实验台可试临界值。','93% 的原案全程满足用水。第 1,000 日，91.012% 时净水缺 2.2848 kg，91.013% 时尚余 5.7248 kg。','本案精确下限约 91.012285%。这是给定采水、库容与需求下的结果。','evidence/milestones/1000/brief.md','water','S18'),
  (2750,872,'撤掉这船粮，第 958 日首次缺粮','追踪 E16 的卸货与放行。对照第 967 日才抵达的下一批。','撤掉第 872 日原有的 6,100 kg 干粮，第 958 至 966 日缺 475.708 kg。只改这一批，整千克至少需 476 kg。','不能把以后的到货追溯到缺口当天。其他条件保持不变。','analysis/arrival-margin.md','food','S17'),
  (2893,936,'第二次尘暴只剩 110.221 kWh 余量','看最密尘幕中仍在运转的设备。再查第 936 日发电和用电。','光伏衰减 96%。假设 10 路基荷都在线，当日发电超过当日用电 110.221 kWh。','这是当天的供需差额，电池日末库存另列。','evidence/milestones/1000/storm-load.md','lastdust','S08'),
  (3080,967,'接地后，仍要等放行','从 C128 的眼点看接地。去 3D 里切到四屏，比较坡板、载车和许可灯。','f3088 坡板接通，f3107 首车停稳，f3124 仍未许可。末批到达后日账记 128 人。','日内动作使用剪辑时钟，正式人口账是当天结账值。','evidence/10/gate.md','pov',''),
- (3264,1000,'还有 20 张空床，食物仍靠补给','全站有 62 个模块。看其中 8 个节点依次发信，再看 H01 的 8 盏灯倒序回传。','第 1,000 日温室产出 15.289 kg，128 人需 81.542 kg。当天自产占 18.75%。','至此 4 环没有欠供，但无法推出基地可脱离外部补给。','evidence/milestones/1000/brief.md','last','S17')]
+ (3264,1000,'第 1,000 日还有 20 张空床，食物仍靠补给','第 988 日 H12 投运，床位从 136 增至 148。千日终镜有 62 个模块。先看 8 个节点依次发信，再看 H01 的 8 盏灯倒序回传。','第 1,000 日温室产出 15.289 kg，128 人需 81.542 kg。当天自产占 18.75%。','至此 4 环没有欠供，但无法推出基地可脱离外部补给。','evidence/milestones/1000/brief.md','last','S17')]
 extra={'power':'E13=645&sol=644','water':'W=91.012&sol=1000','food':'E16=0&sol=958','last':'E18=0&sol=1000'}
 sources={}
 for line in (ROOT/'SOURCES.md').read_text().splitlines():
@@ -122,6 +122,8 @@ payload=dict(days=[[d['population'],d['beds'],d['moduleCount'],d['mature']]+[d['
              slots=slots,clock=[int(r['sol']) for r in frames],short=[int(r['src'])for r in brief],claims=claims,links=paths,repo=REPO)
 template=(HERE/'index.template.html').read_text()
 src=template.replace('@@DATA@@',json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')).replace('@@POSTER@@',poster)
+notes='' if o.kind=='pocket' else '<a href="赤昼-一页查证.html" class="textlink" target="_blank" rel="noopener">一页查证 ↗</a><a href="赤昼-一页查证.pdf" class="textlink" target="_blank" rel="noopener">打印 PDF ↗</a>'
+src=src.replace('@@SHEET@@',notes)
 require('@@' not in src,'tokens')
 o.out.write_text(src,encoding='utf-8')
 print(o.kind,o.out.name,len(claims),len(paths['files']),len(src.encode()),hashed(o.out))

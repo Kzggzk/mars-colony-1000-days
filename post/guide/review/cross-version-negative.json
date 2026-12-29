@@ -1,0 +1,46 @@
+{
+  "name": "R6-to-new-source intentional negative record",
+  "checkSHA": "140f6f5c6f084eb4734d60109f005f1882daf93e9b3074c3f73bb9d30debf449",
+  "beforeBothPASS": [
+    {
+      "sha": "b71857aa7a62d516389ba8da3ea8dae5b9997f6eafc9f48f4c9c9679f0b51c8e",
+      "count": 26
+    },
+    {
+      "sha": "be32db3a144005d275907bbed98c6fd828b418a7d825d9713b8b8374229b28ab",
+      "count": 10
+    }
+  ],
+  "oldLocalRecord": {
+    "path": "mars-colony-1000-days/SCORE.md",
+    "bytes": 3629,
+    "group": "核实"
+  },
+  "newLocal": "23547f221ba708f159524a427b85714ac4cee8e4693384e1989edc34dc8d510d",
+  "originalPocket": "be32db3a144005d275907bbed98c6fd828b418a7d825d9713b8b8374229b28ab",
+  "oldPocketScore": {
+    "bytes": 3629,
+    "sha256": "b3de76f76efaa901de8bfc6153ce1863b6127db362ba5e176eafe77787e879a9"
+  },
+  "newProjectScore": {
+    "bytes": 4810,
+    "sha256": "d7478a24dc72796352d7ca2038e8a6a7cca130bbec8d6b3865c8b1bf2d49e83a"
+  },
+  "newLocalCatalog": 4810,
+  "probe": {
+    "command": "python3 -IBS PROJECT/post/guide/guide-review.py PROJECT ORIGINAL_R6_POCKET --kind pocket --conform P05",
+    "exit": 1,
+    "diagnostic": [
+      "    assert H(root/item)==H(folder/prefix/item),item",
+      "AssertionError: SCORE.md"
+    ],
+    "line": 171
+  },
+  "R7Result": {
+    "sha256": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+    "scoreSHA256": "d7478a24dc72796352d7ca2038e8a6a7cca130bbec8d6b3865c8b1bf2d49e83a",
+    "unchangedScript": true,
+    "onlyChangeInCatalog": "research/SCORE.md 3629 -> 4810 bytes",
+    "sameVersionStatus": "PASS"
+  }
+}

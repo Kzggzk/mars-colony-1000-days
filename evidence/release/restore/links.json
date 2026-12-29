@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "repositoryFiles": 2376,
+  "markdown": 100,
+  "relativeTargets": 711,
+  "externalNotFetched": 124,
+  "assetsNamed": [
+    "red-day-1080p.mp4",
+    "red-day-brief-project.zip",
+    "red-day-brief.mp4",
+    "red-day-clean-hd.mp4",
+    "red-day-editorial.zip",
+    "red-day-portrait.mp4",
+    "red-day-start.zip"
+  ],
+  "errors": []
+}

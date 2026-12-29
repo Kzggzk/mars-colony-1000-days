@@ -25,11 +25,12 @@ python3 -m pip install -r requirements.txt
 下列示例假定已有 Node 依赖。若仅持有源码且允许安装，第一次运行前述命令时把 `--install` 放在参数末尾。
 
 ```sh
-python3 -B post/rebuild/run.py --out ../sol-work --frames 53,2252,3264
+python3 -B post/rebuild/seek.py --out ../sol-work --frames 53,2252,3264
 python3 -B post/rebuild/run.py --out ../sol-work --clip 2248-2269
 python3 -B post/rebuild/run.py --out ../sol-work --full
 ```
 
+- 抽帧和自行指定的小段优先用 [seek.py](SEEK.md)。它先在实际渲染环境绘制并核验第 0 帧，固定两组接地阴影的首次排序。准备帧不会进入导出。原封存的 2248–2269 片段与整片仍可按上面命令复建。可查[原始差异](../../evidence/release/restore/difference.json)、[修复](../../evidence/release/restore/seek/repaired-original.json)及[原工具再验](../../evidence/release/restore/seek/rechecked-original.json)。
 - `--frames` 接受逗号分隔的整数和连续区间，支持 `f53` 写法。重建完整的剪辑表和声音，渲染并核查指定底片，无拼接视频。
 - `--clip` 只接收一个连续区间。帧号从 0 开始，首尾均含。示例保留 P04–P06 复位动作，画面共 22 帧，原片声音范围为每声道第 4,496,000 到第 4,539,999 个样本。片段时间从零开始，画面状态、字幕和声音仍使用原片时钟。
 - `--full` 覆盖第 0 至 3,455 帧、11 章、144 秒。默认一次完成两画幅，先横后竖。整部双画幅建议预留至少 100 GB 空间，并根据本机首批文件体积留出余量。请勿用两个进程同时操作一个工作目录。
@@ -72,8 +73,8 @@ python3 -B post/rebuild/faults.py --job ../sol-work --out ../sol-damage-test
 
 ## 从独立解包的源码完整复印
 
-在同一台 Mac 上另解出 `3e97d2a` 的干净源码，使用锁定的 86 项输入、预装的 Node 模块和 Python 依赖，另设空输出目录。从相机表、混音、底片到输出，用 `--full --profile prores` 复建。驱动用时 1,049.954 秒，含外部启动与退出计量为 1,050.041 秒。两组各 3,456 张原生底片与封存指纹相同，带字和无字 4K MOV、手机竖版均核对原片。该记录来自同主机的独立工作目录，不能外推其他 GPU、操作系统或软件编码器的逐字节结果。
+在同一台 Mac 上另解出 `3e97d2a` 的干净源码，使用锁定的 86 项输入、预装的 Node 模块和 Python 依赖，另设空输出目录。从相机表、混音、底片到输出，用 `--full --profile prores` 复建。驱动用时 1,049.954 秒，含外部启动与退出计量为 1,050.041 秒。两组各 3,456 张原生底片与封存指纹相同。这次输出带字 4K ProRes 和手机竖版。随后从 `04ad971` 解出的驱动复核封存输入与原生帧，另用 `--view wide --full --clean --profile prores` 复用 3,456 张横版底片重制无字 4K ProRes，驱动另用 340.257 秒。3 个文件分别和交付原片逐字节一致。该记录来自同主机的独立工作目录，不能外推其他 GPU、操作系统或软件编码器的逐字节结果。
 
-[完整复印记录](../../evidence/release/archive/rebuild-full.json) · [进程计量](../../evidence/release/archive/rebuild-cost.json) · [通过原生组合复建的入口](../guide/README.md)
+[有字横版及竖版](../../evidence/release/archive/rebuild-full.json) · [无字横版](../../evidence/release/restore/rebuild-clean.json) · [3 个文件及摘要](../../evidence/release/restore/replicas.json) · [进程计量](../../evidence/release/archive/rebuild-cost.json) · [通过原生组合复建的入口](../guide/README.md)
 
 制作时的相对路径已留在开工记录内。新机器直接使用上面的命令，独立安装 `ffprobe` 或用 `--probe` 指向它。新工作目录名和 `--profile` 须在后续续跑中保持一致。已签收的出片在改稿时先复制，在新目录工作。

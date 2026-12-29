@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "platform": "darwin",
+  "python": "3.9.6",
+  "node": "v26.8.1",
+  "source": {
+    "kind": "checkout-index from a copied index",
+    "entries": 2469,
+    "allBlobsChecked": true,
+    "manifestSHA256": "685fd069930c7e66bd81c57f988c362597f17a883c60d5c0474cce6bdb4020e5",
+    "entryPoint": "tools/verify-release.py",
+    "entrySHA256": "fd89c597d5d46c24403f7dfcaed5263d41bd72746cd59294d148e1339a131338",
+    "entryBlob": "cec22fccf07e7b8462f8cf202fcb9c3c7c05b472",
+    "finalManifestSHA256": "685fd069930c7e66bd81c57f988c362597f17a883c60d5c0474cce6bdb4020e5"
+  },
+  "conditions": {
+    "npmInPath": false,
+    "networkUsed": false,
+    "sourceGit": false,
+    "node_modules": false,
+    "sourceCache": false,
+    "externalPythonPackagesRequired": false
+  },
+  "commands": [
+    {
+      "name": "plain",
+      "command": "python3 -IBS tools/verify-release.py",
+      "expected": 0,
+      "exit": 0,
+      "stdout": "PASS　1,000 日、4 环、44,000 个字段和 18 起事件。原案无欠供。\n降至 90% 水回收率后首缺第 498 日。64,000 项对照、255 组注错和 8 组实验按预期复现。\n已核对制作及复印计量。本命令不检查影像、声音、浏览器或网络发行状态。"
+    },
+    {
+      "name": "json",
+      "command": "python3 -IBS tools/verify-release.py --json",
+      "expected": 0,
+      "exit": 0,
+      "seconds": 26.085,
+      "stdoutBytes": 1819,
+      "stdoutSHA256": "9d5a97126b8cda96f35351768711359f59423298b7d2b59169aef8243a867091",
+      "stderr": ""
+    },
+    {
+      "name": "ledger-registry",
+      "command": "python3 -IBS tools/verify-release.py",
+      "expected": 2,
+      "exit": 2,
+      "seconds": 0.131,
+      "stdoutBytes": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "FAIL node exit 1",
+      "change": {
+        "path": "data/crew.csv",
+        "before": "C001,1,T01,INITIAL",
+        "after": "C001,2,T01,INITIAL",
+        "byteChanges": 1,
+        "originalSHA256": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+        "testSHA256": "7398f4ce8755ad5c48db35e094184102ce4d8d373fb340c4f787bc41c4fe9717",
+        "restoredSHA256": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+        "treeRestored": true
+      }
+    },
+    {
+      "name": "mutation-receipt",
+      "command": "python3 -IBS tools/verify-release.py --json",
+      "expected": 2,
+      "exit": 2,
+      "seconds": 12.181,
+      "stdoutBytes": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "FAIL evidence/mutations-1000.json",
+      "change": {
+        "path": "evidence/mutations-1000.json",
+        "before": "\"caught\": 255",
+        "after": "\"caught\": 254",
+        "byteChanges": 1,
+        "originalSHA256": "406ad475fe31b2b9c45d7b73987645e88225babf41259f12561182b1db85847b",
+        "testSHA256": "91e67241a50713f692a28eb935b6548f47e0901c175cda77cfa9d65db4e5549c",
+        "restoredSHA256": "406ad475fe31b2b9c45d7b73987645e88225babf41259f12561182b1db85847b",
+        "treeRestored": true
+      }
+    },
+    {
+      "name": "restored",
+      "command": "python3 -IBS tools/verify-release.py --json",
+      "expected": 0,
+      "exit": 0,
+      "seconds": 25.849,
+      "stdoutBytes": 1819,
+      "stdoutSHA256": "9d5a97126b8cda96f35351768711359f59423298b7d2b59169aef8243a867091",
+      "stderr": ""
+    }
+  ],
+  "results": {
+    "status": "PASS",
+    "scope": "Model, balances, 90% contrast, mutations, eight case receipts and command logs. No rendered images or sounds tested here.",
+    "engine": {
+      "dailyRows": 1000,
+      "registryAndAccountFiles": [
+        "ledger.csv",
+        "crew.csv",
+        "modules.csv",
+        "events.csv",
+        "state.json"
+      ],
+      "facts": [
+        4,
+        128,
+        148,
+        62,
+        18
+      ],
+      "closing": {
+        "oxygen": 1520,
+        "water": 3600,
+        "food": 6371.70277374839,
+        "energy": 13200
+      }
+    },
+    "accountFields": 44000,
+    "contrastChecks": 64000,
+    "firstMiss": {
+      "water": 498
+    },
+    "mutationCount": 255,
+    "events": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18"
+    ],
+    "verifiedLabCases": 8,
+    "verifiedMeasurementLog": true,
+    "digestsCompared": 9
+  },
+  "restoredJSONByteEqual": true,
+  "revision": {
+    "updatedOnly": [
+      "tools/verify-release.py"
+    ],
+    "entryBlob": "e025ae6fce4346c409a80697a14033327caf553e",
+    "entrySHA256": "db3af0b66e94be781a4ae7d5ab14f8dacd4b18e0865fbe9e27ea968d09f9718f",
+    "beforeTree": "807dce298388ed766dad7de536f5a3577c433cf2b3ed503a9ba83f7665390031",
+    "commands": [
+      {
+        "name": "revised-fault",
+        "command": "python3 -IBS tools/verify-release.py",
+        "expected": 2,
+        "exit": 2,
+        "seconds": 0.134,
+        "stderr": "FAIL CHANGED:data/crew.csv @ byte 25 (line 2)",
+        "stdoutBytes": 0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "revised-restored",
+        "command": "python3 -IBS tools/verify-release.py --json",
+        "expected": 0,
+        "exit": 0,
+        "seconds": 25.792,
+        "stderr": "",
+        "stdoutBytes": 1819,
+        "stdoutSHA256": "9d5a97126b8cda96f35351768711359f59423298b7d2b59169aef8243a867091"
+      }
+    ],
+    "expectedByteOneBased": 25,
+    "expectedLineOneBased": 2,
+    "errorLocationExact": true,
+    "change": {
+      "path": "data/crew.csv",
+      "before": "C001,1,T01,INITIAL",
+      "after": "C001,2,T01,INITIAL",
+      "byteChanges": 1,
+      "originalSHA256": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+      "testSHA256": "7398f4ce8755ad5c48db35e094184102ce4d8d373fb340c4f787bc41c4fe9717",
+      "restoredSHA256": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+      "treeRestored": true
+    },
+    "afterTree": "807dce298388ed766dad7de536f5a3577c433cf2b3ed503a9ba83f7665390031",
+    "sameJSONBytesAsBaseline": true
+  }
+}

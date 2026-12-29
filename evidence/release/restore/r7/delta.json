@@ -1,0 +1,19 @@
+{
+  "guideDelta": "Only the catalog byte count of SCORE.md changed from 3629 to 4810. Same script, clocks, claims, imagery and audio.",
+  "r6": "0e78a2019d8d8c236dce2ce0258b6dbff6da25a17c9e0ffd7edd0c9c6ecd66dd",
+  "r7": "c63ab2a7bec1beeec56615b2c1b870d1ce7a47ae26d59bbadaf0637855d2e9dc",
+  "r7Bytes": 210579292,
+  "archivedEntries": 454,
+  "changed": [
+    "SHA256SUMS",
+    "index.html",
+    "research/SCORE.md"
+  ],
+  "added": [
+    "research/evidence/release/archive/rebuild-cost.json",
+    "research/evidence/release/restore/clean-cost.json",
+    "research/evidence/release/restore/measured.json",
+    "research/evidence/release/restore/replicas.json"
+  ],
+  "identical": 447
+}

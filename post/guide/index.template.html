@@ -32,6 +32,10 @@ section{padding:32px 0 26px}.heading{display:flex;gap:16px;justify-content:space
 #inspect a{font-size:13px;color:var(--rust);font-weight:600}
 #inspect .tag{display:block;font-family:var(--mono);font-size:12px;margin-right:.5em;color:var(--rust)}
 @media(max-width:500px){#inspect .info{padding:14px 10px}#inspect .bar{padding:8px 10px}#inspect table td,#inspect table th{font-size:11px;padding:7px 3px}}
+#compare{display:flex;flex-wrap:wrap;gap:4px 13px;margin-top:7px}
+#compare:empty{display:none}#compare button{color:#82432a;font-weight:600;text-decoration:underline;text-decoration-color:#cda992;text-underline-offset:3px;padding:4px 0;font-size:13px}
+#compare button:hover{color:#a83d21;text-decoration-color:currentColor}
+@media print{#compare{display:none}}
 </style></head>
 <body>
 <div class="wrap">
@@ -58,12 +62,12 @@ section{padding:32px 0 26px}.heading{display:flex;gap:16px;justify-content:space
 <div class="key"><span id="cueNo">01 / 13</span><div class="arrows"><button id="prevCue" aria-label="上一项">←</button><button id="nextCue" aria-label="下一项">→</button></div></div>
 <h2 id="claim"></h2><p id="why"></p><p class="subtle" id="limit"></p>
 <div class="action"><button class="btn primary" id="jump">定位镜头 <time id="cue"></time></button><a class="btn" id="trial" target="_blank" rel="noopener"></a></div>
-<p class="see"><b>看哪里</b><span id="look"></span></p>
+<p class="see"><b>看哪里</b><span id="look"></span><span id="compare"></span></p>
 <div class="links"><a id="proof" target="_blank" rel="noopener">查本项依据</a><a id="ledger" target="_blank" rel="noopener">查当日收支 ↗</a><button id="copy">复制结论与出处</button></div>
 <footer><span id="refLine">背景资料　<a id="ref" target="_blank" rel="noopener"></a></span><p id="context">演示读数来自模拟。外部资料说明背景，具体数值以本工程日账为准。</p><div aria-live="polite" id="copyStatus"></div></footer>
 </article>
 </div>
-<section id="points"><div class="heading"><h2>逐镜查证</h2><p>点选结论，停在正片对应帧。左右方向键可逐帧看。</p></div><div id="cues" class="ruler"></div><div class="trace"><span>正片 92 镜 · 24 帧/秒 · 视听重演共用同一时钟 · 所列库存是日末值</span><a id="allSources" class="textlink" target="_blank" rel="noopener">读研究与反证 ↗</a></div></section>
+<section id="points"><div class="heading"><h2>逐镜查证</h2><p>点结论定位原片。影片下方是当前帧的日账，查证卡单列所引日期。左右键逐帧。</p></div><div id="cues" class="ruler"></div><div class="trace"><span>正片 92 镜 · 24 帧/秒 · 视听重演共用同一时钟 · 所列库存是日末值</span>@@SHEET@@<a id="allSources" class="textlink" target="_blank" rel="noopener">读研究与反证 ↗</a></div></section>
 <section id="archive"><div class="heading"><h2>交付文件</h2><div class="filters" id="filters"></div></div><div id="files"></div></section>
 </main><footer class="last"><p><strong>这座基地是有条件的模拟重建。</strong> 地形、邻近熔岩管、产能、预置船队和补给时刻均含设计假设。此处核验 1,000 日的日结收支，不能据此断言人员安全、夜间峰值或长期自给。生成的工作通话与音乐仅用于叙事。</p><a id="source" target="_blank" rel="noopener">源代码与发行记录 ↗</a></footer>
 </div><dialog id="dialog"><b>请复制以下文字</b><textarea readonly id="plain"></textarea><button class="btn" id="close">关闭</button></dialog>
@@ -110,9 +114,31 @@ const filters=groups.map((k,i)=>{
  $('filters').append(b);return b;
 });
 let short=false,frame=0,src=0,active=-1,sol=0,waiting=null,token=0;
-function displayClaim(i){
+// First frame of the visual sequence corresponding to each conclusion.
+const phaseCuts=[0,384,720,864,1283,1526,1872,2116,2590,2682,2828,3048,3144];
+const linkedUntil=[384,552,816,1164,1464,1728,2054,2328,2682,2770,3013,3144,3456];
+const slotAt=n=>M.slots.findLast?M.slots.findLast(r=>r[0]<=n):M.slots.filter(r=>r[0]<=n).pop();
+const anchors=C.map(c=>slotAt(c.f)[0]);
+const alternate={
+ grow:[[494,'第 75 日首收']],mine:[[960,'I02 停机过程'],[1056,'第 236 日复机过程']],
+ gas:[[1656,'制氧全网'],[1680,'O02 复机过程']],pad:[[1968,'第 573 日进场']],
+ power:[[2137,'三路触点初分'],[2266,'触点合闸'],[2288,'第 638 日末满电']],
+ water:[[2635,'93% 与 90% 水量卡']],food:[[2682,'第 872 日名册']],
+ pov:[[3088,'坡板接通'],[3124,'尚未许可'],[3125,'许可接通']],last:[[3366,'发信完毕，等待回灯']]
+};
+function displayClaim(i,slot){
+ const c=C[i],relation=src>=linkedUntil[i]?'前段回看':slot[0]===anchors[i]?'本镜查证':'关联查证';
+ const caption=pad(i+1)+' / '+C.length+'　·　'+relation+' SOL '+pad(c.sol,4);
+ if($('cueNo').textContent!==caption)put('cueNo',caption);
  if(active===i)return;
- active=i;const c=C[i];put('cueNo',pad(i+1)+' / '+C.length+'　·　SOL '+pad(c.sol,4));
+ active=i;
+ put('ledger','查第 '+c.sol+' 日收支 ↗');
+ const seeMore=$('compare');seeMore.replaceChildren();
+ for(const [f,title]of alternate[c.k]||[]){
+   const b=el('button',title+' ↗');b.title=tc(f)+' · f'+f;
+   b.onclick=()=>{if(short)switchFilm(false);seek(f);$('stage').scrollIntoView({block:'start',behavior:'instant'})};
+   seeMore.append(b);
+ }
  put('claim',c.title);put('why',c.finding);put('limit',c.scope);put('look',c.eye);
  put('cue',tc(c.f));put('copyStatus','');link('proof',L.root+c.proof);
  link('ledger',L.pages[0]+'#sol='+c.sol+'&tab=life&loop='+c.loop);
@@ -127,7 +153,7 @@ const clamp=f=>Math.max(0,Math.min(short?719:3455,Math.floor(f)));
 const fromTime=t=>clamp(t*24+.0001);
 function render(n,forced=-1){
  frame=clamp(n);src=short?M.short[frame]:frame;
- const s=M.clock[src],slot=M.slots.findLast?M.slots.findLast(r=>r[0]<=src):M.slots.filter(r=>r[0]<=src).pop();
+ const s=M.clock[src],slot=slotAt(src);
  put('readout',(short?'原片 '+tc(src)+' · ':'镜头 '+slot[1]+' · ')+slot[2]+' · f'+src);
  link('same',L.pages[0]+'#frame='+src);
  $('position').value=frame;put('tc',tc(frame));$('position').setAttribute('aria-valuetext',tc(frame)+' · Sol '+s);
@@ -136,8 +162,8 @@ function render(n,forced=-1){
    ['oxygen','water','food','energy'].forEach((id,i)=>put(id,nfmt.format(d[i+4])));
  }
  let i=0;
- while(i+1<C.length&&src>=C[i+1].f)i++;
- displayClaim(forced>=0?forced:i);
+ while(i+1<C.length&&src>=phaseCuts[i+1])i++;
+ displayClaim(forced>=0?forced:i,slot);
 }
 function reveal(){
  $('start').hidden=true;

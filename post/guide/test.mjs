@@ -80,13 +80,39 @@ try{
    observations.cues.push([c.k,c.f,c.sol,c.proof])
    if(c.k==='power')await page.screenshot({path:resolve(out,'power.jpg'),quality:91})
  }
+ const follow={grow:[494],mine:[960,1056],gas:[1656,1680],pad:[1968],power:[2137,2266,2288],water:[2635],food:[2682],pov:[3088,3124,3125],last:[3366]}
+ let linked=0
+ for(const [n,c]of M.claims.entries()){
+  await press('#cues button:nth-child('+(n+1)+')')
+  const q=follow[c.k]||[];assert.equal(await page.locator('#compare button').count(),q.length)
+  for(const [i,f]of q.entries()){
+    await press('#compare button:nth-child('+(i+1)+')');await exact(f)
+    assert.equal(await get('#claim'),c.title);assert.equal(await get('#ledger'),'查第 '+c.sol+' 日收支 ↗');linked++
+  }
+ }
+ observations.relatedFrames=linked
  const set=async n=>page.locator('#position').evaluate((r,n)=>{r.value=n;r.dispatchEvent(new Event('input'))},n)
+ for(const [n,label,day]of [[551,'关联查证',40],[552,'前段回看',40],[2328,'前段回看',636],[3143,'关联查证',967],[3144,'关联查证',1000],[3189,'关联查证',1000],[3264,'本镜查证',1000]]){
+   await set(n);await exact(n);assert.ok((await get('#cueNo')).endsWith(label+' SOL '+('0000'+day).slice(-4)))
+ }
  await set(3455);await exact(3455);await press('#next');await exact(3455)
  await press('#short');await waitVideo()
  assert.equal(await page.locator('#player').evaluate(v=>v.duration),30)
  await press('#mute');await press('#start');await page.waitForFunction(()=>+document.getElementById('position').value>=8)
  await press('#play');assert.ok(await page.locator('#player').evaluate(v=>v.paused&&v.muted))
  for(const n of [0,1,29,120,370,495,705,719]){await set(n);await exact(n,true)}
+ await page.setViewportSize({width:390,height:844});await set(368);await exact(368,true)
+ assert.match(await get('#claim'),/放行/);assert.match(await get('#cueNo'),/0967/);assert.match(await get('#day'),/0967/)
+ await page.evaluate(()=>document.querySelector('#stage').scrollIntoView())
+ await page.screenshot({path:resolve(out,'brief-368.jpg'),quality:88})
+ for(const n of [452,453,462,475,486,501,520,527,528]){
+   await set(n);await exact(n,true)
+   assert.match(await get('#claim'),n===452?/放行/:/空床/)
+   assert.match(await get('#cueNo'),n===452?/关联查证 SOL 0967/:n<528?/关联查证 SOL 1000/:/本镜查证 SOL 1000/)
+   if(n===486)await page.screenshot({path:resolve(out,'brief-486.jpg'),quality:88})
+ }
+ await page.setViewportSize({width:1360,height:870})
+ await set(719);await exact(719,true)
  await press('#jump');await waitVideo();assert.equal(await attr('#long','aria-pressed'),'true')
  await press('#short');await press('#long');await waitVideo();await press('#start')
  await page.waitForFunction(()=>+document.getElementById('position').value>=6)

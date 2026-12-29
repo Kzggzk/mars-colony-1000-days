@@ -1,0 +1,194 @@
+{
+  "allOriginalsUnchanged": true,
+  "eightExpectedOutcomes": {
+    "FAIL": 5,
+    "PASS": 3
+  },
+  "existingCache": {
+    "exit": 0,
+    "mode": "read-only",
+    "verifiedFiles": 10
+  },
+  "extractedReel": {
+    "copiedFiles": 5,
+    "exit": 0,
+    "mode": "read-only",
+    "verifiedFiles": 10
+  },
+  "freshNumericExamples": {
+    "filmChecked": false,
+    "inputCount": 12,
+    "mode": "none",
+    "noFilmExplicitSameReceipt": true,
+    "originalVerifyExit": 0,
+    "receiptSha256": "a41849d6354075c1cfe47f12d7fa585bd1a456f72b8bfbffbe55888da91cbdff",
+    "unwrappedGenerationExit": 0,
+    "unwrappedVerifyExit": 0,
+    "verifiedFiles": 10
+  },
+  "freshSourceCache": false,
+  "independentClockReferences": {
+    "P05MatchesFive": true,
+    "extractedReelMatchesFive": true,
+    "originalGeneratorMatchesFive": true
+  },
+  "inputSetSha256": "03989a21e0721e4d5d40c75ca0c4557a9a7ff37f91ffecfda7b8e891390ea897",
+  "installedEntrypoint": {
+    "exit": 0,
+    "noCacheCreated": true,
+    "spaceAndUnicodePath": true
+  },
+  "missingFilesBeforeRecipe": {
+    "exit": 3,
+    "names": [
+      "frames.csv",
+      "events.csv",
+      "bus.json",
+      "water-pair.json",
+      "read-zh-Hans.srt"
+    ]
+  },
+  "negativeTests": {
+    "cannotAttachFilmToNumericReceipt": {
+      "diagnostic": "无片表回执不能强加片表",
+      "exit": 3
+    },
+    "corruptExistingClockNoFallback": {
+      "diagnostic": "原始输入校验失败",
+      "exit": 3
+    },
+    "corruptSuppliedClock": {
+      "diagnostic": "原始输入校验失败",
+      "exit": 3
+    },
+    "differentModel": {
+      "diagnostic": "原始输入校验失败",
+      "exit": 3
+    },
+    "missingExistingClockNoFallback": {
+      "diagnostic": "缺少普通文件",
+      "exit": 3
+    },
+    "missingSuppliedClock": {
+      "diagnostic": "缺少普通文件",
+      "exit": 3
+    },
+    "tamperedStockReceipt": {
+      "diagnostic": "随包样例回执已改变",
+      "exit": 3
+    },
+    "tamperedTSV": {
+      "diagnostic": "逐日表已改变或缺失",
+      "exit": 3
+    }
+  },
+  "offlinePolicy": "sandbox-exec deny network* and deny writes outside the isolated test directory",
+  "p05": {
+    "copiedFiles": 5,
+    "exit": 0,
+    "mode": "read-only",
+    "verifiedFiles": 10
+  },
+  "platform": "darwin-arm64",
+  "singleNegativeNoFilmWithCache": {
+    "files": 3,
+    "filmChecked": false,
+    "firstShortfall": 644,
+    "runExit": 2,
+    "verifyExit": 0
+  },
+  "source": "04ad971",
+  "sourceNodeModules": false,
+  "status": "PASS",
+  "stockReplay": {
+    "cases": [
+      {
+        "firstShortfall": null,
+        "option": "e13",
+        "status": "PASS",
+        "value": "644"
+      },
+      {
+        "firstShortfall": 644,
+        "option": "e13",
+        "status": "FAIL",
+        "value": "645"
+      },
+      {
+        "firstShortfall": null,
+        "option": "water",
+        "status": "PASS",
+        "value": "91.013"
+      },
+      {
+        "firstShortfall": 1000,
+        "option": "water",
+        "status": "FAIL",
+        "value": "91.012"
+      },
+      {
+        "firstShortfall": 498,
+        "option": "water",
+        "status": "FAIL",
+        "value": "90"
+      },
+      {
+        "firstShortfall": null,
+        "option": "food",
+        "status": "PASS",
+        "value": "E16=476"
+      },
+      {
+        "firstShortfall": 966,
+        "option": "food",
+        "status": "FAIL",
+        "value": "E16=475"
+      },
+      {
+        "firstShortfall": 958,
+        "option": "food",
+        "status": "FAIL",
+        "value": "E16=0"
+      }
+    ],
+    "controls": {
+      "badArgumentsRejected": 7,
+      "caughtEngineStops": 3,
+      "outcomesMatched": 8,
+      "tamper": "内存副本的 state.json 尾部增加一个空格，输入 SHA-256 校验已拒绝。"
+    },
+    "filmChecked": true,
+    "generatedFileCount": 30,
+    "generatorSha256": "44cef405453e1925363f40c643ebecee02a171262fbf074a4b4685e11dc267ec",
+    "inputCount": 17,
+    "mode": "generated",
+    "node": "v26.8.1",
+    "originalVerifyExit": 0,
+    "probes": [
+      {
+        "file": "frames.csv",
+        "modified": "7ffa4c4c2f69eb71a828e3c34e2425474712a09122b56969a55f5055d450da85",
+        "mutation": "append one ASCII space to isolated copy",
+        "original": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+        "rejectedExit": 3,
+        "restoredExit": 0
+      }
+    ],
+    "published": true,
+    "python": "3.9.6",
+    "receiptSha256": "c6690a387eb5fffa2331907a8873844efe8262790ef59018028726228abee207",
+    "scriptSha256": "ab23538b9d1c26e455c9199aae48ebca02b17061d72f521feee6a3650e49440a",
+    "signedClock": {
+      "bus.json": "7d34ca0fcac9f10964178c7b553a9ca5ca9d8aa5004b5a630d8eef023742e342",
+      "events.csv": "166788269bb515125ed56fc831bcc096a54f3e525a58ff12def006082fb3ba23",
+      "frames.csv": "d157866a9bcfe9e34f5420d9c37b37d8858d78def09f776461680a015aacae46",
+      "read-zh-Hans.srt": "da04a3831bebcd1e4d05c459d6f4e1d7afc627a010053b355b3e00de094181d7",
+      "water-pair.json": "8d4bd21596c103ddb1a3f4e77a4481adf41a80dfa5739d1a5c4e70c67cff7981"
+    },
+    "status": "PASS",
+    "unchangedInputs": true,
+    "verifiedFiles": 10
+  },
+  "verificationToolSha256": "132587c6362b617e96e07a2d212c4c5076031293201c770de888848c8d440faa",
+  "verifiedInputCount": 58
+}

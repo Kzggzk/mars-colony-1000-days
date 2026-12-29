@@ -1,0 +1,86 @@
+{
+  "source": "red-day-1080p.mp4",
+  "sha256": "323b9920a5ce379396ac900a5a8734b65358141cd15e01c285ad85d84bf53220",
+  "ffmpeg": "ffmpeg version 7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+  "vf": "select=eq(n\\,53)+eq(n\\,404)+eq(n\\,741)+eq(n\\,1052)+eq(n\\,1387)+eq(n\\,1614)+eq(n\\,1875)+eq(n\\,2252)+eq(n\\,2608)+eq(n\\,2750)+eq(n\\,2893)+eq(n\\,3080)+eq(n\\,3264),scale=960:540:flags=lanczos:out_range=full",
+  "frames": [
+    {
+      "frame": 53,
+      "sol": 1,
+      "file": "f0053.jpg",
+      "sha256": "44644a7d2f5d46156ca2b20b7c0f39728ea0946ad9bb02cff30244489bc512bb"
+    },
+    {
+      "frame": 404,
+      "sol": 40,
+      "file": "f0404.jpg",
+      "sha256": "6fa03f86eab2237d85a24b9869c046dc16053f2267965527561c11beafac023e"
+    },
+    {
+      "frame": 741,
+      "sol": 151,
+      "file": "f0741.jpg",
+      "sha256": "a45b18dc72a3ab1cffe0929bb30c593f1166a49eb9cefcb347f4bc198c4d59ec"
+    },
+    {
+      "frame": 1052,
+      "sol": 235,
+      "file": "f1052.jpg",
+      "sha256": "3291ece461f19f153dc937fa13834ddc1c3172992e5f9a90c57e6e78b84ae9ae"
+    },
+    {
+      "frame": 1387,
+      "sol": 355,
+      "file": "f1387.jpg",
+      "sha256": "066cb30996a3353e988b5d2db1feab10b23d894a1bfe539c38fb30f1ef59e4d7"
+    },
+    {
+      "frame": 1614,
+      "sol": 446,
+      "file": "f1614.jpg",
+      "sha256": "ba41baab9dcb9d630e4d6c082b4ca2d2a6502692f80b7e603fdb1427d90eea81"
+    },
+    {
+      "frame": 1875,
+      "sol": 535,
+      "file": "f1875.jpg",
+      "sha256": "3e2364d4bae030fa53fdf3ed74b326b174e5b1ee52a7e362ec7f0fadb50830e4"
+    },
+    {
+      "frame": 2252,
+      "sol": 636,
+      "file": "f2252.jpg",
+      "sha256": "85c70fd7f637e67ef979c78b3ec6856fba927744a7ed4851009b54caf501b2f7"
+    },
+    {
+      "frame": 2608,
+      "sol": 798,
+      "file": "f2608.jpg",
+      "sha256": "3483383fcd029e9724f1f9412b9a26e27f3fc0abd4f1b7724049d10dcdd780ad"
+    },
+    {
+      "frame": 2750,
+      "sol": 872,
+      "file": "f2750.jpg",
+      "sha256": "a2c2d8145d78d5090942c1145e3720736c52074e438ffa7c6a2774eb1b8b3bee"
+    },
+    {
+      "frame": 2893,
+      "sol": 936,
+      "file": "f2893.jpg",
+      "sha256": "f993e430ee253dc51ae7c5d1f25c5c2187e285da1eeff9ab2ba4415508accadc"
+    },
+    {
+      "frame": 3080,
+      "sol": 967,
+      "file": "f3080.jpg",
+      "sha256": "834a500cf6d5fc48f830204a59354885258c1de9b15981eb336fe3482296241c"
+    },
+    {
+      "frame": 3264,
+      "sol": 1000,
+      "file": "f3264.jpg",
+      "sha256": "1dce2c1dad2235c0c448f98817a6800a1400789f7eff40453bb8667b278454f0"
+    }
+  ]
+}

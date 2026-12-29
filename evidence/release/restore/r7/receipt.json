@@ -1,0 +1,137 @@
+{
+  "entry": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+  "links": 10,
+  "cues": [
+    [
+      "setup",
+      53,
+      1,
+      "SPEC.md"
+    ],
+    [
+      "grow",
+      404,
+      40,
+      "evidence/01/gate.md"
+    ],
+    [
+      "cave",
+      741,
+      151,
+      "evidence/02/gate.md"
+    ],
+    [
+      "mine",
+      1052,
+      235,
+      "evidence/milestones/0250/brief.md"
+    ],
+    [
+      "dust",
+      1387,
+      355,
+      "docs/DUST.md"
+    ],
+    [
+      "gas",
+      1614,
+      446,
+      "evidence/05/gate.md"
+    ],
+    [
+      "pad",
+      1875,
+      535,
+      "evidence/06/gate.md"
+    ],
+    [
+      "power",
+      2252,
+      636,
+      "analysis/LAB-GUIDE.md"
+    ],
+    [
+      "water",
+      2608,
+      798,
+      "evidence/milestones/1000/brief.md"
+    ],
+    [
+      "food",
+      2750,
+      872,
+      "analysis/arrival-margin.md"
+    ],
+    [
+      "lastdust",
+      2893,
+      936,
+      "evidence/milestones/1000/storm-load.md"
+    ],
+    [
+      "pov",
+      3080,
+      967,
+      "evidence/10/gate.md"
+    ],
+    [
+      "last",
+      3264,
+      1000,
+      "evidence/milestones/1000/brief.md"
+    ]
+  ],
+  "sizes": [
+    {
+      "width": 1360,
+      "overflow": 0,
+      "cut": [],
+      "video": 823,
+      "full": 846.5
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "cut": [],
+      "video": 597,
+      "full": 616
+    },
+    {
+      "width": 844,
+      "overflow": 0,
+      "cut": [],
+      "video": 465,
+      "full": 478.671875
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "cut": [],
+      "video": 363,
+      "full": 368.34375
+    },
+    {
+      "width": 320,
+      "overflow": 0,
+      "cut": [],
+      "video": 298,
+      "full": 300.796875
+    }
+  ],
+  "checks": [
+    "1000 exact source rows",
+    "offline",
+    "native video playback x2",
+    "frame seek",
+    "portrait and landscape windows",
+    "source cut mapping",
+    "13 copy payloads via mock and manual fallback",
+    "local link targets",
+    "filter counts",
+    "direct links"
+  ],
+  "relatedFrames": 15,
+  "errors": [],
+  "network": [],
+  "result": "PASS"
+}

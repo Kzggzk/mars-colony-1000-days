@@ -28,3 +28,11 @@
 原始[时间和命令记录](evidence/release/jobs)由 [measure.py](tools/measure.py) 生成。[去重与切点](tools/ledger.py)按实际结束时刻分组，另列编码验收后的工作。`geo-0600` 仅有开始记录，未填补终点。第 600 日有 [r4](evidence/release/jobs/geo-0600-r4.json) 和 [r5](evidence/release/jobs/geo-0600-r5.json) 复跑。`picture` 与 `post` 有可能在墙钟上交叠，两者的区间时长不可直接相加。复算所有计量并检查原始记录散列可在项目根运行 `python3 -B tools/ledger.py --verify evidence/release/time.json`。
 
 [测试结果](evidence/release/tests.log) · [发行时工程核验](evidence/release/source.json) · [成片记录](evidence/release/print) · [时间汇总](evidence/release/time.json)
+
+## 截至无字母版复印的补充计量
+
+两次复建占用有记录的墙钟区间共 1,390.467 秒，CPU 累计 3,340.346 秒。首次从无底片的隔离目录输出有字 4K ProRes 和竖屏 MP4，第二次复用已核对横版底片输出无字 ProRes。三个文件的字节数合计 24,579,526,356。实际摘要见[复印分项](evidence/release/restore/replicas.json)。环境为同一台 Mac，不代表其他驱动与编码器也逐字节一致。
+
+截至 2026-12-29 03:08:07.269 UTC，开工后经过 62,990.269 秒。合并原始计量和以上两次复印，有 259 份完整记录，8 次非零退出，另有 1 份缺结束时刻。120 个去重后区间合计 8,139.436 秒，CPU 合计 47,429.776 秒。复印和传输均不改变 297.725319 倍的制作凝缩比。此节不含未计量的审片、之后的修订和跨网耗时。
+
+`python3 -B tools/delivery-time.py --verify evidence/release/restore/measured.json` 可先核对原始算式，再加两份回执重算。[累计实测](evidence/release/restore/measured.json) · [首次完整复印](evidence/release/archive/rebuild-cost.json) · [无字版重印](evidence/release/restore/clean-cost.json)

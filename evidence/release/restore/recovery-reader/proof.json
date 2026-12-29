@@ -1,0 +1,399 @@
+{
+  "result": "PASS after correction",
+  "fixture": "complete-04ad971b + catalog1, 32 MiB start parts",
+  "python": "3.9.6",
+  "platform": "darwin",
+  "constraints": {
+    "offline": true,
+    "browserOrNetwork": false,
+    "mergedProRes": false,
+    "fullMovieHashes": "from verified manifest only"
+  },
+  "listBefore": {
+    "script": "16cc245ffe6b1e5a6525e4d131f421c3227cf52edecd2845ddf4a355e5725318",
+    "out": [
+      "清单 SHA-256 73562b99ea1764510980b0d4ca77138a17a2ab89871c552bde7bbb7b2917a645",
+      "已选 1 件，合计 210563017 字节。",
+      "start 210563017 red-day-start.zip"
+    ]
+  },
+  "listAfter": {
+    "generic": "397e2ec84ce84ea15164b24c5dd42b5146d3ce566bc1baa9ed162d648302e5a6",
+    "issued": "5f0f5bb79d162401877885c174ad096c40c5977d93598e38d6e74ae6e0b2ef85",
+    "columns": [
+      "logical",
+      "transport",
+      "bytes"
+    ],
+    "rows": {
+      "start": [
+        1,
+        7,
+        210563017
+      ],
+      "movies": [
+        6,
+        6,
+        1614829485
+      ],
+      "editing": [
+        5,
+        5,
+        907088714
+      ],
+      "research": [
+        6,
+        6,
+        1626291450
+      ],
+      "source": [
+        3,
+        3,
+        477724870
+      ],
+      "master": [
+        64,
+        64,
+        12199178149
+      ],
+      "clean": [
+        64,
+        64,
+        12192348639
+      ],
+      "all": [
+        147,
+        153,
+        29334905808
+      ]
+    },
+    "allPathsSizesDigestsMatched": true,
+    "pinnedHashNegative": "未通过 清单与工具版本不符"
+  },
+  "selectTests": [
+    {
+      "action": "list",
+      "group": "start",
+      "only": [],
+      "expected": 0,
+      "result": 0,
+      "message": "成品 1 件，下载文件 7 个，合计 210563017 字节。"
+    },
+    {
+      "action": "list",
+      "group": "all",
+      "only": [],
+      "expected": 0,
+      "result": 0,
+      "message": "成品 147 件，下载文件 153 个，合计 29334905808 字节。"
+    },
+    {
+      "action": "list",
+      "group": "movies",
+      "only": [
+        "red-day-1080p.mp4"
+      ],
+      "expected": 0,
+      "result": 0,
+      "message": "成品 1 件，下载文件 1 个，合计 191139416 字节。"
+    },
+    {
+      "action": "verify",
+      "group": "movies",
+      "only": [
+        "red-day-1080p.mp4"
+      ],
+      "expected": 0,
+      "result": 0,
+      "message": "PASS 单件 red-day-1080p.mp4"
+    },
+    {
+      "action": "verify",
+      "group": "movies",
+      "only": [
+        "red-day-brief.mp4",
+        "red-day-preview.mp4"
+      ],
+      "expected": 0,
+      "result": 0,
+      "message": "PASS 单件 red-day-brief.mp4 red-day-preview.mp4"
+    },
+    {
+      "action": "list",
+      "group": "movies",
+      "only": [
+        "red-day-1080p.mp4",
+        "red-day-1080p.mp4"
+      ],
+      "expected": 2,
+      "result": 2,
+      "message": "未通过 指定名称重复或不存在于本组。用 list 查看准确文件名。"
+    },
+    {
+      "action": "list",
+      "group": "movies",
+      "only": [
+        "red-day-start.zip"
+      ],
+      "expected": 2,
+      "result": 2,
+      "message": "未通过 指定名称重复或不存在于本组。用 list 查看准确文件名。"
+    },
+    {
+      "action": "list",
+      "group": "all",
+      "only": [
+        "red-day-start.zip"
+      ],
+      "expected": 2,
+      "result": 2,
+      "message": "未通过 单件限用于非母版的具体分组。all 始终校验整套。"
+    },
+    {
+      "action": "list",
+      "group": "clean",
+      "only": [
+        "SOL1000-clean.mov.001"
+      ],
+      "expected": 2,
+      "result": 2,
+      "message": "未通过 单件限用于非母版的具体分组。all 始终校验整套。"
+    }
+  ],
+  "assembly": {
+    "stage": "legacy delivery input; fresh guide/restore scripts",
+    "network": false,
+    "proresJoin": false,
+    "tests": [
+      {
+        "test": "catalog",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "147 objects, 593 files after assembly, 29334905808 bytes"
+      },
+      {
+        "test": "missing 004",
+        "expectedExit": 2,
+        "exit": 2,
+        "output": "未通过 分片不符 red-day-start.zip.part004"
+      },
+      {
+        "test": "bad 003",
+        "expectedExit": 2,
+        "exit": 2,
+        "output": "未通过 分片不符 red-day-start.zip.part003"
+      },
+      {
+        "test": "stale partial assembly",
+        "expectedExit": 2,
+        "exit": 2,
+        "output": "未通过 请先移开 red-day-start.zip.assembling"
+      },
+      {
+        "test": "join start",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS start"
+      },
+      {
+        "test": "verify start",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS start"
+      },
+      {
+        "test": "already intact without pieces",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS start"
+      },
+      {
+        "test": "exact movie",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS 单件 red-day-1080p.mp4"
+      },
+      {
+        "test": "missing master piece",
+        "expectedExit": 2,
+        "exit": 2,
+        "output": "未通过 缺件 母版分卷/SOL1000-clean.mov.023"
+      },
+      {
+        "test": "join all",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS all"
+      },
+      {
+        "test": "verify all",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "PASS all"
+      },
+      {
+        "test": "direct check one movie",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "检查 1 项，匹配字节 191139416 ，异常 0"
+      },
+      {
+        "test": "master list all",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "clean 赤昼-4K剪辑底片.mov 61 12192311856 3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7"
+      },
+      {
+        "test": "verify both masters without joining",
+        "expectedExit": 0,
+        "exit": 0,
+        "output": "分卷通过 赤昼-4K剪辑底片.mov 61"
+      }
+    ],
+    "catalogSHA256": "73562b99ea1764510980b0d4ca77138a17a2ab89871c552bde7bbb7b2917a645",
+    "kitSHA256": "dfa498ec046972fdf954eb8c86fc927a688c6333ce45cd7f8d4ae296e1c49885",
+    "issuedSHA256": "5f0f5bb79d162401877885c174ad096c40c5977d93598e38d6e74ae6e0b2ef85",
+    "genericSHA256": "397e2ec84ce84ea15164b24c5dd42b5146d3ce566bc1baa9ed162d648302e5a6",
+    "guideSHA256": "d0c6b09b463313e14badec8a7a7982f0645b1a17f1129aa261871a25e78e01f0",
+    "fileTableSHA256": "9c6ff590fb45d497cedbb66a516b60b14b10cd785d62f4271b486a6fcf3a94f7",
+    "listed": {
+      "assembled": 147,
+      "transport": 153,
+      "bytes": 29334905808,
+      "startParts": 7
+    },
+    "start": {
+      "bytes": 210563017,
+      "sha256": "07a16d74b38460435e49a825ca93df529a43c1f2270016a71838b3bfd6f82be4"
+    },
+    "masters": {
+      "master": {
+        "parts": 61,
+        "bytes": 12199141366,
+        "lastBytes": 119545846,
+        "output": "赤昼-4K母版.mov",
+        "manifestOutputSHA256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b"
+      },
+      "clean": {
+        "parts": 61,
+        "bytes": 12192311856,
+        "lastBytes": 112716336,
+        "output": "赤昼-4K剪辑底片.mov",
+        "manifestOutputSHA256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7"
+      }
+    },
+    "indexedFileCount": 593,
+    "status": "PASS"
+  },
+  "checksumBefore": {
+    "genericSHA256": "397e2ec84ce84ea15164b24c5dd42b5146d3ce566bc1baa9ed162d648302e5a6",
+    "declared": "0000000000000000000000000000000000000000000000000000000000000000",
+    "actual": "9c6ff590fb45d497cedbb66a516b60b14b10cd785d62f4271b486a6fcf3a94f7",
+    "syntheticCatalogSHA256": "ae92123e7ae332bacdf3575e6a500ca6a4c5be512caa62cd81965117c14af03d",
+    "exit": 0,
+    "tail": [
+      "完整核对 593 项。打开 index.html 即可放映。",
+      "PASS all"
+    ]
+  },
+  "checksumAfter": {
+    "script": "ccb8c0e8692aae9c40273cfe4347967bc5d9b07ab8d89f75e94e579a887c82d6",
+    "tests": [
+      {
+        "case": "bad",
+        "sha256": "ae92123e7ae332bacdf3575e6a500ca6a4c5be512caa62cd81965117c14af03d",
+        "expected": 2,
+        "exit": 2,
+        "message": "未通过 目录总表摘要不符"
+      },
+      {
+        "case": "good",
+        "sha256": "73562b99ea1764510980b0d4ca77138a17a2ab89871c552bde7bbb7b2917a645",
+        "expected": 0,
+        "exit": 0,
+        "message": "PASS all"
+      }
+    ]
+  },
+  "pathAudit": {
+    "archives": 14,
+    "checked": 7028,
+    "maxRelativeCharacters": 83,
+    "invalidWindows": 0,
+    "missingUTF8Flag": 0,
+    "foldedNameCollisions": 0,
+    "localReferences": {
+      "archive": {
+        "assets": 25,
+        "evidence": 13,
+        "days": 1000,
+        "frames": 3456,
+        "brief": 720,
+        "missing": []
+      },
+      "pocket": {
+        "assets": 10,
+        "evidence": 13,
+        "days": 1000,
+        "frames": 3456,
+        "brief": 720,
+        "missing": []
+      }
+    },
+    "windowsExecution": false
+  },
+  "producerEncoding": {
+    "before": {
+      "tested": "producer template decoding only",
+      "sourceSHA256": "397e2ec84ce84ea15164b24c5dd42b5146d3ce566bc1baa9ed162d648302e5a6",
+      "result": {
+        "cp936": "UnicodeDecodeError at byte 914",
+        "cp1252": "UnicodeDecodeError at byte 896",
+        "utf-8": "ok"
+      }
+    },
+    "after": "explicit utf-8",
+    "catalogScript": "b81954d3cafcf908243a8eccc7a140f8e0076b07414202e35e438d22ffd1e44d"
+  },
+  "fixtureResources": {
+    "editorial": {
+      ".blend": 4,
+      ".mp4": 1,
+      ".wav": 5
+    },
+    "hardware": {
+      ".blend": 6,
+      ".glb": 6
+    },
+    "tracks": {
+      ".wav": 5,
+      ".srt": 2,
+      ".vtt": 2,
+      "chapters.txt": 1
+    },
+    "interactive": {
+      ".html": 4,
+      ".ods": 1
+    },
+    "brief-project": {
+      ".mp4": 2,
+      "Brief/index.html": 1
+    },
+    "source": {
+      "README.md": true,
+      "HANDOFF.md": true,
+      "post/rebuild/README.md": true,
+      "tools/join-masters.py": true,
+      "tools/restore-release.py": false,
+      "post/guide/RECOVER.md": false
+    },
+    "dependencyInstructions": {
+      "red-day-python-rebuild.zip": true,
+      "red-day-offline-deps.zip": true
+    }
+  },
+  "absentFromLegacyTrial": [
+    "赤昼-一页查证.pdf",
+    "赤昼-一页查证.html"
+  ]
+}

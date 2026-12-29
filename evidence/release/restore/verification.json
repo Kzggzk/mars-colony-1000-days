@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "scope": "Model, balances, 90% contrast, mutations, eight case receipts and command logs. No rendered images or sounds tested here.",
+  "engine": {
+    "dailyRows": 1000,
+    "registryAndAccountFiles": [
+      "ledger.csv",
+      "crew.csv",
+      "modules.csv",
+      "events.csv",
+      "state.json"
+    ],
+    "facts": [
+      4,
+      128,
+      148,
+      62,
+      18
+    ],
+    "closing": {
+      "oxygen": 1520,
+      "water": 3600,
+      "food": 6371.70277374839,
+      "energy": 13200
+    }
+  },
+  "accountFields": 44000,
+  "contrastChecks": 64000,
+  "firstMiss": {
+    "water": 498
+  },
+  "mutationCount": 255,
+  "events": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18"
+  ],
+  "verifiedLabCases": 8,
+  "verifiedMeasurementLog": true,
+  "hashes": {
+    "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+    "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+    "data/crew.csv": "d1730156cd9990dd7572bc0eac9dffa86bb7749c1ee496f9c85fe82b2cb3bdba",
+    "data/events.csv": "71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1",
+    "data/modules.csv": "7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9",
+    "evidence/release/restore/recovery-90.json": "a19c527b2749dd8f6469b033a0aa92c828fb14d09538ce80c543ed0b4a69065c",
+    "evidence/audit-1000.json": "049db43aba152f5e7ce82a144d8cbdccfe0f289644badc4516a8901353b11089",
+    "evidence/10/variant1000.json": "772eea615f52eb58dca90ca4a5b0146afec4cba7eb0f5f44658e759ee768b49d",
+    "evidence/mutations-1000.json": "406ad475fe31b2b9c45d7b73987645e88225babf41259f12561182b1db85847b"
+  }
+}

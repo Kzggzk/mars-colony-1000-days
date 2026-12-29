@@ -1,0 +1,80 @@
+{
+  "print": {
+    "links": [
+      "https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-start.zip",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/analysis/arrival-margin.md?plain=1#L21",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/milestones/1000/brief.md?plain=1#L19",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f0053.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/SPEC.md?plain=1#L14",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f0404.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/01/gate.md?plain=1#L6",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f0741.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/02/gate.md?plain=1#L5",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f1052.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/milestones/0250/brief.md?plain=1#L7",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f1387.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/docs/DUST.md?plain=1#L56",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f1614.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/05/gate.md?plain=1#L12",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f1875.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/06/gate.md?plain=1#L15",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f2252.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/analysis/LAB-GUIDE.md?plain=1#L3",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f2608.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/milestones/1000/brief.md?plain=1#L20",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f2750.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/analysis/arrival-margin.md?plain=1#L21",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f2893.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/milestones/1000/storm-load.md?plain=1#L3",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f3080.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/10/gate.md?plain=1#L15",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/main/docs/stills/f3264.jpg",
+      "https://github.com/Kzggzk/mars-colony-1000-days/blob/04ad97102b649e15205d05616a515cbe72f98ed9/evidence/milestones/1000/brief.md?plain=1#L3"
+    ],
+    "stills": 13,
+    "end": 1083.078125,
+    "breaks": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "width": 794
+  },
+  "checks": [
+    {
+      "width": 1280,
+      "height": 930,
+      "scroll": 1280,
+      "dialogChecks": 13
+    },
+    {
+      "width": 800,
+      "height": 820,
+      "scroll": 800,
+      "dialogChecks": 13
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390,
+      "dialogChecks": 13
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "scroll": 320,
+      "dialogChecks": 13
+    }
+  ],
+  "errors": []
+}

@@ -1,6 +1,8 @@
 # 赤昼｜把工程交给下一位读者
 
-从 [README](README.md) 看成绩和影片。使用本地完整归档时打开顶层 `index.html`。只取源码时，先双击 [赤昼-离线演示器.html](demo/赤昼-离线演示器.html)，再打开同目录 [决策实验台](demo/赤昼-决策实验台.html)。在 GitHub 上先下载原始文件。浏览器支持 WebGL 2 才可实时显示。所有非外部查证操作均可离线。
+从 [README](README.md) 看成绩和影片。使用本地完整归档时打开顶层 `index.html`。需要恢复媒体时，见[按用途下载和断点续传](post/guide/RECOVER.md)。只取源码时，先双击 [赤昼-离线演示器.html](demo/赤昼-离线演示器.html)，再打开同目录 [决策实验台](demo/赤昼-决策实验台.html)。在 GitHub 上先下载原始文件。浏览器支持 WebGL 2 才可实时显示。所有非外部查证操作均可离线。
+
+**先在源码根运行 `python3 -IBS tools/verify-release.py`。** 这一步无需外部 Python 包、npm、图形环境或成片。需要逐帧核图时再读[非连续抽帧复建](post/rebuild/SEEK.md)。初看供给约束可直接读[一页镜头索引](docs/赤昼-一页查证.pdf)。
 
 ## 哪份结果可以作为基线
 
@@ -9,7 +11,7 @@
 |模拟与审核|4 名首批成员到 128 人。62 个唯一功能单元、8 类、18 起重大事件。日结连续 1,000 日，未发生欠供。10 / 10 阶段，4 / 4 里程碑。最后评分 38.6 / 40。|[原始规则](SPEC.md) · [阶段](progress.md) · [原账](data/ledger.csv) · [独立复算](evidence/audit-1000.json)|
 |演示|24 fps、144 秒、92 镜。独立的 30 秒汇报版。画面、听点、动作、仪表、登记表按编号和时码追查。|[声画验收](evidence/release/final-review/REPORT.md) · [时间与账目](evidence/release/guide/findings.md)|
 |编辑|影片原底、5 条 WAV、中英字幕和章节。4 份 Blender 时间线及交换格式。6 组模型示例和静态全站。|[改一镜并导出](post/editorial/recipes) · [装配](evidence/release/geometry/installation.json) · [交接问题与修订](evidence/release/handoff/FINDINGS.md)|
-|复建|独立解包从头输出两组 3,456 帧，匹配两份 4K ProRes 与手机竖版。断网重建演示器，故障后补损。|[复印](evidence/release/archive/rebuild-full.json) · [复建说明](post/rebuild) · [演示器自测](evidence/release/archive/test.json)|
+|复建|独立解包输出两组 3,456 帧及有字 4K ProRes、手机竖版。另一次复用底片重印无字 4K ProRes。3 份文件与原片一致。断网重建演示器，故障后补损。|[两次复印](evidence/release/restore/replicas.json) · [复建说明](post/rebuild) · [演示器自测](evidence/release/archive/test.json)|
 |可查证的限制|第 1,000 日尚有 20 个床位，温室只覆盖当天干粮需求的 18.75%。取消第 872 日干粮会先在第 958 日不足。|[证据](evidence/milestones/1000/brief.md) · [到货边界](analysis/arrival-margin.md) · [外部资料与假设](SOURCES.md)|
 
 原始连续状态为 `data/state.json`，SHA-256 为 `f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330`。第一阶段地基 `f60b6bd`，第 10 阶段验收 `e0e393f`，P05 成片工程 `d1a9da4`，首个公开源码基线 `3e97d2a`。早期审片带当时的字号和镜头。对照时按同一批输入和相应提交复验，避免把旧试片当成最终底片。
