@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:11:39.273+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "post/guide/native/inspect4k.py",
+    "master",
+    "--original",
+    "../赤昼-4K母版.mov",
+    "--result",
+    "../赤昼-4K换镜版.mov",
+    "--out",
+    "../../work/staging/finish-p10/stills-master"
+  ],
+  "diskFreeStart": 99100827648,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:11:52.861+00:00",
+  "elapsedSeconds": 13.587289,
+  "userCpuSeconds": 19.756194,
+  "systemCpuSeconds": 2.455919,
+  "wait4PeakRssBytes": 837681152,
+  "sampledTreeRssBytes": 701136896,
+  "samples": 7,
+  "diskFreeStop": 99075342336
+}

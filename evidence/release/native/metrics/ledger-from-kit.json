@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:24:51.941+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "evidence/release/native/reader/reader-check.py",
+    "--root",
+    ".",
+    "--master",
+    "../../work/staging/finish-p10/review-v3/SOL1000-P07-master/index.html",
+    "--clean",
+    "../../work/staging/finish-p10/review-v3/SOL1000-P07-clean/index.html",
+    "--local",
+    "../赤昼-4K接点核验.html",
+    "--json",
+    "../../work/staging/finish-p10/from-kit-check.json"
+  ],
+  "diskFreeStart": 90632785920,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:24:59.277+00:00",
+  "elapsedSeconds": 7.335771,
+  "userCpuSeconds": 7.075794,
+  "systemCpuSeconds": 0.065957,
+  "wait4PeakRssBytes": 160563200,
+  "sampledTreeRssBytes": 83345408,
+  "samples": 4,
+  "diskFreeStop": 90070249472
+}

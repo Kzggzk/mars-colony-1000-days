@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "kind": "clean",
+  "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+  "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+  "tool": "8ab2376d2cd5faea632b4ca4e30c5fe7d0e246aab4879ac2a310a2d760c39c70",
+  "negative": [
+    {
+      "test": "permission to overwrite a source",
+      "exit": 1,
+      "reason": "Output exists"
+    },
+    {
+      "test": "original from the other edition",
+      "exit": 1,
+      "reason": "Wrong length"
+    },
+    {
+      "test": "existing destination",
+      "exit": 1,
+      "reason": "Output exists"
+    },
+    {
+      "test": "symlink",
+      "exit": 1,
+      "reason": "symbolic link"
+    },
+    {
+      "test": "same-length bad insert",
+      "exit": 1,
+      "reason": "Wrong SHA-256"
+    },
+    {
+      "test": "one flipped bit before the restart",
+      "exit": 1,
+      "reason": "Different existing bytes"
+    },
+    {
+      "test": "last byte of an assembled movie",
+      "exit": 1,
+      "reason": "Different existing bytes"
+    }
+  ],
+  "interrupted": {
+    "exit": -15,
+    "afterBytes": 7996233840,
+    "partBefore": "cc4c39829f02c8ed71a4c78c05e88e81c12d8bed815214b2821e9ab1401cde23"
+  },
+  "resume": {
+    "result": "PASS",
+    "kind": "clean",
+    "action": "assemble",
+    "range": [
+      2252,
+      2300
+    ],
+    "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+    "preservedFrames": 3408,
+    "checkedExistingBytes": 7996233840,
+    "byteChange": -3425888,
+    "bytes": 12188885968,
+    "sha256": "e6adb0f456e9e8f909a8fc514530ca15b49a92656f74a1f5193f1b7d5e6af7b7"
+  },
+  "readback": {
+    "result": "PASS",
+    "kind": "clean",
+    "action": "verify",
+    "range": [
+      2252,
+      2300
+    ],
+    "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+    "preservedFrames": 3408,
+    "checkedExistingBytes": 12188885968,
+    "byteChange": -3425888,
+    "bytes": 12188885968,
+    "sha256": "e6adb0f456e9e8f909a8fc514530ca15b49a92656f74a1f5193f1b7d5e6af7b7"
+  },
+  "status": "PASS"
+}

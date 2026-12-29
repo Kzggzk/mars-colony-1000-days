@@ -1,0 +1,1758 @@
+{
+  "status": "PASS",
+  "mode": "full-replacement",
+  "edition": "clean",
+  "referenceMode": "read original MOV",
+  "frameIntervalInclusive": [
+    2252,
+    2299
+  ],
+  "timeline24": [
+    "00:01:33:20",
+    "00:01:35:19"
+  ],
+  "endExclusive24": "00:01:35:20",
+  "referenceFileSHA256": "9afde9b8d2a66c02e4230ad3ff8f2271fb861a650ab77c756a7d0ed3133f3376",
+  "auditorSHA256": "0200612722a875c0a48c204b78cbff732ee079e436f83d752c5812121a14e91a",
+  "probe": "n4.4.1",
+  "decoder": "7.1",
+  "original": {
+    "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "bytes": 12192311856,
+    "meta": {
+      "format": {
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "144.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "title": "赤昼 / SOL 1000 · 无字",
+          "encoder": "Lavf61.7.100",
+          "comment": "Original simulated reconstruction. Sol 1 to Sol 1000."
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "3456",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "in24",
+          "codec_tag": "0x34326e69",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "24",
+          "nb_frames": "6912000",
+          "extradata_hash": "SHA256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "bin_data",
+          "codec_long_name": "binary data",
+          "codec_type": "data",
+          "codec_tag_string": "text",
+          "codec_tag": "0x74786574",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "nb_frames": "11",
+          "extradata_hash": "SHA256:ab38f726afcf355e35e93c151982ef4510e3759aedd6455832a48b8bb111cce5",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SubtitleHandler"
+          }
+        }
+      ],
+      "chapters": [
+        {
+          "id": 0,
+          "time_base": "1/48000",
+          "start": 0,
+          "start_time": "0.000000",
+          "end": 768000,
+          "end_time": "16.000000",
+          "tags": {
+            "title": "第一顶帐篷"
+          }
+        },
+        {
+          "id": 1,
+          "time_base": "1/48000",
+          "start": 768000,
+          "start_time": "16.000000",
+          "end": 1440000,
+          "end_time": "30.000000",
+          "tags": {
+            "title": "先耗电的温室"
+          }
+        },
+        {
+          "id": 2,
+          "time_base": "1/48000",
+          "start": 1440000,
+          "start_time": "30.000000",
+          "end": 2448000,
+          "end_time": "51.000000",
+          "tags": {
+            "title": "熔岩管与水罐"
+          }
+        },
+        {
+          "id": 3,
+          "time_base": "1/48000",
+          "start": 2448000,
+          "start_time": "51.000000",
+          "end": 3024000,
+          "end_time": "63.000000",
+          "tags": {
+            "title": "失去阳光"
+          }
+        },
+        {
+          "id": 4,
+          "time_base": "1/48000",
+          "start": 3024000,
+          "start_time": "63.000000",
+          "end": 3744000,
+          "end_time": "78.000000",
+          "tags": {
+            "title": "制氧冗余"
+          }
+        },
+        {
+          "id": 5,
+          "time_base": "1/48000",
+          "start": 3744000,
+          "start_time": "78.000000",
+          "end": 4272000,
+          "end_time": "89.000000",
+          "tags": {
+            "title": "第二发射坪"
+          }
+        },
+        {
+          "id": 6,
+          "time_base": "1/48000",
+          "start": 4272000,
+          "start_time": "89.000000",
+          "end": 5180000,
+          "end_time": "107.916667",
+          "tags": {
+            "title": "六天储电试验"
+          }
+        },
+        {
+          "id": 7,
+          "time_base": "1/48000",
+          "start": 5180000,
+          "start_time": "107.916667",
+          "end": 5656000,
+          "end_time": "117.833333",
+          "tags": {
+            "title": "水回收率"
+          }
+        },
+        {
+          "id": 8,
+          "time_base": "1/48000",
+          "start": 5656000,
+          "start_time": "117.833333",
+          "end": 6096000,
+          "end_time": "127.000000",
+          "tags": {
+            "title": "第二次尘暴"
+          }
+        },
+        {
+          "id": 9,
+          "time_base": "1/48000",
+          "start": 6096000,
+          "start_time": "127.000000",
+          "end": 6528000,
+          "end_time": "136.000000",
+          "tags": {
+            "title": "最后一船"
+          }
+        },
+        {
+          "id": 10,
+          "time_base": "1/48000",
+          "start": 6528000,
+          "start_time": "136.000000",
+          "end": 6912000,
+          "end_time": "144.000000",
+          "tags": {
+            "title": "第 1000 日"
+          }
+        }
+      ]
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "pcmTimingSHA256": "3689607d03e58f6dd8078122627759be09da4e8460b1be902d6ff8e9a135ea15",
+    "pcmPackets": 6750,
+    "pcmSamplesPerChannel": 6912000,
+    "physicalLayoutSHA256": "81426e712ca6bbdf01f8e1ffbcc401094d92e205864c039b220b897c64cd23d6",
+    "chapterSamplesSHA256": [
+      "bdae2627c67287c52cbf0f4d9692382ae58f42eb7c6edd362100d682a2f0c3ab",
+      "86cf244e304581a0b71cef8bc519ffa8571219362ef0482072644ad3eff24b04",
+      "bcbbf38fc4f3df696e11c9ec2ab62dba62e17614d6516e11c81e9ea70f8ca6f8",
+      "ca9e63659c9eca0380d2ed377dbdb4479281f9a6b679eced2f5efdd35380c8ea",
+      "c37392de9bd125810ee0d415e92a13cc2607692cef8cc36bbbc5278ef2d8feec",
+      "e9e5647942e2428ccde6833c1cd425f3f6b51b44dc9173a1b753206c79a7b6d5",
+      "fce7d35e9b142938d0fb0e52ccd8c376f24a7567d7c56e1880d5fee4e30b79b9",
+      "b1e82cc755ffbecc06801dcef686f0deb48294b6fb11e9821786b0a9666d70fe",
+      "54ddf96b36afa00b0139334dacdec5e59f68596c0540ed313de14d8b030e9db9",
+      "ad6732e44c444470b97e218af43dad28c6dde1ef1e0c8b7191b5c2862c501422",
+      "ea10a5cb0dbd36da969b7d388cf127779b3cad9feef892585d5974fa86c7a5b2"
+    ],
+    "timecodeSample": null,
+    "window": {
+      "2250": "fd42cdc93234e37856065d79954b2f6eaf78abd6a236d306d0ceb1cddf7dee7a",
+      "2251": "0462b38a53bceb38597185f74b1cacaa3c6daaa8f33b74491c25b338fa3049fd",
+      "2252": "86903f34ebb72eb2b16ddf68af92eb5b95801cec616c2d78b47d0e12147f4ceb",
+      "2253": "fbc955234bc92ff4adb75d60f65979b4a51dd7ea428e9f8b3f1a530f85e9c190",
+      "2254": "6d7b70cc7f1c432bf3263ef417cf1f9e7fd7096ef2142301590ab5fff2a654d7",
+      "2255": "0ff6400671bbad70157231cbfc6b72e06c3ef7936197ead72590e0c2e0f8eeb1",
+      "2256": "f91dcdfa98d5f5eda2fdf2550301ec72090bcee2217ede5c1c2956d08957d54e",
+      "2257": "4e0842bdd00db03738b6a2d592b955580d00d9062b9770b217f92631777703ff",
+      "2258": "399d55091c2389743bc63d31f172654a28f8fc2da74d28d9782b1e90e755bb1c",
+      "2259": "b091f7aaf6f3c23d47437a39dfbebb76d7c73fa24de10f9cacf704cae53c228a",
+      "2260": "a488df44b52e7d3650ff5b47ea15778955cfe9b3e6714dcf205d483160c0fbfd",
+      "2261": "65d8b20235f7b5fcccf379984135168a88b1582075c7c7711db2d4199de9184d",
+      "2262": "a4b3341f5a86f24c25e9f3b2310f1fe4166b09e29cd0fd30c2dde1c5dd3c1834",
+      "2263": "9a87bc5421c44ffa4d67dc389b88d269de82e2967947b9caf62119a2849f66ca",
+      "2264": "9ef5dc9c800f5f77236c1e18a2b2d5f25b840a92548730238694ed03ee72bcd1",
+      "2265": "174d20cf75b3787ae12f559692b4e2834930e24013458adaf685d3e66cb25e8b",
+      "2266": "6c02ed7b5c2307657027eaedffa37f22aef09c68a669c26c0608b16c669174b6",
+      "2267": "0bf41dba52b780e76568924b33fc0321437ed1101adc2c97955467a18c3ed4c0",
+      "2268": "23c5ae86d2ee9b4424af7a15c993311068fe3d05a5d29ce8a19ab0f3e8cf3bbf",
+      "2269": "74071a97bd0aa75f4fb82848439b9c74d213b65fb4b8ddeb325dcfeead0f3dad",
+      "2270": "2a79e4e518445d441bd1d4bfaf48dcd2f424f6506697c7e18b842c6149d8b04b",
+      "2271": "63970b009817975032c6502f8242671d5c948a7ddae1fd6247de3cc8974dc11f",
+      "2272": "13874c6e7a43f1f58d771c4a341d756fedfd8ce1fb762bb569bbdd04927a7c84",
+      "2273": "05dad9e6fbc32d53d528e4b0c54a75928b1d632600ea1048bee9a06425f57c4c",
+      "2274": "508b98cea9797ebc3ef00a08fcce3c4e3f03ed184552f96bdc9c162ff84fac28",
+      "2275": "26a0155443bfdbf897fa05980fb87ba5316c166d437129ba2f8d5987d831b1ef",
+      "2276": "6e700ab95b1dc9781224aab743f5c413aeea1fb1cf884836db2ada9de29ba8b5",
+      "2277": "7ffdc46cf3684ef5834f864a194cbaf31c368d388ad277451c993be7b4a402d5",
+      "2278": "d7abfca33f3c1dccf9edace1df69b94fccdb8dd20e5f822a847d350b9927e4e2",
+      "2279": "89cecda198f6023129b8515c3e83bffec51fe0772e2251c88fe228a2b967be32",
+      "2280": "1ec9f395ede6f26dacd5b239658df94b7455f0844dd56a550e8f0c8a72ff4928",
+      "2281": "4119c94a10ae9a6442f9e9c85656179dd280dce81b924dbe6dd61bafdf7f9939",
+      "2282": "94edf2c52a2bfee837f60772d562568568cec9a925b853999b5bb53d4ce1909c",
+      "2283": "fe1b94ffe3272561ea753c93ee96f61107ee09ce5dc72ce961702edbfe8828ce",
+      "2284": "5455de21dccf3aa6a70e0d7568847e4e2ba17c1655229fe17f366ff62654617a",
+      "2285": "858ba1dc4b18a53de4fdc2dd01ed1022618e6939ba2b0e621e6236d833230d38",
+      "2286": "fbc5b091e1117cfb20245ef62abfd6e3494f20092569d300373874cd3dabb8e1",
+      "2287": "36985865010996c4c77edc71e919967f40c57143cf2b11922ef80538ad2718fd",
+      "2288": "4312fe5ce3b0a910aab82003c56931f9806d35b7e4e6c3cc3cd00fa557f01f87",
+      "2289": "24c43b0acc5a34fa3537782c8eda05b7028c1d1ab2fa3fd3d0f17a995e601ab6",
+      "2290": "a3ce23e264936ce2e5b412e2436e105d15f2ef2f4a065d4cf509e5ba9fe911d2",
+      "2291": "dd7904a24c75269c8702f2937b1d75fe08a31167c4d0ed0a96e9dd6d9e7d2b9b",
+      "2292": "4fd033295f6cdf1e44a036a5b72e7f58817cf6163ebad62577b470ee647975db",
+      "2293": "3538e184e632106c8e5c0cb11fe15ddacc958f9649f8604b504848d32848ce76",
+      "2294": "be7c337177a6cb9b4f395fd2fc84323fa27e12e236556ee50a4d4958c161fa17",
+      "2295": "df424593dc0c7191da6646d76d444cd682ae5b863b243ab76212743b6fc23ca9",
+      "2296": "e9a02e8e7c90bdc8c30a1e3c80e0767e42c0d69a8402b7e013c11eed57311a7c",
+      "2297": "623bf260ddb76c653b57c38ac774044e36ea9be4a6ce816dfaded79f31c3ddde",
+      "2298": "6cf41127af19d3d57adaabac82dc1d7ae50b7d5b9db07570399fd53673f50623",
+      "2299": "e66d28dc422f57e2e056b395165d01d6526fdd96ab76219172f21c3e0bacedb5",
+      "2300": "b6b6fbc0de1b46cda36b4ca1da13d603e5e0c9ed0a0202c03b5fd6fa1bfbf33a",
+      "2301": "4e3ce556c8027f6c36f8027345ad429a9394ed3c9b899dc7838d796e2cb85976",
+      "2302": "ec218ba560248f6edf3a2a1e6cd575bb1fc996a4eba8f8720d3312d8b2b44ba6"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 6912000,
+      "physicalTrackOrder": [
+        "vide",
+        "soun",
+        "text"
+      ],
+      "counts": {
+        "vide": 3456,
+        "soun": 6912000,
+        "text": 11
+      },
+      "metadataSHA256": "a800ac46411517c3d6f0809087b303dca06949594c4c3ac960333640767f16f8",
+      "headerBytes": 57607,
+      "maskedHeaderSHA256": "d3c2cccea6c567b431f6e5846e64c7c28fd474b2c0a769e067ade7dfa60aa377",
+      "sequenceSHA256": "56d93ebbbc07b448792bab2860ecbbe96f6ed968cabc8c2ac632d3ccac33de65"
+    },
+    "videoPackets": 3456,
+    "videoDigestListSHA256": "650189d760b695a35b17a2b80c51175e79df41c3fccf88c66c763d08a5102fc9",
+    "videoPacketTimeAndSizeSHA256": "42fd9c219600f4e996107bedd9b2ebd4096440da94eb5da50c3dfae98134ab4a",
+    "pcmBlockDigestListSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1"
+  },
+  "reading": {
+    "expectedSHA256": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+    "fileVerified": true,
+    "overlapCuesEndExclusive": [
+      [
+        2205,
+        2256,
+        "基地正在用储备电。"
+      ],
+      [
+        2266,
+        2301,
+        "供电恢复了。"
+      ]
+    ]
+  },
+  "glyphProbe": {
+    "rectangle": [
+      1408,
+      1860,
+      1024,
+      160
+    ],
+    "thresholdGray8Exclusive": 210,
+    "minimumIoU": 0.995,
+    "masterReferenceFrames": [
+      2252,
+      2266
+    ],
+    "data": {
+      "original": {
+        "2250": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2251": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2252": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2253": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2254": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2255": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2267": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2268": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2269": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2270": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2271": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2272": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2273": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2274": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2275": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2276": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2277": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2278": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2279": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2280": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2281": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2282": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2283": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2284": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2285": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2286": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2287": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2288": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2289": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2290": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2291": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2292": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2293": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2294": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2295": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2296": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2297": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2298": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2299": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2300": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2301": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2302": {
+          "expected": null,
+          "pixels": 0
+        }
+      },
+      "insert": {
+        "2252": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2253": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2254": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2255": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2267": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2268": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2269": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2270": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2271": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2272": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2273": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2274": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2275": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2276": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2277": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2278": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2279": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2280": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2281": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2282": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2283": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2284": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2285": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2286": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2287": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2288": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2289": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2290": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2291": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2292": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2293": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2294": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2295": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2296": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2297": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2298": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2299": {
+          "expected": null,
+          "pixels": 0
+        }
+      },
+      "result": {
+        "2250": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2251": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2252": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2253": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2254": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2255": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2267": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2268": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2269": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2270": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2271": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2272": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2273": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2274": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2275": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2276": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2277": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2278": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2279": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2280": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2281": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2282": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2283": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2284": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2285": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2286": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2287": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2288": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2289": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2290": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2291": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2292": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2293": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2294": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2295": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2296": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2297": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2298": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2299": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2300": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2301": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2302": {
+          "expected": null,
+          "pixels": 0
+        }
+      }
+    }
+  },
+  "resultVerified": true,
+  "scope": "Video packets, clock, physical MOV structure, full PCM, 53 native decoded frames, 2 caption masks. No semantic camera attribution.",
+  "insert": {
+    "sha256": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+    "bytes": 181593627,
+    "meta": {
+      "format": {
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "encoder": "Lavf61.7.100"
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 96000,
+          "duration": "2.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "48",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb",
+            "timecode": "00:01:33:20"
+          }
+        },
+        {
+          "index": 1,
+          "codec_type": "data",
+          "codec_tag_string": "tmcd",
+          "codec_tag": "0x64636d74",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "48000/2000",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 96000,
+          "duration": "2.000000",
+          "nb_frames": "1",
+          "extradata_hash": "SHA256:2a662003616867e6b016d28a981ca5739cf49c84f39cd7f71412256623671471",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "TimeCodeHandler",
+            "timecode": "00:01:33:20"
+          }
+        }
+      ],
+      "chapters": []
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": null,
+    "pcmTimingSHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pcmPackets": 0,
+    "pcmSamplesPerChannel": 0,
+    "physicalLayoutSHA256": "b857a079cbdf21a8cc66000d32d77e80075fb311518ac55e67d2b6b331018b36",
+    "chapterSamplesSHA256": [],
+    "timecodeSample": 2252,
+    "window": {
+      "2252": "c41fdf53d153957152ee37ddf161e383b6966cd903615975b4f8e5316258cae5",
+      "2253": "60722a72a921ed9b6bb44f854f38bf076ea23c10d8ba9434add6f704fe286ca9",
+      "2254": "de28c28628300d041e5b77505088f3d2fd2841bb47122d90cbddd05595c53e29",
+      "2255": "ed823911af99da0265027eded37bddc690459c37c7f6ff3893af240066a67983",
+      "2256": "dd0831a730abb8a624d007d84cdcb75d737462577f2e7a265e19931fdcef9f80",
+      "2257": "777a4ffc9f6cfb8c054070bcea73a228fa4ff50e63c746677a9f1cde5d8b54b8",
+      "2258": "1b0b2e164493eb538715687fe41b66edd26dd9ff371a05d7c28d11fc7ac6da3b",
+      "2259": "b39556d8cf54c955ce8e4e02cc733afbf7b93c3dc07f0999919c16d2666b87c7",
+      "2260": "131eae269c7c267032d923ea6ca37b27be04c833818fe62b5aa779e378d43353",
+      "2261": "3b5f5e75ccde03bb86df2a717951e84d22c9191219dfc8683c659949839105ec",
+      "2262": "78d837e79bfee97f618d4f3b428a452cc737246c42e54bb4f1c55a644f46d052",
+      "2263": "55a565fa72915c29caf387c875a2bf4773fb2bc4340a045bfce2901e54cb3c75",
+      "2264": "5386bf842bb8e424ff7d050910e5134bbdf2408fe55100349f43b5002159e7c4",
+      "2265": "4df9f28c27a33039c4771064a92956bb75529aa231c902cb556a12b73e2ff653",
+      "2266": "8e222b9dd49e73fcff7178dbd0a6a25243d4ce92814b1c492fb35c18373050a8",
+      "2267": "9f01f3294071d63c074d09a591b0033169983cfb1433168d892d81f484f177e5",
+      "2268": "91c887cbab07c4582d87a9e63209e5a6c50d9a45bb9b3eee2e8cc8c5e6e072de",
+      "2269": "860fdf45108df94adb10da0f445ee2361479e8385f9a6661f173ebc2e6a88a6b",
+      "2270": "b2760fc9be45c7f5e4f7380360fd97e812f35ddd3ba2df0be649e3a2ffac075b",
+      "2271": "9236fbe52f42cad29488b7a982b899799012583ac0ebba25c872984bd6177845",
+      "2272": "7873ec8013c2099d57292b89574f84124e3a7e7f7fecb9fb924cfdee15beec34",
+      "2273": "b82694787378cd8076b055e71772e27aae9ca32e57d88c667459af89a7f41f20",
+      "2274": "b76e31c35f4c788eb8b88c8ce65fd47b7f49cdf10e454226366b93e3f92e159a",
+      "2275": "ec20c27d93cd5ee2d163be68ed229aaf70f58052b39453dc5487c7b776c738e9",
+      "2276": "f90987dc5bb2337d86f2b7576b5b7fb54aae17165094a07215dd4610c5c36acd",
+      "2277": "6888302f1fee02209e07c64a294a521bcc6a22dc9d0fb74aece6c919fef29414",
+      "2278": "e2acda9faa5dc6ae23375fcb9e89bd438620a4ec03ffcf3681ec67c9b15fe029",
+      "2279": "ad8e5f5e23424c333b4d3af1deb2158223e928815ae2896d981be641dc40d5e3",
+      "2280": "7a36b768551d679953673021838ab25d418bbc9cde751d764f91c95fd4467605",
+      "2281": "97e1860588f384e3a4c9941ed6248ce4d57ca3163497f6be800bbdf2c7cf9821",
+      "2282": "8ba86262f603314857611aa0861ec16eec773b2d31781230af633e51f71a9699",
+      "2283": "5a4a3a140d3d4ef2cefdbcc49798ceb14368f7fbe1cab0d5096a3be562e9b63b",
+      "2284": "1e6290fd47226c3cd43fd5fc79cd725e0e99ce55561e0ca36082d00ab69d89be",
+      "2285": "d09bcad5973f5e7101e5b5952a7a2292c994a46e3e8b6b41488f293e46531cf2",
+      "2286": "a7eb87d9ef453bd75ec5b543c18995687d7148834a58de5e016f100341e37669",
+      "2287": "62e1d44f6700ece043d0a1179a08772eb3791f01e856f54aca2e2c77807a098a",
+      "2288": "6e2eb2e22f831ae7109372a8c8f90543a618514480060ba9001d9b6fec92291e",
+      "2289": "4d5d9091da1edc3413eff08070398bf6edd5f1e193153520a2a4944c064a4b0c",
+      "2290": "3b1a6861c35fe79a1adc985cad57fe63d8d2130d57668257c6a8cffc7a836260",
+      "2291": "26de3b70478cd937d4b491d259ea450154382b4643d91c0cae706cc741a5e3bb",
+      "2292": "5167eb7a6a91c2a5ab90a79dade605947ec8d04a31eb7a5d50583a9c47db34a2",
+      "2293": "ae654b5f98b20bd56e355343c2057eee1d2058427e099d420602e6e5751635e4",
+      "2294": "805a0723e146d49a982529cc2eb68b83b3787c119a36ffde1eaa53eb387c9a80",
+      "2295": "1c8651c7a0f2ffdb3b3fa5b5eb69cc2271063d08d573827351fe48626e9df189",
+      "2296": "d6509845297b21908db0a18dc6119e63ce904e535d8f28a7871dcb65d32a0ca5",
+      "2297": "1c6ebd9b85d5cefe743502a21cf48cc4b14321b0eb6273f660e59ca28af8ac44",
+      "2298": "2a6e880d09536712715ab872712a5114074a9107c6277b38f8275decd523251e",
+      "2299": "dc65fd093f21b6cda6e7d0e9a62a6833e49c6bbe576b83d3a8d5e0fccdce006d"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 96000,
+      "physicalTrackOrder": [
+        "vide",
+        "tmcd"
+      ],
+      "counts": {
+        "vide": 48,
+        "tmcd": 1
+      },
+      "metadataSHA256": "30fd72f19ba8c51938f8026c114e64c3b5504e3415e9546ca86ae1fba596007c"
+    },
+    "videoPackets": 48,
+    "videoDigestListSHA256": "1197a46de5c738bcb4c8c144beed2a498b8ab546da05780ce8592b58f275990e",
+    "videoPacketTimeAndSizeSHA256": "421e8bfd48ef902f141aca7a39c25e452091ed475d18d721e539a20e71fc8425",
+    "pcmBlockDigestListSHA256": null
+  },
+  "predictedBytes": 12188885968,
+  "comparison": {
+    "unchangedVideoPackets": 3408,
+    "replacedFromInsertPackets": 48,
+    "nativeDecodedCompared": 53,
+    "unchangedPCMFramesPerChannel": 6912000,
+    "unchangedPCMBlocks": 3456,
+    "unchangedChapters": 11,
+    "sizeDeltaBytes": -3425888,
+    "expectedResultBytes": 12188885968,
+    "allowedHeaderFields": [
+      "mdat.size64",
+      "vide.stsz[2252..2299]",
+      "vide.co64",
+      "soun.co64"
+    ],
+    "rawOutsideIntervalsInclusive": [
+      [
+        0,
+        2251
+      ],
+      [
+        2300,
+        3455
+      ]
+    ],
+    "verifiedResult": true
+  },
+  "result": {
+    "sha256": "e6adb0f456e9e8f909a8fc514530ca15b49a92656f74a1f5193f1b7d5e6af7b7",
+    "bytes": 12188885968,
+    "meta": {
+      "format": {
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "144.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "title": "赤昼 / SOL 1000 · 无字",
+          "encoder": "Lavf61.7.100",
+          "comment": "Original simulated reconstruction. Sol 1 to Sol 1000."
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "3456",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "in24",
+          "codec_tag": "0x34326e69",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "24",
+          "nb_frames": "6912000",
+          "extradata_hash": "SHA256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "bin_data",
+          "codec_long_name": "binary data",
+          "codec_type": "data",
+          "codec_tag_string": "text",
+          "codec_tag": "0x74786574",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "nb_frames": "11",
+          "extradata_hash": "SHA256:ab38f726afcf355e35e93c151982ef4510e3759aedd6455832a48b8bb111cce5",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SubtitleHandler"
+          }
+        }
+      ],
+      "chapters": [
+        {
+          "id": 0,
+          "time_base": "1/48000",
+          "start": 0,
+          "start_time": "0.000000",
+          "end": 768000,
+          "end_time": "16.000000",
+          "tags": {
+            "title": "第一顶帐篷"
+          }
+        },
+        {
+          "id": 1,
+          "time_base": "1/48000",
+          "start": 768000,
+          "start_time": "16.000000",
+          "end": 1440000,
+          "end_time": "30.000000",
+          "tags": {
+            "title": "先耗电的温室"
+          }
+        },
+        {
+          "id": 2,
+          "time_base": "1/48000",
+          "start": 1440000,
+          "start_time": "30.000000",
+          "end": 2448000,
+          "end_time": "51.000000",
+          "tags": {
+            "title": "熔岩管与水罐"
+          }
+        },
+        {
+          "id": 3,
+          "time_base": "1/48000",
+          "start": 2448000,
+          "start_time": "51.000000",
+          "end": 3024000,
+          "end_time": "63.000000",
+          "tags": {
+            "title": "失去阳光"
+          }
+        },
+        {
+          "id": 4,
+          "time_base": "1/48000",
+          "start": 3024000,
+          "start_time": "63.000000",
+          "end": 3744000,
+          "end_time": "78.000000",
+          "tags": {
+            "title": "制氧冗余"
+          }
+        },
+        {
+          "id": 5,
+          "time_base": "1/48000",
+          "start": 3744000,
+          "start_time": "78.000000",
+          "end": 4272000,
+          "end_time": "89.000000",
+          "tags": {
+            "title": "第二发射坪"
+          }
+        },
+        {
+          "id": 6,
+          "time_base": "1/48000",
+          "start": 4272000,
+          "start_time": "89.000000",
+          "end": 5180000,
+          "end_time": "107.916667",
+          "tags": {
+            "title": "六天储电试验"
+          }
+        },
+        {
+          "id": 7,
+          "time_base": "1/48000",
+          "start": 5180000,
+          "start_time": "107.916667",
+          "end": 5656000,
+          "end_time": "117.833333",
+          "tags": {
+            "title": "水回收率"
+          }
+        },
+        {
+          "id": 8,
+          "time_base": "1/48000",
+          "start": 5656000,
+          "start_time": "117.833333",
+          "end": 6096000,
+          "end_time": "127.000000",
+          "tags": {
+            "title": "第二次尘暴"
+          }
+        },
+        {
+          "id": 9,
+          "time_base": "1/48000",
+          "start": 6096000,
+          "start_time": "127.000000",
+          "end": 6528000,
+          "end_time": "136.000000",
+          "tags": {
+            "title": "最后一船"
+          }
+        },
+        {
+          "id": 10,
+          "time_base": "1/48000",
+          "start": 6528000,
+          "start_time": "136.000000",
+          "end": 6912000,
+          "end_time": "144.000000",
+          "tags": {
+            "title": "第 1000 日"
+          }
+        }
+      ]
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "pcmTimingSHA256": "3689607d03e58f6dd8078122627759be09da4e8460b1be902d6ff8e9a135ea15",
+    "pcmPackets": 6750,
+    "pcmSamplesPerChannel": 6912000,
+    "physicalLayoutSHA256": "c72002e83961af3faf40253431a15280d4bb25842e83f3a8a5be7b973e10acf1",
+    "chapterSamplesSHA256": [
+      "bdae2627c67287c52cbf0f4d9692382ae58f42eb7c6edd362100d682a2f0c3ab",
+      "86cf244e304581a0b71cef8bc519ffa8571219362ef0482072644ad3eff24b04",
+      "bcbbf38fc4f3df696e11c9ec2ab62dba62e17614d6516e11c81e9ea70f8ca6f8",
+      "ca9e63659c9eca0380d2ed377dbdb4479281f9a6b679eced2f5efdd35380c8ea",
+      "c37392de9bd125810ee0d415e92a13cc2607692cef8cc36bbbc5278ef2d8feec",
+      "e9e5647942e2428ccde6833c1cd425f3f6b51b44dc9173a1b753206c79a7b6d5",
+      "fce7d35e9b142938d0fb0e52ccd8c376f24a7567d7c56e1880d5fee4e30b79b9",
+      "b1e82cc755ffbecc06801dcef686f0deb48294b6fb11e9821786b0a9666d70fe",
+      "54ddf96b36afa00b0139334dacdec5e59f68596c0540ed313de14d8b030e9db9",
+      "ad6732e44c444470b97e218af43dad28c6dde1ef1e0c8b7191b5c2862c501422",
+      "ea10a5cb0dbd36da969b7d388cf127779b3cad9feef892585d5974fa86c7a5b2"
+    ],
+    "timecodeSample": null,
+    "window": {
+      "2250": "fd42cdc93234e37856065d79954b2f6eaf78abd6a236d306d0ceb1cddf7dee7a",
+      "2251": "0462b38a53bceb38597185f74b1cacaa3c6daaa8f33b74491c25b338fa3049fd",
+      "2252": "c41fdf53d153957152ee37ddf161e383b6966cd903615975b4f8e5316258cae5",
+      "2253": "60722a72a921ed9b6bb44f854f38bf076ea23c10d8ba9434add6f704fe286ca9",
+      "2254": "de28c28628300d041e5b77505088f3d2fd2841bb47122d90cbddd05595c53e29",
+      "2255": "ed823911af99da0265027eded37bddc690459c37c7f6ff3893af240066a67983",
+      "2256": "dd0831a730abb8a624d007d84cdcb75d737462577f2e7a265e19931fdcef9f80",
+      "2257": "777a4ffc9f6cfb8c054070bcea73a228fa4ff50e63c746677a9f1cde5d8b54b8",
+      "2258": "1b0b2e164493eb538715687fe41b66edd26dd9ff371a05d7c28d11fc7ac6da3b",
+      "2259": "b39556d8cf54c955ce8e4e02cc733afbf7b93c3dc07f0999919c16d2666b87c7",
+      "2260": "131eae269c7c267032d923ea6ca37b27be04c833818fe62b5aa779e378d43353",
+      "2261": "3b5f5e75ccde03bb86df2a717951e84d22c9191219dfc8683c659949839105ec",
+      "2262": "78d837e79bfee97f618d4f3b428a452cc737246c42e54bb4f1c55a644f46d052",
+      "2263": "55a565fa72915c29caf387c875a2bf4773fb2bc4340a045bfce2901e54cb3c75",
+      "2264": "5386bf842bb8e424ff7d050910e5134bbdf2408fe55100349f43b5002159e7c4",
+      "2265": "4df9f28c27a33039c4771064a92956bb75529aa231c902cb556a12b73e2ff653",
+      "2266": "8e222b9dd49e73fcff7178dbd0a6a25243d4ce92814b1c492fb35c18373050a8",
+      "2267": "9f01f3294071d63c074d09a591b0033169983cfb1433168d892d81f484f177e5",
+      "2268": "91c887cbab07c4582d87a9e63209e5a6c50d9a45bb9b3eee2e8cc8c5e6e072de",
+      "2269": "860fdf45108df94adb10da0f445ee2361479e8385f9a6661f173ebc2e6a88a6b",
+      "2270": "b2760fc9be45c7f5e4f7380360fd97e812f35ddd3ba2df0be649e3a2ffac075b",
+      "2271": "9236fbe52f42cad29488b7a982b899799012583ac0ebba25c872984bd6177845",
+      "2272": "7873ec8013c2099d57292b89574f84124e3a7e7f7fecb9fb924cfdee15beec34",
+      "2273": "b82694787378cd8076b055e71772e27aae9ca32e57d88c667459af89a7f41f20",
+      "2274": "b76e31c35f4c788eb8b88c8ce65fd47b7f49cdf10e454226366b93e3f92e159a",
+      "2275": "ec20c27d93cd5ee2d163be68ed229aaf70f58052b39453dc5487c7b776c738e9",
+      "2276": "f90987dc5bb2337d86f2b7576b5b7fb54aae17165094a07215dd4610c5c36acd",
+      "2277": "6888302f1fee02209e07c64a294a521bcc6a22dc9d0fb74aece6c919fef29414",
+      "2278": "e2acda9faa5dc6ae23375fcb9e89bd438620a4ec03ffcf3681ec67c9b15fe029",
+      "2279": "ad8e5f5e23424c333b4d3af1deb2158223e928815ae2896d981be641dc40d5e3",
+      "2280": "7a36b768551d679953673021838ab25d418bbc9cde751d764f91c95fd4467605",
+      "2281": "97e1860588f384e3a4c9941ed6248ce4d57ca3163497f6be800bbdf2c7cf9821",
+      "2282": "8ba86262f603314857611aa0861ec16eec773b2d31781230af633e51f71a9699",
+      "2283": "5a4a3a140d3d4ef2cefdbcc49798ceb14368f7fbe1cab0d5096a3be562e9b63b",
+      "2284": "1e6290fd47226c3cd43fd5fc79cd725e0e99ce55561e0ca36082d00ab69d89be",
+      "2285": "d09bcad5973f5e7101e5b5952a7a2292c994a46e3e8b6b41488f293e46531cf2",
+      "2286": "a7eb87d9ef453bd75ec5b543c18995687d7148834a58de5e016f100341e37669",
+      "2287": "62e1d44f6700ece043d0a1179a08772eb3791f01e856f54aca2e2c77807a098a",
+      "2288": "6e2eb2e22f831ae7109372a8c8f90543a618514480060ba9001d9b6fec92291e",
+      "2289": "4d5d9091da1edc3413eff08070398bf6edd5f1e193153520a2a4944c064a4b0c",
+      "2290": "3b1a6861c35fe79a1adc985cad57fe63d8d2130d57668257c6a8cffc7a836260",
+      "2291": "26de3b70478cd937d4b491d259ea450154382b4643d91c0cae706cc741a5e3bb",
+      "2292": "5167eb7a6a91c2a5ab90a79dade605947ec8d04a31eb7a5d50583a9c47db34a2",
+      "2293": "ae654b5f98b20bd56e355343c2057eee1d2058427e099d420602e6e5751635e4",
+      "2294": "805a0723e146d49a982529cc2eb68b83b3787c119a36ffde1eaa53eb387c9a80",
+      "2295": "1c8651c7a0f2ffdb3b3fa5b5eb69cc2271063d08d573827351fe48626e9df189",
+      "2296": "d6509845297b21908db0a18dc6119e63ce904e535d8f28a7871dcb65d32a0ca5",
+      "2297": "1c6ebd9b85d5cefe743502a21cf48cc4b14321b0eb6273f660e59ca28af8ac44",
+      "2298": "2a6e880d09536712715ab872712a5114074a9107c6277b38f8275decd523251e",
+      "2299": "dc65fd093f21b6cda6e7d0e9a62a6833e49c6bbe576b83d3a8d5e0fccdce006d",
+      "2300": "b6b6fbc0de1b46cda36b4ca1da13d603e5e0c9ed0a0202c03b5fd6fa1bfbf33a",
+      "2301": "4e3ce556c8027f6c36f8027345ad429a9394ed3c9b899dc7838d796e2cb85976",
+      "2302": "ec218ba560248f6edf3a2a1e6cd575bb1fc996a4eba8f8720d3312d8b2b44ba6"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 6912000,
+      "physicalTrackOrder": [
+        "vide",
+        "soun",
+        "text"
+      ],
+      "counts": {
+        "vide": 3456,
+        "soun": 6912000,
+        "text": 11
+      },
+      "metadataSHA256": "a800ac46411517c3d6f0809087b303dca06949594c4c3ac960333640767f16f8",
+      "headerBytes": 57607,
+      "maskedHeaderSHA256": "d3c2cccea6c567b431f6e5846e64c7c28fd474b2c0a769e067ade7dfa60aa377",
+      "sequenceSHA256": "56d93ebbbc07b448792bab2860ecbbe96f6ed968cabc8c2ac632d3ccac33de65"
+    },
+    "videoPackets": 3456,
+    "videoDigestListSHA256": "e7a62f8440b7d503520bc4ee7f465620c2679be94b3bdb3a0970b1b5561ab8d9",
+    "videoPacketTimeAndSizeSHA256": "98f45783bb8d79503721beca2eeb3cf44f0864b0f2a43139e9e1495f63c0dbca",
+    "pcmBlockDigestListSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1"
+  },
+  "negativeTests": {
+    "rejected": 27,
+    "controls": [
+      {
+        "alteration": "144 s plus one millisecond",
+        "rejectedBy": "container origin/duration"
+      },
+      {
+        "alteration": "display primaries",
+        "rejectedBy": "video.color_primaries differs"
+      },
+      {
+        "alteration": "4:2:0",
+        "rejectedBy": "video.pix_fmt differs"
+      },
+      {
+        "alteration": "additional track",
+        "rejectedBy": "stream count/order"
+      },
+      {
+        "alteration": "inserted timecode tag",
+        "rejectedBy": "new timecode"
+      },
+      {
+        "alteration": "chapter 7 starts one frame late",
+        "rejectedBy": "chapter 6"
+      },
+      {
+        "alteration": "16-bit PCM",
+        "rejectedBy": "audio.bits_per_sample differs"
+      },
+      {
+        "alteration": "delay PCM one sample",
+        "rejectedBy": "audio.start_pts differs"
+      },
+      {
+        "alteration": "change one PTS tick",
+        "rejectedBy": "video clock f2300"
+      },
+      {
+        "alteration": "wrong PCM digest",
+        "rejectedBy": "PCM payload changed"
+      },
+      {
+        "alteration": "repeat a 2,000-sample block",
+        "rejectedBy": "PCM alignment changed"
+      },
+      {
+        "alteration": "nonmutable MOV header field",
+        "rejectedBy": "MOV header or physical sample order changed"
+      },
+      {
+        "alteration": "changed chapter payload",
+        "rejectedBy": "chapter payload changed"
+      },
+      {
+        "alteration": "light pixel in clean subtitle region",
+        "rejectedBy": "unexpected subtitle or bright background f2266"
+      },
+      {
+        "alteration": "flip one bit in original stts bytes",
+        "rejectedBy": "duration table vide"
+      },
+      {
+        "alteration": "flip one bit in original ProRes primaries byte",
+        "rejectedBy": "ProRes header BT.709 mismatch f0"
+      },
+      {
+        "alteration": "corrupt actual icpf marker",
+        "rejectedBy": "invalid ProRes frame 0"
+      },
+      {
+        "alteration": "insert carries sound",
+        "rejectedBy": "insert has auxiliary or audio track"
+      },
+      {
+        "alteration": "insert tmcd late",
+        "rejectedBy": "insert must carry original-position tmcd"
+      },
+      {
+        "alteration": "insert off by one frame",
+        "rejectedBy": "incorrect insert stream"
+      },
+      {
+        "alteration": "replace unexpected packet f2251",
+        "rejectedBy": "outside changed f2251"
+      },
+      {
+        "alteration": "replace unexpected packet f2252",
+        "rejectedBy": "insert mismatch f2252"
+      },
+      {
+        "alteration": "replace unexpected packet f2299",
+        "rejectedBy": "insert mismatch f2299"
+      },
+      {
+        "alteration": "replace unexpected packet f2300",
+        "rejectedBy": "outside changed f2300"
+      },
+      {
+        "alteration": "co64 drifts by one byte",
+        "rejectedBy": "unexplained sample relocation f2299"
+      },
+      {
+        "alteration": "decode drifts over cut",
+        "rejectedBy": "decoded image mismatch f2300"
+      },
+      {
+        "alteration": "one trailing byte",
+        "rejectedBy": "unexpected total byte count"
+      }
+    ],
+    "scope": "In-memory record changes and selected raw byte mutations only. No derived movies."
+  },
+  "ledger": {
+    "sha256": "97dd1dc76ac3bfc3385d6c8714f1023b53ea9b66afda4303ee8f7b2665f8a749",
+    "rows": 3456,
+    "encoding": "UTF-8",
+    "saved": true
+  }
+}

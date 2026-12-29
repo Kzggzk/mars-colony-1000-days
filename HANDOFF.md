@@ -36,6 +36,12 @@ python3 -IBS install.py ../red-day-editorial.zip ../P07-edit --verify
 
 打开 `P07-edit/Mars-Edit-Pickup.otio` 可修改 4 条分轨，使用总混时改开 `Mars-Mix-Pickup.otio`。请保留与媒体的相对目录。原版与换镜版分开。[自己导出新画面和相机](post/guide/handoff/README.md) · [逐帧和逐轨核对](evidence/release/delivery/picture/report.md) · [独立收件记录及版本说明](evidence/release/delivery/README.md)
 
+## 把同一段换到 4K
+
+[有字包](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-master.zip)和[无字包](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-clean.zip)是主归档 600 项以外的补充。解压其中一份，运行 `python3 -IBS check-delivery.py`，直接打开 `index.html` 逐帧查接点。两个包互相独立。合成整片时，另需[同版未换镜的 ProRes 母版](post/guide/MASTERS.md)，不能混用 HEVC 观看版。按各自的 `说明.md` 运行 `remount.py`，另写约 12.2 GB 的新片。至少预留 13 GB，使用支持大文件和硬链接的磁盘。原文件保留。中断后对照说明续写。
+
+两个版本都保留 3,408 帧原画、全部 PCM 和章节。机位只在 f2252–2299 改变，保留原监听位置，f2300 接回。要修改轨迹或换一段，先从演示器导出，[按原时钟生成原生插片](post/guide/native/README.md)，在[独立时间线](post/guide/native/VSE.md)上编辑。随包脚本按摘要验收这一个示例。[逐帧和复印证据](evidence/release/native/README.md)
+
 ## 尚未验证的事
 
 - 现场无实测矿床、洞穴、产率、住人安全、舱体承压、辐射屏蔽或运输可行性证据。日期和补给来自假想预置船队。日级账目不验证小时级峰值和控制稳定性。末日之后没有模拟。

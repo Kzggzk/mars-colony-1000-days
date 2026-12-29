@@ -1,0 +1,12 @@
+{
+  "receipts": 18,
+  "failed": 0,
+  "distinctWindows": 8,
+  "first": "2026-12-29T05:08:13.329000+00:00",
+  "last": "2026-12-29T05:27:10.793000+00:00",
+  "unionSeconds": 283.826,
+  "taskSeconds": 384.875,
+  "cpuSeconds": 461.18,
+  "peakSampledRssBytesPerTree": 2676686848,
+  "detail": "Only measured jobs. Wall time is an interval union. CPU is accumulated compute, not elapsed time. RSS samples may overlap or miss peaks. No GPU or quota inference."
+}

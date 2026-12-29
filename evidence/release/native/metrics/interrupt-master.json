@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:08:13.329+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "post/guide/native/test_remount.py",
+    "master",
+    "../赤昼-4K母版.mov",
+    "--insert",
+    "../../work/staging/finish-p10/run/Pickup-4K-Titles.mov",
+    "--scratch",
+    "../../work/staging/finish-p10"
+  ],
+  "diskFreeStart": 102744743936,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:09:37.409+00:00",
+  "elapsedSeconds": 84.078052,
+  "userCpuSeconds": 61.487474,
+  "systemCpuSeconds": 15.849099,
+  "wait4PeakRssBytes": 36208640,
+  "sampledTreeRssBytes": 67076096,
+  "samples": 41,
+  "diskFreeStop": 88071524352
+}

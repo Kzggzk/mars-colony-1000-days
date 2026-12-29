@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "kind": "clean",
+  "mode": "create-reopen",
+  "inputs": {
+    "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a"
+  },
+  "offline": true,
+  "blenderFileUnchanged": true,
+  "verifierSHA256": "9a8c3ec70210c491fca36243d2919292c696c27ec0dfbc9ce57873c22c2858e3",
+  "version": "5.2.1 LTS",
+  "frameCount": 3456,
+  "raster": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "chapters": [
+    [
+      0,
+      "第一顶帐篷"
+    ],
+    [
+      384,
+      "先耗电的温室"
+    ],
+    [
+      720,
+      "熔岩管与水罐"
+    ],
+    [
+      1224,
+      "失去阳光"
+    ],
+    [
+      1512,
+      "制氧冗余"
+    ],
+    [
+      1872,
+      "第二发射坪"
+    ],
+    [
+      2136,
+      "六天储电试验"
+    ],
+    [
+      2590,
+      "水回收率"
+    ],
+    [
+      2828,
+      "第二次尘暴"
+    ],
+    [
+      3048,
+      "最后一船"
+    ],
+    [
+      3264,
+      "第 1000 日"
+    ]
+  ],
+  "tracks": [
+    "A1  原片 PCM · 48 kHz",
+    "V1  4K · 24p"
+  ],
+  "strips": [
+    {
+      "name": "原镜 0000–2251",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "source",
+      "left": 0,
+      "right": 2252,
+      "sourceIn": 0,
+      "sourceOut": 2252,
+      "relative": true
+    },
+    {
+      "name": "P07  2252–2299",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "insert",
+      "left": 2252,
+      "right": 2300,
+      "sourceIn": 0,
+      "sourceOut": 48,
+      "relative": true
+    },
+    {
+      "name": "原镜 2300–3455",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "source",
+      "left": 2300,
+      "right": 3456,
+      "sourceIn": 2300,
+      "sourceOut": 3456,
+      "relative": true
+    },
+    {
+      "name": "原混音 0000–3455",
+      "type": "SOUND",
+      "channel": 1,
+      "role": "source",
+      "left": 0,
+      "right": 3456,
+      "sourceIn": 0,
+      "sourceOut": 3456,
+      "relative": true
+    }
+  ],
+  "relativeMediaCount": 4,
+  "sourceFrames": 3408,
+  "insertFrames": 48,
+  "mapSHA256": "ead922b28e274c7af93f23b82905dc9571f0b68f342ac7918368eab3bb2be382",
+  "display": "sRGB",
+  "view": "Standard",
+  "sequencer": "sRGB",
+  "audioLane": {
+    "reference": "source",
+    "frames": [
+      0,
+      3456
+    ],
+    "sampleRate": 48000,
+    "channels": 2,
+    "volume": 1,
+    "pan": 0,
+    "sampleCount": 6912000
+  }
+}

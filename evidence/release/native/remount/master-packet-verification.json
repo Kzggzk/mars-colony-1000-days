@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "kind": "master",
+  "action": "verify",
+  "range": [
+    2252,
+    2300
+  ],
+  "source": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+  "insert": "7622c016d737d2daedb122581f02f2aac44896511c12a7d46a3cd3c05189e703",
+  "preservedFrames": 3408,
+  "checkedExistingBytes": 12200236390,
+  "byteChange": 1095024,
+  "bytes": 12200236390,
+  "sha256": "d9ec23cf03131794de39e512d5d5fb640350119f1de05c70fc35396a314eb7ac"
+}

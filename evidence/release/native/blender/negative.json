@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "kind": "master",
+      "reason": "Wrong input file",
+      "exit": 2,
+      "changedOutput": false
+    },
+    {
+      "kind": "clean",
+      "reason": "Wrong input file",
+      "exit": 2,
+      "changedOutput": false
+    },
+    {
+      "kind": "clean",
+      "reason": "Refusing to replace",
+      "exit": 2,
+      "changedOutput": false
+    }
+  ],
+  "verifierSHA256": "9a8c3ec70210c491fca36243d2919292c696c27ec0dfbc9ce57873c22c2858e3"
+}

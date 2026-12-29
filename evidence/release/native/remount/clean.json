@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "kind": "clean",
+  "action": "assemble",
+  "range": [
+    2252,
+    2300
+  ],
+  "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+  "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+  "preservedFrames": 3408,
+  "checkedExistingBytes": 0,
+  "byteChange": -3425888,
+  "bytes": 12188885968,
+  "sha256": "e6adb0f456e9e8f909a8fc514530ca15b49a92656f74a1f5193f1b7d5e6af7b7"
+}

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>赤昼 · P07 换镜核对</title>
+<style>
+:root{--paper:#f6f2ea;--ink:#202523;--copper:#a0391e;--shade:#655f56;--cool:#006252;--rule:#d7cfc1;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.57 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1480px;padding:0 clamp(14px,4vw,76px) 33px;margin:auto}
+header,.row,.cap,.tools,.brand,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0 15px;border-bottom:1px solid var(--ink)}
+.brand{font-size:19px;letter-spacing:.045em;font-weight:700;gap:11px}.mark{height:28px;width:28px;display:block}
+nav{justify-content:flex-end;flex-wrap:wrap;gap:5px 18px;font-size:14px}
+a{color:var(--cool);text-underline-offset:4px;text-decoration-thickness:1px}
+h1,h2,p,figure,dd,dt,dl{margin:0}
+h1{font-weight:680;line-height:1.24;font-size:clamp(26px,3vw,44px);letter-spacing:-.04em;margin:2px 0}
+input,button{font:inherit;color:inherit}
+button,summary{cursor:pointer;touch-action:manipulation}
+button{background:transparent;border:1px solid var(--rule);border-radius:7px;padding:8px 15px;font-weight:550;min-height:42px}
+button:hover,button:focus-visible{background:#e8e1d4}
+:focus-visible{outline:3px solid var(--cool);outline-offset:3px}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fffaf1}
+small,.hint,.eyebrow{font-size:13px;color:var(--shade)}
+.eyebrow{letter-spacing:.08em;color:var(--copper);font-weight:640}
+.mono,time,code,.metric b,.pill{font:550 14px/1.38 "SFMono-Regular",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.intro{padding:24px 0 17px;align-items:flex-end}
+.summary{max-width:27em;color:var(--shade);font-size:15px}
+.summary b{color:var(--ink)}
+#steps{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+#steps button{display:flex;justify-content:center;align-items:baseline;gap:9px;min-width:0;padding:9px 2px}
+#steps .mono{font-size:12px;color:var(--copper)}
+#steps [aria-pressed=true] .mono{color:#ffb99c}
+#steps [aria-pressed=true]{background:var(--copper);border-color:var(--copper)}
+.controls{margin:15px 0 11px;gap:10px;flex-wrap:wrap}
+.tools{gap:5px;flex-wrap:wrap}
+.tools button{padding:6px 12px;font-size:14px}
+#pair button{font-size:14px;font-variant-numeric:tabular-nums}
+.stamp{display:flex;align-items:center;gap:16px}#clock{font-size:22px;letter-spacing:.04em}
+#sol{color:var(--copper);font-size:18px}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{background:#191f1e;color:#f1f2ec;border-radius:9px;overflow:hidden;min-width:0}
+.cap{margin:0;padding:9px 14px;font-size:14px;font-weight:570;line-height:1.28}
+.cap span:nth-child(2){font:500 13px/1.5 "SFMono-Regular",Menlo,Consolas,monospace;color:#ebc9ae}
+.pic{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#302721;width:100%;padding:0;border:0;cursor:zoom-in;border-radius:0;min-height:1px}
+.pic:hover,.pic:focus-visible{background:#302721}
+.pic img{display:block;position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0;-webkit-user-drag:none}
+.pic.close{cursor:zoom-out}
+.pic:focus-visible{outline-offset:-4px;outline-color:#90e3cd}
+.pic:after{position:absolute;inset:0;content:"";pointer-events:none;border:1px solid #fff1}
+#loading{position:absolute;left:-10000px}#loading.bad{color:var(--copper);position:static}
+.guide{padding:18px 0 12px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr);gap:16px;align-items:center}
+h2{font-size:19px;line-height:1.35;margin-bottom:6px}
+#why{font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:1px solid var(--rule)}
+.metric{padding:0 0 0 clamp(10px,2vw,28px)}
+.metric div{font-size:13px;color:var(--shade)}
+.metric b{font-size:clamp(19px,2vw,30px);font-weight:630;letter-spacing:-.045em;white-space:nowrap}
+.metric:first-child b{color:var(--cool)}
+.unit{margin-top:1px;text-align:right;color:var(--shade)}
+.note{display:flex;gap:12px;justify-content:space-between;align-items:center;font-size:13px;color:var(--shade);flex-wrap:wrap}
+details{margin-top:17px;border-top:1px solid var(--rule);padding:13px 0}
+summary{font-size:15px;font-weight:620;padding:4px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+th,td{text-align:left;border-bottom:1px solid var(--rule);padding:7px 0;vertical-align:top}
+th{white-space:nowrap;font-weight:540;width:12em;padding-right:8px}
+td,code{word-break:break-all;overflow-wrap:anywhere}
+code{font-size:13px}
+footer{border-top:1px solid var(--ink);margin-top:8px;padding:16px 0 4px;color:var(--shade);font-size:13px}
+@media(max-width:1020px){.intro{align-items:flex-start;flex-direction:column;gap:9px}.summary{max-width:none}#steps{grid-template-columns:repeat(3,1fr)}.guide{grid-template-columns:1fr}.stats{border-left:0;border-top:1px solid var(--rule);padding-top:11px}.metric:first-child{padding-left:0}.unit{text-align:left}.metric b{font-size:25px}}
+@media(max-width:720px){
+ main{padding-bottom:18px}header{padding:11px 0;flex-wrap:wrap;gap:8px}.brand{font-size:16px;gap:6px}.mark{width:24px;height:24px}nav{gap:5px 13px;font-size:13px}
+ .intro{gap:6px;padding:14px 0 12px}.eyebrow,.summary,.hint,.note,small{font-size:13px}
+ #steps{gap:5px}#steps button{font-size:14px;gap:4px;padding:6px 0}#steps .mono{font-size:11px}
+ .frames{gap:9px;grid-template-columns:1fr}.cap{font-size:13px;padding:6px 10px}
+ .controls{gap:6px;display:grid;grid-template-columns:1fr 1fr;margin:10px 0}
+ #pair{justify-content:flex-start;grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+ .tools button{font-size:13px;padding:4px;min-height:38px}.tools{gap:4px;justify-content:flex-end}
+ #clock{font-size:16px;letter-spacing:0}#sol{font-size:13px}.stamp{flex-wrap:wrap;gap:0 8px}
+ .guide{padding:12px 0 9px;gap:12px}.metric{padding-left:4px}.metric b{font-size:clamp(17px,5vw,23px)}.metric div,.metric small{font-size:12px}.unit{font-size:12px}
+ tr,th,td{display:block;border:none;padding:2px 0}tr{padding:6px 0;border-bottom:1px solid var(--rule)}th{font-weight:640}
+}
+@media(max-width:369px){#steps .mono{display:none}.tools button{font-size:12px}.metric b{font-size:17px}#clock{font-size:14px}#sol{font-size:12px}#pair button{font-size:13px}}
+@media print{header nav,button:not([aria-pressed=true]):not(.pic),#tips{display:none}main{padding:0}.frames{grid-template-columns:1fr 1fr}.guide{break-inside:avoid}.pic{display:block}*{print-color-adjust:exact}}
+</style>
+<main>
+<header><div class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ae4528"/><path d="M2 23H38M9 11H31M20 2C8 11 8 29 20 38" stroke="#ffe0c0" fill="none" stroke-width="1.8"/><path d="M8 35L32 5" stroke="#ffbd8e" stroke-width="3"/></svg>赤昼 <small>／ 4K 换镜核对</small></div><nav id="links"></nav></header>
+<div class="intro row"><div><div class="eyebrow">P07　·　E13　／　@@EDITION@@版　·　24 帧/秒</div><h1>换一个机位，看三路复电</h1></div>
+<p class="summary">原镜头与换镜版对准同一时码。<b>6 组相邻帧</b>取自两部 4K 长片。用“放大”键对照表盘或灯列，点画面可单独查看局部。</p></div>
+<div id="steps" role="group" aria-label="选择相邻帧组"></div>
+<div class="controls">
+ <div class="tools" id="pair" role="group" aria-label="选择前一帧或后一帧"><button id="before"></button><button id="after"></button></div>
+ <div class="stamp"><span id="sol" class="mono"></span> <time id="clock"></time></div>
+ <div class="tools" role="group" aria-label="取景范围"><button id="fit">全画面</button><button id="closeup">放大灯列</button></div>
+</div>
+<div id="loading" role="status"></div>
+<section class="frames" aria-label="原镜头及换镜版图像">
+ <figure><figcaption class="cap"><span>原镜头</span><span id="oldId"></span></figcaption><button class="pic" aria-label="放大原镜头"><img alt="原片实际画面" decoding="async"></button></figure>
+ <figure><figcaption class="cap"><span id="newTitle">换镜版</span><span id="newId"></span></figcaption><button class="pic" aria-label="放大换镜画面"><img alt="换镜版实际画面" decoding="async"></button></figure>
+</section>
+<div class="guide">
+ <div aria-live="polite" aria-atomic="true"><h2 id="story"></h2><p id="why"></p></div>
+ <div><div class="stats">
+   <div class="metric"><div>日末储电</div><b id="bat"></b><div>kWh</div></div>
+   <div class="metric"><div>当日发电</div><b id="gen"></b><div>kWh/sol</div></div>
+   <div class="metric"><div>当日负载</div><b id="load"></b><div>kWh/sol</div></div>
+ </div><p class="unit" id="direction"></p></div>
+</div>
+<div class="note"><span id="tips">键盘 ← → 按抽取时点切换。组内相隔 1 帧，跨组会跳时。</span><span id="edit"></span></div>
+<details id="proof"><summary>核对这一帧的来源、声音与校验值</summary>
+<p class="hint">图片从完整的 3,840 × 2,160 解码帧导出，采用 JPEG 供观察。下列原生画面摘要按 10 位 YUV 4:2:2 小端平面数据计算。声音取两声道交错的 24 位 PCM。</p>
+<table><tbody id="digests"></tbody></table>
+<p>正片为模拟重建。新视角沿用原混音听点及 11 章。储电、发电、负载来自对应日账，开关灯在闭合帧变色。画面抽样不含声音。完整换镜始于 00:01:33:20，至 00:01:35:20 接回，出点不含。</p>
+</details>
+<footer>火星殖民地 1,000 天　／　4K 接点检查　·　帧号从 0 起算　·　实际替换 48 帧，其余 3,408 帧保留。</footer>
+</main>
+<script id="record" type="application/json">@@PROOF@@</script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id),txt=(id,value)=>by(id).textContent=value, push=(el,on)=>el.setAttribute('aria-pressed',String(on));
+const M=JSON.parse(by('record').textContent);
+by('record').remove();
+const master=M.edition==='master',part=master?'有字':'无字',clips=M.scenes;
+const nav=M.local?[['先看这里','先看这里.html'],['4 秒有声对照','赤昼-剪辑对照.html'],['全片',master?'赤昼-4K换镜版.mov':'赤昼-4K换镜底片.mov'],['接片包','赤昼-4K换镜-'+part+'.zip']]:[['接片说明','说明.md'],['打开插片',master?'Pickup-4K-Titles.mov':'Pickup-4K.mov'],['Blender 操作','VSE.md']];
+for(const [title,path] of nav){const a=document.createElement('a');a.href=path;a.textContent=title;by('links').append(a)}
+const chapters=['换入机位','跨日结账','三路复电','故障后回满','转为保持','接回原片'];
+const explanation=[
+ ['换镜前 1 帧','两版取自同一帧。电池正在放电，日末还剩 5,302.8 kWh。'],
+ ['跨过切点，储电不变','换镜版从柜门前移到太阳能阵列侧面。放大表盘，可在两边读出同样的储电量。'],
+ ['第 636 日最后一帧','P04、P05 和 P06 仍断开。当天发电小于负载，储电净减少 716.207 kWh。'],
+ ['日期已变，三路仍在等待','第 637 日的账面读数已经更新。看 P04 到 P06，机械触点还没有闭合。'],
+ ['合闸前 1 帧','三盏灯仍为橙色。日末储电反映一整天的收支，不能用它判断开关此刻是否已闭合。'],
+ ['第 637 日，三路同时合闸','看 P04 到 P06。三盏灯由橙转青。在这一组里来回切 1 帧，就能分清复电动作与日末读数。'],
+ ['电池还没有回满','恢复供电当天结束时还剩 7,474.6 kWh。表盘上的 IN 表示这一天净充电。'],
+ ['故障后首次回到 9,600.0 kWh','第 638 日净充入 2,125.362 kWh，到日末刚好回满。表盘仍显示 IN。'],
+ ['满电仍在显示 IN','第 638 日初和日末的储电量不同。IN 记录这一天的净变化。'],
+ ['回满后，第 639 日转为 HOLD','这一天开始和结束都为满电。发电超过负载的部分无法继续存进电池。'],
+ ['新机位的最后 1 帧','第 646 日，柜门、电表和太阳能板处在同一镜头中。下一帧回到原镜。'],
+ ['回到原版，后续时码不动','从 f2300 开始，两版再次使用同一画面。11 章和每声道 6,912,000 个声音样本均保留。']
+];
+const buttons=chapters.map((title,i)=>{
+ const b=document.createElement('button'),n=document.createElement('span');n.className='mono';n.textContent='0'+(i+1);n.setAttribute('aria-hidden','true');b.append(n,title);by('steps').append(b);b.onclick=()=>show(i*2+1);return b;
+});
+const pics=[...document.querySelectorAll('.pic')], images=pics.map(e=>e.querySelector('img'));
+const numberFormat=new Intl.NumberFormat('zh-Hans',{minimumFractionDigits:1,maximumFractionDigits:1}), value=x=>numberFormat.format(x);
+let active=5,ticket=0,focus=false,points=[null,null];
+function place(){
+ const r=clips[active];
+ push(by('fit'),!focus&&!points.some(Boolean));push(by('closeup'),focus&&!points.some(Boolean));
+ for(let j=0;j<2;j++){
+   const manual=points[j],wide=j===1&&r.inside, lamps=r.spot===1;
+   const zoom=manual?4:focus?(wide?(lamps?6.2:5.5):(lamps?1.75:1.55)):1;
+   const aim=r.targets[j][r.spot],u=manual?manual[0]:aim[0]/3840;
+   const v=manual?manual[1]:(aim[1]+(wide?(lamps?49:39):(lamps?142:185)))/2160;
+   const edge=c=>Math.min(0,Math.max(1-zoom,.5-zoom*c))*100;
+   const el=pics[j];
+   images[j].style.transform='translate('+edge(u)+'%,'+edge(v)+'%) scale('+zoom+')';
+   el.classList.toggle('close',zoom>1);
+   el.setAttribute('aria-label',(zoom>1?'还原':'放大')+(j?'换镜版':'原镜头'));
+   txt(j?'newId':'oldId',(wide?'P07':'原 '+r.shot)+'　'+zoom.toFixed(zoom%1?2:0).replace(/(\.\d)0$/,'$1')+'×')
+ }
+}
+function centre(){
+ if(innerWidth>720)return;
+ const controls=document.querySelector('.controls'), pictures=document.querySelector('.frames');
+ const top=controls.getBoundingClientRect().top,bottom=pictures.getBoundingClientRect().bottom;
+ if(top>=0&&bottom<=innerHeight)return;
+ const deck=by('steps').getBoundingClientRect().top;
+ const offset=bottom-deck+18<=innerHeight?deck:top;
+ if(Math.abs(offset)>9)scrollBy(0,offset-7)
+}
+function crop(flag){points=[null,null];focus=flag;place();centre()}
+function table(r){
+ const info=[['时间基准',r.tc+'  ·  f'+r.f+'  ·  24 fps'],['声音样本区间','['+r.start+', '+r.end+') ／ 每声道 2,000 个样本'],['这段 PCM',r.pcm],['原片解码帧',r.image[0].decoded],['换镜版解码帧',r.image[1].decoded],['原片整件',M.original],['48 帧插片',M.insert],['换镜版整件',M.result]];
+ const base=by('digests');base.replaceChildren();
+ info.forEach(([field,s])=>{let tr=document.createElement('tr'),h=document.createElement('th'),td=document.createElement('td'),code=document.createElement('code');h.scope='row';h.textContent=field;code.textContent=s;td.append(code);tr.append(h,td);base.append(tr)})
+}
+async function show(index){
+ const seq=++ticket;
+ active=Math.max(0,Math.min(11,index));points=[null,null];
+ const r=clips[active],group=active>>1,a=group*2;
+ buttons.forEach((b,i)=>push(b,i===group));
+ txt('before','前 1 帧　f'+clips[a].f);txt('after','后 1 帧　f'+clips[a+1].f);
+ push(by('before'),active===a);push(by('after'),active!==a);
+ txt('clock',r.tc);txt('sol','SOL '+r.sol);txt('closeup',r.spot?'放大灯列':'放大电表');
+ txt('newTitle',r.inside?'换镜版 · P07 环绕':'换镜版 · 保留原画');
+ txt('bat',value(r.energy.BAT));txt('gen',value(r.energy.GEN));txt('load',value(r.energy.LOAD));
+ txt('story',explanation[active][0]);txt('why',explanation[active][1]);
+ txt('edit',r.inside?'换镜第 '+(r.f-2251)+' / 48 帧':'原画面相同');
+ txt('direction',r.direction+'　'+(r.movement>0?'净充入 ':r.movement<0?'净放出 ':'保持 ') +Math.abs(r.movement).toLocaleString('zh-Hans',{maximumFractionDigits:3})+' kWh');
+ table(r);place();txt('loading','正在读取这一帧');
+ document.body.dataset.loaded='';
+ try{
+  images.forEach(el=>el.style.visibility='hidden');
+  await Promise.all(images.map(async(im,j)=>{
+   im.src=M.images[r.image[j].sha256];im.alt=(j?'换镜版':'原镜头')+'第 '+r.sol+' 日，f'+r.f;
+   await im.decode();if(im.naturalWidth!==3840||im.naturalHeight!==2160)throw Error('size')
+  }));
+  if(seq!==ticket)return;
+  images.forEach(el=>el.style.visibility='visible');
+  document.body.dataset.loaded=String(r.f);txt('loading','');by('loading').className='';
+  if(seq>1&&document.activeElement?.tagName!=='SUMMARY')centre()
+ }catch(e){if(seq===ticket){txt('loading','画面未能解码。请用桌面版 Chrome 重新打开完整文件。');by('loading').className='bad'}}
+}
+by('before').onclick=()=>show(active&~1);by('after').onclick=()=>show(active|1);
+by('fit').onclick=()=>crop(false);by('closeup').onclick=()=>crop(true);
+pics.forEach((el,j)=>el.addEventListener('click',ev=>{
+ if(focus){crop(false);return}
+ const b=el.getBoundingClientRect();
+ points[j]=points[j]?null:ev.detail?[(ev.clientX-b.left)/b.width,(ev.clientY-b.top)/b.height]:[.5,.5];
+ place()
+}));
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(active+(e.key==='ArrowLeft'?-1:1))}
+ if(e.key==='Escape')crop(false)
+});
+let start=clips.findIndex(r=>location.hash==='#f'+r.f);show(start<0?5:start)
+</script>
+</html>

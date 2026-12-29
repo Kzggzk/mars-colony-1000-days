@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:24:51.508+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "evidence/release/native/restore/restore.py",
+    "--native",
+    "../../work/staging/finish-p10/review-v3/SOL1000-P07-master/native",
+    "--archives",
+    "../赤昼-完整归档",
+    "--out",
+    "../../work/staging/finish-p10/from-edition"
+  ],
+  "diskFreeStart": 90736910336,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:25:57.479+00:00",
+  "elapsedSeconds": 65.970496,
+  "userCpuSeconds": 88.084935,
+  "systemCpuSeconds": 7.045152,
+  "wait4PeakRssBytes": 1565147136,
+  "sampledTreeRssBytes": 2676686848,
+  "samples": 32,
+  "diskFreeStop": 86595682304
+}

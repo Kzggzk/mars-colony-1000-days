@@ -1,0 +1,2 @@
+SHA256SUMS 513ee143fed19c422ae0b3b81580d359e650a2cf30bc8c0a3ffedeceebefede5
+检查 73 项，匹配字节 195745589 ，异常 0

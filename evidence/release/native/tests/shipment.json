@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-29T05:23:09.917+00:00",
+  "result": "PASS",
+  "assets": [
+    {
+      "name": "red-day-native-master.zip",
+      "bytes": 193185867,
+      "sha256": "1690cdb2c90ea19a03a52534a802b3234bf7bee9759df584bcbfa3de3fbd5c6b",
+      "members": 74,
+      "expanded": 195753178
+    },
+    {
+      "name": "red-day-native-clean.zip",
+      "bytes": 193752807,
+      "sha256": "59142facc2e6faf7737c2f1094d5e59a242b455b185d178d539a8a35dd1665d7",
+      "members": 74,
+      "expanded": 196177827
+    }
+  ],
+  "problems": []
+}

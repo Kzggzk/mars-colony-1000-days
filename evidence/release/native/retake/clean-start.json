@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "minimal archived source subset + offline dependencies, original and orbit frame 2252 only",
+  "sources": {
+    "red-day-offline-deps.zip": "47d1089fa1c49da20fb6f48579a74b2698825a37f3ba13f99e65a97c892df237",
+    "red-day-source.zip": "f437134dfcd7ef7c6a33f5580e0559713457ff574740e118e2df2411604eefad",
+    "\u63a5\u7247\u4e0e\u590d\u7b97.zip": "a39e3e09dbe934b75a89fdaca41dc0d1e033f7322d8252f2ea155e60114c30d6"
+  },
+  "sourceFiles": 185,
+  "hadToInclude": "tools/finish.py",
+  "dependencyFiles": 869,
+  "driver": {
+    "README.md": "ae829aa249d3b0b45e7150ae1dbfc2fe62820fa88351b12129c13b099a78a8d3",
+    "audit.py": "b456aede4d4a26a7a9765daa90cd40948be19f97dddbcbade222d88f54211bc9",
+    "faults.py": "1cc3f88dcf34dfb5f61f09fba9dbb792d8a79c256b098e5f3603ad9ad6647895",
+    "render.mjs": "59200f576eb0f4989a58d6ebd9f78dc8465f02abbc8b397c0e8e50f3d30a31dd",
+    "run.py": "5bd029c370d6d8f95ac8f5235a14fe2c0b466013992c06c97eb60a870de0e96a"
+  },
+  "browserOrbitFirstFrameSHA256": "f55e36a7496978525eac0c728c73cb8851b3c94d51ddb8953906b07672f8cef2",
+  "directorFirstFrameSHA256": "d14b5f89b5e8174a8c18674d5e972e07ade692704377f9e3164fb2118ff370ee",
+  "softwareEncode": {
+    "profile": "prores-sw",
+    "sha256": "9e0c75b26c505c604449636772ae92c4830c62f600785663224cfdb9037c32bb",
+    "minPSNR": 58.82
+  },
+  "finalVideoSHA256": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+  "testReceipts": {
+    "audit.json": "1be8762c5a7775486e45fd6aa28eb2786a091e8ca130b8949da38d12abd94b04",
+    "faults.json": "0e1053ff31b6942e08ad336e6b1e68053645f772c2561b46efe6acf36bcbb07c",
+    "receipt.json": "c5023eedd0aae526e98116e0a97c3a92d5d509c465703ababd110a1e432e94e8",
+    "frames.json": "674e2b92a87b0847d40ab8d1e06a0dbcf053055196fae8402f97aef5396b402b"
+  }
+}

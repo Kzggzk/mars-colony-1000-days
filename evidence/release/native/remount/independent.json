@@ -1,0 +1,80 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 7057,
+      "sha256": "2d939443a290b022b99e5f9dd09a4599ea46b4f554ffcf2bd8db83f2d93ea3c1"
+    },
+    "clean-audit.json": {
+      "bytes": 54613,
+      "sha256": "9774d83c7cb4e85be68e787b69f624a6509f5b8800123e0032456694957b00d7"
+    },
+    "clean-ledger.csv": {
+      "bytes": 1084144,
+      "sha256": "97dd1dc76ac3bfc3385d6c8714f1023b53ea9b66afda4303ee8f7b2665f8a749"
+    },
+    "clean-reference.json": {
+      "bytes": 877896,
+      "sha256": "9afde9b8d2a66c02e4230ad3ff8f2271fb861a650ab77c756a7d0ed3133f3376"
+    },
+    "master-audit.json": {
+      "bytes": 67647,
+      "sha256": "45e55f4cdcbadfbbfbdd0247bcb5b781618c573e1a91bf27cd020f6ac4ee0c95"
+    },
+    "master-audit.py": {
+      "bytes": 36057,
+      "sha256": "0200612722a875c0a48c204b78cbff732ee079e436f83d752c5812121a14e91a"
+    },
+    "master-ledger.csv": {
+      "bytes": 1084319,
+      "sha256": "e0437d46f6b0f2669192a777c8f7cb344e93d36ac150440f5ee268207fd9f32f"
+    },
+    "master-reference.json": {
+      "bytes": 946963,
+      "sha256": "6aa8c5bab0da4cc2a4fe982bfe8648ec16e3e8095b748e3f71d411e2509be538"
+    }
+  },
+  "independentCheck": {
+    "master": {
+      "ledgerRows": 3456,
+      "rawOutside": 3408,
+      "replaced": 48,
+      "minCaptionIou": 0.998918789,
+      "replayed": true,
+      "alteredReferenceRejected": true,
+      "anchors": [
+        2250,
+        2251,
+        2252,
+        2255,
+        2256,
+        2265,
+        2266,
+        2299,
+        2300,
+        2301,
+        2302
+      ]
+    },
+    "clean": {
+      "ledgerRows": 3456,
+      "rawOutside": 3408,
+      "replaced": 48,
+      "minCaptionIou": null,
+      "replayed": true,
+      "alteredReferenceRejected": true,
+      "anchors": [
+        2250,
+        2251,
+        2252,
+        2255,
+        2256,
+        2265,
+        2266,
+        2299,
+        2300,
+        2301,
+        2302
+      ]
+    }
+  }
+}

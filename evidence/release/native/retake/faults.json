@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "sourceSHA256": "c5023eedd0aae526e98116e0a97c3a92d5d509c465703ababd110a1e432e94e8",
+  "unchangedReferenceFiles": 101,
+  "isolatedVariant": {
+    "start": 2252,
+    "last": 2256,
+    "style": "orbit",
+    "stoppedAfter": 3,
+    "noPrematureMovie": true,
+    "changedPNGByte": 6762673,
+    "missingAndDamagedRejected": true,
+    "regenerated": [
+      2253,
+      2255,
+      2256
+    ],
+    "originalThreeRestored": true,
+    "wrongSeedRejected": true,
+    "wrongCameraRejected": true,
+    "poseTamperRejected": true,
+    "regeneratedReceipt": [
+      2254
+    ],
+    "movieCorruptionByte": 9457865,
+    "movieMismatchRejected": true,
+    "repairedMOVSHA256": "423e55cfa7dc40212cf313ae71928c751f026227e37290ef6729a0097a5e0cf7",
+    "restoredByteIdentical": true
+  },
+  "controls": [
+    {
+      "f": 2252,
+      "camera": "original",
+      "matchedOriginalPNG": true,
+      "sha256": "d14b5f89b5e8174a8c18674d5e972e07ade692704377f9e3164fb2118ff370ee",
+      "differsFromPickup": true
+    },
+    {
+      "f": 2299,
+      "camera": "original",
+      "matchedOriginalPNG": true,
+      "sha256": "0a017a65b029a1efc61486305f5b2ce724a103c9703e86b51b8397c591ab6d84",
+      "differsFromPickup": true
+    }
+  ]
+}

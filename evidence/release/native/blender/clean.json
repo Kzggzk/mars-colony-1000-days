@@ -1,0 +1,411 @@
+{
+  "status": "PASS",
+  "kind": "clean",
+  "mode": "reopen",
+  "inputs": {
+    "source": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "insert": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+    "reference": "e6adb0f456e9e8f909a8fc514530ca15b49a92656f74a1f5193f1b7d5e6af7b7"
+  },
+  "offline": true,
+  "blenderFileUnchanged": true,
+  "verifierSHA256": "9a8c3ec70210c491fca36243d2919292c696c27ec0dfbc9ce57873c22c2858e3",
+  "version": "5.2.1 LTS",
+  "frameCount": 3456,
+  "raster": [
+    3840,
+    2160
+  ],
+  "fps": 24,
+  "chapters": [
+    [
+      0,
+      "第一顶帐篷"
+    ],
+    [
+      384,
+      "先耗电的温室"
+    ],
+    [
+      720,
+      "熔岩管与水罐"
+    ],
+    [
+      1224,
+      "失去阳光"
+    ],
+    [
+      1512,
+      "制氧冗余"
+    ],
+    [
+      1872,
+      "第二发射坪"
+    ],
+    [
+      2136,
+      "六天储电试验"
+    ],
+    [
+      2590,
+      "水回收率"
+    ],
+    [
+      2828,
+      "第二次尘暴"
+    ],
+    [
+      3048,
+      "最后一船"
+    ],
+    [
+      3264,
+      "第 1000 日"
+    ]
+  ],
+  "tracks": [
+    "A1  原片 PCM · 48 kHz",
+    "V1  4K · 24p"
+  ],
+  "strips": [
+    {
+      "name": "原镜 0000–2251",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "source",
+      "left": 0,
+      "right": 2252,
+      "sourceIn": 0,
+      "sourceOut": 2252,
+      "relative": true
+    },
+    {
+      "name": "P07  2252–2299",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "insert",
+      "left": 2252,
+      "right": 2300,
+      "sourceIn": 0,
+      "sourceOut": 48,
+      "relative": true
+    },
+    {
+      "name": "原镜 2300–3455",
+      "type": "MOVIE",
+      "channel": 2,
+      "role": "source",
+      "left": 2300,
+      "right": 3456,
+      "sourceIn": 2300,
+      "sourceOut": 3456,
+      "relative": true
+    },
+    {
+      "name": "原混音 0000–3455",
+      "type": "SOUND",
+      "channel": 1,
+      "role": "source",
+      "left": 0,
+      "right": 3456,
+      "sourceIn": 0,
+      "sourceOut": 3456,
+      "relative": true
+    }
+  ],
+  "relativeMediaCount": 4,
+  "sourceFrames": 3408,
+  "insertFrames": 48,
+  "mapSHA256": "ead922b28e274c7af93f23b82905dc9571f0b68f342ac7918368eab3bb2be382",
+  "display": "sRGB",
+  "view": "Standard",
+  "sequencer": "sRGB",
+  "audioLane": {
+    "reference": "source",
+    "frames": [
+      0,
+      3456
+    ],
+    "sampleRate": 48000,
+    "channels": 2,
+    "volume": 1,
+    "pan": 0,
+    "sampleCount": 6912000
+  },
+  "audioProof": {
+    "originalSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "assembledSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "blenderS24SHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "checkedSamplesPerChannel": 6912000,
+    "channels": 2,
+    "mixPeakLSB": 0,
+    "mismatchedValues": 0,
+    "extraSilentSamples": 256,
+    "lagAtFrameLeftRight": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2252,
+        0,
+        0
+      ],
+      [
+        2300,
+        0,
+        0
+      ],
+      [
+        3455,
+        0,
+        0
+      ]
+    ]
+  },
+  "images": [
+    {
+      "nativeMAE": 0.473789,
+      "maxCodeError": 25,
+      "biasRGB": [
+        -0.490683,
+        -0.380324,
+        -0.309771
+      ],
+      "areaMAE": 0.395444,
+      "lowerBandMAE": 0.391869,
+      "upperBandMAE": 0.498902,
+      "frame": 0,
+      "role": "source",
+      "sourceFrame": 0
+    },
+    {
+      "nativeMAE": 0.323552,
+      "maxCodeError": 24,
+      "biasRGB": [
+        -0.292937,
+        -0.257277,
+        -0.192721
+      ],
+      "areaMAE": 0.251712,
+      "lowerBandMAE": 0.161975,
+      "upperBandMAE": 0.368491,
+      "frame": 2250,
+      "role": "source",
+      "sourceFrame": 2250
+    },
+    {
+      "nativeMAE": 0.323939,
+      "maxCodeError": 24,
+      "biasRGB": [
+        -0.293105,
+        -0.257265,
+        -0.192931
+      ],
+      "areaMAE": 0.251719,
+      "lowerBandMAE": 0.161957,
+      "upperBandMAE": 0.368562,
+      "frame": 2251,
+      "role": "source",
+      "sourceFrame": 2251,
+      "assemblyMatchesSelectedSource": true
+    },
+    {
+      "nativeMAE": 0.522301,
+      "maxCodeError": 32,
+      "biasRGB": [
+        -0.519184,
+        -0.383043,
+        -0.282353
+      ],
+      "areaMAE": 0.396009,
+      "lowerBandMAE": 0.394189,
+      "upperBandMAE": 0.439144,
+      "frame": 2252,
+      "role": "insert",
+      "sourceFrame": 0,
+      "assemblyMatchesSelectedSource": true
+    },
+    {
+      "nativeMAE": 0.52234,
+      "maxCodeError": 33,
+      "biasRGB": [
+        -0.518834,
+        -0.383489,
+        -0.282456
+      ],
+      "areaMAE": 0.396013,
+      "lowerBandMAE": 0.394657,
+      "upperBandMAE": 0.438502,
+      "frame": 2253,
+      "role": "insert",
+      "sourceFrame": 1
+    },
+    {
+      "nativeMAE": 0.526249,
+      "maxCodeError": 31,
+      "biasRGB": [
+        -0.516817,
+        -0.382455,
+        -0.283173
+      ],
+      "areaMAE": 0.395331,
+      "lowerBandMAE": 0.394644,
+      "upperBandMAE": 0.436328,
+      "frame": 2265,
+      "role": "insert",
+      "sourceFrame": 13
+    },
+    {
+      "nativeMAE": 0.527135,
+      "maxCodeError": 31,
+      "biasRGB": [
+        -0.516661,
+        -0.383148,
+        -0.283502
+      ],
+      "areaMAE": 0.395589,
+      "lowerBandMAE": 0.394854,
+      "upperBandMAE": 0.436108,
+      "frame": 2266,
+      "role": "insert",
+      "sourceFrame": 14
+    },
+    {
+      "nativeMAE": 0.5328,
+      "maxCodeError": 32,
+      "biasRGB": [
+        -0.515552,
+        -0.382291,
+        -0.283638
+      ],
+      "areaMAE": 0.394877,
+      "lowerBandMAE": 0.395913,
+      "upperBandMAE": 0.43409,
+      "frame": 2276,
+      "role": "insert",
+      "sourceFrame": 24
+    },
+    {
+      "nativeMAE": 0.538822,
+      "maxCodeError": 32,
+      "biasRGB": [
+        -0.516511,
+        -0.381567,
+        -0.283537
+      ],
+      "areaMAE": 0.394595,
+      "lowerBandMAE": 0.397544,
+      "upperBandMAE": 0.43344,
+      "frame": 2298,
+      "role": "insert",
+      "sourceFrame": 46
+    },
+    {
+      "nativeMAE": 0.538503,
+      "maxCodeError": 32,
+      "biasRGB": [
+        -0.516454,
+        -0.381756,
+        -0.283444
+      ],
+      "areaMAE": 0.39459,
+      "lowerBandMAE": 0.397662,
+      "upperBandMAE": 0.433415,
+      "frame": 2299,
+      "role": "insert",
+      "sourceFrame": 47,
+      "assemblyMatchesSelectedSource": true
+    },
+    {
+      "nativeMAE": 0.323188,
+      "maxCodeError": 24,
+      "biasRGB": [
+        -0.296458,
+        -0.265394,
+        -0.206639
+      ],
+      "areaMAE": 0.259181,
+      "lowerBandMAE": 0.165069,
+      "upperBandMAE": 0.383916,
+      "frame": 2300,
+      "role": "source",
+      "sourceFrame": 2300,
+      "assemblyMatchesSelectedSource": true
+    },
+    {
+      "nativeMAE": 0.321283,
+      "maxCodeError": 25,
+      "biasRGB": [
+        -0.294699,
+        -0.264263,
+        -0.205601
+      ],
+      "areaMAE": 0.258027,
+      "lowerBandMAE": 0.163011,
+      "upperBandMAE": 0.38251,
+      "frame": 2301,
+      "role": "source",
+      "sourceFrame": 2301
+    },
+    {
+      "nativeMAE": 0.345204,
+      "maxCodeError": 23,
+      "biasRGB": [
+        -0.358099,
+        -0.253159,
+        -0.226131
+      ],
+      "areaMAE": 0.281185,
+      "lowerBandMAE": 0.326041,
+      "upperBandMAE": 0.276624,
+      "frame": 3455,
+      "role": "source",
+      "sourceFrame": 3455
+    }
+  ],
+  "nativePixelsPerFrame": 8294400,
+  "displayCodeBits": 8,
+  "maxNativeMAE": 0.538822,
+  "worstAreaMAE": 0.396013,
+  "areaResolution": [
+    240,
+    135
+  ],
+  "worstUpperMAE": 0.498902,
+  "worstLowerMAE": 0.397662,
+  "rollTest": {
+    "changedCut": [
+      2252,
+      2253
+    ],
+    "newSource": "source",
+    "holdAudio": true,
+    "revertedByteIdentical": true,
+    "versusSource": {
+      "nativeMAE": 0.324237,
+      "maxCodeError": 24,
+      "biasRGB": [
+        -0.292956,
+        -0.257079,
+        -0.193432
+      ],
+      "areaMAE": 0.251615,
+      "lowerBandMAE": 0.161919,
+      "upperBandMAE": 0.368319
+    },
+    "versusPickup": {
+      "nativeMAE": 69.745745,
+      "maxCodeError": 241,
+      "biasRGB": [
+        -61.992252,
+        -30.870704,
+        -18.358509
+      ],
+      "areaMAE": 65.53849,
+      "lowerBandMAE": 68.72023,
+      "upperBandMAE": 57.872032
+    }
+  }
+}

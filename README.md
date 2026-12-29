@@ -14,6 +14,8 @@
 
 **试着换一个镜头**　[4 秒对照](post/guide/handoff/take/compare.mp4) · [接片与复算](post/guide/handoff/README.md) · [独立复核](evidence/release/delivery/README.md)。第 636 日换到 P07 从侧面看，跨到第 637 日，电表回到 7,474.6 kWh。第 2,300 帧按零基序号接回原片，后面的声音和画面不挪动。
 
+**换镜版 4K**　[有字包，193.2 MB](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-master.zip) · [无字包，193.8 MB](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-clean.zip) · [接点和实测](evidence/release/native/README.md)。解压后打开 `index.html`，按方向键看三路合闸的前后两帧。每包有 2 秒原生插片，另配对应的原始 ProRes 可还原 144 秒长片。用[自己的机位](post/guide/native/README.md)重新出图，或[生成可改的 Blender 工程](post/guide/native/VSE.md)。
+
 **直接用源码**　下载演示器的原始 HTML，用带 WebGL 2 的桌面 Chrome 打开，点“观看正片”。运行时不访网。GitHub 文件页只显示源码。把决策实验台和演示器放在同一个目录，保留两个中文文件名，试验后可回看原版同日场景。无需先安装依赖。
 
 ## 成绩账

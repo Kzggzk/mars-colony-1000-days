@@ -1,0 +1,2736 @@
+{
+  "status": "PASS",
+  "audit": "P07 orbit 12 degrees, 48 frames",
+  "cameraSHA256": "12def4a12cbeaddddb3f8a2d32a128abaa859d1f73d893399b1e4af0cabcbb60",
+  "movieSHA256": "ba092ac7f349f908e7dfd63f1c212761450d5999a69a15f5a300bb7728d4288a",
+  "oldBrowserSHA256": "c74ee06bb64a027275595ab113b80ab44687d40bd68a0960fab5309a0bc0cba7",
+  "masterSHA256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+  "reviewLuma": "Downsampled to common 1280x720 comparison grid. Source and MOV use native 3840x2160.",
+  "cameraChecks": 48,
+  "maxAbsError": 1.2789769243681803e-13,
+  "firstEye": [
+    152.0,
+    11.0,
+    44.0
+  ],
+  "lastEye": [
+    155.80859542809608,
+    11.0,
+    40.23636496159196
+  ],
+  "contacts": {
+    "decodedProbes": 336,
+    "window": "5x5 pixels, lamp surface",
+    "transitions": {
+      "P01": [],
+      "P02": [],
+      "P03": [],
+      "P04": [
+        2266
+      ],
+      "P05": [
+        2266
+      ],
+      "P06": [
+        2266
+      ],
+      "P07": []
+    },
+    "minAbsoluteMargin": 56.4,
+    "threshold": 25
+  },
+  "projectedDetail": "Power cabinet ROI x640 y990 size512, Hann-windowed luma energy above 1/6 cycle/pixel on either axis",
+  "minimumHighBandPercent": 4.521641,
+  "minBrowserCorrelation": 0.988436,
+  "minOriginalRMSE": 82.61493,
+  "rows": [
+    {
+      "f": 2252,
+      "sol": 636,
+      "timecode": "00:01:33:20",
+      "angleDegrees": 0.0,
+      "eye": [
+        152.0,
+        11.0,
+        44.0
+      ],
+      "energyKWh": 5302.755472799996,
+      "lampPixels": [
+        [
+          662,
+          1141
+        ],
+        [
+          735,
+          1172
+        ],
+        [
+          811,
+          1204
+        ],
+        [
+          892,
+          1238
+        ],
+        [
+          978,
+          1274
+        ],
+        [
+          1069,
+          1312
+        ],
+        [
+          1165,
+          1352
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.92,
+        57.44,
+        57.84,
+        -116.24,
+        -116.0,
+        -115.6,
+        57.92
+      ],
+      "browserLumaCorrelation": 0.990113,
+      "browserLumaRMSE": 6.69379,
+      "above720BandPercent": 5.56178,
+      "originalLumaCorrelation": 0.136525,
+      "originalLumaRMSE": 83.95142
+    },
+    {
+      "f": 2253,
+      "sol": 636,
+      "timecode": "00:01:33:21",
+      "angleDegrees": 0.0160658,
+      "eye": [
+        152.00560739456878,
+        11.0,
+        43.99551279489788
+      ],
+      "energyKWh": 5302.755472799996,
+      "lampPixels": [
+        [
+          662,
+          1141
+        ],
+        [
+          735,
+          1172
+        ],
+        [
+          811,
+          1204
+        ],
+        [
+          892,
+          1238
+        ],
+        [
+          978,
+          1274
+        ],
+        [
+          1068,
+          1312
+        ],
+        [
+          1165,
+          1352
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.28,
+        57.44,
+        -115.44,
+        -116.0,
+        -115.24,
+        57.44
+      ],
+      "browserLumaCorrelation": 0.990298,
+      "browserLumaRMSE": 6.63537,
+      "above720BandPercent": 5.546255,
+      "originalLumaCorrelation": 0.134528,
+      "originalLumaRMSE": 84.0257
+    },
+    {
+      "f": 2254,
+      "sol": 636,
+      "timecode": "00:01:33:22",
+      "angleDegrees": 0.06333857,
+      "eye": [
+        152.02209954966077,
+        11.0,
+        43.982300318550934
+      ],
+      "energyKWh": 5302.755472799996,
+      "lampPixels": [
+        [
+          662,
+          1141
+        ],
+        [
+          735,
+          1171
+        ],
+        [
+          811,
+          1203
+        ],
+        [
+          892,
+          1237
+        ],
+        [
+          977,
+          1273
+        ],
+        [
+          1068,
+          1311
+        ],
+        [
+          1164,
+          1352
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.52,
+        57.28,
+        -115.84,
+        -116.48,
+        -114.92,
+        57.76
+      ],
+      "browserLumaCorrelation": 0.99026,
+      "browserLumaRMSE": 6.65601,
+      "above720BandPercent": 5.473333,
+      "originalLumaCorrelation": 0.134331,
+      "originalLumaRMSE": 84.03465
+    },
+    {
+      "f": 2255,
+      "sol": 636,
+      "timecode": "00:01:33:23",
+      "angleDegrees": 0.14043131,
+      "eye": [
+        152.04897166716776,
+        11.0,
+        43.96072414584317
+      ],
+      "energyKWh": 5302.755472799996,
+      "lampPixels": [
+        [
+          662,
+          1140
+        ],
+        [
+          734,
+          1171
+        ],
+        [
+          811,
+          1203
+        ],
+        [
+          891,
+          1237
+        ],
+        [
+          976,
+          1273
+        ],
+        [
+          1066,
+          1311
+        ],
+        [
+          1162,
+          1351
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.64,
+        57.52,
+        -115.8,
+        -116.32,
+        -115.32,
+        57.84
+      ],
+      "browserLumaCorrelation": 0.990187,
+      "browserLumaRMSE": 6.68437,
+      "above720BandPercent": 5.516778,
+      "originalLumaCorrelation": 0.134142,
+      "originalLumaRMSE": 84.03925
+    },
+    {
+      "f": 2256,
+      "sol": 637,
+      "timecode": "00:01:34:00",
+      "angleDegrees": 0.24595706,
+      "eye": [
+        152.0857075250422,
+        11.0,
+        43.93113176462393
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1140
+        ],
+        [
+          734,
+          1170
+        ],
+        [
+          810,
+          1202
+        ],
+        [
+          890,
+          1236
+        ],
+        [
+          975,
+          1272
+        ],
+        [
+          1065,
+          1310
+        ],
+        [
+          1160,
+          1351
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.36,
+        57.52,
+        57.84,
+        -116.04,
+        -116.08,
+        -114.84,
+        57.76
+      ],
+      "browserLumaCorrelation": 0.990029,
+      "browserLumaRMSE": 6.74683,
+      "above720BandPercent": 5.485269,
+      "originalLumaCorrelation": 0.082494,
+      "originalLumaRMSE": 82.61493
+    },
+    {
+      "f": 2257,
+      "sol": 637,
+      "timecode": "00:01:34:01",
+      "angleDegrees": 0.37852884,
+      "eye": [
+        152.13178135771818,
+        11.0,
+        43.89385910844791
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1139
+        ],
+        [
+          734,
+          1169
+        ],
+        [
+          809,
+          1201
+        ],
+        [
+          889,
+          1235
+        ],
+        [
+          973,
+          1271
+        ],
+        [
+          1063,
+          1309
+        ],
+        [
+          1158,
+          1350
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.84,
+        57.52,
+        57.6,
+        -116.08,
+        -116.08,
+        -115.0,
+        58.0
+      ],
+      "browserLumaCorrelation": 0.99,
+      "browserLumaRMSE": 6.76441,
+      "above720BandPercent": 5.403115,
+      "originalLumaCorrelation": 0.080971,
+      "originalLumaRMSE": 82.63364
+    },
+    {
+      "f": 2258,
+      "sol": 637,
+      "timecode": "00:01:34:02",
+      "angleDegrees": 0.53675968,
+      "eye": [
+        152.1866596288955,
+        11.0,
+        43.84923298413025
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1137
+        ],
+        [
+          733,
+          1168
+        ],
+        [
+          808,
+          1200
+        ],
+        [
+          887,
+          1234
+        ],
+        [
+          971,
+          1270
+        ],
+        [
+          1061,
+          1308
+        ],
+        [
+          1155,
+          1349
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.44,
+        57.76,
+        58.0,
+        -116.12,
+        -116.0,
+        -115.0,
+        58.0
+      ],
+      "browserLumaCorrelation": 0.989969,
+      "browserLumaRMSE": 6.78006,
+      "above720BandPercent": 5.461281,
+      "originalLumaCorrelation": 0.077968,
+      "originalLumaRMSE": 82.70741
+    },
+    {
+      "f": 2259,
+      "sol": 637,
+      "timecode": "00:01:34:03",
+      "angleDegrees": 0.71926259,
+      "eye": [
+        152.2498027072969,
+        11.0,
+        43.79757338599672
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1136
+        ],
+        [
+          733,
+          1166
+        ],
+        [
+          807,
+          1199
+        ],
+        [
+          886,
+          1233
+        ],
+        [
+          969,
+          1269
+        ],
+        [
+          1058,
+          1307
+        ],
+        [
+          1152,
+          1348
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.76,
+        57.36,
+        57.2,
+        -116.28,
+        -116.0,
+        -115.0,
+        57.52
+      ],
+      "browserLumaCorrelation": 0.989877,
+      "browserLumaRMSE": 6.81705,
+      "above720BandPercent": 5.484635,
+      "originalLumaCorrelation": 0.075924,
+      "originalLumaRMSE": 82.74605
+    },
+    {
+      "f": 2260,
+      "sol": 637,
+      "timecode": "00:01:34:04",
+      "angleDegrees": 0.92465061,
+      "eye": [
+        152.32066645441603,
+        11.0,
+        43.73919568988816
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1134
+        ],
+        [
+          732,
+          1165
+        ],
+        [
+          806,
+          1197
+        ],
+        [
+          884,
+          1231
+        ],
+        [
+          967,
+          1268
+        ],
+        [
+          1055,
+          1306
+        ],
+        [
+          1148,
+          1347
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.08,
+        57.2,
+        58.0,
+        -116.52,
+        -115.96,
+        -115.12,
+        56.64
+      ],
+      "browserLumaCorrelation": 0.98978,
+      "browserLumaRMSE": 6.85618,
+      "above720BandPercent": 5.529135,
+      "originalLumaCorrelation": 0.071341,
+      "originalLumaRMSE": 82.90461
+    },
+    {
+      "f": 2261,
+      "sol": 637,
+      "timecode": "00:01:34:05",
+      "angleDegrees": 1.15153675,
+      "eye": [
+        152.39870373173483,
+        11.0,
+        43.674412721064535
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1132
+        ],
+        [
+          731,
+          1163
+        ],
+        [
+          805,
+          1196
+        ],
+        [
+          882,
+          1230
+        ],
+        [
+          964,
+          1266
+        ],
+        [
+          1051,
+          1305
+        ],
+        [
+          1144,
+          1345
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.44,
+        58.0,
+        -116.64,
+        -115.96,
+        -115.48,
+        57.12
+      ],
+      "browserLumaCorrelation": 0.989719,
+      "browserLumaRMSE": 6.88273,
+      "above720BandPercent": 5.631818,
+      "originalLumaCorrelation": 0.065089,
+      "originalLumaRMSE": 83.07894
+    },
+    {
+      "f": 2262,
+      "sol": 637,
+      "timecode": "00:01:34:06",
+      "angleDegrees": 1.39853404,
+      "eye": [
+        152.48336583341867,
+        11.0,
+        43.60353669116074
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1131
+        ],
+        [
+          731,
+          1161
+        ],
+        [
+          803,
+          1194
+        ],
+        [
+          880,
+          1228
+        ],
+        [
+          962,
+          1264
+        ],
+        [
+          1048,
+          1303
+        ],
+        [
+          1140,
+          1344
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.76,
+        57.44,
+        57.84,
+        -115.92,
+        -115.96,
+        -115.36,
+        56.88
+      ],
+      "browserLumaCorrelation": 0.989661,
+      "browserLumaRMSE": 6.9072,
+      "above720BandPercent": 5.592158,
+      "originalLumaCorrelation": 0.058096,
+      "originalLumaRMSE": 83.32085
+    },
+    {
+      "f": 2263,
+      "sol": 637,
+      "timecode": "00:01:34:07",
+      "angleDegrees": 1.66425551,
+      "eye": [
+        152.57410384909778,
+        11.0,
+        43.5268810002858
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1129
+        ],
+        [
+          730,
+          1159
+        ],
+        [
+          802,
+          1192
+        ],
+        [
+          878,
+          1226
+        ],
+        [
+          959,
+          1263
+        ],
+        [
+          1044,
+          1301
+        ],
+        [
+          1135,
+          1343
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.84,
+        57.68,
+        57.64,
+        -116.24,
+        -115.92,
+        -115.0,
+        56.92
+      ],
+      "browserLumaCorrelation": 0.989542,
+      "browserLumaRMSE": 6.95032,
+      "above720BandPercent": 5.682554,
+      "originalLumaCorrelation": 0.053767,
+      "originalLumaRMSE": 83.44543
+    },
+    {
+      "f": 2264,
+      "sol": 637,
+      "timecode": "00:01:34:08",
+      "angleDegrees": 1.94731418,
+      "eye": [
+        152.6703699600282,
+        11.0,
+        43.44476190123676
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1126
+        ],
+        [
+          729,
+          1157
+        ],
+        [
+          800,
+          1190
+        ],
+        [
+          876,
+          1224
+        ],
+        [
+          955,
+          1261
+        ],
+        [
+          1040,
+          1300
+        ],
+        [
+          1130,
+          1341
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.84,
+        57.96,
+        58.08,
+        -116.48,
+        -116.96,
+        -115.2,
+        57.12
+      ],
+      "browserLumaCorrelation": 0.989391,
+      "browserLumaRMSE": 7.00476,
+      "above720BandPercent": 5.787221,
+      "originalLumaCorrelation": 0.052275,
+      "originalLumaRMSE": 83.44987
+    },
+    {
+      "f": 2265,
+      "sol": 637,
+      "timecode": "00:01:34:09",
+      "angleDegrees": 2.24632307,
+      "eye": [
+        152.77161867069512,
+        11.0,
+        43.357500023628845
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1124
+        ],
+        [
+          728,
+          1155
+        ],
+        [
+          799,
+          1188
+        ],
+        [
+          873,
+          1222
+        ],
+        [
+          952,
+          1259
+        ],
+        [
+          1036,
+          1298
+        ],
+        [
+          1125,
+          1339
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.44,
+        57.92,
+        58.24,
+        -115.88,
+        -116.32,
+        -115.56,
+        58.0
+      ],
+      "browserLumaCorrelation": 0.989352,
+      "browserLumaRMSE": 7.02314,
+      "above720BandPercent": 5.825035,
+      "originalLumaCorrelation": 0.053544,
+      "originalLumaRMSE": 83.31876
+    },
+    {
+      "f": 2266,
+      "sol": 637,
+      "timecode": "00:01:34:10",
+      "angleDegrees": 2.55989521,
+      "eye": [
+        152.87730797678222,
+        11.0,
+        43.265421756526464
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1122
+        ],
+        [
+          728,
+          1153
+        ],
+        [
+          797,
+          1185
+        ],
+        [
+          871,
+          1220
+        ],
+        [
+          949,
+          1257
+        ],
+        [
+          1032,
+          1296
+        ],
+        [
+          1120,
+          1337
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.36,
+        57.52,
+        57.52,
+        57.2,
+        57.2,
+        57.44,
+        57.68
+      ],
+      "browserLumaCorrelation": 0.989221,
+      "browserLumaRMSE": 7.07576,
+      "above720BandPercent": 6.077925,
+      "originalLumaCorrelation": 0.062276,
+      "originalLumaRMSE": 83.32564
+    },
+    {
+      "f": 2267,
+      "sol": 637,
+      "timecode": "00:01:34:11",
+      "angleDegrees": 2.88664361,
+      "eye": [
+        152.98690046938904,
+        11.0,
+        43.16886048890414
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1119
+        ],
+        [
+          727,
+          1150
+        ],
+        [
+          796,
+          1183
+        ],
+        [
+          868,
+          1218
+        ],
+        [
+          945,
+          1255
+        ],
+        [
+          1027,
+          1294
+        ],
+        [
+          1114,
+          1335
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.32,
+        57.6,
+        57.92,
+        57.6,
+        57.16,
+        57.24,
+        57.64
+      ],
+      "browserLumaCorrelation": 0.989156,
+      "browserLumaRMSE": 7.10145,
+      "above720BandPercent": 6.055021,
+      "originalLumaCorrelation": 0.065995,
+      "originalLumaRMSE": 83.12279
+    },
+    {
+      "f": 2268,
+      "sol": 637,
+      "timecode": "00:01:34:12",
+      "angleDegrees": 3.22518132,
+      "eye": [
+        153.09986437443195,
+        11.0,
+        43.06815770797046
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          662,
+          1116
+        ],
+        [
+          726,
+          1148
+        ],
+        [
+          794,
+          1180
+        ],
+        [
+          866,
+          1215
+        ],
+        [
+          942,
+          1252
+        ],
+        [
+          1022,
+          1292
+        ],
+        [
+          1109,
+          1333
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.44,
+        57.72,
+        57.68,
+        57.16,
+        57.44,
+        57.48,
+        58.0
+      ],
+      "browserLumaCorrelation": 0.989086,
+      "browserLumaRMSE": 7.1282,
+      "above720BandPercent": 6.074194,
+      "originalLumaCorrelation": 0.067755,
+      "originalLumaRMSE": 83.01381
+    },
+    {
+      "f": 2269,
+      "sol": 637,
+      "timecode": "00:01:34:13",
+      "angleDegrees": 3.57412134,
+      "eye": [
+        153.2156745253197,
+        11.0,
+        42.963663956057076
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          663,
+          1114
+        ],
+        [
+          726,
+          1145
+        ],
+        [
+          792,
+          1178
+        ],
+        [
+          863,
+          1213
+        ],
+        [
+          938,
+          1250
+        ],
+        [
+          1018,
+          1289
+        ],
+        [
+          1103,
+          1331
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.76,
+        58.0,
+        57.48,
+        57.04,
+        57.2,
+        57.4,
+        57.28
+      ],
+      "browserLumaCorrelation": 0.989035,
+      "browserLumaRMSE": 7.14267,
+      "above720BandPercent": 6.002369,
+      "originalLumaCorrelation": 0.068045,
+      "originalLumaRMSE": 82.9898
+    },
+    {
+      "f": 2270,
+      "sol": 637,
+      "timecode": "00:01:34:14",
+      "angleDegrees": 3.93207671,
+      "eye": [
+        153.33381326625036,
+        11.0,
+        42.85573964740611
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          663,
+          1111
+        ],
+        [
+          725,
+          1142
+        ],
+        [
+          791,
+          1175
+        ],
+        [
+          860,
+          1210
+        ],
+        [
+          934,
+          1247
+        ],
+        [
+          1013,
+          1287
+        ],
+        [
+          1097,
+          1329
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.56,
+        57.76,
+        57.76,
+        56.6,
+        57.32,
+        57.12,
+        56.8
+      ],
+      "browserLumaCorrelation": 0.988937,
+      "browserLumaRMSE": 7.17674,
+      "above720BandPercent": 5.9619,
+      "originalLumaCorrelation": 0.124269,
+      "originalLumaRMSE": 84.1727
+    },
+    {
+      "f": 2271,
+      "sol": 637,
+      "timecode": "00:01:34:15",
+      "angleDegrees": 4.29766044,
+      "eye": [
+        153.4537712828328,
+        11.0,
+        42.744755746783184
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          664,
+          1108
+        ],
+        [
+          725,
+          1140
+        ],
+        [
+          789,
+          1173
+        ],
+        [
+          858,
+          1208
+        ],
+        [
+          931,
+          1245
+        ],
+        [
+          1008,
+          1285
+        ],
+        [
+          1091,
+          1327
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.12,
+        57.88,
+        57.52,
+        57.24,
+        56.96,
+        57.2,
+        57.28
+      ],
+      "browserLumaCorrelation": 0.988937,
+      "browserLumaRMSE": 7.1756,
+      "above720BandPercent": 5.963822,
+      "originalLumaCorrelation": 0.126074,
+      "originalLumaRMSE": 84.0938
+    },
+    {
+      "f": 2272,
+      "sol": 637,
+      "timecode": "00:01:34:16",
+      "angleDegrees": 4.66948557,
+      "eye": [
+        153.57504835619366,
+        11.0,
+        42.6310943123976
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          664,
+          1105
+        ],
+        [
+          724,
+          1137
+        ],
+        [
+          788,
+          1170
+        ],
+        [
+          855,
+          1205
+        ],
+        [
+          927,
+          1243
+        ],
+        [
+          1003,
+          1282
+        ],
+        [
+          1085,
+          1325
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.44,
+        57.88,
+        57.88,
+        56.84,
+        56.96,
+        57.12,
+        57.44
+      ],
+      "browserLumaCorrelation": 0.988886,
+      "browserLumaRMSE": 7.18865,
+      "above720BandPercent": 5.962216,
+      "originalLumaCorrelation": 0.125882,
+      "originalLumaRMSE": 84.09323
+    },
+    {
+      "f": 2273,
+      "sol": 637,
+      "timecode": "00:01:34:17",
+      "angleDegrees": 5.04616511,
+      "eye": [
+        153.6971540362875,
+        11.0,
+        42.51514890612316
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          665,
+          1103
+        ],
+        [
+          724,
+          1134
+        ],
+        [
+          786,
+          1167
+        ],
+        [
+          853,
+          1203
+        ],
+        [
+          923,
+          1240
+        ],
+        [
+          999,
+          1280
+        ],
+        [
+          1079,
+          1322
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.6,
+        58.16,
+        58.28,
+        57.24,
+        57.84,
+        57.24,
+        57.6
+      ],
+      "browserLumaCorrelation": 0.988894,
+      "browserLumaRMSE": 7.18386,
+      "above720BandPercent": 5.961152,
+      "originalLumaCorrelation": 0.126173,
+      "originalLumaRMSE": 84.07375
+    },
+    {
+      "f": 2274,
+      "sol": 637,
+      "timecode": "00:01:34:18",
+      "angleDegrees": 5.42631209,
+      "eye": [
+        153.81960822978152,
+        11.0,
+        42.397324874478414
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          665,
+          1100
+        ],
+        [
+          723,
+          1131
+        ],
+        [
+          785,
+          1164
+        ],
+        [
+          850,
+          1200
+        ],
+        [
+          920,
+          1237
+        ],
+        [
+          994,
+          1277
+        ],
+        [
+          1073,
+          1320
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.4,
+        57.76,
+        57.76,
+        57.04,
+        56.92,
+        57.44,
+        56.8
+      ],
+      "browserLumaCorrelation": 0.988912,
+      "browserLumaRMSE": 7.17719,
+      "above720BandPercent": 5.875524,
+      "originalLumaCorrelation": 0.126431,
+      "originalLumaRMSE": 84.06499
+    },
+    {
+      "f": 2275,
+      "sol": 637,
+      "timecode": "00:01:34:19",
+      "angleDegrees": 5.80853953,
+      "eye": [
+        153.94194169763622,
+        11.0,
+        42.27803950424177
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          666,
+          1097
+        ],
+        [
+          723,
+          1128
+        ],
+        [
+          784,
+          1162
+        ],
+        [
+          848,
+          1197
+        ],
+        [
+          916,
+          1235
+        ],
+        [
+          989,
+          1275
+        ],
+        [
+          1067,
+          1318
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.52,
+        57.84,
+        57.68,
+        57.04,
+        57.32,
+        57.16,
+        57.36
+      ],
+      "browserLumaCorrelation": 0.988896,
+      "browserLumaRMSE": 7.18175,
+      "above720BandPercent": 5.869067,
+      "originalLumaCorrelation": 0.127703,
+      "originalLumaRMSE": 84.01891
+    },
+    {
+      "f": 2276,
+      "sol": 637,
+      "timecode": "00:01:34:20",
+      "angleDegrees": 6.19146047,
+      "eye": [
+        154.06369645734264,
+        11.0,
+        42.15772205693729
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          667,
+          1094
+        ],
+        [
+          723,
+          1126
+        ],
+        [
+          782,
+          1159
+        ],
+        [
+          846,
+          1194
+        ],
+        [
+          913,
+          1232
+        ],
+        [
+          985,
+          1272
+        ],
+        [
+          1061,
+          1315
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.6,
+        57.76,
+        57.76,
+        57.56,
+        57.52,
+        57.2,
+        57.4
+      ],
+      "browserLumaCorrelation": 0.988699,
+      "browserLumaRMSE": 7.24306,
+      "above720BandPercent": 5.859705,
+      "originalLumaCorrelation": 0.128762,
+      "originalLumaRMSE": 83.96861
+    },
+    {
+      "f": 2277,
+      "sol": 637,
+      "timecode": "00:01:34:21",
+      "angleDegrees": 6.57368791,
+      "eye": [
+        154.1844260847075,
+        11.0,
+        42.03681368672996
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          667,
+          1091
+        ],
+        [
+          723,
+          1123
+        ],
+        [
+          781,
+          1156
+        ],
+        [
+          843,
+          1192
+        ],
+        [
+          910,
+          1230
+        ],
+        [
+          980,
+          1270
+        ],
+        [
+          1055,
+          1313
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.64,
+        57.68,
+        57.68,
+        57.6,
+        57.48,
+        57.12,
+        57.04
+      ],
+      "browserLumaCorrelation": 0.988815,
+      "browserLumaRMSE": 7.20083,
+      "above720BandPercent": 5.851147,
+      "originalLumaCorrelation": 0.131324,
+      "originalLumaRMSE": 83.86004
+    },
+    {
+      "f": 2278,
+      "sol": 637,
+      "timecode": "00:01:34:22",
+      "angleDegrees": 6.95383489,
+      "eye": [
+        154.30369591008892,
+        11.0,
+        41.91576724650646
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          668,
+          1088
+        ],
+        [
+          722,
+          1120
+        ],
+        [
+          780,
+          1153
+        ],
+        [
+          841,
+          1189
+        ],
+        [
+          906,
+          1227
+        ],
+        [
+          976,
+          1267
+        ],
+        [
+          1050,
+          1311
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.84,
+        57.84,
+        57.6,
+        57.84,
+        56.96,
+        57.04,
+        57.52
+      ],
+      "browserLumaCorrelation": 0.988756,
+      "browserLumaRMSE": 7.21366,
+      "above720BandPercent": 5.617186,
+      "originalLumaCorrelation": 0.132627,
+      "originalLumaRMSE": 83.79877
+    },
+    {
+      "f": 2279,
+      "sol": 637,
+      "timecode": "00:01:34:23",
+      "angleDegrees": 7.33051443,
+      "eye": [
+        154.42108310407906,
+        11.0,
+        41.79504698708641
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          669,
+          1085
+        ],
+        [
+          722,
+          1117
+        ],
+        [
+          779,
+          1151
+        ],
+        [
+          839,
+          1186
+        ],
+        [
+          903,
+          1224
+        ],
+        [
+          971,
+          1265
+        ],
+        [
+          1044,
+          1308
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.32,
+        57.52,
+        57.84,
+        58.24,
+        57.12,
+        56.8,
+        58.0
+      ],
+      "browserLumaCorrelation": 0.988704,
+      "browserLumaRMSE": 7.22628,
+      "above720BandPercent": 5.516464,
+      "originalLumaCorrelation": 0.133275,
+      "originalLumaRMSE": 83.76534
+    },
+    {
+      "f": 2280,
+      "sol": 637,
+      "timecode": "00:01:35:00",
+      "angleDegrees": 7.70233956,
+      "eye": [
+        154.536176647797,
+        11.0,
+        41.675128154603726
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          670,
+          1083
+        ],
+        [
+          722,
+          1114
+        ],
+        [
+          778,
+          1148
+        ],
+        [
+          837,
+          1184
+        ],
+        [
+          900,
+          1222
+        ],
+        [
+          967,
+          1263
+        ],
+        [
+          1039,
+          1306
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.6,
+        57.84,
+        57.44,
+        57.44,
+        56.52,
+        57.36
+      ],
+      "browserLumaCorrelation": 0.988679,
+      "browserLumaRMSE": 7.23141,
+      "above720BandPercent": 5.366685,
+      "originalLumaCorrelation": 0.132343,
+      "originalLumaRMSE": 83.79143
+    },
+    {
+      "f": 2281,
+      "sol": 637,
+      "timecode": "00:01:35:01",
+      "angleDegrees": 8.06792329,
+      "eye": [
+        154.64857718319342,
+        11.0,
+        41.556496491113435
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          671,
+          1080
+        ],
+        [
+          722,
+          1112
+        ],
+        [
+          777,
+          1145
+        ],
+        [
+          835,
+          1181
+        ],
+        [
+          897,
+          1219
+        ],
+        [
+          963,
+          1260
+        ],
+        [
+          1033,
+          1304
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.24,
+        57.84,
+        58.2,
+        57.92,
+        57.44,
+        57.28,
+        57.32
+      ],
+      "browserLumaCorrelation": 0.988614,
+      "browserLumaRMSE": 7.24717,
+      "above720BandPercent": 5.246101,
+      "originalLumaCorrelation": 0.133007,
+      "originalLumaRMSE": 83.75668
+    },
+    {
+      "f": 2282,
+      "sol": 637,
+      "timecode": "00:01:35:02",
+      "angleDegrees": 8.42587866,
+      "eye": [
+        154.75789673907087,
+        11.0,
+        41.43964764341168
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          672,
+          1077
+        ],
+        [
+          723,
+          1109
+        ],
+        [
+          776,
+          1143
+        ],
+        [
+          833,
+          1179
+        ],
+        [
+          894,
+          1217
+        ],
+        [
+          959,
+          1258
+        ],
+        [
+          1028,
+          1301
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.64,
+        58.24,
+        57.76,
+        57.6,
+        57.28,
+        57.56,
+        57.04
+      ],
+      "browserLumaCorrelation": 0.988601,
+      "browserLumaRMSE": 7.24842,
+      "above720BandPercent": 5.205547,
+      "originalLumaCorrelation": 0.132596,
+      "originalLumaRMSE": 83.76669
+    },
+    {
+      "f": 2283,
+      "sol": 637,
+      "timecode": "00:01:35:03",
+      "angleDegrees": 8.77481868,
+      "eye": [
+        154.8637583288874,
+        11.0,
+        41.32508648490193
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          673,
+          1075
+        ],
+        [
+          723,
+          1107
+        ],
+        [
+          775,
+          1140
+        ],
+        [
+          832,
+          1176
+        ],
+        [
+          891,
+          1215
+        ],
+        [
+          955,
+          1256
+        ],
+        [
+          1023,
+          1299
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.52,
+        57.52,
+        57.68,
+        57.64,
+        57.52,
+        57.68,
+        57.08
+      ],
+      "browserLumaCorrelation": 0.988551,
+      "browserLumaRMSE": 7.26151,
+      "above720BandPercent": 5.11426,
+      "originalLumaCorrelation": 0.132979,
+      "originalLumaRMSE": 83.7492
+    },
+    {
+      "f": 2284,
+      "sol": 637,
+      "timecode": "00:01:35:04",
+      "angleDegrees": 9.11335639,
+      "eye": [
+        154.96579541682928,
+        11.0,
+        41.21332635509412
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          674,
+          1072
+        ],
+        [
+          723,
+          1104
+        ],
+        [
+          775,
+          1138
+        ],
+        [
+          830,
+          1174
+        ],
+        [
+          889,
+          1212
+        ],
+        [
+          952,
+          1253
+        ],
+        [
+          1019,
+          1297
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.16,
+        57.44,
+        57.52,
+        57.6,
+        56.88,
+        56.92,
+        56.64
+      ],
+      "browserLumaCorrelation": 0.988595,
+      "browserLumaRMSE": 7.24542,
+      "above720BandPercent": 5.095386,
+      "originalLumaCorrelation": 0.133062,
+      "originalLumaRMSE": 83.74899
+    },
+    {
+      "f": 2285,
+      "sol": 637,
+      "timecode": "00:01:35:05",
+      "angleDegrees": 9.44010479,
+      "eye": [
+        155.0636512491092,
+        11.0,
+        41.10488822098342
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          675,
+          1070
+        ],
+        [
+          723,
+          1102
+        ],
+        [
+          774,
+          1136
+        ],
+        [
+          828,
+          1172
+        ],
+        [
+          886,
+          1210
+        ],
+        [
+          948,
+          1251
+        ],
+        [
+          1014,
+          1295
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.4,
+        57.76,
+        58.16,
+        57.28,
+        56.88,
+        57.08,
+        57.28
+      ],
+      "browserLumaCorrelation": 0.988519,
+      "browserLumaRMSE": 7.26679,
+      "above720BandPercent": 5.09132,
+      "originalLumaCorrelation": 0.133257,
+      "originalLumaRMSE": 83.74414
+    },
+    {
+      "f": 2286,
+      "sol": 637,
+      "timecode": "00:01:35:06",
+      "angleDegrees": 9.75367693,
+      "eye": [
+        155.1569780479628,
+        11.0,
+        41.00029976411801
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          676,
+          1068
+        ],
+        [
+          723,
+          1100
+        ],
+        [
+          774,
+          1133
+        ],
+        [
+          827,
+          1170
+        ],
+        [
+          884,
+          1208
+        ],
+        [
+          945,
+          1249
+        ],
+        [
+          1010,
+          1293
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.08,
+        58.04,
+        57.28,
+        57.92,
+        56.4,
+        56.72,
+        57.76
+      ],
+      "browserLumaCorrelation": 0.98854,
+      "browserLumaRMSE": 7.25907,
+      "above720BandPercent": 4.925434,
+      "originalLumaCorrelation": 0.134091,
+      "originalLumaRMSE": 83.72001
+    },
+    {
+      "f": 2287,
+      "sol": 637,
+      "timecode": "00:01:35:07",
+      "angleDegrees": 10.05268582,
+      "eye": [
+        155.24543606637735,
+        11.0,
+        40.90009439662932
+      ],
+      "energyKWh": 7474.638379599997,
+      "lampPixels": [
+        [
+          677,
+          1066
+        ],
+        [
+          724,
+          1097
+        ],
+        [
+          773,
+          1131
+        ],
+        [
+          826,
+          1167
+        ],
+        [
+          882,
+          1206
+        ],
+        [
+          942,
+          1247
+        ],
+        [
+          1006,
+          1291
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.36,
+        58.0,
+        58.16,
+        57.76,
+        57.68,
+        57.28,
+        57.52
+      ],
+      "browserLumaCorrelation": 0.988526,
+      "browserLumaRMSE": 7.26057,
+      "above720BandPercent": 4.860776,
+      "originalLumaCorrelation": 0.134018,
+      "originalLumaRMSE": 83.73022
+    },
+    {
+      "f": 2288,
+      "sol": 638,
+      "timecode": "00:01:35:08",
+      "angleDegrees": 10.33574449,
+      "eye": [
+        155.32869250218764,
+        11.0,
+        40.80481020886208
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          678,
+          1063
+        ],
+        [
+          724,
+          1095
+        ],
+        [
+          773,
+          1129
+        ],
+        [
+          825,
+          1165
+        ],
+        [
+          880,
+          1204
+        ],
+        [
+          939,
+          1245
+        ],
+        [
+          1002,
+          1289
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.52,
+        57.44,
+        57.4,
+        57.56,
+        57.36,
+        57.92,
+        57.24
+      ],
+      "browserLumaCorrelation": 0.988507,
+      "browserLumaRMSE": 7.26311,
+      "above720BandPercent": 4.86126,
+      "originalLumaCorrelation": 0.129465,
+      "originalLumaRMSE": 84.17879
+    },
+    {
+      "f": 2289,
+      "sol": 638,
+      "timecode": "00:01:35:09",
+      "angleDegrees": 10.60146596,
+      "eye": [
+        155.40642027081492,
+        11.0,
+        40.71498885050493
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          679,
+          1062
+        ],
+        [
+          724,
+          1094
+        ],
+        [
+          772,
+          1127
+        ],
+        [
+          824,
+          1164
+        ],
+        [
+          878,
+          1202
+        ],
+        [
+          936,
+          1243
+        ],
+        [
+          999,
+          1287
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.32,
+        57.6,
+        58.32,
+        57.92,
+        57.36,
+        57.2,
+        56.68
+      ],
+      "browserLumaCorrelation": 0.988442,
+      "browserLumaRMSE": 7.28211,
+      "above720BandPercent": 4.774443,
+      "originalLumaCorrelation": 0.130278,
+      "originalLumaRMSE": 84.1544
+    },
+    {
+      "f": 2290,
+      "sol": 639,
+      "timecode": "00:01:35:10",
+      "angleDegrees": 10.84846325,
+      "eye": [
+        155.47829663660232,
+        11.0,
+        40.63117434628495
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          680,
+          1060
+        ],
+        [
+          725,
+          1092
+        ],
+        [
+          772,
+          1126
+        ],
+        [
+          823,
+          1162
+        ],
+        [
+          876,
+          1200
+        ],
+        [
+          934,
+          1242
+        ],
+        [
+          996,
+          1286
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.68,
+        57.84,
+        57.44,
+        58.08,
+        57.32,
+        57.08,
+        57.12
+      ],
+      "browserLumaCorrelation": 0.988477,
+      "browserLumaRMSE": 7.26487,
+      "above720BandPercent": 4.731975,
+      "originalLumaCorrelation": 0.133528,
+      "originalLumaRMSE": 84.06911
+    },
+    {
+      "f": 2291,
+      "sol": 640,
+      "timecode": "00:01:35:11",
+      "angleDegrees": 11.07534939,
+      "eye": [
+        155.54400170341736,
+        11.0,
+        40.55391184635279
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          681,
+          1058
+        ],
+        [
+          725,
+          1090
+        ],
+        [
+          772,
+          1124
+        ],
+        [
+          822,
+          1160
+        ],
+        [
+          875,
+          1199
+        ],
+        [
+          932,
+          1240
+        ],
+        [
+          993,
+          1284
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.84,
+        57.96,
+        58.12,
+        57.88,
+        57.36,
+        56.76,
+        57.68
+      ],
+      "browserLumaCorrelation": 0.98847,
+      "browserLumaRMSE": 7.26391,
+      "above720BandPercent": 4.628063,
+      "originalLumaCorrelation": 0.134266,
+      "originalLumaRMSE": 84.0865
+    },
+    {
+      "f": 2292,
+      "sol": 641,
+      "timecode": "00:01:35:12",
+      "angleDegrees": 11.28073741,
+      "eye": [
+        155.60321676594657,
+        11.0,
+        40.48374631045114
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          682,
+          1057
+        ],
+        [
+          725,
+          1089
+        ],
+        [
+          772,
+          1123
+        ],
+        [
+          821,
+          1159
+        ],
+        [
+          874,
+          1197
+        ],
+        [
+          930,
+          1239
+        ],
+        [
+          990,
+          1283
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        58.32,
+        58.24,
+        57.76,
+        57.68,
+        57.28,
+        57.56
+      ],
+      "browserLumaCorrelation": 0.988445,
+      "browserLumaRMSE": 7.27023,
+      "above720BandPercent": 4.598697,
+      "originalLumaCorrelation": 0.135464,
+      "originalLumaRMSE": 84.11102
+    },
+    {
+      "f": 2293,
+      "sol": 642,
+      "timecode": "00:01:35:13",
+      "angleDegrees": 11.46324032,
+      "eye": [
+        155.65562252390603,
+        11.0,
+        40.42122112382991
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          682,
+          1055
+        ],
+        [
+          726,
+          1087
+        ],
+        [
+          771,
+          1121
+        ],
+        [
+          820,
+          1158
+        ],
+        [
+          872,
+          1196
+        ],
+        [
+          928,
+          1238
+        ],
+        [
+          988,
+          1282
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.44,
+        57.8,
+        57.8,
+        57.36,
+        57.44,
+        57.36,
+        57.56
+      ],
+      "browserLumaCorrelation": 0.988436,
+      "browserLumaRMSE": 7.27366,
+      "above720BandPercent": 4.557501,
+      "originalLumaCorrelation": 0.136153,
+      "originalLumaRMSE": 84.10582
+    },
+    {
+      "f": 2294,
+      "sol": 642,
+      "timecode": "00:01:35:14",
+      "angleDegrees": 11.62147116,
+      "eye": [
+        155.70089716223492,
+        11.0,
+        40.366876641651714
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          683,
+          1054
+        ],
+        [
+          726,
+          1086
+        ],
+        [
+          771,
+          1120
+        ],
+        [
+          820,
+          1156
+        ],
+        [
+          871,
+          1195
+        ],
+        [
+          927,
+          1237
+        ],
+        [
+          986,
+          1281
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.24,
+        57.84,
+        57.84,
+        57.8,
+        57.2,
+        56.88,
+        57.16
+      ],
+      "browserLumaCorrelation": 0.988499,
+      "browserLumaRMSE": 7.25385,
+      "above720BandPercent": 4.595848,
+      "originalLumaCorrelation": 0.136897,
+      "originalLumaRMSE": 84.09734
+    },
+    {
+      "f": 2295,
+      "sol": 643,
+      "timecode": "00:01:35:15",
+      "angleDegrees": 11.75404294,
+      "eye": [
+        155.7387143012348,
+        11.0,
+        40.32124865732485
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          684,
+          1053
+        ],
+        [
+          726,
+          1085
+        ],
+        [
+          771,
+          1119
+        ],
+        [
+          819,
+          1156
+        ],
+        [
+          870,
+          1194
+        ],
+        [
+          925,
+          1236
+        ],
+        [
+          984,
+          1280
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.0,
+        57.6,
+        58.08,
+        58.08,
+        57.4,
+        57.16,
+        57.0
+      ],
+      "browserLumaCorrelation": 0.988503,
+      "browserLumaRMSE": 7.24979,
+      "above720BandPercent": 4.575509,
+      "originalLumaCorrelation": 0.136643,
+      "originalLumaRMSE": 84.15742
+    },
+    {
+      "f": 2296,
+      "sol": 644,
+      "timecode": "00:01:35:16",
+      "angleDegrees": 11.85956869,
+      "eye": [
+        155.76874082157408,
+        11.0,
+        40.2848667888144
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          684,
+          1053
+        ],
+        [
+          726,
+          1085
+        ],
+        [
+          771,
+          1119
+        ],
+        [
+          819,
+          1155
+        ],
+        [
+          870,
+          1194
+        ],
+        [
+          924,
+          1235
+        ],
+        [
+          983,
+          1279
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.72,
+        57.32,
+        57.76,
+        57.4,
+        57.04,
+        57.44,
+        57.36
+      ],
+      "browserLumaCorrelation": 0.988614,
+      "browserLumaRMSE": 7.21447,
+      "above720BandPercent": 4.605943,
+      "originalLumaCorrelation": 0.13653,
+      "originalLumaRMSE": 84.2626
+    },
+    {
+      "f": 2297,
+      "sol": 645,
+      "timecode": "00:01:35:17",
+      "angleDegrees": 11.93666143,
+      "eye": [
+        155.79063457009974,
+        11.0,
+        40.25825277552214
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          684,
+          1052
+        ],
+        [
+          726,
+          1084
+        ],
+        [
+          771,
+          1118
+        ],
+        [
+          819,
+          1154
+        ],
+        [
+          869,
+          1193
+        ],
+        [
+          924,
+          1234
+        ],
+        [
+          982,
+          1279
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.76,
+        57.96,
+        58.08,
+        57.68,
+        57.92,
+        57.48,
+        56.92
+      ],
+      "browserLumaCorrelation": 0.988594,
+      "browserLumaRMSE": 7.21859,
+      "above720BandPercent": 4.554086,
+      "originalLumaCorrelation": 0.136959,
+      "originalLumaRMSE": 84.29065
+    },
+    {
+      "f": 2298,
+      "sol": 646,
+      "timecode": "00:01:35:18",
+      "angleDegrees": 11.9839342,
+      "eye": [
+        155.80404195350476,
+        11.0,
+        40.24191867680118
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          685,
+          1052
+        ],
+        [
+          726,
+          1084
+        ],
+        [
+          771,
+          1118
+        ],
+        [
+          818,
+          1154
+        ],
+        [
+          869,
+          1193
+        ],
+        [
+          923,
+          1234
+        ],
+        [
+          981,
+          1278
+        ]
+      ],
+      "lampGreenMinusRed": [
+        57.92,
+        57.8,
+        57.92,
+        57.64,
+        58.0,
+        56.68,
+        56.88
+      ],
+      "browserLumaCorrelation": 0.988566,
+      "browserLumaRMSE": 7.227,
+      "above720BandPercent": 4.560399,
+      "originalLumaCorrelation": 0.136622,
+      "originalLumaRMSE": 84.35389
+    },
+    {
+      "f": 2299,
+      "sol": 646,
+      "timecode": "00:01:35:19",
+      "angleDegrees": 12.0,
+      "eye": [
+        155.80859542809608,
+        11.0,
+        40.23636496159196
+      ],
+      "energyKWh": 9600,
+      "lampPixels": [
+        [
+          685,
+          1052
+        ],
+        [
+          726,
+          1084
+        ],
+        [
+          771,
+          1118
+        ],
+        [
+          818,
+          1154
+        ],
+        [
+          869,
+          1193
+        ],
+        [
+          923,
+          1234
+        ],
+        [
+          981,
+          1278
+        ]
+      ],
+      "lampGreenMinusRed": [
+        58.44,
+        57.4,
+        57.68,
+        58.12,
+        57.6,
+        56.84,
+        56.88
+      ],
+      "browserLumaCorrelation": 0.988596,
+      "browserLumaRMSE": 7.21935,
+      "above720BandPercent": 4.521641,
+      "originalLumaCorrelation": 0.136488,
+      "originalLumaRMSE": 84.38246
+    }
+  ]
+}

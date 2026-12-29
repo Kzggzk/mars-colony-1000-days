@@ -1,0 +1,190 @@
+{
+  "status": "REJECTED for public upload",
+  "old": {
+    "utc": "2026-12-29T05:20:27.782+00:00",
+    "result": "STOP",
+    "assets": [
+      {
+        "name": "red-day-native-master.zip",
+        "bytes": 193182822,
+        "sha256": "9737bef1d12c47b1047151c87873e62248932b50c98be0ef3fa26c8511e52492",
+        "members": 52,
+        "expanded": 199702109
+      },
+      {
+        "name": "red-day-native-clean.zip",
+        "bytes": 193751474,
+        "sha256": "877f4d424f4d69a3f65ea4b6bfcabea6a8bafd6556fd59b34b41a321134ec4ea",
+        "members": 52,
+        "expanded": 200185986
+      }
+    ],
+    "problems": [
+      [
+        "red-day-native-master.zip/SOL1000-P07-master/index.html",
+        "credential"
+      ],
+      [
+        "red-day-native-master.zip/SOL1000-P07-master/index.html",
+        "credential"
+      ],
+      [
+        "red-day-native-master.zip/SOL1000-P07-master/index.html",
+        "credential"
+      ],
+      [
+        "red-day-native-clean.zip/SOL1000-P07-clean/index.html",
+        "credential"
+      ],
+      [
+        "red-day-native-clean.zip/SOL1000-P07-clean/index.html",
+        "credential"
+      ],
+      [
+        "red-day-native-clean.zip/SOL1000-P07-clean/index.html",
+        "credential"
+      ]
+    ]
+  },
+  "comparison": {
+    "clean": {
+      "inlineHTML": "ab60c081a5ec562e33c5ef838a11cacbea9bbab2a5cf676d7693806eda48c036",
+      "folderHTML": "79f8dc17df0acd23acba38ca75e78f7b5777a943aaa8d2678009eb3422e6f8f8",
+      "jpegs": 22,
+      "binaryMatches": 0,
+      "standaloneRetainedLocally": true,
+      "embeddedImageMatches": [
+        {
+          "jpegSHA256": "b07f32ae777a3da26c2d4dc8fa094f14ebc8323350dfa3267d8b82d56a757ff6",
+          "imageBytes": 362029,
+          "encodedMatches": 2,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "8dc1ed6928979f22e84b03f50794884b63af339516ce59933df3b81db63ee295",
+          "imageBytes": 361163,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "6f278e1a55ee6ee1f2e3416211645c5b8f091b4f545d4905c598780ee7cc6944",
+          "imageBytes": 426357,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "c9788dcf51d278ead602d93aee697d4c863cee3283fb3de6498a46f99f139f69",
+          "imageBytes": 358859,
+          "encodedMatches": 4,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "410d006d1e0ce83b62882d7cfa63217271bf6872347cec8f986e83f28d1e783f",
+          "imageBytes": 362895,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "ce8276332b1d734a9fdf56aac28801e2dab35d6b8cc7b8cd96572b467226f38e",
+          "imageBytes": 356077,
+          "encodedMatches": 5,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "c3ebad5049729fb3a4e69a41834cf19f5468436264fc38afd760205f88d00b2f",
+          "imageBytes": 348693,
+          "encodedMatches": 2,
+          "lengths": [
+            20
+          ]
+        }
+      ]
+    },
+    "master": {
+      "inlineHTML": "c6efc9fec68fad0910f105fec467ea3148e5769a27d9fdf2a49f0b91c98fcdbc",
+      "folderHTML": "c50743ce92d447b930163c7de2b753680a09253b6a310b4a2032b8cb54f4cc43",
+      "jpegs": 22,
+      "binaryMatches": 0,
+      "standaloneRetainedLocally": true,
+      "embeddedImageMatches": [
+        {
+          "jpegSHA256": "62530185807c94f2c445889eaeaa991bf4975dea692b3620139e8077bde79cdc",
+          "imageBytes": 374078,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "f99352ff270af39aa73648c0bc545c4d8e3fe7b46d379cb4daf3c68f33bcd3ef",
+          "imageBytes": 373454,
+          "encodedMatches": 2,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "559ba2bb175e7e5e4af7ce4f376d42053a55208fd82c02ee9d4a8e4c187610c9",
+          "imageBytes": 373349,
+          "encodedMatches": 4,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "8aae74a8a62a4a72efc61987a944da429114582d7d308e33f462e32a7421ac6f",
+          "imageBytes": 438704,
+          "encodedMatches": 2,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "ad92cab53b11ad5e4e2b5d63ca7de4af546776e21c7f2f2dd12186627b579404",
+          "imageBytes": 363057,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "a43ed634252c6aa8dcca8b29d914f4d721105602d1d6bd4b0142d7beff3625be",
+          "imageBytes": 368251,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "e895392915cb343705db68f1433c9581cb22ae80746fad80332cbe49815a9c4e",
+          "imageBytes": 360650,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        },
+        {
+          "jpegSHA256": "ca23a857a73dc0246ffffdac94a2ec354b551b2b1d3bb1f32aaee0c077c205b6",
+          "imageBytes": 353085,
+          "encodedMatches": 3,
+          "lengths": [
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "reason": "All candidate patterns came from encoded, low-detail JPEG image blocks. Re-read and compared every decoded image to the 4K film extracts. The release uses the exact raw JPEG files in a frames folder. The unchanged public scanner then passed both archives. No matched strings are included here."
+}

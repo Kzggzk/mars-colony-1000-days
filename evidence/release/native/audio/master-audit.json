@@ -1,0 +1,2126 @@
+{
+  "status": "PASS",
+  "mode": "full-replacement",
+  "edition": "master",
+  "referenceMode": "read original MOV",
+  "frameIntervalInclusive": [
+    2252,
+    2299
+  ],
+  "timeline24": [
+    "00:01:33:20",
+    "00:01:35:19"
+  ],
+  "endExclusive24": "00:01:35:20",
+  "referenceFileSHA256": "6aa8c5bab0da4cc2a4fe982bfe8648ec16e3e8095b748e3f71d411e2509be538",
+  "auditorSHA256": "0200612722a875c0a48c204b78cbff732ee079e436f83d752c5812121a14e91a",
+  "probe": "n4.4.1",
+  "decoder": "7.1",
+  "original": {
+    "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+    "bytes": 12199141366,
+    "meta": {
+      "format": {
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "144.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "title": "赤昼 / SOL 1000",
+          "encoder": "Lavf61.7.100",
+          "comment": "Original simulated reconstruction. Sol 1 to Sol 1000."
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "3456",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "in24",
+          "codec_tag": "0x34326e69",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "24",
+          "nb_frames": "6912000",
+          "extradata_hash": "SHA256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "bin_data",
+          "codec_long_name": "binary data",
+          "codec_type": "data",
+          "codec_tag_string": "text",
+          "codec_tag": "0x74786574",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "nb_frames": "11",
+          "extradata_hash": "SHA256:ab38f726afcf355e35e93c151982ef4510e3759aedd6455832a48b8bb111cce5",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SubtitleHandler"
+          }
+        }
+      ],
+      "chapters": [
+        {
+          "id": 0,
+          "time_base": "1/48000",
+          "start": 0,
+          "start_time": "0.000000",
+          "end": 768000,
+          "end_time": "16.000000",
+          "tags": {
+            "title": "第一顶帐篷"
+          }
+        },
+        {
+          "id": 1,
+          "time_base": "1/48000",
+          "start": 768000,
+          "start_time": "16.000000",
+          "end": 1440000,
+          "end_time": "30.000000",
+          "tags": {
+            "title": "先耗电的温室"
+          }
+        },
+        {
+          "id": 2,
+          "time_base": "1/48000",
+          "start": 1440000,
+          "start_time": "30.000000",
+          "end": 2448000,
+          "end_time": "51.000000",
+          "tags": {
+            "title": "熔岩管与水罐"
+          }
+        },
+        {
+          "id": 3,
+          "time_base": "1/48000",
+          "start": 2448000,
+          "start_time": "51.000000",
+          "end": 3024000,
+          "end_time": "63.000000",
+          "tags": {
+            "title": "失去阳光"
+          }
+        },
+        {
+          "id": 4,
+          "time_base": "1/48000",
+          "start": 3024000,
+          "start_time": "63.000000",
+          "end": 3744000,
+          "end_time": "78.000000",
+          "tags": {
+            "title": "制氧冗余"
+          }
+        },
+        {
+          "id": 5,
+          "time_base": "1/48000",
+          "start": 3744000,
+          "start_time": "78.000000",
+          "end": 4272000,
+          "end_time": "89.000000",
+          "tags": {
+            "title": "第二发射坪"
+          }
+        },
+        {
+          "id": 6,
+          "time_base": "1/48000",
+          "start": 4272000,
+          "start_time": "89.000000",
+          "end": 5180000,
+          "end_time": "107.916667",
+          "tags": {
+            "title": "六天储电试验"
+          }
+        },
+        {
+          "id": 7,
+          "time_base": "1/48000",
+          "start": 5180000,
+          "start_time": "107.916667",
+          "end": 5656000,
+          "end_time": "117.833333",
+          "tags": {
+            "title": "水回收率"
+          }
+        },
+        {
+          "id": 8,
+          "time_base": "1/48000",
+          "start": 5656000,
+          "start_time": "117.833333",
+          "end": 6096000,
+          "end_time": "127.000000",
+          "tags": {
+            "title": "第二次尘暴"
+          }
+        },
+        {
+          "id": 9,
+          "time_base": "1/48000",
+          "start": 6096000,
+          "start_time": "127.000000",
+          "end": 6528000,
+          "end_time": "136.000000",
+          "tags": {
+            "title": "最后一船"
+          }
+        },
+        {
+          "id": 10,
+          "time_base": "1/48000",
+          "start": 6528000,
+          "start_time": "136.000000",
+          "end": 6912000,
+          "end_time": "144.000000",
+          "tags": {
+            "title": "第 1000 日"
+          }
+        }
+      ]
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "pcmTimingSHA256": "3689607d03e58f6dd8078122627759be09da4e8460b1be902d6ff8e9a135ea15",
+    "pcmPackets": 6750,
+    "pcmSamplesPerChannel": 6912000,
+    "physicalLayoutSHA256": "7cf3220596442fd61ac03155b19768d8b0a5ef7c4269eeee43b9d5c458682b1f",
+    "chapterSamplesSHA256": [
+      "bdae2627c67287c52cbf0f4d9692382ae58f42eb7c6edd362100d682a2f0c3ab",
+      "86cf244e304581a0b71cef8bc519ffa8571219362ef0482072644ad3eff24b04",
+      "bcbbf38fc4f3df696e11c9ec2ab62dba62e17614d6516e11c81e9ea70f8ca6f8",
+      "ca9e63659c9eca0380d2ed377dbdb4479281f9a6b679eced2f5efdd35380c8ea",
+      "c37392de9bd125810ee0d415e92a13cc2607692cef8cc36bbbc5278ef2d8feec",
+      "e9e5647942e2428ccde6833c1cd425f3f6b51b44dc9173a1b753206c79a7b6d5",
+      "fce7d35e9b142938d0fb0e52ccd8c376f24a7567d7c56e1880d5fee4e30b79b9",
+      "b1e82cc755ffbecc06801dcef686f0deb48294b6fb11e9821786b0a9666d70fe",
+      "54ddf96b36afa00b0139334dacdec5e59f68596c0540ed313de14d8b030e9db9",
+      "ad6732e44c444470b97e218af43dad28c6dde1ef1e0c8b7191b5c2862c501422",
+      "ea10a5cb0dbd36da969b7d388cf127779b3cad9feef892585d5974fa86c7a5b2"
+    ],
+    "timecodeSample": null,
+    "window": {
+      "2250": "7b4375ced041ba3387abef9f96e7c960d22056079bb78c60a2ba8c81d7a00300",
+      "2251": "0e5282e1788be2470c1cd55596003741ef72ad9826d7fc2106a3c3be1a3f2b31",
+      "2252": "08b43ccbb91908d8892500a7bdceede52b7b426eac5b11696d6e78ea7f287633",
+      "2253": "57dfe64383aad624f61a7f223252ffa66326f222001f0a47e728072d0d3d4295",
+      "2254": "70b65dfc776e3b4398c7a793a9b76c8357e3eb470d2364f94c9e70541e729b69",
+      "2255": "b35c35d4c76ed3372979b7a720dd1ab9ff45d7e743b0e112765d24b97b2aa35d",
+      "2256": "9d30de2e63cab2d80809f79a353b4ad0dda3bcf67fe91b1ba8821d7bbc0054db",
+      "2257": "dc2efde51719a40f58b74b1271079bd22cff076e5c2543f3ce58514ddaa0e41d",
+      "2258": "c8e5f4ea269bb0426d6ddaa1d8ffd9a743edf00a21909577a327cf45aa5862bc",
+      "2259": "662e3c01be0ade962e2286d6b39990d9c46860fd7debbb6822f0985551127f86",
+      "2260": "3bd3942d90b80a96a0ba373f9578521a2cb41e8999cd181b337f21a341feec16",
+      "2261": "c2ad4cd2b0d8d7e839a1db4ccf059b5ffad36741672bf8e215615005c65bb257",
+      "2262": "bf8909a48c62919046e9d17cdac7ee93c9353349a3322be9f50e93e0273dc0cc",
+      "2263": "b429c608234e90b76c8363ada4c797e20be1aa93009034bfe56fcec4b9d41e07",
+      "2264": "05e9bfc611ab2703f28020432b0f98585d249cc72dfc5f59fe4d2d8fff8d3b41",
+      "2265": "efbbec1a01df74c12a47cdb90289f6fc466aeea277a29d912ed6eca2927b4001",
+      "2266": "7e47b882900de95e62410c253e504bfb08055f1e9ded7f19fb775d5698671a9e",
+      "2267": "0e287470f0551b8d024f55b1ffd6af65643a3f7d544d4234a3ddb15b0d0cf421",
+      "2268": "a858dcc398407007a5c98a8e0e48daddd474115e2f5eaf89ee403bd2287a1ef0",
+      "2269": "4fba44c6504fce2c24488bbf2c053236cd53bfa02c4748508bc23ad9bc96a012",
+      "2270": "89940c4adb8223b93f34c968b9806559c8927005313e70f3b8bedf7a033f99fa",
+      "2271": "2280ed5466c63f32ad2d97daeeb2bd2ad40c956bfeae761a6a177d55d5ad701a",
+      "2272": "3e9a3776ac86802f7f22642276ec5275c02ba5b04ea0df8e116158488c6c4d01",
+      "2273": "4120101a274d80830977f00a3bcd4f7d7d86586f23a5da7f51ebd1c268b095f5",
+      "2274": "f4865394d5f691e882f12e09451f9084b3fd1bc8ed4adf102b7c3b6dc3c03638",
+      "2275": "876b99ef687a488a00e71ce042454c5020ea43ea95918bc71d421776fdd88b95",
+      "2276": "aaf958d697b4579705ee00b9b3336520be8218ad101fe544af640fb3f0002854",
+      "2277": "3c6485b4266b54c9eeeaf1d48d0d163c52dd2be90d0d2c580b83ae0491c9e3dd",
+      "2278": "20a5f7e87bfccdb8b06663d9a17522b1bd00db377ce449df373e3b5f00bc47ff",
+      "2279": "c35de0a0473acefc4551a7223f395da561b506c6d5d2d08e0bfa6f699fde7735",
+      "2280": "957c865df2b08e92639de565c6f15499601700e9c8374f1ae09a194fedd36231",
+      "2281": "5fdf0a682b76f881c6961fe30e9e1d17f2ff05df3735dc47b0918228084f9c34",
+      "2282": "70583639cfff56c70ff3d6816bf04f1817607b519b83d18e8e2430939e47c48f",
+      "2283": "4a6dd5c10fd990b5aa938c753ee7e60f1c908fcb79597e620121d2d55327600d",
+      "2284": "d60089e4781300d4c218a0b44beabf77a9a386616c17e208be4a726675e866da",
+      "2285": "5b44bfd06dbfa5d7dae1d6be35b02a8b487944cb341e13d284fe8776abcbba16",
+      "2286": "a61e2e4547deb9ddde05b567b739a6f137481251d8d158c65dfbcd91611940ba",
+      "2287": "8a758a7e47cb6be4405ca4bd51db7d5316eb766d95f52936de8fcfcb1bb66367",
+      "2288": "a3beb60c4cdd37f6a5f53c0baf3b1e654f66d62de1eaa1308b97f700b64764dd",
+      "2289": "71b38b7ee0aa7e412766274fdb9bf7be0800f9c0516a5acc04b61cd478dd23c9",
+      "2290": "8af7b0c40a8a5c02a828522e31c0f7b6cc622bb7db532970cedcfa930c8d39c8",
+      "2291": "46853e5f38825ddab62c397d2b4c12abcbf2ae6ee9e9581e54e07d3862ab180c",
+      "2292": "0a3dfb3a310cf25d2aaf4474288467ae01c2eeb76fe116aea92b9beb3e646d28",
+      "2293": "a248337e669182a05c6dab85b77b5a455ec9b68e4730114991506b9b16516566",
+      "2294": "9dd33eca44b43b090988216616b05bd0f638091f4b795ad886a7eee384717e4a",
+      "2295": "bd961f758713abc4bd73016e2fe8f085ec1cfd9b15fdac8640c57ca1992520f2",
+      "2296": "98d764cac1b6acd3892cb61ef936656d5c798e5f3ab580a14bb5175ea0fd53a1",
+      "2297": "db97eb3e4676b8d641cbeca98805def35d978e950114d7603c67e5ea9f3cf2cf",
+      "2298": "27010a0ee7ddbe47eb20626e25d114683b7285fec90b32c0a68d54030c2f21e2",
+      "2299": "f7a0e8b3d79f1994b1e3ff458745281a479cd43dc880b37f759cd62973cd7136",
+      "2300": "72e29ab886b3c09df5f4b2477aa67472531b82d7fd5fc2257a85f8b7df1efed5",
+      "2301": "6cb7e012ecba82f83e52e695c465dab0d3f6afd981b6d92af70f10e2f343d540",
+      "2302": "fae7abf27a0aaa8668b3041b6f61e1938c63e97ae4edc46e209846f99f172525"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 6912000,
+      "physicalTrackOrder": [
+        "vide",
+        "soun",
+        "text"
+      ],
+      "counts": {
+        "vide": 3456,
+        "soun": 6912000,
+        "text": 11
+      },
+      "metadataSHA256": "b31720df303a2ebc7aecf67504acb295265df2ebcf2b7826615a03be6bf6708d",
+      "headerBytes": 57597,
+      "maskedHeaderSHA256": "8c62b584d7162ee94efbea29e68e46793d1cbfa39665e7b030597bfda0d1658d",
+      "sequenceSHA256": "cb2b72bd6a7b58045dd87b9ea559a172c2de721beb69a052ddc81547858ad0e8"
+    },
+    "videoPackets": 3456,
+    "videoDigestListSHA256": "2a25174ef09d776dd0534f67005617a8f8c8b112992b0ded47f809a824086e76",
+    "videoPacketTimeAndSizeSHA256": "bd33dc46819c71f4c4f0abf54416b75edacdb83019f1685439d8b1bdeba9930b",
+    "pcmBlockDigestListSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1"
+  },
+  "reading": {
+    "expectedSHA256": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+    "fileVerified": true,
+    "overlapCuesEndExclusive": [
+      [
+        2205,
+        2256,
+        "基地正在用储备电。"
+      ],
+      [
+        2266,
+        2301,
+        "供电恢复了。"
+      ]
+    ]
+  },
+  "glyphProbe": {
+    "rectangle": [
+      1408,
+      1860,
+      1024,
+      160
+    ],
+    "thresholdGray8Exclusive": 210,
+    "minimumIoU": 0.995,
+    "masterReferenceFrames": [
+      2252,
+      2266
+    ],
+    "data": {
+      "original": {
+        "2250": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14924,
+          "union": 14926,
+          "IoU": 0.999866006
+        },
+        "2251": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14924,
+          "union": 14926,
+          "IoU": 0.999866006
+        },
+        "2252": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14925,
+          "union": 14925,
+          "IoU": 1.0
+        },
+        "2253": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14924,
+          "union": 14926,
+          "IoU": 0.999866006
+        },
+        "2254": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14926,
+          "intersection": 14924,
+          "union": 14927,
+          "IoU": 0.999799022
+        },
+        "2255": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14923,
+          "union": 14927,
+          "IoU": 0.999732029
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2267": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2268": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2269": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2270": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2271": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2272": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2273": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2274": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8320,
+          "union": 8321,
+          "IoU": 0.999879822
+        },
+        "2275": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8320,
+          "union": 8321,
+          "IoU": 0.999879822
+        },
+        "2276": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8320,
+          "union": 8321,
+          "IoU": 0.999879822
+        },
+        "2277": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2278": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2279": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2280": {
+          "expected": "供电恢复了。",
+          "pixels": 8319,
+          "intersection": 8319,
+          "union": 8321,
+          "IoU": 0.999759644
+        },
+        "2281": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8320,
+          "union": 8321,
+          "IoU": 0.999879822
+        },
+        "2282": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2283": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2284": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2285": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2286": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8319,
+          "union": 8322,
+          "IoU": 0.99963951
+        },
+        "2287": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2288": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2289": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8321,
+          "union": 8321,
+          "IoU": 1.0
+        },
+        "2290": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2291": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2292": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8320,
+          "union": 8321,
+          "IoU": 0.999879822
+        },
+        "2293": {
+          "expected": "供电恢复了。",
+          "pixels": 8323,
+          "intersection": 8321,
+          "union": 8323,
+          "IoU": 0.999759702
+        },
+        "2294": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2295": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2296": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2297": {
+          "expected": "供电恢复了。",
+          "pixels": 8321,
+          "intersection": 8320,
+          "union": 8322,
+          "IoU": 0.999759673
+        },
+        "2298": {
+          "expected": "供电恢复了。",
+          "pixels": 8323,
+          "intersection": 8321,
+          "union": 8323,
+          "IoU": 0.999759702
+        },
+        "2299": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8320,
+          "union": 8323,
+          "IoU": 0.999639553
+        },
+        "2300": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2301": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2302": {
+          "expected": null,
+          "pixels": 0
+        }
+      },
+      "insert": {
+        "2252": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14924,
+          "intersection": 14920,
+          "union": 14929,
+          "IoU": 0.999397146
+        },
+        "2253": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14927,
+          "intersection": 14922,
+          "union": 14930,
+          "IoU": 0.999464166
+        },
+        "2254": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14926,
+          "intersection": 14922,
+          "union": 14929,
+          "IoU": 0.999531114
+        },
+        "2255": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14927,
+          "intersection": 14922,
+          "union": 14930,
+          "IoU": 0.999464166
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2267": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2268": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2269": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2270": {
+          "expected": "供电恢复了。",
+          "pixels": 8329,
+          "intersection": 8321,
+          "union": 8329,
+          "IoU": 0.999039501
+        },
+        "2271": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8320,
+          "union": 8327,
+          "IoU": 0.999159361
+        },
+        "2272": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2273": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2274": {
+          "expected": "供电恢复了。",
+          "pixels": 8327,
+          "intersection": 8321,
+          "union": 8327,
+          "IoU": 0.999279452
+        },
+        "2275": {
+          "expected": "供电恢复了。",
+          "pixels": 8330,
+          "intersection": 8321,
+          "union": 8330,
+          "IoU": 0.998919568
+        },
+        "2276": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2277": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2278": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2279": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8321,
+          "union": 8325,
+          "IoU": 0.99951952
+        },
+        "2280": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2281": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2282": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8321,
+          "union": 8324,
+          "IoU": 0.999639596
+        },
+        "2283": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2284": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2285": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2286": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2287": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2288": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8317,
+          "union": 8324,
+          "IoU": 0.999159058
+        },
+        "2289": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2290": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8319,
+          "union": 8324,
+          "IoU": 0.999399327
+        },
+        "2291": {
+          "expected": "供电恢复了。",
+          "pixels": 8323,
+          "intersection": 8318,
+          "union": 8326,
+          "IoU": 0.999039154
+        },
+        "2292": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8319,
+          "union": 8324,
+          "IoU": 0.999399327
+        },
+        "2293": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8315,
+          "union": 8324,
+          "IoU": 0.998918789
+        },
+        "2294": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8317,
+          "union": 8324,
+          "IoU": 0.999159058
+        },
+        "2295": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8315,
+          "union": 8324,
+          "IoU": 0.998918789
+        },
+        "2296": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8316,
+          "union": 8323,
+          "IoU": 0.999158957
+        },
+        "2297": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8317,
+          "union": 8326,
+          "IoU": 0.998919049
+        },
+        "2298": {
+          "expected": "供电恢复了。",
+          "pixels": 8319,
+          "intersection": 8317,
+          "union": 8323,
+          "IoU": 0.999279106
+        },
+        "2299": {
+          "expected": "供电恢复了。",
+          "pixels": 8319,
+          "intersection": 8316,
+          "union": 8324,
+          "IoU": 0.999038924
+        }
+      },
+      "result": {
+        "2250": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14924,
+          "union": 14926,
+          "IoU": 0.999866006
+        },
+        "2251": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14925,
+          "intersection": 14924,
+          "union": 14926,
+          "IoU": 0.999866006
+        },
+        "2252": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14924,
+          "intersection": 14920,
+          "union": 14929,
+          "IoU": 0.999397146
+        },
+        "2253": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14927,
+          "intersection": 14922,
+          "union": 14930,
+          "IoU": 0.999464166
+        },
+        "2254": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14926,
+          "intersection": 14922,
+          "union": 14929,
+          "IoU": 0.999531114
+        },
+        "2255": {
+          "expected": "基地正在用储备电。",
+          "pixels": 14927,
+          "intersection": 14922,
+          "union": 14930,
+          "IoU": 0.999464166
+        },
+        "2256": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2257": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2258": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2259": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2260": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2261": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2262": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2263": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2264": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2265": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2266": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2267": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2268": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2269": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2270": {
+          "expected": "供电恢复了。",
+          "pixels": 8329,
+          "intersection": 8321,
+          "union": 8329,
+          "IoU": 0.999039501
+        },
+        "2271": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8320,
+          "union": 8327,
+          "IoU": 0.999159361
+        },
+        "2272": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2273": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2274": {
+          "expected": "供电恢复了。",
+          "pixels": 8327,
+          "intersection": 8321,
+          "union": 8327,
+          "IoU": 0.999279452
+        },
+        "2275": {
+          "expected": "供电恢复了。",
+          "pixels": 8330,
+          "intersection": 8321,
+          "union": 8330,
+          "IoU": 0.998919568
+        },
+        "2276": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2277": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2278": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2279": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8321,
+          "union": 8325,
+          "IoU": 0.99951952
+        },
+        "2280": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2281": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2282": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8321,
+          "union": 8324,
+          "IoU": 0.999639596
+        },
+        "2283": {
+          "expected": "供电恢复了。",
+          "pixels": 8326,
+          "intersection": 8321,
+          "union": 8326,
+          "IoU": 0.999399472
+        },
+        "2284": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2285": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2286": {
+          "expected": "供电恢复了。",
+          "pixels": 8328,
+          "intersection": 8321,
+          "union": 8328,
+          "IoU": 0.999159462
+        },
+        "2287": {
+          "expected": "供电恢复了。",
+          "pixels": 8325,
+          "intersection": 8320,
+          "union": 8326,
+          "IoU": 0.999279366
+        },
+        "2288": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8317,
+          "union": 8324,
+          "IoU": 0.999159058
+        },
+        "2289": {
+          "expected": "供电恢复了。",
+          "pixels": 8324,
+          "intersection": 8320,
+          "union": 8325,
+          "IoU": 0.999399399
+        },
+        "2290": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8319,
+          "union": 8324,
+          "IoU": 0.999399327
+        },
+        "2291": {
+          "expected": "供电恢复了。",
+          "pixels": 8323,
+          "intersection": 8318,
+          "union": 8326,
+          "IoU": 0.999039154
+        },
+        "2292": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8319,
+          "union": 8324,
+          "IoU": 0.999399327
+        },
+        "2293": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8315,
+          "union": 8324,
+          "IoU": 0.998918789
+        },
+        "2294": {
+          "expected": "供电恢复了。",
+          "pixels": 8320,
+          "intersection": 8317,
+          "union": 8324,
+          "IoU": 0.999159058
+        },
+        "2295": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8315,
+          "union": 8324,
+          "IoU": 0.998918789
+        },
+        "2296": {
+          "expected": "供电恢复了。",
+          "pixels": 8318,
+          "intersection": 8316,
+          "union": 8323,
+          "IoU": 0.999158957
+        },
+        "2297": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8317,
+          "union": 8326,
+          "IoU": 0.998919049
+        },
+        "2298": {
+          "expected": "供电恢复了。",
+          "pixels": 8319,
+          "intersection": 8317,
+          "union": 8323,
+          "IoU": 0.999279106
+        },
+        "2299": {
+          "expected": "供电恢复了。",
+          "pixels": 8319,
+          "intersection": 8316,
+          "union": 8324,
+          "IoU": 0.999038924
+        },
+        "2300": {
+          "expected": "供电恢复了。",
+          "pixels": 8322,
+          "intersection": 8321,
+          "union": 8322,
+          "IoU": 0.999879837
+        },
+        "2301": {
+          "expected": null,
+          "pixels": 0
+        },
+        "2302": {
+          "expected": null,
+          "pixels": 0
+        }
+      }
+    }
+  },
+  "resultVerified": true,
+  "scope": "Video packets, clock, physical MOV structure, full PCM, 53 native decoded frames, 2 caption masks. No semantic camera attribution.",
+  "insert": {
+    "sha256": "7622c016d737d2daedb122581f02f2aac44896511c12a7d46a3cd3c05189e703",
+    "bytes": 181270459,
+    "meta": {
+      "format": {
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "2.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "encoder": "Lavf61.7.100"
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 96000,
+          "duration": "2.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "48",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb",
+            "timecode": "00:01:33:20"
+          }
+        },
+        {
+          "index": 1,
+          "codec_type": "data",
+          "codec_tag_string": "tmcd",
+          "codec_tag": "0x64636d74",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "48000/2000",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 96000,
+          "duration": "2.000000",
+          "nb_frames": "1",
+          "extradata_hash": "SHA256:2a662003616867e6b016d28a981ca5739cf49c84f39cd7f71412256623671471",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "TimeCodeHandler",
+            "timecode": "00:01:33:20"
+          }
+        }
+      ],
+      "chapters": []
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": null,
+    "pcmTimingSHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "pcmPackets": 0,
+    "pcmSamplesPerChannel": 0,
+    "physicalLayoutSHA256": "19cb53e61129e16e9980b95d32cc869e966b3c34513831096007f610a29c7e34",
+    "chapterSamplesSHA256": [],
+    "timecodeSample": 2252,
+    "window": {
+      "2252": "6966c2ed80c89b8029251f569dd0908f0ec05b0630ca4880e34e49f8a5be8c23",
+      "2253": "485c8cab53ef8cc8396dc2ff01da054e0af18b4b95619bb965d19cc85cbb9e85",
+      "2254": "d6a6b685f264eb44bff71221830b18f92d7ddaaa0abb7ac60fb169a0b3264303",
+      "2255": "7ae676d3ee447b5f19bd1c4d74d20f26f753b7f7353400553596cf7002d7c4b4",
+      "2256": "5e1c578718fa4bdb1a3d8638a72c67e1c6b03549c1b6555e9838d608f7567c72",
+      "2257": "ae17e7cc92b62671904e541e4a1268fe8b25b4974f5f285356da84c054fd9c3b",
+      "2258": "7cb4a984fa9df83d082b44d556c9a92f05a51da37544e1f63dd3077779e59b6a",
+      "2259": "51007e10b89711d4823ee900d787cfdc2bc1e87174e31aabf6f019c8e832370b",
+      "2260": "196c50b14d24ab68205ca411464893737a561a246c08cffc2ba687dcc5a9b188",
+      "2261": "475794abee1ec90162485a2cee5dfd7c005b58f178dad42e5cd46118747b0896",
+      "2262": "786b8811720f8b2853c3a6f29a6d23b55112d4be80ff6bef17f65b43ade9c050",
+      "2263": "53e92af6baaa91cb68a8ad88f9f031bace2b3e62f627c9cdc97dee46de1a595d",
+      "2264": "617a43a2149ee4789d8901aa1f61077796c37b9e4644e12b5551eb975ba762da",
+      "2265": "2644c6d4379b81d101793213e223f12ec1ef4c46cc506041dfb37b50fd382619",
+      "2266": "fe7319938c1bb2e39a196560195ff1410f37fe66ed10038d6f19a9b97da02078",
+      "2267": "2bf8efb36b3e497d85f66ba101670b6998577a09d6d9c0db0bd6d3371e5d57aa",
+      "2268": "330f0b6c77676bd6983b492fcf29b0d38e3333f53a2c2a60a8208135dfb32150",
+      "2269": "9bf8b026cc4a673427f36f7f1f159781190215fee4ee17a85667432ace9477dc",
+      "2270": "f3e18c2523cd2f5bc0fa38a51f69a8b20a3d96d6cd68a445e6fa215938dcacfe",
+      "2271": "4b8be909e38c1ebd9992e63cbf2139216dcc28a1284abcb1b1a1155c912469c8",
+      "2272": "2d66606617161c0dfe5c46e406850448cac81863df922031354a59dde8b06c19",
+      "2273": "6991f4e887ec0e73b4fe30401dcd90bfa77b597d1c4172f91cb721df154bd5be",
+      "2274": "81268491d67d4bca8170f537b8577bc33e472e7edebc86457a20df420274eb15",
+      "2275": "811d85e5c6198130748512b41382fac5aeae617c05c5714c83f91ba6ea45edf7",
+      "2276": "ecb622826b2a6db242ba650db02d6754d200da17b9e6144ddd67f98ab143db09",
+      "2277": "a0c6f4a86d8a716decc6268c7d93348a9ecbc49399cadb43dca9ce1a577c0edf",
+      "2278": "d9d5533282792947e0af3c22601c47226d48ea213b28a4bf2e29bf71687879bd",
+      "2279": "d98573ce806fd6fff8d905a09ce03ec54ac7335c5d1306bb0909542614e18ae0",
+      "2280": "e1b2f31435df97a6a63c5b299f5180ef71bb316c970aed22d47db36a128233b4",
+      "2281": "79c27c7d738f99f2f528126cecce084a1fe47547c4478a87830adcb4a0660955",
+      "2282": "11208662e6b4b808c245f3ec152a12106ebbf8efdd6b505647ac6be594bb1d03",
+      "2283": "7217a7d4c40cc667b91cb1fbcd58e42d2993faf168bcd3bb3d3c10cfd576819e",
+      "2284": "7bf49e5576b021879fffb2b39205bf3e3bca7e79192dc13547d03e872f905693",
+      "2285": "05bce54bcf5f20f7d01dd0ace08ccb9eee9419b6b62192ba0592c816a95bbf74",
+      "2286": "bb8907b6fb9e353018fe739f7d967dea123aa0afe623d77463b83cc39110d67c",
+      "2287": "1f659a3e5542a3291dbf91c194a4f88e929cf1c0cc921ae6fc91ae01b15baffd",
+      "2288": "a6babd2e8f3600bdce75517311a0e6d3fb7b2b02aa9a194c307275c3a1834927",
+      "2289": "1fd0591faf4426f865399159c66739eee975b42a29ee97a727c56a9d7d9427e3",
+      "2290": "e7617c474cbc14d966dbbb1293a6c9d7d084f4a7da2fc8f6f9daf34ce9c340e6",
+      "2291": "100ef193f8f889f80819d2939c26c070562e5ccedc337bedc852bec0b3e64c56",
+      "2292": "68c13430462bf478fa47e42c22c15f4b704af07a5eb8613e5acb5180b2629029",
+      "2293": "7ae4828b0c8ac05e61bd685ca028eca03916c9cb1eba019bc799e9b0e5150f65",
+      "2294": "a81ac1be10516ca47ae34e63cca37ebf1baf9840c0c1f02dcf55735c130481b1",
+      "2295": "b6497107a0277e03939c0ac656e59d674ea6d116d4f26d597504b174ac7dada9",
+      "2296": "72d854785ed1de60a31f99e8688d49945fa20fbf9273802287d58dc3474b5510",
+      "2297": "a81f25c3b62291beb3a144e5d461435dcc8168d7fa0bcc404a571bc18ccca7b1",
+      "2298": "88250e7dfcdf6f5aea6f3b047353a41d2e626a8a2002308d8cf5fd2bc9da88a4",
+      "2299": "9f1631d0f4c3623c563d478054d3fd2eca495f338af829322a6cd87231c84592"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 96000,
+      "physicalTrackOrder": [
+        "vide",
+        "tmcd"
+      ],
+      "counts": {
+        "vide": 48,
+        "tmcd": 1
+      },
+      "metadataSHA256": "30fd72f19ba8c51938f8026c114e64c3b5504e3415e9546ca86ae1fba596007c"
+    },
+    "videoPackets": 48,
+    "videoDigestListSHA256": "7e1b0e55ae009ebdb95e091743d43fd1d539a76050fa7bf7e58605efef32cced",
+    "videoPacketTimeAndSizeSHA256": "b097d12bd1de5c9111b2bf03c70ebfbb44ebc177fb1fa1d356ddf03186747069",
+    "pcmBlockDigestListSHA256": null
+  },
+  "predictedBytes": 12200236390,
+  "comparison": {
+    "unchangedVideoPackets": 3408,
+    "replacedFromInsertPackets": 48,
+    "nativeDecodedCompared": 53,
+    "unchangedPCMFramesPerChannel": 6912000,
+    "unchangedPCMBlocks": 3456,
+    "unchangedChapters": 11,
+    "sizeDeltaBytes": 1095024,
+    "expectedResultBytes": 12200236390,
+    "allowedHeaderFields": [
+      "mdat.size64",
+      "vide.stsz[2252..2299]",
+      "vide.co64",
+      "soun.co64"
+    ],
+    "rawOutsideIntervalsInclusive": [
+      [
+        0,
+        2251
+      ],
+      [
+        2300,
+        3455
+      ]
+    ],
+    "verifiedResult": true
+  },
+  "result": {
+    "sha256": "d9ec23cf03131794de39e512d5d5fb640350119f1de05c70fc35396a314eb7ac",
+    "bytes": 12200236390,
+    "meta": {
+      "format": {
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "144.000000",
+        "tags": {
+          "major_brand": "qt  ",
+          "minor_version": "512",
+          "compatible_brands": "qt  ",
+          "title": "赤昼 / SOL 1000",
+          "encoder": "Lavf61.7.100",
+          "comment": "Original simulated reconstruction. Sol 1 to Sol 1000."
+        }
+      },
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "prores",
+          "codec_long_name": "Apple ProRes (iCodec Pro)",
+          "profile": "HQ",
+          "codec_type": "video",
+          "codec_tag_string": "apch",
+          "codec_tag": "0x68637061",
+          "width": 3840,
+          "height": 2160,
+          "coded_width": 3840,
+          "coded_height": 2160,
+          "closed_captions": 0,
+          "has_b_frames": 0,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuv422p10le",
+          "level": -99,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "field_order": "progressive",
+          "refs": 1,
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "10",
+          "nb_frames": "3456",
+          "extradata_hash": "SHA256:2c29a41ba97ba967e5874c74c97a8187ee21f037328be65c078514402af623c8",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "VideoHandler",
+            "vendor_id": "FFMP",
+            "encoder": "Lavc61.19.100 prores_videotoolb"
+          }
+        },
+        {
+          "index": 1,
+          "codec_name": "pcm_s24le",
+          "codec_long_name": "PCM signed 24-bit little-endian",
+          "codec_type": "audio",
+          "codec_tag_string": "in24",
+          "codec_tag": "0x34326e69",
+          "sample_fmt": "s32",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 24,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "bits_per_raw_sample": "24",
+          "nb_frames": "6912000",
+          "extradata_hash": "SHA256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "bin_data",
+          "codec_long_name": "binary data",
+          "codec_type": "data",
+          "codec_tag_string": "text",
+          "codec_tag": "0x74786574",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 6912000,
+          "duration": "144.000000",
+          "nb_frames": "11",
+          "extradata_hash": "SHA256:ab38f726afcf355e35e93c151982ef4510e3759aedd6455832a48b8bb111cce5",
+          "disposition": {
+            "default": 0,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "eng",
+            "handler_name": "SubtitleHandler"
+          }
+        }
+      ],
+      "chapters": [
+        {
+          "id": 0,
+          "time_base": "1/48000",
+          "start": 0,
+          "start_time": "0.000000",
+          "end": 768000,
+          "end_time": "16.000000",
+          "tags": {
+            "title": "第一顶帐篷"
+          }
+        },
+        {
+          "id": 1,
+          "time_base": "1/48000",
+          "start": 768000,
+          "start_time": "16.000000",
+          "end": 1440000,
+          "end_time": "30.000000",
+          "tags": {
+            "title": "先耗电的温室"
+          }
+        },
+        {
+          "id": 2,
+          "time_base": "1/48000",
+          "start": 1440000,
+          "start_time": "30.000000",
+          "end": 2448000,
+          "end_time": "51.000000",
+          "tags": {
+            "title": "熔岩管与水罐"
+          }
+        },
+        {
+          "id": 3,
+          "time_base": "1/48000",
+          "start": 2448000,
+          "start_time": "51.000000",
+          "end": 3024000,
+          "end_time": "63.000000",
+          "tags": {
+            "title": "失去阳光"
+          }
+        },
+        {
+          "id": 4,
+          "time_base": "1/48000",
+          "start": 3024000,
+          "start_time": "63.000000",
+          "end": 3744000,
+          "end_time": "78.000000",
+          "tags": {
+            "title": "制氧冗余"
+          }
+        },
+        {
+          "id": 5,
+          "time_base": "1/48000",
+          "start": 3744000,
+          "start_time": "78.000000",
+          "end": 4272000,
+          "end_time": "89.000000",
+          "tags": {
+            "title": "第二发射坪"
+          }
+        },
+        {
+          "id": 6,
+          "time_base": "1/48000",
+          "start": 4272000,
+          "start_time": "89.000000",
+          "end": 5180000,
+          "end_time": "107.916667",
+          "tags": {
+            "title": "六天储电试验"
+          }
+        },
+        {
+          "id": 7,
+          "time_base": "1/48000",
+          "start": 5180000,
+          "start_time": "107.916667",
+          "end": 5656000,
+          "end_time": "117.833333",
+          "tags": {
+            "title": "水回收率"
+          }
+        },
+        {
+          "id": 8,
+          "time_base": "1/48000",
+          "start": 5656000,
+          "start_time": "117.833333",
+          "end": 6096000,
+          "end_time": "127.000000",
+          "tags": {
+            "title": "第二次尘暴"
+          }
+        },
+        {
+          "id": 9,
+          "time_base": "1/48000",
+          "start": 6096000,
+          "start_time": "127.000000",
+          "end": 6528000,
+          "end_time": "136.000000",
+          "tags": {
+            "title": "最后一船"
+          }
+        },
+        {
+          "id": 10,
+          "time_base": "1/48000",
+          "start": 6528000,
+          "start_time": "136.000000",
+          "end": 6912000,
+          "end_time": "144.000000",
+          "tags": {
+            "title": "第 1000 日"
+          }
+        }
+      ]
+    },
+    "videoTimeBase": "1/48000",
+    "pcmSHA256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+    "pcmTimingSHA256": "3689607d03e58f6dd8078122627759be09da4e8460b1be902d6ff8e9a135ea15",
+    "pcmPackets": 6750,
+    "pcmSamplesPerChannel": 6912000,
+    "physicalLayoutSHA256": "a760d45786d9b939b6692df869bd2b9e6300139465d2ac84d8c210e0d152ab22",
+    "chapterSamplesSHA256": [
+      "bdae2627c67287c52cbf0f4d9692382ae58f42eb7c6edd362100d682a2f0c3ab",
+      "86cf244e304581a0b71cef8bc519ffa8571219362ef0482072644ad3eff24b04",
+      "bcbbf38fc4f3df696e11c9ec2ab62dba62e17614d6516e11c81e9ea70f8ca6f8",
+      "ca9e63659c9eca0380d2ed377dbdb4479281f9a6b679eced2f5efdd35380c8ea",
+      "c37392de9bd125810ee0d415e92a13cc2607692cef8cc36bbbc5278ef2d8feec",
+      "e9e5647942e2428ccde6833c1cd425f3f6b51b44dc9173a1b753206c79a7b6d5",
+      "fce7d35e9b142938d0fb0e52ccd8c376f24a7567d7c56e1880d5fee4e30b79b9",
+      "b1e82cc755ffbecc06801dcef686f0deb48294b6fb11e9821786b0a9666d70fe",
+      "54ddf96b36afa00b0139334dacdec5e59f68596c0540ed313de14d8b030e9db9",
+      "ad6732e44c444470b97e218af43dad28c6dde1ef1e0c8b7191b5c2862c501422",
+      "ea10a5cb0dbd36da969b7d388cf127779b3cad9feef892585d5974fa86c7a5b2"
+    ],
+    "timecodeSample": null,
+    "window": {
+      "2250": "7b4375ced041ba3387abef9f96e7c960d22056079bb78c60a2ba8c81d7a00300",
+      "2251": "0e5282e1788be2470c1cd55596003741ef72ad9826d7fc2106a3c3be1a3f2b31",
+      "2252": "6966c2ed80c89b8029251f569dd0908f0ec05b0630ca4880e34e49f8a5be8c23",
+      "2253": "485c8cab53ef8cc8396dc2ff01da054e0af18b4b95619bb965d19cc85cbb9e85",
+      "2254": "d6a6b685f264eb44bff71221830b18f92d7ddaaa0abb7ac60fb169a0b3264303",
+      "2255": "7ae676d3ee447b5f19bd1c4d74d20f26f753b7f7353400553596cf7002d7c4b4",
+      "2256": "5e1c578718fa4bdb1a3d8638a72c67e1c6b03549c1b6555e9838d608f7567c72",
+      "2257": "ae17e7cc92b62671904e541e4a1268fe8b25b4974f5f285356da84c054fd9c3b",
+      "2258": "7cb4a984fa9df83d082b44d556c9a92f05a51da37544e1f63dd3077779e59b6a",
+      "2259": "51007e10b89711d4823ee900d787cfdc2bc1e87174e31aabf6f019c8e832370b",
+      "2260": "196c50b14d24ab68205ca411464893737a561a246c08cffc2ba687dcc5a9b188",
+      "2261": "475794abee1ec90162485a2cee5dfd7c005b58f178dad42e5cd46118747b0896",
+      "2262": "786b8811720f8b2853c3a6f29a6d23b55112d4be80ff6bef17f65b43ade9c050",
+      "2263": "53e92af6baaa91cb68a8ad88f9f031bace2b3e62f627c9cdc97dee46de1a595d",
+      "2264": "617a43a2149ee4789d8901aa1f61077796c37b9e4644e12b5551eb975ba762da",
+      "2265": "2644c6d4379b81d101793213e223f12ec1ef4c46cc506041dfb37b50fd382619",
+      "2266": "fe7319938c1bb2e39a196560195ff1410f37fe66ed10038d6f19a9b97da02078",
+      "2267": "2bf8efb36b3e497d85f66ba101670b6998577a09d6d9c0db0bd6d3371e5d57aa",
+      "2268": "330f0b6c77676bd6983b492fcf29b0d38e3333f53a2c2a60a8208135dfb32150",
+      "2269": "9bf8b026cc4a673427f36f7f1f159781190215fee4ee17a85667432ace9477dc",
+      "2270": "f3e18c2523cd2f5bc0fa38a51f69a8b20a3d96d6cd68a445e6fa215938dcacfe",
+      "2271": "4b8be909e38c1ebd9992e63cbf2139216dcc28a1284abcb1b1a1155c912469c8",
+      "2272": "2d66606617161c0dfe5c46e406850448cac81863df922031354a59dde8b06c19",
+      "2273": "6991f4e887ec0e73b4fe30401dcd90bfa77b597d1c4172f91cb721df154bd5be",
+      "2274": "81268491d67d4bca8170f537b8577bc33e472e7edebc86457a20df420274eb15",
+      "2275": "811d85e5c6198130748512b41382fac5aeae617c05c5714c83f91ba6ea45edf7",
+      "2276": "ecb622826b2a6db242ba650db02d6754d200da17b9e6144ddd67f98ab143db09",
+      "2277": "a0c6f4a86d8a716decc6268c7d93348a9ecbc49399cadb43dca9ce1a577c0edf",
+      "2278": "d9d5533282792947e0af3c22601c47226d48ea213b28a4bf2e29bf71687879bd",
+      "2279": "d98573ce806fd6fff8d905a09ce03ec54ac7335c5d1306bb0909542614e18ae0",
+      "2280": "e1b2f31435df97a6a63c5b299f5180ef71bb316c970aed22d47db36a128233b4",
+      "2281": "79c27c7d738f99f2f528126cecce084a1fe47547c4478a87830adcb4a0660955",
+      "2282": "11208662e6b4b808c245f3ec152a12106ebbf8efdd6b505647ac6be594bb1d03",
+      "2283": "7217a7d4c40cc667b91cb1fbcd58e42d2993faf168bcd3bb3d3c10cfd576819e",
+      "2284": "7bf49e5576b021879fffb2b39205bf3e3bca7e79192dc13547d03e872f905693",
+      "2285": "05bce54bcf5f20f7d01dd0ace08ccb9eee9419b6b62192ba0592c816a95bbf74",
+      "2286": "bb8907b6fb9e353018fe739f7d967dea123aa0afe623d77463b83cc39110d67c",
+      "2287": "1f659a3e5542a3291dbf91c194a4f88e929cf1c0cc921ae6fc91ae01b15baffd",
+      "2288": "a6babd2e8f3600bdce75517311a0e6d3fb7b2b02aa9a194c307275c3a1834927",
+      "2289": "1fd0591faf4426f865399159c66739eee975b42a29ee97a727c56a9d7d9427e3",
+      "2290": "e7617c474cbc14d966dbbb1293a6c9d7d084f4a7da2fc8f6f9daf34ce9c340e6",
+      "2291": "100ef193f8f889f80819d2939c26c070562e5ccedc337bedc852bec0b3e64c56",
+      "2292": "68c13430462bf478fa47e42c22c15f4b704af07a5eb8613e5acb5180b2629029",
+      "2293": "7ae4828b0c8ac05e61bd685ca028eca03916c9cb1eba019bc799e9b0e5150f65",
+      "2294": "a81ac1be10516ca47ae34e63cca37ebf1baf9840c0c1f02dcf55735c130481b1",
+      "2295": "b6497107a0277e03939c0ac656e59d674ea6d116d4f26d597504b174ac7dada9",
+      "2296": "72d854785ed1de60a31f99e8688d49945fa20fbf9273802287d58dc3474b5510",
+      "2297": "a81f25c3b62291beb3a144e5d461435dcc8168d7fa0bcc404a571bc18ccca7b1",
+      "2298": "88250e7dfcdf6f5aea6f3b047353a41d2e626a8a2002308d8cf5fd2bc9da88a4",
+      "2299": "9f1631d0f4c3623c563d478054d3fd2eca495f338af829322a6cd87231c84592",
+      "2300": "72e29ab886b3c09df5f4b2477aa67472531b82d7fd5fc2257a85f8b7df1efed5",
+      "2301": "6cb7e012ecba82f83e52e695c465dab0d3f6afd981b6d92af70f10e2f343d540",
+      "2302": "fae7abf27a0aaa8668b3041b6f61e1938c63e97ae4edc46e209846f99f172525"
+    },
+    "mov": {
+      "movieHz": 48000,
+      "ticks": 6912000,
+      "physicalTrackOrder": [
+        "vide",
+        "soun",
+        "text"
+      ],
+      "counts": {
+        "vide": 3456,
+        "soun": 6912000,
+        "text": 11
+      },
+      "metadataSHA256": "b31720df303a2ebc7aecf67504acb295265df2ebcf2b7826615a03be6bf6708d",
+      "headerBytes": 57597,
+      "maskedHeaderSHA256": "8c62b584d7162ee94efbea29e68e46793d1cbfa39665e7b030597bfda0d1658d",
+      "sequenceSHA256": "cb2b72bd6a7b58045dd87b9ea559a172c2de721beb69a052ddc81547858ad0e8"
+    },
+    "videoPackets": 3456,
+    "videoDigestListSHA256": "fe1861eb17ea1a0e113beff1df81f27df86f1c017da0bd510c8d430a389f2412",
+    "videoPacketTimeAndSizeSHA256": "1d54da944127811ae2eb987fb1ae54cacf52de363d766b4b8fdca0169db2b0ac",
+    "pcmBlockDigestListSHA256": "aab4d6f9f9003d34295b6b47118c3c4c2f7353333ee309aa02bbad0a9ebd69c1"
+  },
+  "negativeTests": {
+    "rejected": 29,
+    "controls": [
+      {
+        "alteration": "144 s plus one millisecond",
+        "rejectedBy": "container origin/duration"
+      },
+      {
+        "alteration": "display primaries",
+        "rejectedBy": "video.color_primaries differs"
+      },
+      {
+        "alteration": "4:2:0",
+        "rejectedBy": "video.pix_fmt differs"
+      },
+      {
+        "alteration": "additional track",
+        "rejectedBy": "stream count/order"
+      },
+      {
+        "alteration": "inserted timecode tag",
+        "rejectedBy": "new timecode"
+      },
+      {
+        "alteration": "chapter 7 starts one frame late",
+        "rejectedBy": "chapter 6"
+      },
+      {
+        "alteration": "16-bit PCM",
+        "rejectedBy": "audio.bits_per_sample differs"
+      },
+      {
+        "alteration": "delay PCM one sample",
+        "rejectedBy": "audio.start_pts differs"
+      },
+      {
+        "alteration": "change one PTS tick",
+        "rejectedBy": "video clock f2300"
+      },
+      {
+        "alteration": "wrong PCM digest",
+        "rejectedBy": "PCM payload changed"
+      },
+      {
+        "alteration": "repeat a 2,000-sample block",
+        "rejectedBy": "PCM alignment changed"
+      },
+      {
+        "alteration": "nonmutable MOV header field",
+        "rejectedBy": "MOV header or physical sample order changed"
+      },
+      {
+        "alteration": "changed chapter payload",
+        "rejectedBy": "chapter payload changed"
+      },
+      {
+        "alteration": "carry caption into silence",
+        "rejectedBy": "unexpected subtitle or bright background f2256"
+      },
+      {
+        "alteration": "caption starts one frame late",
+        "rejectedBy": "missing subtitle f2266"
+      },
+      {
+        "alteration": "wrong glyphs at restoration",
+        "rejectedBy": "unexpected caption mask f2266"
+      },
+      {
+        "alteration": "flip one bit in original stts bytes",
+        "rejectedBy": "duration table vide"
+      },
+      {
+        "alteration": "flip one bit in original ProRes primaries byte",
+        "rejectedBy": "ProRes header BT.709 mismatch f0"
+      },
+      {
+        "alteration": "corrupt actual icpf marker",
+        "rejectedBy": "invalid ProRes frame 0"
+      },
+      {
+        "alteration": "insert carries sound",
+        "rejectedBy": "insert has auxiliary or audio track"
+      },
+      {
+        "alteration": "insert tmcd late",
+        "rejectedBy": "insert must carry original-position tmcd"
+      },
+      {
+        "alteration": "insert off by one frame",
+        "rejectedBy": "incorrect insert stream"
+      },
+      {
+        "alteration": "replace unexpected packet f2251",
+        "rejectedBy": "outside changed f2251"
+      },
+      {
+        "alteration": "replace unexpected packet f2252",
+        "rejectedBy": "insert mismatch f2252"
+      },
+      {
+        "alteration": "replace unexpected packet f2299",
+        "rejectedBy": "insert mismatch f2299"
+      },
+      {
+        "alteration": "replace unexpected packet f2300",
+        "rejectedBy": "outside changed f2300"
+      },
+      {
+        "alteration": "co64 drifts by one byte",
+        "rejectedBy": "unexplained sample relocation f2299"
+      },
+      {
+        "alteration": "decode drifts over cut",
+        "rejectedBy": "decoded image mismatch f2300"
+      },
+      {
+        "alteration": "one trailing byte",
+        "rejectedBy": "unexpected total byte count"
+      }
+    ],
+    "scope": "In-memory record changes and selected raw byte mutations only. No derived movies."
+  },
+  "ledger": {
+    "sha256": "e0437d46f6b0f2669192a777c8f7cb344e93d36ac150440f5ee268207fd9f32f",
+    "rows": 3456,
+    "encoding": "UTF-8",
+    "saved": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:20:23.245+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "../../work/staging/finish-p10/review/SOL1000-P07-clean/remount.py",
+    "clean",
+    "../赤昼-4K剪辑底片.mov",
+    "../赤昼-4K换镜底片.mov",
+    "--verify"
+  ],
+  "diskFreeStart": 92030996480,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:20:35.475+00:00",
+  "elapsedSeconds": 12.211179,
+  "userCpuSeconds": 8.021093,
+  "systemCpuSeconds": 3.47019,
+  "wait4PeakRssBytes": 36126720,
+  "sampledTreeRssBytes": 36077568,
+  "samples": 6,
+  "diskFreeStop": 91939999744
+}

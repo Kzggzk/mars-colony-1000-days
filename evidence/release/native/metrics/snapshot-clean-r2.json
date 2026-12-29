@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:13:17.703+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "post/guide/native/inspect4k.py",
+    "clean",
+    "--original",
+    "../赤昼-4K剪辑底片.mov",
+    "--result",
+    "../赤昼-4K换镜底片.mov",
+    "--out",
+    "../../work/staging/finish-p10/stills-clean-r2"
+  ],
+  "diskFreeStart": 98743427072,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:13:30.140+00:00",
+  "elapsedSeconds": 12.436914,
+  "userCpuSeconds": 18.080766,
+  "systemCpuSeconds": 2.086167,
+  "wait4PeakRssBytes": 820117504,
+  "sampledTreeRssBytes": 779272192,
+  "samples": 6,
+  "diskFreeStop": 98674704384
+}

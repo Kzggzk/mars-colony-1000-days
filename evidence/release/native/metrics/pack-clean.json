@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:19:45.740+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "post/guide/native/supplement.py",
+    "clean",
+    "--insert",
+    "../../work/technical/native-pickup/run/Pickup-4K.mov",
+    "--viewer",
+    "../../work/staging/finish-p10/contact-v2/clean.html",
+    "--output",
+    "../../work/staging/finish-p10/packet/red-day-native-clean.zip"
+  ],
+  "diskFreeStart": 92897099776,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:19:49.251+00:00",
+  "elapsedSeconds": 3.510935,
+  "userCpuSeconds": 3.303743,
+  "systemCpuSeconds": 0.093552,
+  "wait4PeakRssBytes": 674136064,
+  "sampledTreeRssBytes": 406683648,
+  "samples": 2,
+  "diskFreeStop": 92657496064
+}

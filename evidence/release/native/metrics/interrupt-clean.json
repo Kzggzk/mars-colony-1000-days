@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-29T05:25:45.542+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-IBS",
+    "../../work/staging/finish-p10/exercise.py"
+  ],
+  "diskFreeStart": 89048154112,
+  "exit": 0,
+  "utcStop": "2026-12-29T05:27:10.793+00:00",
+  "elapsedSeconds": 85.249912,
+  "userCpuSeconds": 61.617345,
+  "systemCpuSeconds": 17.123294,
+  "wait4PeakRssBytes": 35667968,
+  "sampledTreeRssBytes": 87801856,
+  "samples": 42,
+  "diskFreeStop": 75739627520
+}
