@@ -1,0 +1,77 @@
+{
+  "package": "hash-wasm",
+  "version": "4.13.0",
+  "license": "MIT",
+  "runtimeDependencies": {},
+  "registry": "https://registry.npmjs.org/hash-wasm/4.13.0",
+  "repository": "https://github.com/Daninet/hash-wasm",
+  "commit": "867bb9764fbff6dc4808a54f40e3249f474678f9",
+  "sources": [
+    "https://github.com/Daninet/hash-wasm/blob/867bb9764fbff6dc4808a54f40e3249f474678f9/LICENSE",
+    "https://github.com/Daninet/hash-wasm/blob/867bb9764fbff6dc4808a54f40e3249f474678f9/src/sha256.c",
+    "https://github.com/Daninet/hash-wasm/blob/867bb9764fbff6dc4808a54f40e3249f474678f9/lib/sha256.ts"
+  ],
+  "published": "2026-11-07T15:04:18.613Z",
+  "tarball": {
+    "url": "https://registry.npmjs.org/hash-wasm/-/hash-wasm-4.13.0.tgz",
+    "bytes": 541317,
+    "sha256": "237a2735a3bb8725603a797fea1ba3e455d70e11f338518a65d42dab60182b68",
+    "integrity": "sha512-GrWl7wsV46fKIXQZB5ebskLZLAmKL6d9RS0fspCxDeQyjoNu1AfTJTMLPOJyfzaQm0ldFiwFN21/w+sE/kgEFQ==",
+    "matchesRegistry": true
+  },
+  "installedScripts": false,
+  "verifiedAgainstRawSources": {
+    "src/hash-wasm.h": "dea4e445cc329c6a627bcc952d5a41788b938fd93e8d8a62bf08f7f4c0b8ea31",
+    "lib/sha256.ts": "1ebcefa62681b42cfdfaf74160ac8e984dfc3576b2c34bc810437c278a107357",
+    "lib/WASMInterface.ts": "622a5207057e0d08083feb47c266df2600edd6d57750909dec8d2489e5124bc9"
+  },
+  "embeddedWasm": {
+    "bytes": 9560,
+    "sha256": "7ad88dae37c322722a047435058ffc5e4f3315762c7114dfa740e5db6b474c87",
+    "imports": []
+  },
+  "files": {
+    "LICENSE": {
+      "bytes": 1630,
+      "sha256": "c14dea172f72f2714284a0ac2ab1b00b5352a01409d58255a46227ffc541debd"
+    },
+    "dist/sha256.umd.min.js": {
+      "bytes": 18419,
+      "sha256": "0ab0ba5a8242ca02d4403e08a60b9308cb7322a175c3a5c3071c595fad1e65de"
+    },
+    "src/sha256.c": {
+      "bytes": 9721,
+      "sha256": "50e43ac5681fc2d95d54194e8f42859c5877d9919ae38d723d535eb462b2c855"
+    },
+    "src/hash-wasm.h": {
+      "bytes": 2927,
+      "sha256": "dea4e445cc329c6a627bcc952d5a41788b938fd93e8d8a62bf08f7f4c0b8ea31"
+    },
+    "lib/sha256.ts": {
+      "bytes": 1445,
+      "sha256": "1ebcefa62681b42cfdfaf74160ac8e984dfc3576b2c34bc810437c278a107357"
+    },
+    "lib/WASMInterface.ts": {
+      "bytes": 8506,
+      "sha256": "622a5207057e0d08083feb47c266df2600edd6d57750909dec8d2489e5124bc9"
+    },
+    "lib/mutex.ts": {
+      "bytes": 459,
+      "sha256": "1e75ef57d7417e6d04054e911045f70e5d784985a21d9e779e9aa1b797b79cf6"
+    },
+    "lib/util.ts": {
+      "bytes": 4996,
+      "sha256": "f7702a192ff1bf5206f5394ef7d780324a69a5b1efbbaea11b019b1baed11dd1"
+    }
+  },
+  "localSHA256": {
+    "bridge.js": "e7866a0b93b3247a22943767794496ab47f27d47eb3cdb4e0010593d51433611",
+    "build.py": "000baad5f284561b3443c7ee46970d13f8dca3ab025881feb8b7d5d86e6ceb76",
+    "check.mjs": "eb4a10b776507bdb81d4c1368549935b4bbcc05d4a4ec5d41ae8f85afe7b6da7",
+    "checks.json": "f4e4497d1540002b6dc0e4fcc1d6d03d7e4d1f02b80a330713a4670964a6e703",
+    "vendor/LICENSE.txt": "c14dea172f72f2714284a0ac2ab1b00b5352a01409d58255a46227ffc541debd",
+    "vendor/SHA256-C-LICENSE.txt": "a26eb88ba874fcfd93eaaeb7cf0ff7a2284f336f795de2fc57aa2880355e053a",
+    "vendor/sha256.umd.min.js": "0ab0ba5a8242ca02d4403e08a60b9308cb7322a175c3a5c3071c595fad1e65de",
+    "worker.js": "be0819cf7af9ec21b55b25fe6d7cb42eb8ed5c70fc8a341989d483b258492833"
+  }
+}

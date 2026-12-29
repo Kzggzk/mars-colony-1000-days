@@ -1,0 +1,418 @@
+{
+  "viewport": [
+    1440,
+    960
+  ],
+  "touchEmulation": false,
+  "offline": true,
+  "portalSHA256": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+  "actions": [
+    "汇报",
+    "播放汇报",
+    "逐镜查证",
+    "再晚 1 日",
+    "查本项依据",
+    "本地原文",
+    "回到影片",
+    "在 3D 里看这一帧",
+    "播放 3D",
+    "暂停 3D",
+    "只改 1 项试试",
+    "最迟 644",
+    "原版 637",
+    "查第 636 日收支"
+  ],
+  "httpRequests": 0,
+  "errors": [],
+  "evidence": [
+    {
+      "key": "opening",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "0",
+      "video": {
+        "time": 0,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 0,
+        "decodedFrames": 0
+      },
+      "visibleSignals": [
+        "逐镜查证",
+        "汇报",
+        "正片"
+      ]
+    },
+    {
+      "key": "at1",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "29",
+      "video": {
+        "time": 1.198433,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 50922,
+        "decodedFrames": 33
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "at9",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "221",
+      "video": {
+        "time": 9.197904,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 334229,
+        "decodedFrames": 225
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "at16",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "388",
+      "video": {
+        "time": 16.198617,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 587423,
+        "decodedFrames": 393
+      },
+      "visibleSignals": [],
+      "capture": "desktop-at16.jpg",
+      "imageSHA256": "25c4fee16dcefe04b45356c32a444b936715a057451967c6d366b6bcbeab8c42"
+    },
+    {
+      "key": "at22",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "533",
+      "video": {
+        "time": 22.198584,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 803939,
+        "decodedFrames": 537
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "end",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 1440,
+      "frame": "719",
+      "video": {
+        "time": 30,
+        "duration": 30,
+        "paused": true,
+        "ended": true,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 1049747,
+        "decodedFrames": 720
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "cue",
+      "file": "index.html",
+      "hash": "#points",
+      "scrollWidth": 1440,
+      "frame": "2252",
+      "video": {
+        "time": 93.837499,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 22715,
+        "decodedFrames": 12
+      },
+      "visibleSignals": [
+        "01:33:20",
+        "f2252",
+        "少 756.424 kWh",
+        "SOL 0636"
+      ],
+      "capture": "desktop-cue.jpg",
+      "imageSHA256": "9222612e1c982c2ebe0602a550ebf1fd18dab19b84b7797b2dbc2d7d04dd95ef"
+    },
+    {
+      "key": "proof",
+      "file": "index.html",
+      "hash": "#points",
+      "scrollWidth": 1440,
+      "frame": "2252",
+      "video": {
+        "time": 93.837499,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 22715,
+        "decodedFrames": 12
+      },
+      "visibleSignals": [
+        "工程记录原文",
+        "本地原文",
+        "第 636 日收支",
+        "756.4238968"
+      ],
+      "capture": "desktop-proof.jpg",
+      "imageSHA256": "0489f10403c6e49aa88f0b38e0269d1f82e68b64dcba5b8ad237fc9d765e1e0a"
+    },
+    {
+      "key": "original",
+      "file": "LAB-GUIDE.md",
+      "hash": "",
+      "scrollWidth": 1440,
+      "visibleSignals": [
+        "756.4238968"
+      ]
+    },
+    {
+      "key": "same3d",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#frame=2252",
+      "scrollWidth": 1440,
+      "frame": "2252",
+      "visibleSignals": [
+        "00:01:33:20",
+        "E13",
+        "5,302.8",
+        "退出正片"
+      ],
+      "capture": "desktop-same3d.jpg",
+      "imageSHA256": "5e1eaac53305618d928b29cba78a1f98807413ae48865b0b7785eaacfd487724"
+    },
+    {
+      "key": "moving",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#frame=2252",
+      "scrollWidth": 1440,
+      "frame": "2258",
+      "visibleSignals": []
+    },
+    {
+      "key": "counter",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E13=645&sol=644&span=focus",
+      "scrollWidth": 1440,
+      "param": "645",
+      "visibleSignals": [
+        "第 644 日首次缺电",
+        "756.424"
+      ],
+      "capture": "desktop-counter.jpg",
+      "imageSHA256": "938d141162782ec4e2faa5241130049be9a3d9ce26e0037a17244cc9b8ef9fb0"
+    },
+    {
+      "key": "limit",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E13=644&sol=643&span=focus",
+      "scrollWidth": 1440,
+      "param": "644",
+      "visibleSignals": [
+        "千日满供",
+        "最迟第 644 日恢复供电",
+        "69.624"
+      ],
+      "capture": "desktop-limit.jpg",
+      "imageSHA256": "2c9fd98a98f8c2b2375defb869225e0a7f67b801a17e1d1c7df553e14e4d23f8"
+    },
+    {
+      "key": "restore",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E13=637&sol=636&span=focus",
+      "scrollWidth": 1440,
+      "param": "637",
+      "visibleSignals": [
+        "千日满供",
+        "比最迟恢复日早 7 日",
+        "5,302.755"
+      ],
+      "capture": "desktop-restore.jpg",
+      "imageSHA256": "f2742e2d53ab1b834c6b8a387d3d1ce71962f4ee3b816303273f267a7475907f"
+    },
+    {
+      "key": "ledger",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#sol=636&tab=life&loop=energy",
+      "scrollWidth": 1440,
+      "frame": "2248",
+      "visibleSignals": [
+        "储电日账",
+        "Sol 636",
+        "5,302.7555",
+        "3,850.7871",
+        "4,566.9945"
+      ],
+      "capture": "desktop-ledger.jpg",
+      "imageSHA256": "ef6c4ca11aed61d8bf842197cdbd8c520c4e8fa025ea6a158679c1e14365be89"
+    }
+  ],
+  "verifications": [
+    {
+      "name": "opening text",
+      "ok": true
+    },
+    {
+      "name": "brief playback 1",
+      "ok": true
+    },
+    {
+      "name": "brief playback 9",
+      "ok": true
+    },
+    {
+      "name": "brief playback 16",
+      "ok": true
+    },
+    {
+      "name": "brief playback 22",
+      "ok": true
+    },
+    {
+      "name": "played to natural end",
+      "ok": true
+    },
+    {
+      "name": "cue text",
+      "ok": true
+    },
+    {
+      "name": "film time and frame",
+      "ok": true
+    },
+    {
+      "name": "proof text",
+      "ok": true
+    },
+    {
+      "name": "original text",
+      "ok": true
+    },
+    {
+      "name": "original file, indicated hash, exact lines",
+      "ok": true
+    },
+    {
+      "name": "same3d text",
+      "ok": true
+    },
+    {
+      "name": "3D film scrub and frame deep link",
+      "ok": true
+    },
+    {
+      "name": "3D playback advanced",
+      "ok": true
+    },
+    {
+      "name": "counter text",
+      "ok": true
+    },
+    {
+      "name": "input counter",
+      "ok": true
+    },
+    {
+      "name": "limit text",
+      "ok": true
+    },
+    {
+      "name": "input limit",
+      "ok": true
+    },
+    {
+      "name": "restore text",
+      "ok": true
+    },
+    {
+      "name": "input restore",
+      "ok": true
+    },
+    {
+      "name": "ledger text",
+      "ok": true
+    },
+    {
+      "name": "actual day ledger",
+      "ok": true
+    },
+    {
+      "name": "no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "no HTTP request and no page exception",
+      "ok": true
+    }
+  ],
+  "chromeMajor": "159",
+  "resources": {
+    "localRecord": {
+      "rel": "research/analysis/LAB-GUIDE.md",
+      "bytes": 9861,
+      "sha256": "e89c8d4b98811b3eb8272f0d4c7887161665da27798d8dad8b3191871be8686f",
+      "lines": [
+        3
+      ]
+    },
+    "csv": {
+      "rel": "research/data/ledger.csv",
+      "bytes": 674903,
+      "sha256": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642"
+    },
+    "sheet": {
+      "rel": "research/analysis/SOL-1000.ods",
+      "bytes": 1543229,
+      "sha256": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a"
+    }
+  },
+  "completed": true
+}

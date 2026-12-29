@@ -32,4 +32,5 @@
 |P07 · 04ad971|解包复印两组 3,456 帧，先交 4K 有字与手机竖版。无字版见 P08 独立复印。13 个查证项、4,176 个时标、12 组故障注入。便携包 449 项|[全长复建](evidence/release/archive/rebuild-full.json) · [导览](evidence/release/guide/findings.md) · [编辑](post/editorial/recipes) · 转完整归档与异地下载校验|
 |P08 · 613cb53|分两次复印，3 部与原片逐字节一致。修复独立抽帧、样例重建及跨剪点的证据日。重装带断点续传的交接包。|[复印](evidence/release/restore/replicas.json) · [便携包复验](evidence/release/restore/reader/notes.md) · [故障恢复](evidence/release/restore/recovery-reader/README.md) · [单命令](evidence/release/restore/verification.json) · 转发布下载和档案终审|
 |P09 · dc8e91f|从独立下载的 Git 树重制 P08 源码 ZIP。补入第 600 项。接片示例 48 帧，原始画面保留 3,408 帧。复算、9 项破坏测试、96 帧比较及窄屏均复验|[交付核验](evidence/release/delivery) · [接片步骤](post/guide/handoff) · 转 4K 回套与公开取件复核|
-|P10|P07 环绕由相机记录重绘原生 4K。有字和无字各一部换镜长片。实测 2 条 Blender 时间线、两版接点、真实中断及续写|[换镜与原片比对](evidence/release/native/README.md) · [工具与重建](post/guide/native/README.md) · 转远端全量收件和匿名下载|
+|P10 · 07b7d83|P07 环绕由相机记录重绘原生 4K。有字和无字各一部换镜长片。实测 2 条 Blender 时间线、两版接点、真实中断及续写|[换镜与原片比对](evidence/release/native/README.md) · [工具与重建](post/guide/native/README.md) · 转远端全量收件和匿名下载|
+|P11|核收 600 项加总表。两份 HTML 各查 8 组 28 种选择、15 个收件用例。独立读者从跨网取回的 ZIP 复看供电和干粮|[收件记录](evidence/release/receipt/README.md) · [离线工具](docs/赤昼-收件单.html) · 转全量文件回读与公开取件|

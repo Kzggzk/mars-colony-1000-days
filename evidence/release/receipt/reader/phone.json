@@ -1,0 +1,439 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "touchEmulation": true,
+  "offline": true,
+  "portalSHA256": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+  "actions": [
+    "汇报",
+    "播放汇报",
+    "逐镜查证",
+    "撤掉这船粮",
+    "查本项依据",
+    "本地原文",
+    "回到影片",
+    "在 3D 里看这一帧",
+    "播放 3D",
+    "暂停 3D",
+    "只改 1 项试试",
+    "最低 476 kg",
+    "少 1 kg",
+    "原版",
+    "查第 872 日收支"
+  ],
+  "httpRequests": 0,
+  "errors": [],
+  "evidence": [
+    {
+      "key": "opening",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "0",
+      "video": {
+        "time": 0,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 0,
+        "decodedFrames": 0
+      },
+      "visibleSignals": [
+        "逐镜查证",
+        "汇报",
+        "正片"
+      ]
+    },
+    {
+      "key": "at1",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "28",
+      "video": {
+        "time": 1.197449,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 50922,
+        "decodedFrames": 32
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "at9",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "220",
+      "video": {
+        "time": 9.196921,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 334229,
+        "decodedFrames": 224
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "at16",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "388",
+      "video": {
+        "time": 16.196064,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 586732,
+        "decodedFrames": 392
+      },
+      "visibleSignals": [],
+      "capture": "phone-at16.jpg",
+      "imageSHA256": "8613113e0e50136ae67e958375c19c1318824fd6ce4d6392ee705a9bcbb151a9"
+    },
+    {
+      "key": "at22",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "532",
+      "video": {
+        "time": 22.19761,
+        "duration": 30,
+        "paused": false,
+        "ended": false,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 803939,
+        "decodedFrames": 536
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "end",
+      "file": "index.html",
+      "hash": "",
+      "scrollWidth": 390,
+      "frame": "719",
+      "video": {
+        "time": 30,
+        "duration": 30,
+        "paused": true,
+        "ended": true,
+        "muted": false,
+        "width": 1920,
+        "height": 1080,
+        "error": null,
+        "decodedAudio": 1049747,
+        "decodedFrames": 720
+      },
+      "visibleSignals": []
+    },
+    {
+      "key": "cue",
+      "file": "index.html",
+      "hash": "#points",
+      "scrollWidth": 390,
+      "frame": "2750",
+      "video": {
+        "time": 114.587499,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 33579,
+        "decodedFrames": 19
+      },
+      "visibleSignals": [
+        "01:54:14",
+        "f2750",
+        "第 958 日首次缺粮",
+        "SOL 0872"
+      ],
+      "capture": "phone-cue.jpg",
+      "imageSHA256": "31d9aa8423f34c425819a84e03fc1c39976c066e8e0e89ae6afd4cc477c70b9c"
+    },
+    {
+      "key": "proof",
+      "file": "index.html",
+      "hash": "#points",
+      "scrollWidth": 390,
+      "frame": "2750",
+      "video": {
+        "time": 114.587499,
+        "duration": 144,
+        "paused": true,
+        "ended": false,
+        "muted": false,
+        "width": 1280,
+        "height": 720,
+        "error": null,
+        "decodedAudio": 33579,
+        "decodedFrames": 19
+      },
+      "visibleSignals": [
+        "工程记录原文",
+        "本地原文",
+        "第 872 日收支",
+        "475.708"
+      ],
+      "capture": "phone-proof.jpg",
+      "imageSHA256": "1afd8e58a690a2d19a6df4f009e1308802e0bcd84a70e4073ee69ae7b1b0b724"
+    },
+    {
+      "key": "original",
+      "file": "arrival-margin.md",
+      "hash": "",
+      "scrollWidth": 980,
+      "visibleSignals": [
+        "475.708"
+      ]
+    },
+    {
+      "key": "same3d",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#frame=2750",
+      "scrollWidth": 390,
+      "frame": "2750",
+      "visibleSignals": [
+        "00:01:54:14",
+        "E16",
+        "11,061.01",
+        "退出正片"
+      ],
+      "capture": "phone-same3d.jpg",
+      "imageSHA256": "d05ad4f0eb6bd563eecbcbd8c3cd617e1b81ec873812a92ed31c900b4d754fb8"
+    },
+    {
+      "key": "moving",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#frame=2750",
+      "scrollWidth": 390,
+      "frame": "2756",
+      "visibleSignals": []
+    },
+    {
+      "key": "counter",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E16=0&sol=958&span=focus",
+      "scrollWidth": 390,
+      "param": "0",
+      "visibleSignals": [
+        "第 958 日首次缺粮",
+        "27.228",
+        "475.708",
+        "第 872 日"
+      ],
+      "capture": "phone-counter.jpg",
+      "imageSHA256": "762f2f291485f57a7263f759010ef1ad83a1111068a2514d6454786122162c54"
+    },
+    {
+      "key": "limit",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E16=476&sol=966&span=focus",
+      "scrollWidth": 390,
+      "param": "476",
+      "visibleSignals": [
+        "千日满供"
+      ],
+      "capture": "phone-limit.jpg",
+      "imageSHA256": "19d966ec0b70734939baa6f9dddf10e96cc448f377303b3f92e850d259409d22"
+    },
+    {
+      "key": "minus",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E16=475&sol=966&span=focus",
+      "scrollWidth": 390,
+      "param": "475",
+      "visibleSignals": [
+        "出现欠供",
+        "第 966 日"
+      ],
+      "capture": "phone-minus.jpg",
+      "imageSHA256": "613571af9524f09d404991e5c4c8ef857417a6f6796ed6faf9168b3008d9788a"
+    },
+    {
+      "key": "restore",
+      "file": "赤昼-决策实验台.html",
+      "hash": "#E16=6100&sol=966&span=focus",
+      "scrollWidth": 390,
+      "param": "6100",
+      "visibleSignals": [
+        "千日满供"
+      ],
+      "capture": "phone-restore.jpg",
+      "imageSHA256": "d1d47650885d44067ed17b3a2b5c5b90c9db8fe98d65d3455d87151d60c83899"
+    },
+    {
+      "key": "ledger",
+      "file": "赤昼-离线演示器.html",
+      "hash": "#sol=872&tab=life&loop=food",
+      "scrollWidth": 390,
+      "frame": "2713",
+      "visibleSignals": [
+        "干粮日账",
+        "Sol 872",
+        "6,100.0000",
+        "11,061.0143"
+      ],
+      "capture": "phone-ledger.jpg",
+      "imageSHA256": "09d32a335c5aa3ae661d3bc1a2b7cad604cfe2827ee71a47ce917c8ee4e15a87"
+    }
+  ],
+  "verifications": [
+    {
+      "name": "opening text",
+      "ok": true
+    },
+    {
+      "name": "brief playback 1",
+      "ok": true
+    },
+    {
+      "name": "brief playback 9",
+      "ok": true
+    },
+    {
+      "name": "brief playback 16",
+      "ok": true
+    },
+    {
+      "name": "brief playback 22",
+      "ok": true
+    },
+    {
+      "name": "played to natural end",
+      "ok": true
+    },
+    {
+      "name": "cue text",
+      "ok": true
+    },
+    {
+      "name": "film time and frame",
+      "ok": true
+    },
+    {
+      "name": "proof text",
+      "ok": true
+    },
+    {
+      "name": "original text",
+      "ok": true
+    },
+    {
+      "name": "original file, indicated hash, exact lines",
+      "ok": true
+    },
+    {
+      "name": "same3d text",
+      "ok": true
+    },
+    {
+      "name": "3D film scrub and frame deep link",
+      "ok": true
+    },
+    {
+      "name": "3D playback advanced",
+      "ok": true
+    },
+    {
+      "name": "counter text",
+      "ok": true
+    },
+    {
+      "name": "input counter",
+      "ok": true
+    },
+    {
+      "name": "limit text",
+      "ok": true
+    },
+    {
+      "name": "input limit",
+      "ok": true
+    },
+    {
+      "name": "minus text",
+      "ok": true
+    },
+    {
+      "name": "input minus",
+      "ok": true
+    },
+    {
+      "name": "restore text",
+      "ok": true
+    },
+    {
+      "name": "input restore",
+      "ok": true
+    },
+    {
+      "name": "ledger text",
+      "ok": true
+    },
+    {
+      "name": "actual day ledger",
+      "ok": true
+    },
+    {
+      "name": "no horizontal page overflow",
+      "ok": true
+    },
+    {
+      "name": "no HTTP request and no page exception",
+      "ok": true
+    }
+  ],
+  "chromeMajor": "159",
+  "resources": {
+    "localRecord": {
+      "rel": "research/analysis/arrival-margin.md",
+      "bytes": 7506,
+      "sha256": "3a0167058e34979cf34c929188b23bec60d0924a7a4cef7e774045f3497bfeea",
+      "lines": [
+        11,
+        21,
+        30
+      ]
+    },
+    "csv": {
+      "rel": "research/data/ledger.csv",
+      "bytes": 674903,
+      "sha256": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642"
+    },
+    "sheet": {
+      "rel": "research/analysis/SOL-1000.ods",
+      "bytes": 1543229,
+      "sha256": "eba8c9da7726fab3b3b8679cbe644447e85c18cfb2802c9efb0f586019eb716a"
+    }
+  },
+  "completed": true
+}

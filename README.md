@@ -12,6 +12,8 @@
 
 解压开箱包，双击 `SOL1000/index.html`。可从 13 个结论定位镜头、查看对应日的 4 环明细与原文、进入同一帧的三维现场。[逐帧与原声复核](post/guide/review/findings.md) · [浏览器复看](evidence/release/restore/reader/notes.md) · [7 部长片与汇报片审查](evidence/release/final-review/REPORT.md) · [下载与合并 4K 母版](post/guide/MASTERS.md)
 
+**核对收到的文件**　[下载离线收件单](docs/赤昼-收件单.html) · [操作和命令](post/guide/receipt/README.md) · [实测结果](evidence/release/receipt/README.md)。在文件页点 **Download raw file**，保存后双击打开。可选单件核内容，或选包含 `SHA256SUMS` 的归档文件夹，逐项核 600 条完整路径。无需上传。打印用[一页 PDF](docs/赤昼-一页查证.pdf) 另取，开箱包不含纸版。
+
 **试着换一个镜头**　[4 秒对照](post/guide/handoff/take/compare.mp4) · [接片与复算](post/guide/handoff/README.md) · [独立复核](evidence/release/delivery/README.md)。第 636 日换到 P07 从侧面看，跨到第 637 日，电表回到 7,474.6 kWh。第 2,300 帧按零基序号接回原片，后面的声音和画面不挪动。
 
 **换镜版 4K**　[有字包，193.2 MB](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-master.zip) · [无字包，193.8 MB](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-native-clean.zip) · [接点和实测](evidence/release/native/README.md)。解压后打开 `index.html`，按方向键看三路合闸的前后两帧。每包有 2 秒原生插片，另配对应的原始 ProRes 可还原 144 秒长片。用[自己的机位](post/guide/native/README.md)重新出图，或[生成可改的 Blender 工程](post/guide/native/VSE.md)。
@@ -79,4 +81,4 @@ python3 -B tools/ledger.py --verify evidence/release/time.json
 
 模拟采用阿卡迪亚平原假想站址。局部地形、熔岩管、可开采冰层、备用能源、近火轨道预置船队和连续补给为建模条件。末日 12 座成熟温室仅覆盖当天干粮需求的 18.75%。日级闭合无法证明小时级峰值、人员安全、选址、发射窗口或设施寿命。设备尺寸、材料、舱内声场和遮挡为可重演的视觉与听觉重建。
 
-[原始来源与冲突](SOURCES.md) · [关键选择](DECISIONS.md) · [边界试验](analysis/README.md) · [MIT 许可](LICENSE) · [字体、生成声音及第三方声明](NOTICE.md)
+[原始来源与冲突](SOURCES.md) · [关键选择](DECISIONS.md) · [边界试验](analysis/README.md) · [MIT 许可](LICENSE) · [字体、生成声音及第三方声明](NOTICE.md) · [独立收件单的 hash-wasm 来源及许可](post/guide/receipt/worker/README.md)

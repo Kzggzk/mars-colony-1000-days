@@ -1,0 +1,177 @@
+{
+  "schema": "sol1000.parcel-audit.1",
+  "status": "PASS",
+  "checkerSHA256": "6b14fb7538619bd69eb1c31796bc412cf0f1b4ed1e9f9f94694faddf3913eea9",
+  "inputs": {
+    "archive.sha256": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f",
+    "transfer.sha256": "0472e6ae2f47813482e9e3f97e8eafd69eff30f811ca3f8422b83d5184e3feb8",
+    "red-day-catalog.json": "026013fba52f685c57971e15cec182a9eb91c8738a66883f4e982aef47eadc3e",
+    "red-day-resume.zip": "893ed4365546baa93f9b9309344c46af1bfad1040601907544763b5dc2d3b692",
+    "restore-release.py": "f03b281a33c0a7451e9ef9d9b0a7685e4eafee46769dae8206db800a094a5c8f",
+    "red-day-archive-index.zip": "08b0b16ee5d2a2c33a1ab101a1dc62236e9275fc898308bb515a96034503c0bd"
+  },
+  "files": {
+    "archive-600.json": {
+      "sha256": "c28264d43889b5a779f05df1bcea91f4be63e87e86d395baf940be9a52f15ad0",
+      "bytes": 99833
+    },
+    "matching-risks.json": {
+      "sha256": "da2de43ad897c6168031994a2b86cb10dc0d3d0e74cbfd977b4e434f3406d32f",
+      "bytes": 5827
+    }
+  },
+  "archive": {
+    "items": 600,
+    "nativeConcatenations": {
+      "master": {
+        "file": "赤昼-4K母版.mov",
+        "bytes": 12199141366,
+        "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b"
+      },
+      "clean": {
+        "file": "赤昼-4K剪辑底片.mov",
+        "bytes": 12192311856,
+        "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7"
+      }
+    },
+    "transportRanges": 63,
+    "otherVerifiedPaths": [],
+    "manifestBytes": 62191,
+    "payloadBytes": 29432023359
+  },
+  "index": {
+    "indexSHA256": "08b0b16ee5d2a2c33a1ab101a1dc62236e9275fc898308bb515a96034503c0bd",
+    "zipBytes": 158266640,
+    "copiesComparedBytewise": 2,
+    "memberCount": 455,
+    "archivePayloadCount": 454,
+    "archivePayloadBytes": 199108210,
+    "addedManifestBytes": 62191
+  },
+  "groups": {
+    "start": {
+      "transportObjects": 1,
+      "transportBytes": 210579292,
+      "mergedItems": 1,
+      "mergedBytes": 210579292
+    },
+    "movies": {
+      "transportObjects": 28,
+      "transportBytes": 1614829485,
+      "mergedItems": 6,
+      "mergedBytes": 1614829485
+    },
+    "editing": {
+      "transportObjects": 5,
+      "transportBytes": 907088714,
+      "mergedItems": 5,
+      "mergedBytes": 907088714
+    },
+    "research": {
+      "transportObjects": 45,
+      "transportBytes": 1626291450,
+      "mergedItems": 6,
+      "mergedBytes": 1626291450
+    },
+    "source": {
+      "transportObjects": 3,
+      "transportBytes": 482636203,
+      "mergedItems": 3,
+      "mergedBytes": 482636203
+    },
+    "master": {
+      "transportObjects": 64,
+      "transportBytes": 12199178149,
+      "mergedItems": 64,
+      "mergedBytes": 12199178149
+    },
+    "clean": {
+      "transportObjects": 64,
+      "transportBytes": 12192348639,
+      "mergedItems": 64,
+      "mergedBytes": 12192348639
+    },
+    "all": {
+      "transportObjects": 208,
+      "transportBytes": 29391181789,
+      "mergedItems": 147,
+      "mergedBytes": 29391181789
+    }
+  },
+  "unions": {
+    "sharedOnly": {
+      "transportObjects": 3,
+      "transportBytes": 36783,
+      "mergedItems": 3,
+      "mergedBytes": 36783
+    },
+    "masterPlusClean": {
+      "transportObjects": 125,
+      "transportBytes": 24391490005,
+      "mergedItems": 125,
+      "mergedBytes": 24391490005
+    },
+    "sevenWithoutIndex": {
+      "transportObjects": 207,
+      "transportBytes": 29232915149,
+      "mergedItems": 146,
+      "mergedBytes": 29232915149
+    },
+    "indexOnly": {
+      "transportObjects": 1,
+      "transportBytes": 158266640,
+      "mergedItems": 1,
+      "mergedBytes": 158266640
+    }
+  },
+  "combinationChecks": {
+    "nonemptySelections": 255,
+    "differentUnions": 128,
+    "proofSHA256": "6fa6b1d400f842c34bc51e7e8894654d2824bb3c2e77bf1b8c6927e54a3a88da"
+  },
+  "helperListSHA256": {
+    "start": "a87575a921f8e211e8122648607d49130c6ee622a9570bc80a7b8bd915120f6b",
+    "movies": "bf3f582e01b07ad8616fab0da39922cb79a4e9b8df36ad88eb13461059e221e8",
+    "editing": "2dc3e17eb367689711779a754414423b918b7852b5593e94124e1804bf3dcdd0",
+    "research": "9f3fcf971ff41b8d5b13141fb6978d416b4b93bffc640044b129764a7990b27a",
+    "source": "920a5130b8c6e980099565935f93fb01679fb7e2e6b79cbdcec8793aaa510bd8",
+    "master": "9f5c54d3190ef202fa0e56dc858a5fee7f17eab19377bc4a6d193cdfc2080290",
+    "clean": "80ee0c8f24a0b2d2bfb4be3d97ff38c6a6161bea58a0ce68bbf41ec592190510",
+    "all": "32b2d3a6cdf4f23e985a315bab02a3ce7aa91d78e4dd681aff6f1e53bc3c1072"
+  },
+  "transportManifest": {
+    "entries": 67,
+    "parts": 63,
+    "index": 1,
+    "bootstrap": 3
+  },
+  "duplicateRisk": {
+    "archivePaths": 600,
+    "uniqueDigests": 589,
+    "sameDigestGroups": 11,
+    "sameDigestPaths": 22,
+    "wronglyDroppedPaths": 11,
+    "wronglyDroppedBytes": 48322,
+    "basenameGroups": 48,
+    "affectedByBasename": 195,
+    "basenameMixedDigestGroups": 37,
+    "sameBasenameAndSizeGroups": 14,
+    "identicalBasenameSizeDigestGroups": 11,
+    "caseFoldFullPathConflicts": 0
+  },
+  "rejected": [
+    "missing identical twin",
+    "use one twin twice",
+    "same name wrong bytes",
+    "same name wrong size",
+    "case collision",
+    "unicode composition collision",
+    "parent escape",
+    "absolute path",
+    "swap same basenames between levels",
+    "permuted transport",
+    "missing transport tail",
+    "count shared helper twice"
+  ],
+  "scope": "Fixed 600-path archive only. The catalog counts its unopened index ZIP once. Native 61-volume sets stay split in catalog item counts."
+}

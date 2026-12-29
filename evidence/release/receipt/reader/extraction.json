@@ -1,0 +1,25 @@
+{
+  "filename": "red-day-start.zip",
+  "archiveSHA256": "c63ab2a7bec1beeec56615b2c1b870d1ce7a47ae26d59bbadaf0637855d2e9dc",
+  "archiveBytes": 210579292,
+  "entries": 454,
+  "uncompressedBytes": 250660968,
+  "entryPage": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+  "rootFiles": [
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "SHA256SUMS",
+    "SOURCES.md",
+    "check-delivery.py",
+    "index.html",
+    "red-day-brief.mp4",
+    "red-day-preview.mp4",
+    "赤昼-决策实验台.html",
+    "赤昼-研究与反证.html",
+    "赤昼-离线演示器.html",
+    "赤昼-补给推演.html"
+  ],
+  "pdfFiles": [],
+  "objectFiles": 454
+}

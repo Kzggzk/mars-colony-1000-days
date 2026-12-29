@@ -1,0 +1,219 @@
+{
+  "kind": "local",
+  "started": "2026-12-29T05:49:22.787Z",
+  "entry": "94e03273e7495ba5ace27f151bbf5bf6a3d1884f75829e23559cb5392b04f756",
+  "browser": "159.0.8154.113",
+  "groups": {
+    "start": {
+      "selections": 1,
+      "verified": 1,
+      "download": 1,
+      "bytes": 210579292
+    },
+    "movies": {
+      "selections": 7,
+      "verified": 6,
+      "download": 28,
+      "bytes": 1614829485
+    },
+    "editing": {
+      "selections": 6,
+      "verified": 5,
+      "download": 5,
+      "bytes": 907088714
+    },
+    "research": {
+      "selections": 7,
+      "verified": 6,
+      "download": 45,
+      "bytes": 1626291450
+    },
+    "source": {
+      "selections": 4,
+      "verified": 3,
+      "download": 3,
+      "bytes": 482636203
+    },
+    "master": {
+      "selections": 1,
+      "verified": 64,
+      "download": 64,
+      "bytes": 12199178149
+    },
+    "clean": {
+      "selections": 1,
+      "verified": 64,
+      "download": 64,
+      "bytes": 12192348639
+    },
+    "all": {
+      "selections": 1,
+      "verified": 147,
+      "download": 208,
+      "bytes": 29391181789
+    }
+  },
+  "states": [],
+  "screens": [
+    [
+      320,
+      720
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      640,
+      375
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      820,
+      620
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      960
+    ]
+  ],
+  "cases": [
+    {
+      "name": "recognised names",
+      "status": "pass",
+      "counts": {
+        "ok": 4
+      }
+    },
+    {
+      "name": "archive seal",
+      "status": "pass",
+      "counts": {
+        "ok": 1
+      }
+    },
+    {
+      "name": "other file with exactly the same filename",
+      "status": "pass",
+      "counts": {
+        "ok": 1
+      }
+    },
+    {
+      "name": "last byte changed",
+      "status": "check",
+      "counts": {
+        "sha": 1
+      }
+    },
+    {
+      "name": "renamed but equal",
+      "status": "check",
+      "counts": {
+        "alias": 1
+      }
+    },
+    {
+      "name": "unlisted or wrong length",
+      "status": "check",
+      "counts": {
+        "unknown": 1,
+        "size": 1
+      }
+    },
+    {
+      "name": "zero bytes",
+      "status": "check",
+      "counts": {
+        "unknown": 1
+      }
+    },
+    {
+      "name": "same name and length at wrong path",
+      "status": "check",
+      "counts": {
+        "sha": 1
+      }
+    },
+    {
+      "name": "bound row and correct input",
+      "status": "pass",
+      "counts": {
+        "ok": 1
+      }
+    },
+    {
+      "name": "bound row and wrong length",
+      "status": "check",
+      "counts": {
+        "size": 1
+      }
+    },
+    {
+      "name": "named report injection renders as text",
+      "status": "check",
+      "counts": {
+        "unknown": 1
+      }
+    },
+    {
+      "name": "missing, additional and same-size swapped",
+      "status": "check",
+      "counts": {
+        "ok": 1,
+        "missing": 599,
+        "sha": 1
+      }
+    },
+    {
+      "name": "substituted manifest",
+      "status": "check",
+      "counts": {
+        "size": 1,
+        "missing": 599,
+        "sha": 1
+      }
+    },
+    {
+      "name": "interrupted after positive progress",
+      "status": "cancelled"
+    },
+    {
+      "name": "new selection after cancel",
+      "status": "pass",
+      "counts": {
+        "ok": 1
+      }
+    }
+  ],
+  "modes": {
+    "archive": 600,
+    "assets": 216,
+    "whole": 4,
+    "outer": 45
+  },
+  "checks": [
+    "run standard-library list for every displayed choice",
+    "two command formats, clipboard payloads and link destinations",
+    "all pages, both directions, exact order and lengths",
+    "search by filename, last volume and digest prefix",
+    "non-overwriting JSON reports",
+    "interrupt, read next input and clear",
+    "touch simulation and manual selection on both clipboard failures"
+  ],
+  "metas": 28,
+  "localTargets": 645,
+  "externalDestinations": 221,
+  "errors": 0,
+  "network": 0,
+  "finished": "2026-12-29T05:49:35.878Z",
+  "status": "PASS",
+  "script": "9d92108dd7149c2ad0753a7696895ddab2c87236fe56a9675bc12869345222ab"
+}

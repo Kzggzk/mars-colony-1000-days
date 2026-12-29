@@ -1,0 +1,37 @@
+{
+  "verifiedCaptures": 22,
+  "checkedActualDays": [
+    {
+      "sol": 636,
+      "ledger": "energy",
+      "raw": {
+        "open": "6018.962893999997",
+        "delivered": "0",
+        "produced": "3850.787104",
+        "recycled": "0",
+        "used": "4566.9945252",
+        "loss": "0",
+        "spill": "0",
+        "close": "5302.755472799996"
+      },
+      "fromFlows": "5302.755472799997",
+      "asDisplayed": "5,302.7555"
+    },
+    {
+      "sol": 872,
+      "ledger": "food",
+      "raw": {
+        "open": "5018.348274586017",
+        "delivered": "6100",
+        "produced": "14.01498065",
+        "recycled": "0",
+        "used": "71.3489924",
+        "loss": "0",
+        "spill": "0",
+        "close": "11061.014262836015"
+      },
+      "fromFlows": "11061.014262836017",
+      "asDisplayed": "11,061.0143"
+    }
+  ]
+}

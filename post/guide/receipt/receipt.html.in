@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'none'; worker-src blob:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f3ec">
+<title>赤昼 · 收件单｜600 项归档与本机核对</title>
+<style>
+:root{--cream:#f6f3ec;--ink:#1d2927;--sea:#115551;--rust:#a63e24;--quiet:#566460;--line:#d3d3c9;--leaf:#e2ebe4;--white:#fffefa;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:0;color:var(--ink);background:var(--cream);font:15px/1.58 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--sea);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+button,select,input,textarea{font:inherit;color:inherit;max-width:100%;border-radius:5px;touch-action:manipulation}
+button,.button,select{min-height:42px;cursor:pointer;border:1px solid #a4ada5;background:var(--white);padding:8px 14px;font-size:14px;font-weight:560;line-height:1.36;display:inline-flex;justify-content:center;align-items:center;text-decoration:none;text-align:center}
+button:hover,.button:hover,select:hover{background:#eeede5;color:var(--ink);border-color:var(--sea)}
+button:disabled{opacity:.58;cursor:default}
+.primary{background:var(--sea);border-color:var(--sea);color:white}
+.primary:hover{background:#073f3f;color:white}
+:focus-visible,summary:focus-visible{outline:3px solid #cb5a25;outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.29;letter-spacing:-.02em}
+h1{font-size:clamp(30px,3.4vw,52px);font-weight:680;letter-spacing:-.035em}
+h2{font-size:clamp(23px,2vw,31px)}
+h3{font-size:19px}
+small,.quiet{color:var(--quiet);font-size:13px}
+p{overflow-wrap:anywhere}
+code,.mono,kbd,.hash,textarea{font-family:var(--mono);letter-spacing:0;overflow-wrap:anywhere;word-break:break-all}
+code,.mono{font-size:.94em}
+.wrap{width:min(92%,1200px);margin:auto}
+header,.line,.links,.head,.buttons,.tools,.file-head,.navi,.menu{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.line,.head,.file-head,.navi{justify-content:space-between}
+header{padding:19px 0 16px;border-bottom:1px solid #a9afa8;gap:10px}
+.brand{display:inline-flex;align-items:center;font-weight:700;gap:10px;letter-spacing:.04em}
+.brand small{letter-spacing:.06em;font:600 13px var(--mono);color:var(--ink)}
+.menu{font-size:14px;gap:clamp(13px,2.6vw,34px)}
+.menu a{font-weight:560;text-decoration:none}
+.menu a:hover{text-decoration:underline}
+.hero{padding:26px 0;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(285px,1fr);gap:28px;align-items:center}
+.hero h1 span{font-size:.46em;font-weight:480;color:var(--quiet);letter-spacing:0;margin-left:12px;white-space:nowrap}
+.hero p{margin-top:10px;max-width:660px}
+.links{gap:6px 18px;margin-top:11px;font-size:14px}
+.vitals{display:flex;gap:0;justify-content:flex-end}
+.vitals div{padding:4px clamp(13px,1.65vw,22px);border-left:1px solid var(--line)}
+.vitals strong{font:570 clamp(26px,2.4vw,34px)/1.22 var(--mono);display:block;white-space:nowrap}
+.vitals strong i{font:500 14px/1 var(--mono)}
+.vitals small{display:block;white-space:nowrap;margin-top:6px}
+.vitals div:first-child{padding-left:0;border:0}
+.vitals div:last-child{padding-right:0}
+#verify{color:#f9f8f0;background:#163d3b;border-radius:8px;padding:clamp(20px,2.25vw,32px);position:relative;overflow:hidden}
+#verify.dragging{outline:4px solid #c75a32;outline-offset:-6px}
+.drop{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(290px,1fr);gap:18px;align-items:center}
+.drop .buttons{justify-content:flex-end;gap:10px}
+#verify h2{font-size:clamp(22px,2vw,28px);letter-spacing:0}
+#verify .quiet,#verify small{color:#d0e3dc}
+#verify button{background:none;color:inherit;border:1px solid #82aba3}
+#verify #choose{background:#f6f1e4;color:#163d3b;border-color:#f6f1e4}
+#verify button:hover,#verify #choose:hover{border-color:#e6cc96;background:#f2d299;color:#163d3b}
+.drop p{margin-top:6px;max-width:720px;color:#deece5}
+.drop .buttons button{min-height:48px;font-size:15px;padding:12px 19px}
+.bars{font-family:var(--mono);font-size:13px;color:#b2dad1;display:inline-flex;gap:6px;align-items:center;letter-spacing:.05em;margin-bottom:10px}
+.bars:before{content:"";width:8px;height:8px;border:2px solid #e6be87;border-radius:50%}
+#run{margin-top:20px;border-top:1px solid #4b716a;padding:19px 0 0}
+#run h3{flex:1;min-width:190px;overflow-wrap:anywhere}
+#run [data-tone=bad],#run .bad{color:#ffbc9f}
+#run [data-tone=ok],#run .ok{color:#b9efc3}
+#run .check{color:#f4dc8b}
+progress{display:block;accent-color:#f5ce87;width:100%;height:9px;margin:13px 0 9px;border:0;overflow:hidden;border-radius:4px;background:#426561}
+progress::-webkit-progress-bar{background:#426561}
+progress::-webkit-progress-value{background:#f5ce87}
+#results{margin:12px 0 0;max-height:340px;overflow:auto;overscroll-behavior:contain}
+.result{font-size:14px;display:grid;grid-template-columns:94px minmax(0,1fr);gap:12px;border-top:1px solid #3e665f;padding:10px 0}
+.result p{font-size:13px}.result .mono{font-size:12px;line-height:1.6;color:#ceddd5}
+#run .buttons{gap:8px}
+#run .buttons button{min-height:36px;padding:6px 12px}
+.where{padding:12px 0 20px;color:var(--quiet);font-size:13px}
+details{padding:5px 0}summary{cursor:pointer;font-weight:555}details p{max-width:930px;margin:8px 0}
+.divider{border-top:1px solid #a9afa8;padding:28px 0}
+.head{align-items:baseline;margin-bottom:15px}
+.head h2 span{display:inline-block;font:500 15px var(--mono);margin-right:10px;color:var(--rust);vertical-align:middle}
+#groups{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-bottom:9px}
+#groups button{display:block;text-align:left;padding:11px 12px;background:transparent;border:1px solid var(--line);min-height:78px}
+#groups button strong{display:block;font-size:15px}
+#groups button span{display:block;color:var(--quiet);font:13px/1.5 var(--mono);margin-top:5px}
+#groups button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fffefa}
+#groups button[aria-pressed=true] span{color:#c8ded9}
+#groups button:hover{border-color:var(--sea)}
+#choice{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:26px}
+#choice .info>*+*{margin-top:10px}
+#choice .buttons{gap:9px}
+#choice .tools{gap:6px}
+#choice h3{font-size:21px}
+#choice select{max-width:100%;min-width:0}
+#pick{width:100%;text-overflow:ellipsis}
+#command{display:block;margin:11px 0 8px;width:100%;font-size:13px;border:1px solid #c4d1c9;background:#eff3ed;line-height:1.6;padding:12px 14px;color:#1b3331;resize:vertical}
+.copier{justify-content:flex-start;gap:10px}
+.copier span{font-size:13px;color:var(--sea)}
+#byteInfo{font:14px/1.56 var(--mono);color:var(--sea)}
+#pin{display:block;font-size:12px;margin:4px auto 0}
+.data-info{padding:12px 0 0}
+.data-info summary{color:var(--sea)}
+#supplements{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:20px 0 3px}
+#supplements article{border-top:1px solid var(--line);padding-top:16px}
+#supplements p{font-size:14px;margin:9px 0 0}
+#toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
+#search{width:100%;background:var(--white);border:1px solid #87958e;padding:10px 14px;min-width:0;font-size:16px}
+#tabs{gap:6px;align-items:stretch}
+#tabs button[aria-pressed=true]{background:var(--leaf);color:#0a403e;border-color:var(--sea)}
+#totals{margin:13px 0;font-size:13px;min-height:21px}
+.listrow{border-top:1px solid var(--line);padding:13px 3px 13px 0;display:grid;grid-template-columns:minmax(0,1fr) 300px auto;gap:18px;align-items:center}
+.file-head{justify-content:flex-start;align-items:baseline;gap:7px}
+.file-head span{font-size:12px;color:var(--quiet)}
+.file-head .num{font:12px/1.5 var(--mono);color:var(--rust);min-width:30px}
+.path{display:block;overflow-wrap:anywhere;word-break:break-word;font-size:15px;font-weight:570;line-height:1.48;color:var(--ink)}
+.file-head b{color:var(--ink);font-weight:570}
+.hash{font-size:12.4px;line-height:1.5;color:#38544e;user-select:all}
+.sizes{font:13px/1.6 var(--mono);margin:0 0 2px;color:var(--quiet)}
+.listrow .buttons{gap:6px}
+.listrow button{padding:7px 10px;font-size:13px;min-height:37px}
+.navi{padding-top:14px;border-top:1px solid #a9afa8}
+.navi span{font:14px var(--mono)}
+#copyFallback{display:block;width:100%;min-height:94px;margin:12px 0}
+#pageInfo{min-height:23px;color:var(--sea);font-size:14px}
+footer{border-top:1px solid #a9afa8;margin:8px 0 0;padding:22px 0 46px;color:var(--quiet);font-size:13px}
+footer p{margin:5px 0}
+footer .mono{display:block;margin:4px 0}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;z-index:5;max-width:90vw;padding:11px 18px;color:white;background:#1d2927;border-radius:6px;box-shadow:0 3px 18px #1b33311a;text-align:center;pointer-events:none}
+@media(max-width:1050px){#groups{grid-template-columns:repeat(4,minmax(0,1fr))}#groups button{min-height:66px}#choice{gap:18px}.listrow{grid-template-columns:minmax(0,1fr) 230px auto;gap:15px}.vitals strong{font-size:25px}.hero{gap:15px}.drop{grid-template-columns:1.3fr 1fr}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:15px}.vitals{justify-content:flex-start}.vitals div{padding:0 19px}#choice,.drop{grid-template-columns:1fr}.drop .buttons{justify-content:flex-start}#toolbar{grid-template-columns:1fr}.listrow{grid-template-columns:minmax(0,1fr) 210px;gap:7px 16px}.listrow .buttons{grid-column:1/-1}#groups button span{font-size:12px}.menu{gap:14px}}
+@media(max-width:590px){body{font-size:14px}.wrap{width:91%}header{padding:14px 0}.menu{width:100%;justify-content:space-between}.hero{padding:20px 0}.hero h1 span{font-size:16px;margin-left:8px}.vitals{justify-content:space-between;gap:6px}.vitals div{padding:0 9px}.vitals strong{font-size:23px}.vitals small{font-size:12px}.drop .buttons button{flex:1;padding:10px 6px;font-size:14px}.drop p{font-size:14px}#verify{padding:18px 15px}.where{padding-bottom:14px}.divider{padding:20px 0}.head{gap:6px}#groups{gap:5px}#groups button{padding:9px 7px;min-height:64px}#groups button strong{font-size:14px}#groups button span{font-size:11px;line-height:1.38}#choice{padding:15px}#choice h3{font-size:19px}#supplements{grid-template-columns:1fr;gap:16px}#command{font-size:12px;padding:11px}#tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#tabs button{padding:9px 4px;font-size:13px}.listrow{grid-template-columns:minmax(0,1fr);padding:13px 0;gap:7px}.hash{font-size:12px}.sizes{font-size:12px}.result{grid-template-columns:1fr;gap:3px}.buttons{gap:8px}.path{font-size:14px}.line{gap:6px}}
+@media(max-width:370px){#groups{grid-template-columns:repeat(2,minmax(0,1fr))}#groups button{min-height:52px}.vitals strong{font-size:20px}.menu{gap:8px;font-size:13px}.vitals div{padding:0 6px}.hero h1 span{display:block;margin:4px 0}#choice .tools{display:grid}.drop .buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}.navi{gap:6px}.navi button{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media print{body{background:white;font-size:11pt}header,.where,#verify,#groups,#choice textarea,.tools,.navi,.buttons,.links,.menu,#toolbar,#toast{display:none!important}.wrap{width:100%}.listrow{break-inside:avoid;grid-template-columns:1fr 1fr}a{text-decoration:none}.path{font-size:11pt}footer{break-inside:avoid}}
+</style></head>
+<body id="top"><div class="wrap">
+<header>
+<div class="brand"><svg width="33" height="33" aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#ad4325"/><path d="M2 22 17 17 25 20 38 15M5 28 17 24 24 27 36 22" stroke="#f6f3ec" stroke-width="1.75" fill="none"/><circle cx="25" cy="10" r="2.1" fill="#f6f3ec"/></svg>赤昼 <small>SOL 1000</small></div>
+<nav class="menu" aria-label="页内导航"><a href="#verify">本机核对</a><a href="#take">按需取件</a><a href="#find">查文件</a><a href="#about">核验范围</a></nav>
+</header>
+<main>
+<section class="hero"><div>
+<h1>收件单<span>火星殖民地 1000 天</span></h1>
+<p id="lead">先看 30 秒，或直接查证。已有文件可在本页核对，无须重复下载。</p>
+<div class="links" id="openers"></div></div>
+<div class="vitals" aria-label="完整归档，不计校验表自身"><div><strong>600 <i>项</i></strong><small>归档明细</small></div><div><strong>29.43 <i>GB</i></strong><small>文件合计</small></div><div><strong>2 <i>×</i> 61</strong><small>原生母版分卷</small></div></div>
+</section>
+<noscript>请在桌面浏览器启用 JavaScript。离线替代方法是在归档目录内运行 python3 -IBS check-delivery.py。</noscript>
+<section id="verify" aria-labelledby="verifyTitle">
+<div class="drop">
+<div><span class="bars">SHA-256 · 断网可用</span><h2 id="verifyTitle">文件收全了吗？</h2>
+<p>将一个或多个文件拖到这里，或选中含 <code>SHA256SUMS</code> 的归档目录。核对时只在本机读取，文件不上传。</p>
+</div>
+<div class="buttons"><button id="choose">选择文件</button><button id="directory">核对整个归档</button></div>
+</div>
+<input type="file" id="filepick" multiple hidden><input type="file" id="dirpick" hidden multiple webkitdirectory><input type="file" id="onepick" hidden>
+<div id="run" hidden>
+<div class="line"><h3 id="verdict" role="status" aria-live="polite"></h3><div class="buttons"><button id="cancel" hidden>取消核对</button><button id="report" hidden>保存结果</button><button id="clear" hidden>清空结果</button></div></div>
+<progress id="progress" aria-label="本次核对进度" max="1" value="0"></progress>
+<p id="progressText" class="quiet"></p><div id="results" tabindex="0" aria-label="核对明细"></div></div>
+</section>
+<details class="where"><summary>如何判断通过？浏览器不能选择文件夹怎么办？</summary>
+<p>单件按实际字节数和 SHA-256 核实。用“比对这项”指定目标时只与对应条目比较。选中整个目录时按完整相对路径核对 600 项和总表自身，多出的文件不读取。浏览器只能核对所选可见文件的内容，无法鉴别操作系统上的符号链接。</p>
+<p>建议用桌面 Chrome。若选择文件夹时浏览器弹出“上传”提示，这个页面只能在本机读取，已禁止连接网络。也可在归档目录打开终端，运行下方只读命令。脚本还会核对符号链接。</p>
+<code id="fallbackCommand"></code>
+</details>
+<section id="take" class="divider">
+<div class="head"><h2><span>01</span>按用途取件</h2><small>GitHub 下载需联网并等对应版本公开。命令在解压后的 SOL1000-restore 目录运行。</small></div>
+<div id="groups" role="group" aria-label="选择用途"></div>
+<div id="choice">
+<div class="info">
+<h3 id="use"></h3>
+<p id="why"></p>
+<select id="pick" aria-label="本组整套或只取一件"></select>
+<div id="byteInfo"></div>
+<div id="quick" class="buttons"></div><p id="location" class="quiet"></p>
+</div>
+<div>
+<div class="line"><b>下载、续传和复核</b><select id="os" aria-label="命令环境"><option value="python3">macOS / Linux</option><option value="py -3">Windows</option></select></div>
+<textarea id="command" readonly spellcheck="false" rows="4" aria-label="可复制命令"></textarea>
+<div class="line copier"><button id="copy" class="primary">复制命令</button><a id="resume" class="button">取续传包 · 20 KB</a><span id="copied" role="status"></span></div>
+<p class="quiet" style="margin-top:10px">需要 Python 3.9 或更高版本。<code>list</code> 列清单，<code>fetch</code> 联网取件，<code>verify</code> 离线复查。中断后保留临时件，重跑同一组命令。请勿同时向同一目录写入。</p>
+</div>
+</div>
+<details class="data-info"><summary>为什么下载量、归档大小和可用空间不同？</summary>
+<p>全取时，208 个下载文件共 29,391,181,789 字节。无字 HEVC 的 23 片与事件复验录像的 40 片分别合并，得到 147 件。解出其中 1 个入口包，取出 454 项及 1 份总表，连同直接入档的 146 项，对应 600 项共 29,432,023,359 字节。两套母版共用 3 件说明和工具。</p>
+<p>取全套建议先留 32 GB。合并两部原始母版另留 25 GB。合成两部换镜长片还需约 26 GB。解压工程、重绘底片另计。磁盘应支持超过 4 GB 的单文件。换镜脚本还需支持硬链接。</p>
+<p>续传包 <code>red-day-resume.zip</code> 的 SHA-256 如下。对照可信的发行记录后再运行脚本。</p>
+<code id="pin"></code></details>
+<div id="supplements">
+<article><h3>改一个机位</h3><p>第 636 日到第 637 日，P07 电表先变，3 路开关随后合闸。取接片包可改 1080p 代理。原生换镜包各含 48 帧 4K 插片，与同版 ProRes 合成整片。两份换镜包需另取。</p><div class="links" id="edit"></div></article>
+<article><h3>核对第 872 日的一船粮</h3><p>从开箱包第 10 项进入实验台。保留 16 名新成员，仅去掉 6,100 kg 干粮，到第 958 日首次不足。手机可点“查本项依据”看摘录，原文在桌面上更易读。打印版 PDF 另取。</p><div class="links" id="learn"></div></article>
+</div>
+</section>
+<section id="find" class="divider">
+<div class="head"><h2><span>02</span>查文件和校验值</h2><small>按完整路径区分同名文件。SHA-256 可输入前几位。</small></div>
+<div id="toolbar"><input id="search" type="search" placeholder="输入文件名、卷号、关键词或摘要" aria-label="查文件名、卷号、关键词或摘要"><div id="tabs" class="tools" role="group" aria-label="选择清单"></div></div>
+<div class="line"><p class="quiet" id="totals" role="status"></p><button id="reset" hidden>重置筛选</button></div>
+<div id="rows"></div>
+<div class="navi"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+<p id="pageInfo" role="status"></p><textarea readonly hidden id="copyFallback" aria-label="手动复制内容"></textarea>
+</section>
+</main>
+<footer id="about">
+<h3>核验范围</h3>
+<p>600 项档案按每一条路径计数。总表自身不在 600 项内。此页还列出 216 个发行文件，包含 208 个运输文件、4 件续传辅助文件、独立接片包、2 个原生换镜包和 1 个早期 R1 包。历史 R1 仅供比对。发行清单与归档清单有重复内容，两者不相加。</p>
+<p>总表 SHA-256</p><code class="mono" id="sealHash"></code>
+<p>摘要能发现内容不一致。若页面和文件同时被替换，需另从可信来源查证。仅查阅本页或按下核对按钮时不会联网。点击 GitHub 链接会打开外部网站。</p>
+<p>页面内含 hash-wasm 4.13.0 的 SHA-256 实现，按 MIT 许可分发。上游许可和源代码声明保留在本页及工程中。单位 GB 采用十进制。电影与数据为模拟重建。</p>
+<div class="links" id="learnMore"><a href="#top">返回页首 ↑</a></div>
+</footer>
+</div>
+<div id="toast" hidden role="status"></div>
+<script>
+'use strict';
+const model=@@MODEL@@;
+const workerBody=@@WORKER@@;
+@@JS@@
+
+</script></body></html>

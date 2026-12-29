@@ -1,0 +1,18 @@
+{
+  "kind": "original",
+  "entry": "94e03273e7495ba5ace27f151bbf5bf6a3d1884f75829e23559cb5392b04f756",
+  "browser": "159.0.8154.113",
+  "network": 0,
+  "errors": 0,
+  "started": "2026-12-29T05:48:35.777Z",
+  "finished": "2026-12-29T05:49:50.647Z",
+  "wall": 74.87,
+  "bytes": 29432085550,
+  "status": "PASS",
+  "files": 600,
+  "sealBytes": 62191,
+  "extraNotRead": 0,
+  "manifest": "b767c4dd7f9191fdd981ccb333e4e59c2cc50eaf9eb09e923b2dfbecc9d7f32f",
+  "orderedIncludingSeal": "f89ff134b3efdac5c349c7bcfa34f4137a8e69d17cce57ae4d89dbfbd07c00f0",
+  "check": "97202cc2aeb29a4fd88af369faf99bdb0b884b85b7638a00c07146065cdadfb1"
+}

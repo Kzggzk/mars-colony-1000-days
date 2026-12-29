@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "workerSHA256": "be0819cf7af9ec21b55b25fe6d7cb42eb8ed5c70fc8a341989d483b258492833",
+  "workerBytes": 22792,
+  "node": "26.8.1",
+  "browser": "159.0.8154.113",
+  "platform": "darwin",
+  "arch": "arm64",
+  "playwrightCore": "1.65.0",
+  "csp": "default-src 'none'; worker-src blob:; script-src 'wasm-unsafe-eval'; connect-src 'none'; base-uri 'none'; form-action 'none'",
+  "externalRequests": 0,
+  "browserErrors": 0,
+  "chunkLimit": 8388608,
+  "baseline": {
+    "method": "Node crypto.createHash / fs.createReadStream",
+    "bytes": 12199141366,
+    "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+    "elapsedMs": 3889
+  },
+  "origin": "file:",
+  "online": false,
+  "cases": [
+    {
+      "id": "zero-0",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "messages": 2,
+      "maxStep": 0
+    },
+    {
+      "id": "zero-1",
+      "bytes": 1,
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "messages": 2,
+      "maxStep": 1
+    },
+    {
+      "id": "zero-55",
+      "bytes": 55,
+      "sha256": "02779466cdec163811d078815c633f21901413081449002f24aa3e80f0b88ef7",
+      "messages": 2,
+      "maxStep": 55
+    },
+    {
+      "id": "zero-56",
+      "bytes": 56,
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+      "messages": 2,
+      "maxStep": 56
+    },
+    {
+      "id": "zero-63",
+      "bytes": 63,
+      "sha256": "c7723fa1e0127975e49e62e753db53924c1bd84b8ac1ac08df78d09270f3d971",
+      "messages": 2,
+      "maxStep": 63
+    },
+    {
+      "id": "zero-64",
+      "bytes": 64,
+      "sha256": "f5a5fd42d16a20302798ef6ed309979b43003d2320d9f0e8ea9831a92759fb4b",
+      "messages": 2,
+      "maxStep": 64
+    },
+    {
+      "id": "zero-65",
+      "bytes": 65,
+      "sha256": "98ce42deef51d40269d542f5314bef2c7468d401ad5d85168bfab4c0108f75f7",
+      "messages": 2,
+      "maxStep": 65
+    },
+    {
+      "id": "zero-8388607",
+      "bytes": 8388607,
+      "sha256": "3057d206a6a595b89e17a91813aaec0df31cd59a4204cf8ca786c23321c4ca1b",
+      "messages": 2,
+      "maxStep": 8388607
+    },
+    {
+      "id": "zero-8388608",
+      "bytes": 8388608,
+      "sha256": "2daeb1f36095b44b318410b3f4e8b5d989dcc7bb023d1426c492dab0a3053e74",
+      "messages": 2,
+      "maxStep": 8388608
+    },
+    {
+      "id": "zero-8388609",
+      "bytes": 8388609,
+      "sha256": "4459f957d031a8b782dfee09d2c7070a4b5e6c33130a8f20ac35393fd97fc57a",
+      "messages": 3,
+      "maxStep": 8388608
+    },
+    {
+      "id": "zero-16777233",
+      "bytes": 16777233,
+      "sha256": "d6f054baac7f7886fc7ce1fc8ae4bce4dd7e770e52b9b2e1979bd8ddde307b23",
+      "messages": 4,
+      "maxStep": 8388608
+    },
+    {
+      "id": 0,
+      "bytes": 3,
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "messages": 2,
+      "maxStep": 3
+    },
+    {
+      "id": "invalid",
+      "rejected": true
+    },
+    {
+      "id": "flip-0",
+      "bytes": 16777233,
+      "sha256": "fe6c5269d4ab9a45b92cc1da482b3830768fcf91f1631f7c4451c0bc6a1dc6cd",
+      "messages": 4,
+      "maxStep": 8388608
+    },
+    {
+      "id": "flip-16777232",
+      "bytes": 16777233,
+      "sha256": "8112109e9389a550073a8da98abf805ed3ac5a9020f7c7d326951092db9cfb1e",
+      "messages": 4,
+      "maxStep": 8388608
+    },
+    {
+      "id": "repeat",
+      "bytes": 16777233,
+      "sha256": "8112109e9389a550073a8da98abf805ed3ac5a9020f7c7d326951092db9cfb1e",
+      "messages": 4,
+      "maxStep": 8388608
+    },
+    {
+      "id": "first",
+      "bytes": 8388611,
+      "sha256": "e31a772c5f4be0ab6868415252711d920fbf4abc7d2004f03694ae1d5848f475",
+      "messages": 3,
+      "maxStep": 8388608
+    },
+    {
+      "id": "last",
+      "bytes": 8388611,
+      "sha256": "1ecabf74196567cf98e1639dabfa2ce131777be82d01d78b661cde689edf7788",
+      "messages": 3,
+      "maxStep": 8388608
+    }
+  ],
+  "interrupted": {
+    "messages": 3,
+    "loaded": 16777216,
+    "afterTerminate": 0
+  },
+  "large": {
+    "id": "restart",
+    "bytes": 12199141366,
+    "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+    "messages": 1456,
+    "maxStep": 8388608,
+    "checkpoints": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        8388608
+      ],
+      [
+        2,
+        16777216
+      ],
+      [
+        363,
+        3045064704
+      ],
+      [
+        727,
+        6098518016
+      ],
+      [
+        1091,
+        9151971328
+      ],
+      [
+        1454,
+        12197036032
+      ],
+      [
+        1455,
+        12199141366
+      ]
+    ],
+    "elapsedMs": 30148,
+    "finalStep": 2105334,
+    "MiBPerSecond": 385.9
+  }
+}

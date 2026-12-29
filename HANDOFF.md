@@ -4,6 +4,10 @@
 
 **先在源码根运行 `python3 -IBS tools/verify-release.py`。** 这一步无需外部 Python 包、npm、图形环境或成片。需要逐帧核图时再读[非连续抽帧复建](post/rebuild/SEEK.md)。初看供给约束可直接读[一页镜头索引](docs/赤昼-一页查证.pdf)。
 
+## 先验收手里的文件
+
+在 GitHub 上打开[离线收件单](docs/赤昼-收件单.html)，点 **Download raw file**。双击保存的 HTML，选中已有的文件。若已收到整个归档，选含 `SHA256SUMS` 的那层目录。通过时看到“完整归档通过 · 600 项和总表均相符”，可保存一份 JSON。对多个同名文件，按完整路径复查。需要补件时，选 8 种用途之一或精确到一部片，复制对应命令到解压的 `SOL1000-restore` 目录执行。[两份总表的区别](post/guide/receipt/README.md) · [断网验收记录](evidence/release/receipt/README.md)
+
 ## 哪份结果可以作为基线
 
 |范围|已封存的结果|证据|

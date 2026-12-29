@@ -1,0 +1,58 @@
+{
+  "portalSHA256": "39a7624973b73965c79c709b55a05418a8ca38d6f352c8b992c1f5cf7b6ab332",
+  "phoneEmulation": [
+    390,
+    844
+  ],
+  "httpRequests": 0,
+  "narrow-original": {
+    "file": "arrival-margin.md",
+    "fragment": "",
+    "layoutWidth": 980,
+    "visibleWidth": 764.4000244140625,
+    "left": 0,
+    "scale": 0.5102040767669678,
+    "capture": "narrow-original.jpg",
+    "imageSHA256": "4921d9ecf5fc398bf37e8262344af4923abe22df9fdd38e4f95257e5dc481db3"
+  },
+  "narrow-scrolled": {
+    "file": "arrival-margin.md",
+    "fragment": "",
+    "layoutWidth": 980,
+    "visibleWidth": 764.4000244140625,
+    "left": 216,
+    "scale": 0.5102040767669678,
+    "capture": "narrow-scrolled.jpg",
+    "imageSHA256": "4d5c7d4909f002f8d62053d054e37e5a46484b23f9411a4233ba496418f46d8e"
+  },
+  "narrow-delivery": {
+    "file": "赤昼-离线演示器.html",
+    "fragment": "#sol=872&tab=life&loop=food",
+    "layoutWidth": 390,
+    "visibleWidth": 390,
+    "left": 0,
+    "scale": 1,
+    "capture": "narrow-delivery.jpg",
+    "imageSHA256": "6fba11b288c2c08850fed4b699fe17293ad88c68521a302003c30003e3beb13a"
+  },
+  "narrow-used": {
+    "file": "赤昼-离线演示器.html",
+    "fragment": "#sol=872&tab=life&loop=food",
+    "layoutWidth": 390,
+    "visibleWidth": 390,
+    "left": 0,
+    "scale": 1,
+    "capture": "narrow-used.jpg",
+    "imageSHA256": "2e59db72bab399dff505cd574d178717ad966c594222f466d4d9aba20614df52"
+  },
+  "narrow-balance": {
+    "file": "赤昼-离线演示器.html",
+    "fragment": "#sol=872&tab=life&loop=food",
+    "layoutWidth": 390,
+    "visibleWidth": 390,
+    "left": 0,
+    "scale": 1,
+    "capture": "narrow-balance.jpg",
+    "imageSHA256": "f311c9686dfff66a0b5efabdcfe267807c4084d6b6d62d8cc0d1b0cba6a75a07"
+  }
+}
