@@ -93,7 +93,7 @@ python3 -IB analysis/scenario-lab.py --examples --out ../lab-examples
 python3 -IB analysis/scenario-lab.py --verify ../lab-examples
 ```
 
-样例含 8 组试验，3 组满供、5 组有意欠供，另有非法参数和内存副本篡改测试。查看 [样例索引](samples/index.tsv) 和 [回执](samples/receipt.json)。将脚本、说明和 `samples/` 放在同一目录，可保留相对链接。
+样例含 8 组试验，3 组满供、5 组有意欠供，另有非法参数和内存副本篡改测试。查看 [样例索引](samples/index.tsv) 和 [回执](samples/receipt.json)。仓库把原始样例放在 `analysis/samples/`。上面两条命令生成并复核相邻目录 `../lab-examples/` 内的同名文件。
 
 | 输出 | 核实什么 |
 |---|---|

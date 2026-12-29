@@ -1,7 +1,531 @@
 {
-  "file": "赤昼-可编辑模型.zip",
-  "files": 50,
-  "sha256": "95e71986cae332640ec409cc5c2d810b42b5554a531d827163aeef1a0c32ba40",
-  "bytes": 104825794,
-  "unpackedBytes": 164692438
+  "status": "PASS",
+  "python": "3.9.6",
+  "node": "v26.8.1",
+  "pillow": "11.3.0",
+  "blender": "5.2.1 LTS",
+  "before": {
+    "sha256": "95e71986cae332640ec409cc5c2d810b42b5554a531d827163aeef1a0c32ba40",
+    "bytes": 104825794,
+    "entries": 50,
+    "filenameStamps": 6
+  },
+  "after": {
+    "sha256": "e18c37b71101f1d6aca8c4f9c972885ffe740bdb78a2c24b78c4a14e36bb4751",
+    "bytes": 104831369,
+    "entries": 51,
+    "filenameStamps": 0,
+    "unpackedBytes": 164708614
+  },
+  "comparison": {
+    "unchanged": 20,
+    "generated-index": 3,
+    "asset-identical": 12,
+    "only-preview-digest": 6,
+    "only-tEXt-File-removed": 6,
+    "source-update": 3,
+    "added-source": 1
+  },
+  "indexReferences": 27,
+  "sumCheck": "PASS 50 files",
+  "privacy": {
+    "status": "PASS",
+    "entries": 51,
+    "frames": 195,
+    "expandedBytes": 256772791,
+    "issues": []
+  },
+  "independentSeekTable": {
+    "status": "PASS",
+    "method": "Seekable footer, frame length pairs and native consumed-byte counter compared against explicit frame parser. UTF-8, UTF-16LE/BE and path boundaries checked after joining, with separate skippable-stream checks.",
+    "node": "v26.8.1",
+    "frames": 195,
+    "expanded": 256772791,
+    "skippableFrames": 6,
+    "skippableBytes": 1662
+  },
+  "blenderReadback": [
+    {
+      "asset": "D02",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "D02",
+      "blendSHA256": "79506e212b296cefd0bd7728941f623d2faa861bad214a326d772812899d6944",
+      "status": "PASS",
+      "originalTriangles": 28268,
+      "modifiedTriangles": 28268,
+      "restoredTriangles": 28268,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [],
+      "externalLibraries": 0,
+      "autostart": false
+    },
+    {
+      "asset": "E18",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "E18",
+      "blendSHA256": "67fab15b7f079e8c48ae95f1225de847d0890c20ebc994aa110f707ecc32e656",
+      "status": "PASS",
+      "originalTriangles": 141396,
+      "modifiedTriangles": 141396,
+      "restoredTriangles": 141396,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [],
+      "externalLibraries": 0,
+      "autostart": false
+    },
+    {
+      "asset": "G12",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "G12",
+      "blendSHA256": "283f79c428a04c82db3fb3008f206095ad99e24fac29d834051acec3a433e953",
+      "status": "PASS",
+      "originalTriangles": 76112,
+      "modifiedTriangles": 76112,
+      "restoredTriangles": 76112,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [],
+      "externalLibraries": 0,
+      "autostart": false
+    },
+    {
+      "asset": "Sol-0001",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "Sol-0001",
+      "blendSHA256": "a0968f099ab8625cb2c8c612e94208600c59f0f561152795682192b0467df4b7",
+      "status": "PASS",
+      "originalTriangles": 637140,
+      "modifiedTriangles": 435256,
+      "restoredTriangles": 637140,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23,
+        "rock_density": 0.5,
+        "rock_size": 0.82
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [
+        "Terrain • fixed grain"
+      ],
+      "externalLibraries": 0,
+      "autostart": false
+    },
+    {
+      "asset": "Sol-1000",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "Sol-1000",
+      "blendSHA256": "fa458091fe41fa2acdb8f9c0d851fbfd80f172eaf5bf7d7312db9b69321b75d4",
+      "status": "PASS",
+      "originalTriangles": 3902702,
+      "modifiedTriangles": 3571326,
+      "restoredTriangles": 3902702,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23,
+        "rock_density": 0.5,
+        "rock_size": 0.82
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [
+        "Terrain • fixed grain"
+      ],
+      "externalLibraries": 0,
+      "autostart": false
+    },
+    {
+      "asset": "T01",
+      "matchesOriginalTechnicalFields": true,
+      "assetId": "T01",
+      "blendSHA256": "4a643b3c611690adb0fa8990c8192795bd2518bf5c32a1fe9b52fdc1abc92f89",
+      "status": "PASS",
+      "originalTriangles": 43456,
+      "modifiedTriangles": 43456,
+      "restoredTriangles": 43456,
+      "testedValues": {
+        "camera_mm": 47.0,
+        "sun_energy": 1.73,
+        "sun_bearing": 35.0,
+        "sun_elevation": 63.0,
+        "sky_strength": 0.23
+      },
+      "measuredLensLightSky": [
+        47.0,
+        1.7300000190734863,
+        34.99999983559887,
+        62.99999924865655,
+        0.23000000417232513
+      ],
+      "packed": [],
+      "externalLibraries": 0,
+      "autostart": false
+    }
+  ],
+  "deliverablePixels": 3110400,
+  "removedBytes": 642,
+  "previews": [
+    {
+      "path": "previews/D02.png",
+      "bytesBefore": 547228,
+      "sha256Before": "30c88a13bdf4ef866e992a71b672442af380e6e53747f923cdc89a168eb22061",
+      "removedBytes": 104,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 547124,
+      "sha256": "81e89972869ae37b3048b4896c4eaa6efc9b86a63a1f0baf9d938421954d418d",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "1f4e6decb5545dbda25e9e8f0022cdc2a9a59479d299c42c0394b2164d7fee35",
+      "idatSHA256": "527a911a618d75f90b792e1a1c5cb681ba0cdfe12121b5974aaa9b808f61692b",
+      "inflatedIDATSHA256": "cb9c856167ff63a8227638aa5c7df033c39a86b693e4925044fcbf79f399f55d",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    },
+    {
+      "path": "previews/E18.png",
+      "bytesBefore": 595459,
+      "sha256Before": "a322052f3b03898a942b4f14a9f31e3f0a141bb09af99733dafc7cb5ba8868df",
+      "removedBytes": 104,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 595355,
+      "sha256": "cba504a9adb4e6847458673cdc543cb79fafd233cb385268bbbd5126a4f6ab47",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "137d1de387f45e7b16f879067e71c7f43338ad45834569fdbffbe313220fb655",
+      "idatSHA256": "cdf1202728a1cb12bd50a2a95e682dbfc58bd9c4da828c76bd294d257dacc4ab",
+      "inflatedIDATSHA256": "4314c1b096363fb6058347b2b6b52d716bc70c077e0c38d9dc516138dbf4dbb3",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    },
+    {
+      "path": "previews/G12.png",
+      "bytesBefore": 621894,
+      "sha256Before": "661aac1af9dd68f49a9706b5d0d12270c8c6013ea53555ae1036a4fb6fce1e75",
+      "removedBytes": 108,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 621786,
+      "sha256": "a08766f254bd810446aff3317bd634fc927b41c7b887bbd70783d3968d91c98c",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "e675667c6c5c394eef43b42d4420fc7acf1943df0584e168811ce8f214c27f26",
+      "idatSHA256": "dad26f147ceae78d37a7c3690e28b7735a6b4bd85ecf496009e20f3e2f3a0e9c",
+      "inflatedIDATSHA256": "bba156c0626f8e88e62f18933c5b2e1faeb22a611574ced94fadd9870598580c",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    },
+    {
+      "path": "previews/Sol-0001.png",
+      "bytesBefore": 632807,
+      "sha256Before": "1defd947f10b3bb63d60af3ca9d93afacff8ba10fdce81d7e3f801abd174ce1f",
+      "removedBytes": 109,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 632698,
+      "sha256": "3cd627574e2c956698ed1ccf744db3688ae19f8eaf40eaf661d5d70279aea49e",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "981227ca4b7aab887edcb7422051702adcb4dc7a6c330093fb29551364cd8225",
+      "idatSHA256": "78b4e7b9c387e47c92097ddb55dd57ae4576de692965b534bfe256bb5eb7b88a",
+      "inflatedIDATSHA256": "f8169319883c80b024b63cce8c13e4b1977dca3a8df9b3533d267d478e8c0d54",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    },
+    {
+      "path": "previews/Sol-1000.png",
+      "bytesBefore": 758340,
+      "sha256Before": "a2f727176a7d2805a311e9972fa6147c426838e999a289f47faec054dd00f6d0",
+      "removedBytes": 113,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 758227,
+      "sha256": "709fe815df52f770537917527f788c1e6358a8d6c529531eef4db84559d408f0",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "9f69ca488b62f7a8078cc7e83c49c1e83611ca71b1a78dc992f611afd05392fb",
+      "idatSHA256": "c310132a2a2e4b10acd72a91fbcb937a77419f1fe39f53eb9b8805dd1c3c71a7",
+      "inflatedIDATSHA256": "03a6c62b75bcf490f2a6ab3a6a2fe6acf3c1f11de9c7fe1e618c5fd287663eb7",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    },
+    {
+      "path": "previews/T01.png",
+      "bytesBefore": 534741,
+      "sha256Before": "423d9a18475bd11e0c05ce45f24f11fa56f60b161db5d567dadc6e86408c27a3",
+      "removedBytes": 104,
+      "retainedChunksIdentical": true,
+      "exactPixelMatch": true,
+      "bytes": 534637,
+      "sha256": "0bb16f3656bf735e13db71d8c7172633c713797d227ab0f01b61075a2218e282",
+      "stampCount": 0,
+      "pixelMode": "RGB",
+      "width": 960,
+      "height": 540,
+      "rgbaSHA256": "afcf11505fcded9968bebb9407bb941e11abcad681076487d47ccba8603b53af",
+      "idatSHA256": "2897334e10720922d14387eaabd030e861f698f6d655814f0dca7ca665d60b69",
+      "inflatedIDATSHA256": "f247d57fdd41cdbe96d6bc10ee3b82a0481d7854b782deb5b272b92a0a7eb23b",
+      "metadataKeys": [
+        "Camera",
+        "Date",
+        "Frame",
+        "RenderTime",
+        "Scene",
+        "Time",
+        "chromaticity",
+        "cycles.ViewLayer.render_time",
+        "cycles.ViewLayer.samples",
+        "cycles.ViewLayer.synchronization_time",
+        "cycles.ViewLayer.total_time",
+        "dpi",
+        "exif",
+        "gamma",
+        "srgb"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/D02.blend",
+      "sha256": "79506e212b296cefd0bd7728941f623d2faa861bad214a326d772812899d6944",
+      "rawZipPayloadSHA256": "79506e212b296cefd0bd7728941f623d2faa861bad214a326d772812899d6944",
+      "bytes": 666752
+    },
+    {
+      "path": "assets/D02.glb",
+      "sha256": "a5002884f8f7833bcc8997a32ebdfa5695097615e4121b323f70ff562286d227",
+      "rawZipPayloadSHA256": "5e803336514fb6474cfd9690233d39a4e613912a9844e1fb9286c02af892a649",
+      "bytes": 1174728
+    },
+    {
+      "path": "assets/E18.blend",
+      "sha256": "67fab15b7f079e8c48ae95f1225de847d0890c20ebc994aa110f707ecc32e656",
+      "rawZipPayloadSHA256": "67fab15b7f079e8c48ae95f1225de847d0890c20ebc994aa110f707ecc32e656",
+      "bytes": 1489602
+    },
+    {
+      "path": "assets/E18.glb",
+      "sha256": "c5df549d023471f4cb13950521a4480ae729f04d3dfd30c0a5e333a1f13a8594",
+      "rawZipPayloadSHA256": "fbff03d0aecafafbb31eb3725c585b60693a55a753282a7581156550985d4c3f",
+      "bytes": 3265168
+    },
+    {
+      "path": "assets/G12.blend",
+      "sha256": "283f79c428a04c82db3fb3008f206095ad99e24fac29d834051acec3a433e953",
+      "rawZipPayloadSHA256": "283f79c428a04c82db3fb3008f206095ad99e24fac29d834051acec3a433e953",
+      "bytes": 2008550
+    },
+    {
+      "path": "assets/G12.glb",
+      "sha256": "2d5e49df3c69c6399a475a3dc41130175a002eed82d28d68d8eae6e019d9b840",
+      "rawZipPayloadSHA256": "2bc499add1ba620e34addbbe12a9b6ac0396ae710ebce49489d59c2866f0f6e5",
+      "bytes": 2876884
+    },
+    {
+      "path": "assets/Sol-0001.blend",
+      "sha256": "a0968f099ab8625cb2c8c612e94208600c59f0f561152795682192b0467df4b7",
+      "rawZipPayloadSHA256": "a0968f099ab8625cb2c8c612e94208600c59f0f561152795682192b0467df4b7",
+      "bytes": 8747170
+    },
+    {
+      "path": "assets/Sol-0001.glb",
+      "sha256": "dd667c3e9550afc1b8822b9e2c14b7171f88fad9938f53d9a6e9170cd1dfebbb",
+      "rawZipPayloadSHA256": "2b98a31be2a047e51c6e3ba099cdd6d789de0f0c68d6067485564efdbece0abb",
+      "bytes": 8667388
+    },
+    {
+      "path": "assets/Sol-1000.blend",
+      "sha256": "fa458091fe41fa2acdb8f9c0d851fbfd80f172eaf5bf7d7312db9b69321b75d4",
+      "rawZipPayloadSHA256": "fa458091fe41fa2acdb8f9c0d851fbfd80f172eaf5bf7d7312db9b69321b75d4",
+      "bytes": 54046511
+    },
+    {
+      "path": "assets/Sol-1000.glb",
+      "sha256": "6053320516f7bd2b9f9f6e8bfb01080ca18dcb93c9b9f32af4c0827c1edb0023",
+      "rawZipPayloadSHA256": "1319a59ba9ad9e5445aadc85a4c1ae25520eb6a6781bb4d4bfbe42e82071387b",
+      "bytes": 75297480
+    },
+    {
+      "path": "assets/T01.blend",
+      "sha256": "4a643b3c611690adb0fa8990c8192795bd2518bf5c32a1fe9b52fdc1abc92f89",
+      "rawZipPayloadSHA256": "4a643b3c611690adb0fa8990c8192795bd2518bf5c32a1fe9b52fdc1abc92f89",
+      "bytes": 1008830
+    },
+    {
+      "path": "assets/T01.glb",
+      "sha256": "b0eef29eda19422c8f5c7f7ece88739fc77e021dc4a201e7c66b3af5ebbc0578",
+      "rawZipPayloadSHA256": "2c053f03b70b4ee4d431364296da767e756e702db99ddf2e18576e5ab28251ca",
+      "bytes": 1637524
+    }
+  ],
+  "rerenderD02": {
+    "bytes": 547124,
+    "sha256": "509ba58ff84a96901d61a83e0d33414af7b8343ae8574e289e5bd5aba2678a82",
+    "stampCount": 0,
+    "pixelMode": "RGB",
+    "width": 960,
+    "height": 540,
+    "rgbaSHA256": "1f4e6decb5545dbda25e9e8f0022cdc2a9a59479d299c42c0394b2164d7fee35",
+    "idatSHA256": "527a911a618d75f90b792e1a1c5cb681ba0cdfe12121b5974aaa9b808f61692b",
+    "inflatedIDATSHA256": "cb9c856167ff63a8227638aa5c7df033c39a86b693e4925044fcbf79f399f55d",
+    "metadataKeys": [
+      "Camera",
+      "Date",
+      "Frame",
+      "RenderTime",
+      "Scene",
+      "Time",
+      "chromaticity",
+      "cycles.ViewLayer.render_time",
+      "cycles.ViewLayer.samples",
+      "cycles.ViewLayer.synchronization_time",
+      "cycles.ViewLayer.total_time",
+      "dpi",
+      "exif",
+      "gamma",
+      "srgb"
+    ],
+    "comparedToDelivered": true,
+    "includedInRelease": false
+  }
 }

@@ -1,0 +1,422 @@
+{
+  "status": "PASS",
+  "notes": "P05 and final statuses preserve raw local ambiguity reports. Assignment checks in printed/windows.json and latest/windows.json resolve them.",
+  "editions": {
+    "P05": {
+      "status": "PASS",
+      "length_frames": 3456,
+      "decoded_frames": 24192,
+      "adjacent_pairs": 24185,
+      "ambiguous": 19,
+      "films": [
+        {
+          "movie": {
+            "name": "赤昼-4K母版.mov",
+            "bytes": 12199020438,
+            "sha256": "3db6494e480f30c0517c95d108178f465ec88ec4237d18a6bcc28aeb6c53742a"
+          },
+          "reference": "横版原帧中带",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 49.93141,
+          "ssim": {
+            "min": 0.993502,
+            "f": 116,
+            "tc": "00:00:04:20",
+            "mean": 0.999252,
+            "p01": 0.993587,
+            "median": 0.999502
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K正片.mov",
+            "bytes": 559824825,
+            "sha256": "16ccacf340bda9dc7d8502401ddd2f1276682c6985b286ff3a58041e71692fa5"
+          },
+          "reference": "母版全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 51.43031,
+          "ssim": {
+            "min": 0.982135,
+            "f": 1968,
+            "tc": "00:01:22:00",
+            "mean": 0.996309,
+            "p01": 0.989467,
+            "median": 0.996671
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-1080p正片.mp4",
+            "bytes": 191144624,
+            "sha256": "bade4ead7e490b67caf939aec35d127f11e7a551c462bb4eaaa55382dfe00a6e"
+          },
+          "reference": "母版缩制",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1346
+          ],
+          "psnr": 47.613692,
+          "ssim": {
+            "min": 0.981844,
+            "f": 3218,
+            "tc": "00:02:14:02",
+            "mean": 0.991644,
+            "p01": 0.986422,
+            "median": 0.991815
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-720p预览.mp4",
+            "bytes": 67203901,
+            "sha256": "844d3f0dfc5ca4c8093d63f29f28e659fccbf473cab6530ad222c26e75b6ec1d"
+          },
+          "reference": "母版缩制",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1337,
+            1339,
+            1340,
+            1341,
+            1342,
+            1343,
+            1344,
+            1345,
+            1346,
+            1426,
+            1633,
+            1634,
+            3365
+          ],
+          "psnr": 44.517361,
+          "ssim": {
+            "min": 0.968165,
+            "f": 3218,
+            "tc": "00:02:14:02",
+            "mean": 0.98734,
+            "p01": 0.977391,
+            "median": 0.987857
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-手机版.mp4",
+            "bytes": 188070603,
+            "sha256": "958cc840ce03a1daf8eec1b4ef161afd9203c4e07c29ef1fd07d7a6bd161dccb"
+          },
+          "reference": "竖版原帧中带",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1424,
+            1425,
+            1426,
+            1428,
+            1429
+          ],
+          "psnr": 43.517061,
+          "ssim": {
+            "min": 0.980511,
+            "f": 1927,
+            "tc": "00:01:20:07",
+            "mean": 0.991978,
+            "p01": 0.984203,
+            "median": 0.992343
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K无字版.mov",
+            "bytes": 572093735,
+            "sha256": "5e631fdb45519996c741896d9e1b00ae7c12cbb654f0a10a6fa661ad8d4ec5d0"
+          },
+          "reference": "横版原帧全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 51.700744,
+          "ssim": {
+            "min": 0.98588,
+            "f": 1966,
+            "tc": "00:01:21:22",
+            "mean": 0.996654,
+            "p01": 0.99128,
+            "median": 0.996902
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K剪辑底片.mov",
+            "bytes": 12192185872,
+            "sha256": "2726afb3f6a4ebd014bce70371f338eb329f6601bbdf6844db94eac8345b98ad"
+          },
+          "reference": "横版原帧全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 61.218072,
+          "ssim": {
+            "min": 0.99472,
+            "f": 3189,
+            "tc": "00:02:12:21",
+            "mean": 0.999368,
+            "p01": 0.996723,
+            "median": 0.999501
+          }
+        }
+      ]
+    },
+    "release": {
+      "status": "PASS",
+      "length_frames": 3456,
+      "decoded_frames": 24192,
+      "adjacent_pairs": 24185,
+      "ambiguous": 20,
+      "films": [
+        {
+          "movie": {
+            "name": "赤昼-4K母版.mov",
+            "bytes": 12199141366,
+            "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b"
+          },
+          "reference": "横版原帧中带",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 49.93141,
+          "ssim": {
+            "min": 0.993502,
+            "f": 116,
+            "tc": "00:00:04:20",
+            "mean": 0.999252,
+            "p01": 0.993587,
+            "median": 0.999502
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K正片.mov",
+            "bytes": 559820999,
+            "sha256": "92da0cb700e4a9a8e38fc8aa991523aa276393e1d9e2442db59171ae3e96dc50"
+          },
+          "reference": "母版全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 51.430769,
+          "ssim": {
+            "min": 0.982134,
+            "f": 1968,
+            "tc": "00:01:22:00",
+            "mean": 0.99631,
+            "p01": 0.989467,
+            "median": 0.996673
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-1080p正片.mp4",
+            "bytes": 191139416,
+            "sha256": "323b9920a5ce379396ac900a5a8734b65358141cd15e01c285ad85d84bf53220"
+          },
+          "reference": "母版缩制",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1346
+          ],
+          "psnr": 47.613417,
+          "ssim": {
+            "min": 0.981832,
+            "f": 3218,
+            "tc": "00:02:14:02",
+            "mean": 0.991644,
+            "p01": 0.986398,
+            "median": 0.991818
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-720p预览.mp4",
+            "bytes": 67206211,
+            "sha256": "e05728cc56a161618e88de51662f753c6b6bfbfbaf1abcae79f55a69461c7b32"
+          },
+          "reference": "母版缩制",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1337,
+            1339,
+            1340,
+            1341,
+            1342,
+            1343,
+            1344,
+            1345,
+            1346,
+            1425,
+            1426,
+            1633,
+            1634,
+            3365
+          ],
+          "psnr": 44.517504,
+          "ssim": {
+            "min": 0.968109,
+            "f": 3218,
+            "tc": "00:02:14:02",
+            "mean": 0.98734,
+            "p01": 0.977426,
+            "median": 0.987856
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-手机版.mp4",
+            "bytes": 188073134,
+            "sha256": "47dddae6c37412cf69ce7a51acca070412b50880f2744a44821db72a38433be0"
+          },
+          "reference": "竖版原帧中带",
+          "raw": "REVIEW",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [
+            1424,
+            1425,
+            1426,
+            1428,
+            1429
+          ],
+          "psnr": 43.517713,
+          "ssim": {
+            "min": 0.980519,
+            "f": 1927,
+            "tc": "00:01:20:07",
+            "mean": 0.991978,
+            "p01": 0.984156,
+            "median": 0.99234
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K无字版.mov",
+            "bytes": 572150257,
+            "sha256": "d6061b0f9e893a90a25a4c1dda1dce5d6d74f0092a4ee39e5d8a1ea64f248451"
+          },
+          "reference": "横版原帧全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 51.700488,
+          "ssim": {
+            "min": 0.985887,
+            "f": 1966,
+            "tc": "00:01:21:22",
+            "mean": 0.996654,
+            "p01": 0.991276,
+            "median": 0.996901
+          }
+        },
+        {
+          "movie": {
+            "name": "赤昼-4K剪辑底片.mov",
+            "bytes": 12192311856,
+            "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7"
+          },
+          "reference": "横版原帧全幅",
+          "raw": "PASS",
+          "status": "PASS",
+          "frames": 3456,
+          "unique": 3456,
+          "exchanges": 3455,
+          "single_ambiguous": [],
+          "psnr": 61.218067,
+          "ssim": {
+            "min": 0.99472,
+            "f": 3189,
+            "tc": "00:02:12:21",
+            "mean": 0.999368,
+            "p01": 0.996723,
+            "median": 0.999501
+          }
+        }
+      ]
+    },
+    "brief": {
+      "status": "PASS",
+      "movie": {
+        "name": "赤昼-30秒汇报.mp4",
+        "bytes": 36439468,
+        "sha256": "f368a59ddd56dfd7d52f03391c6c2b8d7d96eb83e24f39f3e29ef12a44262bba"
+      },
+      "frames": 720,
+      "cuts": [
+        [
+          0,
+          167,
+          0
+        ],
+        [
+          168,
+          356,
+          2116
+        ],
+        [
+          357,
+          452,
+          3048
+        ],
+        [
+          453,
+          719,
+          3189
+        ]
+      ]
+    }
+  }
+}

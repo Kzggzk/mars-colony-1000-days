@@ -31,11 +31,11 @@
 生成脚本 `build-decision.py` 和独立核验器 `verify-decision.py` 应同目录。下面的命令从工程根目录运行，假设已将两个脚本和 `test-decision.mjs` 放在 `analysis/decision/`，输出留在工程外的独立目录。如脚本放在别处，请替换前面的相对路径。
 
 ```sh
-python3 -IB analysis/decision/build-decision.py --project . --out ../decision
-node analysis/decision/test-decision.mjs --project . --dir ../decision --demo ../赤昼-离线演示器.html
+python3 -IB analysis/decision/build-decision.py --project . --out ../decision --guide analysis/scenario-lab.py
+node analysis/decision/test-decision.mjs --project . --dir ../decision --demo demo/赤昼-离线演示器.html
 ```
 
-标准生成只用 Python 3.9 以上标准库，不依赖核验缓存或既有日报产物。如有同版实操脚本，可加 `--guide analysis/scenario-lab.py`，再与原项目 Node 引擎交叉复验 10 个场景、9,644 条逐日记录。本次交付已经执行这项交叉检查，生成证据在 `decision-proof.json`。重新生成会替换指定输出目录下同名 HTML 和生成报告。
+标准生成只用 Python 3.9 以上标准库，不依赖核验缓存或既有日报产物。要生成与本次交付字节一致的版本，请保留上述 `--guide analysis/scenario-lab.py`，与原项目 Node 引擎交叉复验 10 个场景、9,644 条逐日记录。本次交付已经执行这项交叉检查，生成证据在 `decision-proof.json`。重新生成会替换指定输出目录下同名 HTML 和生成报告。
 
 浏览器验收需已有 `playwright-core` 和本机 Chromium 或 Chrome。可以用 `CHROME_PATH` 指定浏览器。省略 `--demo` 将跳过同目录 3D 文件实测，但仍核查链接只带原版日期。测试写 `decision-qa.json`，其余测试副本默认在结束时清理。若要保留页面截图，可加 `--pictures`。
 

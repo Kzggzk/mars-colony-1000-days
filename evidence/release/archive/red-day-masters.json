@@ -1,0 +1,767 @@
+{
+  "schema": 1,
+  "partBytes": 201326592,
+  "tag": "masters-v1.0.0",
+  "files": {
+    "master": {
+      "file": "赤昼-4K母版.mov",
+      "bytes": 12199141366,
+      "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+      "width": 3840,
+      "height": 2160,
+      "frames": 3456,
+      "fps": 24,
+      "profile": "prores",
+      "audioPCM24Sha256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+      "clean": false,
+      "parts": [
+        {
+          "name": "SOL1000-master.mov.001",
+          "offset": 0,
+          "bytes": 201326592,
+          "sha256": "2ccdf9020569a220e1fcb4c3cfe81d9f05a6667082b568a9d6246729c5fac8a7"
+        },
+        {
+          "name": "SOL1000-master.mov.002",
+          "offset": 201326592,
+          "bytes": 201326592,
+          "sha256": "5e09aee939d203b3252f13452253edbebf80833e467dbb0086da23dbeaad61c6"
+        },
+        {
+          "name": "SOL1000-master.mov.003",
+          "offset": 402653184,
+          "bytes": 201326592,
+          "sha256": "67282838dd06e8f7a9977bde1208b4086a440a60df685ac41a39bcfd870c38c0"
+        },
+        {
+          "name": "SOL1000-master.mov.004",
+          "offset": 603979776,
+          "bytes": 201326592,
+          "sha256": "3b95698518045f4efaa67e660a8c62995e3afa8853c114ba02eea097d9899acf"
+        },
+        {
+          "name": "SOL1000-master.mov.005",
+          "offset": 805306368,
+          "bytes": 201326592,
+          "sha256": "4bc231d012817c2d216e6e63837fdfa84f153dac32752e35338fc784157afcaf"
+        },
+        {
+          "name": "SOL1000-master.mov.006",
+          "offset": 1006632960,
+          "bytes": 201326592,
+          "sha256": "64cda941e76f9e4d12221834d85058530163b694eac1cadd88b00647b8c71452"
+        },
+        {
+          "name": "SOL1000-master.mov.007",
+          "offset": 1207959552,
+          "bytes": 201326592,
+          "sha256": "dd97a2114f5b5ebdf8175466cc0a096d7c7f8a8101660633ccda9ae5bef69d75"
+        },
+        {
+          "name": "SOL1000-master.mov.008",
+          "offset": 1409286144,
+          "bytes": 201326592,
+          "sha256": "85a9c04563f7cb4ba0e3787dd51b57aeee661647202f4cd4c72cc2b5884651e4"
+        },
+        {
+          "name": "SOL1000-master.mov.009",
+          "offset": 1610612736,
+          "bytes": 201326592,
+          "sha256": "6b569f5265ff62396b17a352cd32524e057c5bbd09e1b98c3f44d3332d19d334"
+        },
+        {
+          "name": "SOL1000-master.mov.010",
+          "offset": 1811939328,
+          "bytes": 201326592,
+          "sha256": "1dbdffc3a6840f5c0cb0fa9c0c8483c44e00ce9074d077d40eef2a8393e0b557"
+        },
+        {
+          "name": "SOL1000-master.mov.011",
+          "offset": 2013265920,
+          "bytes": 201326592,
+          "sha256": "02daf2caa2f06b59036838cac1a7fdb5da21dcebb5164a7aa9d3f194765585ed"
+        },
+        {
+          "name": "SOL1000-master.mov.012",
+          "offset": 2214592512,
+          "bytes": 201326592,
+          "sha256": "60676999084768a639536673fda8303f6e7fcd85a1df5d5cc0861ed0f990f89a"
+        },
+        {
+          "name": "SOL1000-master.mov.013",
+          "offset": 2415919104,
+          "bytes": 201326592,
+          "sha256": "4d14b6b6240fa97822991b6be09c61c31b2d7970de5bcfcb3f1ad1a313d1dd5a"
+        },
+        {
+          "name": "SOL1000-master.mov.014",
+          "offset": 2617245696,
+          "bytes": 201326592,
+          "sha256": "ff5eec77ec2762e885f5cf04ff184ce0f94844b89a5646b524ba1316083afd60"
+        },
+        {
+          "name": "SOL1000-master.mov.015",
+          "offset": 2818572288,
+          "bytes": 201326592,
+          "sha256": "54a8c6a46c7419dd635444b7605616624a668847b868d9cf7e5751efdfc83e84"
+        },
+        {
+          "name": "SOL1000-master.mov.016",
+          "offset": 3019898880,
+          "bytes": 201326592,
+          "sha256": "c21a9913ac7e79b223c0454ff06630f32ebf56257f661ab27290d30bd603f375"
+        },
+        {
+          "name": "SOL1000-master.mov.017",
+          "offset": 3221225472,
+          "bytes": 201326592,
+          "sha256": "348569e1ee60e37631a8e38eec78ade099ff3107831617b0947c376f3841f209"
+        },
+        {
+          "name": "SOL1000-master.mov.018",
+          "offset": 3422552064,
+          "bytes": 201326592,
+          "sha256": "11801eadfaef615d3a90b51d1ab1367a82b17e6dfff2f1d24e4d0dbbbf67e3e1"
+        },
+        {
+          "name": "SOL1000-master.mov.019",
+          "offset": 3623878656,
+          "bytes": 201326592,
+          "sha256": "dd9097a6594969e32e2c49b33b6b1770e46f1982a37d181442e3cf7c544087a8"
+        },
+        {
+          "name": "SOL1000-master.mov.020",
+          "offset": 3825205248,
+          "bytes": 201326592,
+          "sha256": "6a6765c89b497309efa064d924530ba73a2a3248f724b5e4f0263aacc7b5a977"
+        },
+        {
+          "name": "SOL1000-master.mov.021",
+          "offset": 4026531840,
+          "bytes": 201326592,
+          "sha256": "22ee7b2516f1536bda4edd49f81652c6a5946ff2562c0b917759a28471cccbb1"
+        },
+        {
+          "name": "SOL1000-master.mov.022",
+          "offset": 4227858432,
+          "bytes": 201326592,
+          "sha256": "8843fc0b744ae653428bd8ca92e8f3c23e284c3397651f33bd6f2c9988d5713b"
+        },
+        {
+          "name": "SOL1000-master.mov.023",
+          "offset": 4429185024,
+          "bytes": 201326592,
+          "sha256": "e2e9134915ffa75953c21be905dc65bd80fa362b6ecfb8dc25d8ca75d4579bc0"
+        },
+        {
+          "name": "SOL1000-master.mov.024",
+          "offset": 4630511616,
+          "bytes": 201326592,
+          "sha256": "02528a4646e19640e85fa94de9361f22f830e2fc18a11d34110e00cd368d9628"
+        },
+        {
+          "name": "SOL1000-master.mov.025",
+          "offset": 4831838208,
+          "bytes": 201326592,
+          "sha256": "12025651c1ab683bf9c23211a1b29ef8129b683857d308cff2a8a5489d2c5741"
+        },
+        {
+          "name": "SOL1000-master.mov.026",
+          "offset": 5033164800,
+          "bytes": 201326592,
+          "sha256": "cf5d0c86ba9d7dce4b96a678f96a1f88b2c0ca36b0688f11c5c085433e4da795"
+        },
+        {
+          "name": "SOL1000-master.mov.027",
+          "offset": 5234491392,
+          "bytes": 201326592,
+          "sha256": "7f33c4df08787ded05992579771dd068a1cbe544704a19e69a685ab2017ad0a2"
+        },
+        {
+          "name": "SOL1000-master.mov.028",
+          "offset": 5435817984,
+          "bytes": 201326592,
+          "sha256": "eab6426c8ef0b3350db5c9ca403736e8a176958dba03dd0d4b42d0c9bbe43536"
+        },
+        {
+          "name": "SOL1000-master.mov.029",
+          "offset": 5637144576,
+          "bytes": 201326592,
+          "sha256": "44af594e9c0f7e7cf08db857808d58f81d2c0ba35e1ac5afae5de3ab16b25ac4"
+        },
+        {
+          "name": "SOL1000-master.mov.030",
+          "offset": 5838471168,
+          "bytes": 201326592,
+          "sha256": "78598d051a84ca6dc3aa2f0ee145fe31b9363e3f4f9e0745dd7d2a20f2c98f52"
+        },
+        {
+          "name": "SOL1000-master.mov.031",
+          "offset": 6039797760,
+          "bytes": 201326592,
+          "sha256": "881d626e581a167beef04351feecc49e2d59ca479cb0f0a6a85123dbd1cfefe0"
+        },
+        {
+          "name": "SOL1000-master.mov.032",
+          "offset": 6241124352,
+          "bytes": 201326592,
+          "sha256": "c1ff95db2d2ef4e674dcf4a9629b7773af13fc6d3dbf4ad7954610456adc1747"
+        },
+        {
+          "name": "SOL1000-master.mov.033",
+          "offset": 6442450944,
+          "bytes": 201326592,
+          "sha256": "b406cbb11a19d186832f5a876d9bdb437f738ff2fed0f868febb77e13f997cef"
+        },
+        {
+          "name": "SOL1000-master.mov.034",
+          "offset": 6643777536,
+          "bytes": 201326592,
+          "sha256": "8f3f40d8f84298f1fb1c25256962b623877619685b7d2a267d6032b74264c544"
+        },
+        {
+          "name": "SOL1000-master.mov.035",
+          "offset": 6845104128,
+          "bytes": 201326592,
+          "sha256": "45f418c17d82c2a46e34023cef2106cfa39937c499935579940dac6cd96d319a"
+        },
+        {
+          "name": "SOL1000-master.mov.036",
+          "offset": 7046430720,
+          "bytes": 201326592,
+          "sha256": "a980e60c0c896e213ddad4cfa2da01cf740b1688907492f7192d36a49a593a66"
+        },
+        {
+          "name": "SOL1000-master.mov.037",
+          "offset": 7247757312,
+          "bytes": 201326592,
+          "sha256": "9f405423f088b376de85143ad5c04b5548a5b1d74febf330d8f87eeb7e44af8b"
+        },
+        {
+          "name": "SOL1000-master.mov.038",
+          "offset": 7449083904,
+          "bytes": 201326592,
+          "sha256": "401aa1536c7e009381b64e56f2959e552a51c022b8229d65bea800b1654e15c0"
+        },
+        {
+          "name": "SOL1000-master.mov.039",
+          "offset": 7650410496,
+          "bytes": 201326592,
+          "sha256": "d6852891ab4a01e890324c9ce4b2863d31fbd7976b5d6afd2e77d3a886642fa2"
+        },
+        {
+          "name": "SOL1000-master.mov.040",
+          "offset": 7851737088,
+          "bytes": 201326592,
+          "sha256": "cea1caeb7bd67328b1bb024bf71a13f048431c97f75725583759dcebaa4730ff"
+        },
+        {
+          "name": "SOL1000-master.mov.041",
+          "offset": 8053063680,
+          "bytes": 201326592,
+          "sha256": "a63c1285f4aada505e876cb439497561d405133193e3a33b34536e0d7569d7ad"
+        },
+        {
+          "name": "SOL1000-master.mov.042",
+          "offset": 8254390272,
+          "bytes": 201326592,
+          "sha256": "d3c828af5992e1afa651f605fd8cbda55cbc2c0a9888d371ef33c181e33c32a0"
+        },
+        {
+          "name": "SOL1000-master.mov.043",
+          "offset": 8455716864,
+          "bytes": 201326592,
+          "sha256": "9182c7898b9b61285e4015b38d4cd5f291a0076390d56584ebcdfd0601661186"
+        },
+        {
+          "name": "SOL1000-master.mov.044",
+          "offset": 8657043456,
+          "bytes": 201326592,
+          "sha256": "f2d19640fc795626a83c6ace8f63225f99203125fc0a683d18f3903fa77f2af8"
+        },
+        {
+          "name": "SOL1000-master.mov.045",
+          "offset": 8858370048,
+          "bytes": 201326592,
+          "sha256": "41e92082b3cb7a02d4a16cb5f1b9fa8e8d6f687eac6768e0c9fcd2bfa9641f3a"
+        },
+        {
+          "name": "SOL1000-master.mov.046",
+          "offset": 9059696640,
+          "bytes": 201326592,
+          "sha256": "3abb1a7bed322ec559ad9967d5035f8c21d8a55b49c85cc53d857d0f47cc6813"
+        },
+        {
+          "name": "SOL1000-master.mov.047",
+          "offset": 9261023232,
+          "bytes": 201326592,
+          "sha256": "d16fca3f8eef6c3c26d547137dacd07e1f488f818f3c858a40901edea5a9bb69"
+        },
+        {
+          "name": "SOL1000-master.mov.048",
+          "offset": 9462349824,
+          "bytes": 201326592,
+          "sha256": "bf0beaa4aeb74d2f79dc847c42f536fe4f5dadd0b24080eced1fea364154ff13"
+        },
+        {
+          "name": "SOL1000-master.mov.049",
+          "offset": 9663676416,
+          "bytes": 201326592,
+          "sha256": "c42de0ce0ab6f4830aea4968dbb2d6f605b65e3c729f6e5c5c3b6f08c72a12f6"
+        },
+        {
+          "name": "SOL1000-master.mov.050",
+          "offset": 9865003008,
+          "bytes": 201326592,
+          "sha256": "786a1798567b120704dce6913491b2010530914dd6684b68ca1e20c8925f04c8"
+        },
+        {
+          "name": "SOL1000-master.mov.051",
+          "offset": 10066329600,
+          "bytes": 201326592,
+          "sha256": "be5c9fe80166be703a68949b82d12354eff18216e989d87702190759ecc0479a"
+        },
+        {
+          "name": "SOL1000-master.mov.052",
+          "offset": 10267656192,
+          "bytes": 201326592,
+          "sha256": "369512fb46368d1fbb05b3f72c4fac535c1327704ccd0e84d623da026b926864"
+        },
+        {
+          "name": "SOL1000-master.mov.053",
+          "offset": 10468982784,
+          "bytes": 201326592,
+          "sha256": "7b692a7f7b3c8600c31eece672bce8547a797778f1ea49041b8c3d19f26587fc"
+        },
+        {
+          "name": "SOL1000-master.mov.054",
+          "offset": 10670309376,
+          "bytes": 201326592,
+          "sha256": "4a70ffabc02fe1c6d3537262159a4be5e0b4bf8a2bed6df039acff9ecd1d0545"
+        },
+        {
+          "name": "SOL1000-master.mov.055",
+          "offset": 10871635968,
+          "bytes": 201326592,
+          "sha256": "6d87fef3741fcc0af8b532469fd5c2c20a545b9b4467f97b687d1034e6521c01"
+        },
+        {
+          "name": "SOL1000-master.mov.056",
+          "offset": 11072962560,
+          "bytes": 201326592,
+          "sha256": "fe32f20dfffc0c79981dcb1c6a92ec57b338d45b1eb76dbce530f950bbe9b117"
+        },
+        {
+          "name": "SOL1000-master.mov.057",
+          "offset": 11274289152,
+          "bytes": 201326592,
+          "sha256": "3ad9798db43e3943a24859fb0797dac723b1fe067c24aa0cb62a92e9fc13c570"
+        },
+        {
+          "name": "SOL1000-master.mov.058",
+          "offset": 11475615744,
+          "bytes": 201326592,
+          "sha256": "99f361170a872b6870efea5edf563a58ba4cd33f23abae2c8d366afb82b90f8b"
+        },
+        {
+          "name": "SOL1000-master.mov.059",
+          "offset": 11676942336,
+          "bytes": 201326592,
+          "sha256": "59db4bcc24b1ea26f2bbd0aa2750f39f6ec05e74dcbbcfb29054afb5bb73f0c5"
+        },
+        {
+          "name": "SOL1000-master.mov.060",
+          "offset": 11878268928,
+          "bytes": 201326592,
+          "sha256": "00c667fc3607e8dbbc76dc6c08e633466a87e80798ef6b5da49e0d1059708e37"
+        },
+        {
+          "name": "SOL1000-master.mov.061",
+          "offset": 12079595520,
+          "bytes": 119545846,
+          "sha256": "602090b8d793951848dc42a1f2780678f8ea0a1a6aef4e52fd152ac400ca58db"
+        }
+      ]
+    },
+    "clean": {
+      "file": "赤昼-4K剪辑底片.mov",
+      "bytes": 12192311856,
+      "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+      "width": 3840,
+      "height": 2160,
+      "frames": 3456,
+      "fps": 24,
+      "profile": "prores",
+      "audioPCM24Sha256": "ea35b2c5316a82af239ddaec1623ae9ebee771b24223d98488acb67d838db48d",
+      "clean": true,
+      "parts": [
+        {
+          "name": "SOL1000-clean.mov.001",
+          "offset": 0,
+          "bytes": 201326592,
+          "sha256": "f7885847cd8a9cf87357aec1a9b875dd1edfe713650062e20cc22d152cd88ef3"
+        },
+        {
+          "name": "SOL1000-clean.mov.002",
+          "offset": 201326592,
+          "bytes": 201326592,
+          "sha256": "9054851b4cff27ba748d1449d597f650ee801b23b0ecbfbea7d35a16b0fc6e2e"
+        },
+        {
+          "name": "SOL1000-clean.mov.003",
+          "offset": 402653184,
+          "bytes": 201326592,
+          "sha256": "8b2def9904d1cc83f2d3d3c16a9b82aa210243a833789a4e5eb7349213921e07"
+        },
+        {
+          "name": "SOL1000-clean.mov.004",
+          "offset": 603979776,
+          "bytes": 201326592,
+          "sha256": "db2ea0e44a18d290ada2d5d6e2b41fd7ca0b4c0d1920e39a2227833bcf6abcb9"
+        },
+        {
+          "name": "SOL1000-clean.mov.005",
+          "offset": 805306368,
+          "bytes": 201326592,
+          "sha256": "08a5af05be852f505f689630ad028a179e77f00efb420afff658e528c69db1f1"
+        },
+        {
+          "name": "SOL1000-clean.mov.006",
+          "offset": 1006632960,
+          "bytes": 201326592,
+          "sha256": "d1df534c7f180b00f007348d39c7d8ace3b90e6c37e166919436eeeb6e77b143"
+        },
+        {
+          "name": "SOL1000-clean.mov.007",
+          "offset": 1207959552,
+          "bytes": 201326592,
+          "sha256": "d2d627c243ea7fffce23a87eef3b5f56243b8b993b8a88dfe4d002ec18b6c888"
+        },
+        {
+          "name": "SOL1000-clean.mov.008",
+          "offset": 1409286144,
+          "bytes": 201326592,
+          "sha256": "ebbf2788ef717c3ecf90091e51e87a229987a947214f3894527d7578ca063c24"
+        },
+        {
+          "name": "SOL1000-clean.mov.009",
+          "offset": 1610612736,
+          "bytes": 201326592,
+          "sha256": "c33dbe6dcd07a1241d3d776dce70e87f1ffedcbcf22d18639bab76348ecec887"
+        },
+        {
+          "name": "SOL1000-clean.mov.010",
+          "offset": 1811939328,
+          "bytes": 201326592,
+          "sha256": "f4031c372dfa9cf43518201df5a1b6ebad43e4ec889e6acd032ca131a8bbf76e"
+        },
+        {
+          "name": "SOL1000-clean.mov.011",
+          "offset": 2013265920,
+          "bytes": 201326592,
+          "sha256": "e1906415fb913934af5825c68e5ab3cc363ef869c978cda78999ef99bf0f4a02"
+        },
+        {
+          "name": "SOL1000-clean.mov.012",
+          "offset": 2214592512,
+          "bytes": 201326592,
+          "sha256": "d7982267e07665e9ef1b912cdd03496e3dce4dab72a46895158aef6bd1efc7e6"
+        },
+        {
+          "name": "SOL1000-clean.mov.013",
+          "offset": 2415919104,
+          "bytes": 201326592,
+          "sha256": "aa627b59b1384ccea9b2afa15c558165ccecd35f0ab23c508f3fdb39dcb84847"
+        },
+        {
+          "name": "SOL1000-clean.mov.014",
+          "offset": 2617245696,
+          "bytes": 201326592,
+          "sha256": "c8155e7a6873bf84757272f1b6aa9d7c50d6b189bdedd08f7fd2a387dc5c59f7"
+        },
+        {
+          "name": "SOL1000-clean.mov.015",
+          "offset": 2818572288,
+          "bytes": 201326592,
+          "sha256": "abdff3a2e9aab31f89a9d639c6ef6092e20b24908b311e7edeb7165d3373be60"
+        },
+        {
+          "name": "SOL1000-clean.mov.016",
+          "offset": 3019898880,
+          "bytes": 201326592,
+          "sha256": "d64366058965de7c0d9717c5e7c4ec403d8f268b76fa7603db58d81ff98efb43"
+        },
+        {
+          "name": "SOL1000-clean.mov.017",
+          "offset": 3221225472,
+          "bytes": 201326592,
+          "sha256": "000e6e4b94cff4e80b0c3e842cb12ad804fe1f9211a7fdbdf3b29dec81034bc6"
+        },
+        {
+          "name": "SOL1000-clean.mov.018",
+          "offset": 3422552064,
+          "bytes": 201326592,
+          "sha256": "05c9727ee590ca44c8e52d699acf9e9c925f9a913731093bc85d7c6ebc7d4c13"
+        },
+        {
+          "name": "SOL1000-clean.mov.019",
+          "offset": 3623878656,
+          "bytes": 201326592,
+          "sha256": "a66a5f8e1868486b336b39b646ddcd6f181876217896d29adab1137bd4524e5e"
+        },
+        {
+          "name": "SOL1000-clean.mov.020",
+          "offset": 3825205248,
+          "bytes": 201326592,
+          "sha256": "68fef30f0322b7c30c0587fc741963f036a1f4f3ef084bfd6ee39767561ce3ce"
+        },
+        {
+          "name": "SOL1000-clean.mov.021",
+          "offset": 4026531840,
+          "bytes": 201326592,
+          "sha256": "1be15fdcbdf9de592e3842a160ea53198e3f457cdf5d159f594d8cb2e08a80ce"
+        },
+        {
+          "name": "SOL1000-clean.mov.022",
+          "offset": 4227858432,
+          "bytes": 201326592,
+          "sha256": "ead20c22ac341f244fa6c3b599737d2b87c722ecc171b0ab0b6e2e8077c8c3bc"
+        },
+        {
+          "name": "SOL1000-clean.mov.023",
+          "offset": 4429185024,
+          "bytes": 201326592,
+          "sha256": "6dc46f9455f09ac66d52d7ff397246729373b3d38014d15f0d2a62d20badc5b9"
+        },
+        {
+          "name": "SOL1000-clean.mov.024",
+          "offset": 4630511616,
+          "bytes": 201326592,
+          "sha256": "f035c64b2eb1466e30719cc7adadb6d44014620e5836572e7bff35f67d0cc46d"
+        },
+        {
+          "name": "SOL1000-clean.mov.025",
+          "offset": 4831838208,
+          "bytes": 201326592,
+          "sha256": "be46a6f9ad0e1b96c3495fc781d62d32a8b880f8fcd42761fa422ba7aa6c399a"
+        },
+        {
+          "name": "SOL1000-clean.mov.026",
+          "offset": 5033164800,
+          "bytes": 201326592,
+          "sha256": "f4f86590f602fdf346b488cbc01940af746cc5b91989a587b5c2a353c4abd73c"
+        },
+        {
+          "name": "SOL1000-clean.mov.027",
+          "offset": 5234491392,
+          "bytes": 201326592,
+          "sha256": "4b1e0613ad27fc1a8f1dffe799bed5ff57a1499cac0ca84f94bb6b5eece39c51"
+        },
+        {
+          "name": "SOL1000-clean.mov.028",
+          "offset": 5435817984,
+          "bytes": 201326592,
+          "sha256": "cbed5567f383d19b4f0cc8828f8dd7c517b4b414bd49afc3a0a7e6241b251b67"
+        },
+        {
+          "name": "SOL1000-clean.mov.029",
+          "offset": 5637144576,
+          "bytes": 201326592,
+          "sha256": "1c27cef27997d3f07d084fcf16f5f0fc991e99f0152541b62a5d1c354cb92058"
+        },
+        {
+          "name": "SOL1000-clean.mov.030",
+          "offset": 5838471168,
+          "bytes": 201326592,
+          "sha256": "1edfe8c85597e9e0b398921e74179fa348ecfbe67b980f961426779e98af60bf"
+        },
+        {
+          "name": "SOL1000-clean.mov.031",
+          "offset": 6039797760,
+          "bytes": 201326592,
+          "sha256": "e580a7c182cb0ad9d07cd52e8d000cdb7b7105f730b4f5b53b67c5fce0e566e4"
+        },
+        {
+          "name": "SOL1000-clean.mov.032",
+          "offset": 6241124352,
+          "bytes": 201326592,
+          "sha256": "1605f66a678482a1f5b3bcaf4670230ae370841904a79bbecd8e6d94af908efb"
+        },
+        {
+          "name": "SOL1000-clean.mov.033",
+          "offset": 6442450944,
+          "bytes": 201326592,
+          "sha256": "2ec9d98945bb01643c8028c91ea4f7c7bd464e3d1fb6564ee182ec0b1d41e6d1"
+        },
+        {
+          "name": "SOL1000-clean.mov.034",
+          "offset": 6643777536,
+          "bytes": 201326592,
+          "sha256": "cef9af9d6b6cb3adf80f205a5011f2a19899bdb3e7dff8f2919c6303ae1bd94c"
+        },
+        {
+          "name": "SOL1000-clean.mov.035",
+          "offset": 6845104128,
+          "bytes": 201326592,
+          "sha256": "16018d006ce27376133d3aee7d6fb4f40709fd8c0f0c2bcf7743c7af06732625"
+        },
+        {
+          "name": "SOL1000-clean.mov.036",
+          "offset": 7046430720,
+          "bytes": 201326592,
+          "sha256": "8ca95594f2212d91f681b4b3cdc037d3d561ce2f2646da74ac7898114dff4075"
+        },
+        {
+          "name": "SOL1000-clean.mov.037",
+          "offset": 7247757312,
+          "bytes": 201326592,
+          "sha256": "bd7246cfd8da228477df9fb85d1aa6e15ffa110a88915edda1905280d83318cd"
+        },
+        {
+          "name": "SOL1000-clean.mov.038",
+          "offset": 7449083904,
+          "bytes": 201326592,
+          "sha256": "16b471faa9717d3ca8c46ef6ff4b0efb3d26d8fb3c0648dfe0466a02703dd9a3"
+        },
+        {
+          "name": "SOL1000-clean.mov.039",
+          "offset": 7650410496,
+          "bytes": 201326592,
+          "sha256": "87dce4e5c6a52097c62d8057eb1dd1c82bb18f637d7e0a3ce69780b8ccbf9174"
+        },
+        {
+          "name": "SOL1000-clean.mov.040",
+          "offset": 7851737088,
+          "bytes": 201326592,
+          "sha256": "70f6d5d4e533adb5565b3b0dcf78bc4f0e9a53c2dffb1cb16fc6d3d60108a67c"
+        },
+        {
+          "name": "SOL1000-clean.mov.041",
+          "offset": 8053063680,
+          "bytes": 201326592,
+          "sha256": "96b9446db3d87f95138801f48082652ac992abebc4e0c0d834d3308b15f08bf4"
+        },
+        {
+          "name": "SOL1000-clean.mov.042",
+          "offset": 8254390272,
+          "bytes": 201326592,
+          "sha256": "e031d9fef1d24dcbb14817b4473fa32a1139db772249d323f103819c29b7af2c"
+        },
+        {
+          "name": "SOL1000-clean.mov.043",
+          "offset": 8455716864,
+          "bytes": 201326592,
+          "sha256": "b81097f0d42128201994833ee338d850d4d9a342e88ecadb12f88b3f8b93ebc7"
+        },
+        {
+          "name": "SOL1000-clean.mov.044",
+          "offset": 8657043456,
+          "bytes": 201326592,
+          "sha256": "a6038c469436807aacc72339de96897430df7e40a4d2a9f9375c722d163b247b"
+        },
+        {
+          "name": "SOL1000-clean.mov.045",
+          "offset": 8858370048,
+          "bytes": 201326592,
+          "sha256": "9b17a99ffefa9079ed1668fa09dc192667bd76d2a31dec39043897b4f184c9d2"
+        },
+        {
+          "name": "SOL1000-clean.mov.046",
+          "offset": 9059696640,
+          "bytes": 201326592,
+          "sha256": "4738a725f6ed2ffde7166251ce224b4f240e4abef99279bf757a38145635b291"
+        },
+        {
+          "name": "SOL1000-clean.mov.047",
+          "offset": 9261023232,
+          "bytes": 201326592,
+          "sha256": "1c79697e5cf9f387228e4dc36f1ce5c140c7e4091c4b99d78a0e2831fd478dbe"
+        },
+        {
+          "name": "SOL1000-clean.mov.048",
+          "offset": 9462349824,
+          "bytes": 201326592,
+          "sha256": "76023a6b90391b066d1b666c74e12ba53671cd7448945f7ff60666bb87d6c281"
+        },
+        {
+          "name": "SOL1000-clean.mov.049",
+          "offset": 9663676416,
+          "bytes": 201326592,
+          "sha256": "af5136f46392b00e7fac536d039777266f331119be1171d1c856a51bb0c260c8"
+        },
+        {
+          "name": "SOL1000-clean.mov.050",
+          "offset": 9865003008,
+          "bytes": 201326592,
+          "sha256": "e5be4ba2264b47e68a76113984cd2df86b0968badf95f84e9eed49b300c71f2b"
+        },
+        {
+          "name": "SOL1000-clean.mov.051",
+          "offset": 10066329600,
+          "bytes": 201326592,
+          "sha256": "af4fc80fe2dc37c3c015da51d05d61f2884f9fb20d15b7d90c6d59d9172ae52e"
+        },
+        {
+          "name": "SOL1000-clean.mov.052",
+          "offset": 10267656192,
+          "bytes": 201326592,
+          "sha256": "6ed60721b6f1cb19838a389f63e1ad0615a3c4fd17df72cf99d050683e829195"
+        },
+        {
+          "name": "SOL1000-clean.mov.053",
+          "offset": 10468982784,
+          "bytes": 201326592,
+          "sha256": "dc5253003ecc4e67b4a13def6ebe2f5752e318a4862cbd2e0c2876892508139f"
+        },
+        {
+          "name": "SOL1000-clean.mov.054",
+          "offset": 10670309376,
+          "bytes": 201326592,
+          "sha256": "b4e8feaba4905af26d1c239ad71c49ce209ea5734b07f53d29e8c624f7d64b9e"
+        },
+        {
+          "name": "SOL1000-clean.mov.055",
+          "offset": 10871635968,
+          "bytes": 201326592,
+          "sha256": "2d946dccaa22a468aa3896ac81d0c6296752780882da5b9b61b70527b7f6d0c8"
+        },
+        {
+          "name": "SOL1000-clean.mov.056",
+          "offset": 11072962560,
+          "bytes": 201326592,
+          "sha256": "647affddc168a1bd7a812db94de9c66262b932058c9b6ad7c0a2e3c713c68c93"
+        },
+        {
+          "name": "SOL1000-clean.mov.057",
+          "offset": 11274289152,
+          "bytes": 201326592,
+          "sha256": "1397881b6b8dc68bc0b50ac5c0734e5c7b2b60e9aab4659655d94f17ee3ec4b5"
+        },
+        {
+          "name": "SOL1000-clean.mov.058",
+          "offset": 11475615744,
+          "bytes": 201326592,
+          "sha256": "ed848f2bc2b0379b5aed8f64b42fa2e7c01ea3834bd3f2bf851bbc191f3c2029"
+        },
+        {
+          "name": "SOL1000-clean.mov.059",
+          "offset": 11676942336,
+          "bytes": 201326592,
+          "sha256": "cf9da90f12a559ef26268536c054936d143a75551321fe96de6f7b6af1d30e67"
+        },
+        {
+          "name": "SOL1000-clean.mov.060",
+          "offset": 11878268928,
+          "bytes": 201326592,
+          "sha256": "ace22d013b5a7e91d60401aeb950a7b9da24be860aeca2aee4a0536c1e385b4c"
+        },
+        {
+          "name": "SOL1000-clean.mov.061",
+          "offset": 12079595520,
+          "bytes": 112716336,
+          "sha256": "8869be8935ccbc6deab755ff6df89c0ed019be32ddd672d036ccc5bf24ce09dd"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# To redraw or test alpha footage. CPython 3.9-3.12 and a local ffmpeg executable.
+numpy==2.0.2
+Pillow==11.3.0
+fonttools==4.60.2

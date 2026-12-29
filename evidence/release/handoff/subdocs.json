@@ -1,0 +1,83 @@
+[
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --e13-return 644 --out ../lab-644",
+    "returncode": 0,
+    "seconds": 2.239,
+    "tail": "已写入 index.tsv、逐日 TSV 及 receipt.json。原始输入哈希未变。\nPASS  E13 恢复日  637 → 644 sol  连续满供至 Sol 1000\n  Sol 1000 日末 13200 kWh，较原版差 0 kWh。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 643，日末 69.6235244 kWh。\n  故障后首次回满是 Sol 648。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 12
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --e13-return 645 --out ../lab-645",
+    "returncode": 2,
+    "seconds": 2.033,
+    "tail": "已写入 index.tsv、逐日 TSV 及 receipt.json。原始输入哈希未变。\nFAIL  E13 恢复日  637 → 645 sol  连续满供至 Sol 643\n  Sol 644 首次欠供 756.4238968 kWh。原引擎在这里拒绝运行。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 13
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --verify ../lab-645",
+    "returncode": 0,
+    "seconds": 2.028,
+    "tail": "复算一致。3 个输出文件逐字节匹配，原来失败的试验仍按原条件失败。\nFAIL  E13 恢复日  637 → 645 sol  连续满供至 Sol 643\n  Sol 644 首次欠供 756.4238968 kWh。原引擎在这里拒绝运行。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 23
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --list",
+    "returncode": 0,
+    "seconds": 0.12,
+    "tail": "E02  Sol  88   8 人  0 至 850 kg\nE04  Sol 177  12 人  0 至 1450 kg\nE06  Sol 264  12 人  0 至 2500 kg\nE08  Sol 377  12 人  0 至 2700 kg\nE10  Sol 466  12 人  0 至 3850 kg\nE12  Sol 573  12 人  0 至 4300 kg\nE14  Sol 670  12 人  0 至 5450 kg\nE15  Sol 780  12 人  0 至 5600 kg\nE16  Sol 872  16 人  0 至 6100 kg\nE18  Sol 967  16 人  0 至 3000 kg\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 54
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --water-percent 91.013 --out ../lab-water",
+    "returncode": 0,
+    "seconds": 2.194,
+    "tail": "已写入 index.tsv、逐日 TSV 及 receipt.json。原始输入哈希未变。\nPASS  居民用水回收率  93 → 91.013 %  连续满供至 Sol 1000\n  Sol 1000 日末 5.7248 kg，较原版差 -3594.2752 kg。\n  解析满供界约 91.012285257691%。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 55
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --food-kg E16=475 --out ../lab-food",
+    "returncode": 2,
+    "seconds": 2.243,
+    "tail": "已写入 index.tsv、逐日 TSV 及 receipt.json。原始输入哈希未变。\nFAIL  E16 干粮到货总量  6100 → 475 kg  连续满供至 Sol 965\n  Sol 966 首次欠供 0.707609051475 kg。原引擎在这里拒绝运行。\n  以整千克装载，本批至少需 476 kg。\n  固定收支下累计缺 0.707609051475 kg。日末余粮不补旧缺。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 56
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --examples --out ../lab-examples",
+    "returncode": 0,
+    "seconds": 7.712,
+    "tail": "644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\nPASS  居民用水回收率  93 → 91.013 %  连续满供至 Sol 1000\n  Sol 1000 日末 5.7248 kg，较原版差 -3594.2752 kg。\n  解析满供界约 91.012285257691%。\nFAIL  居民用水回收率  93 → 91.012 %  连续满供至 Sol 999\n  Sol 1000 首次欠供 25.420560747664 kg。原引擎返回对照账并标记欠供。\n  当日净补水缺口 2.2848 kg。\n  解析满供界约 91.012285257691%。\nFAIL  居民用水回收率  93 → 90 %  连续满供至 Sol 497\n  Sol 498 首次欠供 10 kg。原引擎返回对照账并标记欠供。\n  当日净补水缺口 1 kg。\n  解析满供界约 91.012285257691%。\nPASS  E16 干粮到货总量  6100 → 476 kg  连续满供至 Sol 1000\n  Sol 1000 日末 747.70277374853 kg，较原版差 -5624 kg。\n  以整千克装载，本批至少需 476 kg。\nFAIL  E16 干粮到货总量  6100 → 475 kg  连续满供至 Sol 965\n  Sol 966 首次欠供 0.707609051475 kg。原引擎在这里拒绝运行。\n  以整千克装载，本批至少需 476 kg。\n  固定收支下累计缺 0.707609051475 kg。日末余粮不补旧缺。\nFAIL  E16 干粮到货总量  6100 → 0 kg  连续满供至 Sol 957\n  Sol 958 首次欠供 27.228228251475 kg。原引擎在这里拒绝运行。\n  以整千克装载，本批至少需 476 kg。\n  固定收支下累计缺 475.70760905148 kg。日末余粮不补旧缺。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "已写入 index.tsv、逐日 TSV 及 receipt.json。原始输入哈希未变。\nPASS  E13 恢复日  637 → 644 sol  连续满供至 Sol 1000\n  Sol 1000 日末 13200 kWh，较原版差 0 kWh。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 643，日末 69.6235244 kWh。\n  故障后首次回满是 Sol 648。\nFAIL  E13 恢复日  637 → 645 sol  连续满供至 Sol 643\n  Sol 644 首次欠供 756.4238968 kWh。原引擎在这里拒绝运行。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\nPASS  居民用水回收率  93 → 91.013 %  连续满供至 Sol 1000\n  Sol 1000 日末 5.7248 kg，较原版差 -3594.2752 kg。\n  解析满供界约 91.012285257691%。",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 92
+  },
+  {
+    "command": "python3 -IB analysis/scenario-lab.py --verify ../lab-examples",
+    "returncode": 0,
+    "seconds": 7.398,
+    "tail": "644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\nPASS  居民用水回收率  93 → 91.013 %  连续满供至 Sol 1000\n  Sol 1000 日末 5.7248 kg，较原版差 -3594.2752 kg。\n  解析满供界约 91.012285257691%。\nFAIL  居民用水回收率  93 → 91.012 %  连续满供至 Sol 999\n  Sol 1000 首次欠供 25.420560747664 kg。原引擎返回对照账并标记欠供。\n  当日净补水缺口 2.2848 kg。\n  解析满供界约 91.012285257691%。\nFAIL  居民用水回收率  93 → 90 %  连续满供至 Sol 497\n  Sol 498 首次欠供 10 kg。原引擎返回对照账并标记欠供。\n  当日净补水缺口 1 kg。\n  解析满供界约 91.012285257691%。\nPASS  E16 干粮到货总量  6100 → 476 kg  连续满供至 Sol 1000\n  Sol 1000 日末 747.70277374853 kg，较原版差 -5624 kg。\n  以整千克装载，本批至少需 476 kg。\nFAIL  E16 干粮到货总量  6100 → 475 kg  连续满供至 Sol 965\n  Sol 966 首次欠供 0.707609051475 kg。原引擎在这里拒绝运行。\n  以整千克装载，本批至少需 476 kg。\n  固定收支下累计缺 0.707609051475 kg。日末余粮不补旧缺。\nFAIL  E16 干粮到货总量  6100 → 0 kg  连续满供至 Sol 957\n  Sol 958 首次欠供 27.228228251475 kg。原引擎在这里拒绝运行。\n  以整千克装载，本批至少需 476 kg。\n  固定收支下累计缺 475.70760905148 kg。日末余粮不补旧缺。\n未复核 锁片 缓存。现有影片只对应原版。\n",
+    "excerpt": "复算一致。10 个输出文件逐字节匹配，原来失败的试验仍按原条件失败。\nPASS  E13 恢复日  637 → 644 sol  连续满供至 Sol 1000\n  Sol 1000 日末 13200 kWh，较原版差 0 kWh。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 643，日末 69.6235244 kWh。\n  故障后首次回满是 Sol 648。\nFAIL  E13 恢复日  637 → 645 sol  连续满供至 Sol 643\n  Sol 644 首次欠供 756.4238968 kWh。原引擎在这里拒绝运行。\n  三路最迟 Sol 644 恢复才全程满供。\n  停发期间最低储电出现在 Sol 644，日末 0 kWh。\nPASS  居民用水回收率  93 → 91.013 %  连续满供至 Sol 1000\n  Sol 1000 日末 5.7248 kg，较原版差 -3594.2752 kg。\n  解析满供界约 91.012285257691%。\nFAIL  居民用水",
+    "file": "analysis/LAB-GUIDE.md",
+    "line": 93
+  },
+  {
+    "command": "python3 -B analysis/reproduce.py --out sol-results --receipt build.json",
+    "returncode": 0,
+    "seconds": 73.148,
+    "tail": "  重建 500 日制氧专题，保留其原验收范围\n  重建 900 日对照前缀，不读取以往验收件\n  900 日的独立日账、分数下界、39 档与反例复算\n  900 日双回收率逐前缀与接驳面板交叉核验\n  清空缓存复算 13 张工作表，检查 8 组参数与篡改副本\n  1000 日的独立日账、分数下界、39 档与反例复算\n  1000 日双回收率逐前缀与接驳面板交叉核验\n  重建风暴、整批撤货与交叉核对表\n  补给矩阵、离线交互实验、可复算研究手册\n  临时损坏一份产物，检测并从输入重新生成\n  重建并核对完成\n{\"passed\": true, \"mode\": \"generate\", \"filesVerified\": 41, \"offline\": {\"kernelVerified\": true, \"method\": \"macOS sandbox-exec, deny inbound/outbound IP\", \"localProbe\": \"IP loopback connection blocked before worker\"}, \"detectedBeforeRepair\": [], \"repaired\": []}\n",
+    "excerpt": "",
+    "file": "analysis/REBUILD.md",
+    "line": 10
+  }
+]

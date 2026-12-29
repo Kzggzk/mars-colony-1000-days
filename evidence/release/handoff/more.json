@@ -1,0 +1,42 @@
+[
+  {
+    "command": "python3 -IB analysis/decision/build-decision.py --project . --out ../decision",
+    "returncode": 0,
+    "seconds": 1.514,
+    "tail": "赤昼-决策实验台.html 2734727 bytes. Checked 0 reference rows.\n",
+    "excerpt": "",
+    "cwd": "."
+  },
+  {
+    "command": "node analysis/decision/test-decision.mjs --project . --dir ../decision --demo ../赤昼-离线演示器.html",
+    "returncode": 1,
+    "seconds": 24.685,
+    "tail": "ut checks passed.\nBundle E13-644 643\nBundle E13-645 644\nBundle E13-632 631\nBundle E13-1000 1000\nBundle W-0 2\nBundle W-82750 204\nBundle W-88750 335\nBundle W-90000 498\nBundle W-91012 1000\nBundle W-91013 1000\nBundle W-99999 932\nBundle E02-0 157\nBundle E16-476 966\nBundle E16-475 966\nBundle E16-0 1000\nBundle E18-0 1000\nDownload checks passed.\nTouch checks passed.\nnode:fs:3781\n  binding.copyFile(\n          ^\n\nError: ENOENT: no such file or directory, copyfile '$QA/赤昼-离线演示器.html' -> '$QA/decision/.offline-test-VwePG8/赤昼-离线演示器.html'\n    at copyFileSync (node:fs:3781:11)\n    at linkDemo (file://$QA/src/analysis/decision/test-decision.mjs:346:2)\n    at file://$QA/src/analysis/decision/test-decision.mjs:493:8 {\n  errno: -2,\n  code: 'ENOENT',\n  syscall: 'copyfile',\n  path: '$QA/赤昼-离线演示器.html',\n  dest: '$QA/decision/.offline-test-VwePG8/赤昼-离线演示器.html'\n}\n\nNode.js v26.8.1\n",
+    "excerpt": "Browser controls passed.\nLayout checks passed.\nBundle E13-644 643\nBundle E13-645 644\nBundle E13-632 631\nBundle E13-1000 1000\nBundle W-0 2\nBundle W-82750 204\nBundle W-88750 335\nBundle W-90000 498\nBundle W-91012 1000\nBundle W-91013 1000\nBundle W-99999 932\nBundle E02-0 157\nBundle E16-476 966\nBundle E16-475 966\nBundle E16-0 1000\nBundle E18-0 1000\nDownload checks passed.\nTouch checks passed.\nnode:fs:3781\n  binding.copyFile(\n          ^\n\nError: ENOENT: no such file or dir",
+    "cwd": "."
+  },
+  {
+    "command": "sh run.sh",
+    "returncode": 1,
+    "seconds": 0.161,
+    "tail": "Traceback (most recent call last):\n  File \"$QA/src/post/brief/brief.py\", line 6, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\n",
+    "excerpt": "",
+    "cwd": "post/brief"
+  },
+  {
+    "command": "python3 tools/check.py",
+    "returncode": 1,
+    "seconds": 0.068,
+    "tail": "st):\n  File \"$QA/src/post/exchange/tools/check.py\", line 5, in <module>\n    rows=(root/'SHA256SUMS').read_text(encoding='utf-8').splitlines()\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1256, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1242, in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1110, in _opener\n    return self._accessor.open(self, flags, mode)\nFileNotFoundError: [Errno 2] No such file or directory: '$QA/src/post/exchange/SHA256SUMS'\n",
+    "excerpt": "Traceback (most recent call last):\n  File \"$QA/src/post/exchange/tools/check.py\", line 5, in <module>\n    rows=(root/'SHA256SUMS').read_text(encoding='utf-8').splitlines()\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1256, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3",
+    "cwd": "post/exchange"
+  },
+  {
+    "command": "node analysis/decision/test-decision.mjs --project . --dir ../decision --demo demo/赤昼-离线演示器.html",
+    "returncode": 0,
+    "seconds": 80.439,
+    "tail": "Browser controls passed.\nLayout checks passed.\nBundle E13-644 643\nBundle E13-645 644\nBundle E13-632 631\nBundle E13-1000 1000\nBundle W-0 2\nBundle W-82750 204\nBundle W-88750 335\nBundle W-90000 498\nBundle W-91012 1000\nBundle W-91013 1000\nBundle W-99999 932\nBundle E02-0 157\nBundle E16-476 966\nBundle E16-475 966\nBundle E16-0 1000\nBundle E18-0 1000\nDownload checks passed.\nTouch checks passed.\nBaseline-only companion checked: true\nExhaustive UI sweep passed: 136179\nChecked 16 independent data bundles and 18 corruptions.\n",
+    "excerpt": "",
+    "cwd": "."
+  }
+]

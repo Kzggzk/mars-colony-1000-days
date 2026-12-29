@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "utcStart": "2026-12-28T23:32:04.289+00:00",
+  "platform": "darwin",
+  "command": [
+    "python3",
+    "-B",
+    "../../work/technical/rebuild/run.py",
+    "--root",
+    "../../work/reassembly/utf8/mars-colony-1000-days",
+    "--deps",
+    "node_modules",
+    "--out",
+    "../../work/reassembly/reel",
+    "--probe",
+    "../../work/probe/node_modules/@ffprobe-installer/darwin-arm64/ffprobe",
+    "--full",
+    "--profile",
+    "prores"
+  ],
+  "diskFreeStart": 209219321856,
+  "exit": 0,
+  "utcStop": "2026-12-28T23:49:34.338+00:00",
+  "elapsedSeconds": 1050.040635,
+  "userCpuSeconds": 2405.5927,
+  "systemCpuSeconds": 268.765413,
+  "wait4PeakRssBytes": 2286338048,
+  "sampledTreeRssBytes": 3548250112,
+  "samples": 508,
+  "diskFreeStop": 147019436032
+}

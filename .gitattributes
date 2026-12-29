@@ -6,3 +6,5 @@ data/*.csv -text
 evidence/release/brief/*.csv -text whitespace=cr-at-eol
 docs/licenses/*.txt whitespace=cr-at-eol
 demo/*.html -diff linguist-generated=true
+# TSV has an intentionally empty last field on days without an outage. Keep all 30 fields.
+analysis/samples/*.tsv -text whitespace=-blank-at-eol

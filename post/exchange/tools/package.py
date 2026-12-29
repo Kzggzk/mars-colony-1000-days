@@ -1,11 +1,15 @@
 """Assemble a local exchange folder. Uses only local assets and the standard library."""
 from pathlib import Path
-import hashlib,json,zipfile,sys
+import hashlib,json,zipfile,sys,runpy,subprocess,os,tempfile
 d=Path(__file__).resolve().parent.parent
 read=lambda name:json.loads((d/'audit'/name).read_text(encoding='utf-8'))
 digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 meta=[('Sol-1000','62 座设施与 128 人','全站联调 · 回灯已亮'),('Sol-0001','第一顶帐篷与 4 人','原点 · 先遣区'),('E18','最后一船抵达','16 名乘员 · 3,000 kg 干粮'),('T01','先遣帐篷','气闸、联锁与系缆'),('G12','末座温室','植床、收获箱与出仓轨'),('D02','东侧着陆坪','引导灯与接驳柜')]
 manifest={'version':1,'unit':'metre','glTF':'2.0 binary','blender':'5.2.1 LTS','mode':'Static editable snapshots','models':[]}
+# Migrate previously rendered stills only after checking their original manifest hashes.
+runpy.run_path(str(d/'tools/png-privacy.py'))['prepare'](d)
+privacy=['node',str(d/'tools/private-paths.mjs'),str(d)]
+subprocess.run(privacy,check=True)
 assert read('three.json')['status']==read('path-scan.json')['status']=='PASS'
 cards=[]
 for k,title,desc in meta:
@@ -32,10 +36,18 @@ for sub in ('assets','previews','audit','tools'):
 (d/'SHA256SUMS').write_text(''.join(digest(p)+'  '+p.relative_to(d).as_posix()+'\n'for p in files))
 files.append(d/'SHA256SUMS')
 zipname=d/'Mars-1000-Exchange.zip'
-with zipfile.ZipFile(zipname,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=7,allowZip64=True)as archive:
+# Recheck generated documents and actual file list before publication.
+subprocess.run([*privacy,'--check'],check=True)
+with tempfile.NamedTemporaryFile(dir=d,prefix='.exchange-',delete=False) as node:
+ stage=Path(node.name)
+with zipfile.ZipFile(stage,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=7,allowZip64=True)as archive:
  for p in files:
-  archive.write(p,'Mars-1000-Exchange/'+p.relative_to(d).as_posix(),compress_type=zipfile.ZIP_STORED if p.suffix in ('.blend','.png')else zipfile.ZIP_DEFLATED)
-with zipfile.ZipFile(zipname)as z:
+  if not p.is_file() or p.is_symlink():raise ValueError('Non-regular package member')
+  info=zipfile.ZipInfo('Mars-1000-Exchange/'+p.relative_to(d).as_posix(),(2026,1,1,0,0,0))
+  info.create_system=3;info.external_attr=0o100644<<16
+  archive.writestr(info,p.read_bytes(),compress_type=zipfile.ZIP_STORED if p.suffix in ('.blend','.png')else zipfile.ZIP_DEFLATED,compresslevel=7)
+with zipfile.ZipFile(stage)as z:
  assert not z.testzip()
  for p in files:assert hashlib.sha256(z.read('Mars-1000-Exchange/'+p.relative_to(d).as_posix())).hexdigest()==digest(p)
+os.chmod(stage,0o644);os.replace(stage,zipname)
 print(json.dumps(dict(file=zipname.name,files=len(files),bytes=zipname.stat().st_size,sha256=digest(zipname),unpackedBytes=sum(p.stat().st_size for p in files)),indent=2))

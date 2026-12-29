@@ -28,3 +28,5 @@
 |P03|实机听点、实体表盘、在途人员检索、3 组单变量反例|[操作](evidence/release/field) · [推演](evidence/release/experiments) · 转竖版|
 |P04|逐镜调整竖屏，叶轮按曝光加权|[快门](evidence/release/rotors) · [镜头](evidence/release/geometry) · 转装配复查|
 |P05|12 座温室两端重接。横版、竖版各 3,456 帧重新核验。汇报片 720 帧|[装配](evidence/release/geometry/installation.json) · [底片](evidence/release/plates) · [汇报](evidence/release/brief) · 转独立验片、压包与公开下载复核|
+|P06 · 3e97d2a|4 个离线入口、授权和计量首发。已独立复审 7 部长片和 30 秒汇报|[审片记录](evidence/release/final-review/REPORT.md) · [交接复查](evidence/release/handoff/FINDINGS.md) · 转独立解包和复印|
+|P07|解包复印两组 3,456 帧。4K 有字、无字和竖版重建成功。13 个查证项、4,176 个时标、12 组故障注入。便携包 449 项|[全长复建](evidence/release/archive/rebuild-full.json) · [导览](evidence/release/guide/findings.md) · [编辑](post/editorial/recipes) · 转完整归档与异地下载校验|

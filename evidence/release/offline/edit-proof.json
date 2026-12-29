@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "lock": {
+    "semanticMatch": true,
+    "sourceSHA256": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af"
+  },
+  "host": "darwin-arm64",
+  "sandboxPolicySHA256": "3f4a3d3fe49728e20ede5644f9a1c8992b779ed80b884c6d62d9e080f4888f62",
+  "readBlock": "user npm configuration and cache, user cache and config folders, Google browser data",
+  "userConfigPathsIncluded": false,
+  "sameVerifiedPackages": true,
+  "onlyChangedInput": "ui/style.css",
+  "changedBytes": 22,
+  "soleDifferenceInHTMLIsSuppliedComment": true,
+  "sourceBefore": "f4a1044659d172d0a5e4b42922ee9e5ef5d66cf3d3b3c4bd65c4ccee126924f5",
+  "sourceAfter": "c9fae791c2184d396ab8648fef4a338865b12f891dfd84f85ee0ae0185905285",
+  "htmlBefore": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+  "htmlAfter": "3f6f55d118b0d35f25440673751fa47263ab879c0e0a979bcc4e46a3e89b6070",
+  "unmodifiedStateCSVNotices": true,
+  "httpRequests": 0,
+  "record": "tests/final-changed/receipt.json",
+  "recordSHA256": "9954887ca395fe4670879a8442819715113f221cc9c4d16213a8ec74810aa641",
+  "checkScript": "81d99c204fccd4dae88adc5009c7df2a188d8c696209f77fb3311e3da8a33c57"
+}

@@ -1,0 +1,127 @@
+{
+  "result": "PASS",
+  "format": "sol-portable-selftest-v1",
+  "platform": "darwin-arm64",
+  "node": "26.8.1",
+  "readOnlySource": true,
+  "manifest": "8baf5abd583be1e6ebaaf95a4f77bffbac98b1c84df81eda6060f6801bff4a86",
+  "htmlSha256": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+  "installedFiles": 869,
+  "native": {
+    "platform": "darwin-arm64",
+    "node": "26.8.1",
+    "nativeVersion": "0.28.2",
+    "esbuildTransform": true,
+    "threeRevision": "180",
+    "webGLTFLoader": true,
+    "boxFaces": 12,
+    "mp4ContainerHeader": "ftyp",
+    "playwright": "1.65.0"
+  },
+  "repaired": {
+    "file": "three/build/three.module.js",
+    "restoredSHA256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+    "damagedSHA256": "4094127ae477d2fcff09ef94d300c082c693c07de87640ead30643973f76e9c5",
+    "preservedOldCopy": true,
+    "restoredNotice": true
+  },
+  "passed": [
+    {
+      "name": "verify original",
+      "action": null
+    },
+    {
+      "name": "install",
+      "action": "installed"
+    },
+    {
+      "name": "idempotent",
+      "action": "reused"
+    },
+    {
+      "name": "lock CRLF only",
+      "action": "reused"
+    },
+    {
+      "name": "repair",
+      "action": "repaired"
+    },
+    {
+      "name": "check repaired",
+      "action": "reused"
+    },
+    {
+      "name": "restore notice",
+      "action": "repaired"
+    },
+    {
+      "name": "new code, same lock",
+      "action": null
+    },
+    {
+      "name": "offline rebuild",
+      "action": null
+    },
+    {
+      "name": "original unchanged",
+      "action": null
+    }
+  ],
+  "negative": [
+    {
+      "name": "tamper manifest.json",
+      "outcome": "rejected",
+      "reason": "INDEX_MISMATCH"
+    },
+    {
+      "name": "tamper packages/darwin-arm64-0.28.2.tgz",
+      "outcome": "rejected",
+      "reason": "HASH_MISMATCH"
+    },
+    {
+      "name": "tamper licenses/playwright-core/NOTICE",
+      "outcome": "rejected",
+      "reason": "HASH_MISMATCH"
+    },
+    {
+      "name": "tamper packages/three-core-0.180.0.tgz",
+      "outcome": "rejected",
+      "reason": "HASH_MISMATCH"
+    },
+    {
+      "name": "lock digest changed",
+      "outcome": "rejected",
+      "reason": "LOCK_MISMATCH"
+    },
+    {
+      "name": "request changed",
+      "outcome": "rejected",
+      "reason": "PACKAGE_MISMATCH"
+    },
+    {
+      "name": "foreign node_modules",
+      "outcome": "rejected",
+      "reason": "FOREIGN_TREE"
+    },
+    {
+      "name": "damaged installed JS",
+      "outcome": "rejected",
+      "reason": "INSTALLED_HASH_MISMATCH"
+    },
+    {
+      "name": "no implicit repair",
+      "outcome": "rejected",
+      "reason": "INSTALLED_HASH_MISMATCH"
+    },
+    {
+      "name": "missing installed notice",
+      "outcome": "rejected",
+      "reason": "MISSING_FILE"
+    },
+    {
+      "name": "existing destination",
+      "outcome": "rejected",
+      "reason": "OUTPUT_EXISTS"
+    }
+  ]
+}

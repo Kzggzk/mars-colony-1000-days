@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "reference": "d1a9da4cee2e01817b1b2155cfc5fe1085c494b8",
+  "commits": 31,
+  "blobs": 2500,
+  "expandedZipFiles": 13,
+  "bytes": 541790257,
+  "maxBytes": 20116692,
+  "scanned": [
+    "private local root",
+    "credential",
+    "temporary URLs",
+    "internal route"
+  ],
+  "index": true,
+  "errors": []
+}

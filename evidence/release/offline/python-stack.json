@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "archive": {
+    "file": "red-python-rebuild.zip",
+    "files": 30,
+    "sha256": "9160f005df5d7b4d4570eb3cb1259da40c941ed53c6c7a8e49373eadbf1b8615",
+    "bytes": 225401,
+    "noThirdPartyBinaries": true
+  },
+  "sourceArchive": {
+    "origin": "Source-3e97d2a.zip",
+    "comment": "3e97d2a9ae2476376b90f5ce31147230f0251e55",
+    "entries": 2234,
+    "files": 2157,
+    "uncompressed": 524128194,
+    "bytes": 416756951,
+    "sha256": "580f8d37939516d84519e3f7cf93cfc5c05257b62b5edf0bc14d4a00462f59fa"
+  },
+  "sourceAfterTestAllFilesSame": true,
+  "host": "darwin-arm64 macOS 27.2.1 only",
+  "filmSandbox": {
+    "scope": "deny outbound and inbound IP and file writes outside private work directory except null and tty",
+    "localSocketError": 1,
+    "profileSHA256": "fcd872c18b4ccb7aec273d4a09dae80b35fbf08b0f9af540da1e9a4daed1e063"
+  },
+  "wheels": {
+    "wheel": "pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl",
+    "original": "7aee118e30a4cf54fdd873bd3a29de51e29105ab11f9aad8c32123f58c8f8081",
+    "damaged": "5b9315f7ba896e061cce319c519b7121ea5432f5a217bf65190e708e4828fa9d",
+    "recovered": "7aee118e30a4cf54fdd873bd3a29de51e29105ab11f9aad8c32123f58c8f8081",
+    "error": "WHEEL_SHA256",
+    "restoredCheck": {
+      "result": "PASS",
+      "files": 2736,
+      "packages": 4,
+      "noticeFiles": 12
+    }
+  },
+  "research": {
+    "verified": 41,
+    "independentArchiveComparison": {
+      "exact": 23,
+      "notArchived": 9,
+      "different": 0
+    },
+    "offline": {
+      "kernelVerified": true,
+      "method": "macOS sandbox-exec, deny inbound/outbound IP",
+      "localProbe": "IP loopback connection blocked before worker"
+    },
+    "fault": {
+      "passed": true,
+      "name": "赤昼-补给推演.html",
+      "before": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+      "damaged": "482eafe82419fd11ad19349b5e1514a34948a67cb88dd5ab7fa4c3cebc070898",
+      "repaired": "9cdda823ab7c68e8ce8a80fb8be8b0896a1942fb7eec83e22251fe9bcf3ef44c",
+      "originalsUnchanged": 42,
+      "unmanagedPreserved": true,
+      "diagnosis": [
+        "赤昼-补给推演.html"
+      ],
+      "repairedNames": [
+        "赤昼-补给推演.html"
+      ],
+      "clean": 41
+    },
+    "facts": {
+      "sols": 1000,
+      "terminal": {
+        "oxygen": 1520,
+        "water": 3600,
+        "food": 6371.70277374839,
+        "energy": 13200
+      },
+      "resourcesFullyServed": true,
+      "personSols": 58312,
+      "oxygenStudyThrough": 500,
+      "oxygenSpill": {
+        "count": 80,
+        "first": 573,
+        "kgEach": 1.1368683772161603e-13
+      },
+      "waterLowerBound": "182243/200240",
+      "bindingWindow": [
+        573,
+        1000
+      ],
+      "intervals": 500500,
+      "comparison90FirstMissingSol": 498,
+      "comparison90GrossShortKg": 106534.99999999985,
+      "comparison90NetShortKg": 10653.499999999985,
+      "fullSupplyCargoSubsets": 2,
+      "arrival": {
+        "validCells": 13333526,
+        "fullySupplied": 1962071,
+        "withUnmetDemand": 11371455
+      },
+      "independentSheetCases": 8,
+      "formulas": 112288,
+      "calcMaxError": 3.632158041000366e-08,
+      "tamperedReference": {
+        "anomalousDays": 1.0,
+        "firstSol": "异常"
+      }
+    }
+  },
+  "audio": {
+    "tracks": 5,
+    "stems": 4,
+    "bits": 24,
+    "channels": 2,
+    "sampleRate": 48000,
+    "samplesPerChannel": 6912000,
+    "verifiedSums": 13824000,
+    "nonzeroDifferences": 0,
+    "maxResidualLSB": 0,
+    "digests": {
+      "dialogue": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+      "foley": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+      "ambience": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+      "score": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+      "mix": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616"
+    }
+  },
+  "fullTitleReruns": 2,
+  "titles": {
+    "frames": 3456,
+    "nonempty": 3456,
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "glyphs": 218,
+    "mode": "RGBA",
+    "aggregate": "sha256(concat(uint32be(frame), raw32(sha256(rgba))))",
+    "aggregateSHA256": "67d6f0365832a8d54a506889482fda842306bdd5fa32f62ec91ff1b26ab8f8b2"
+  },
+  "exactRGBAHashList": "19bf8eeb2e9d65e66070e246017caff5486e3ca4436d63f584f19d5e37cb37e8",
+  "experiment": {
+    "status": "PASS",
+    "units": "0-based sample frames at 48000 Hz, stereo, 24-bit PCM. Film frames at 24 fps.",
+    "edit": {
+      "file": "tools/mix.py",
+      "original": "x=unit(x)*.085",
+      "edited": "x=unit(x)*.084",
+      "modifiedSHA256": "3e36e0fe8980f9dae3420dfba6dd05983b73ea2c0c84d32cc608ac56cbdc22fe",
+      "originalSHA256": "83561bd540c2999fcca41021c9146e63f7196a1c82dc1c1c24a9c02d9df53997",
+      "originalVerifiedAfter": true
+    },
+    "tracks": {
+      "dialogue": {
+        "channelsCompared": 13824000,
+        "firstSampleFrame": 54722,
+        "lastSampleFrame": 6756254,
+        "firstFilmFrame": 27,
+        "lastFilmFrame": 3378,
+        "changedSampleFrames": 3460680,
+        "changedChannelSamples": 6862062,
+        "peakDeltaIn24bitLSB": 48015,
+        "originalSHA256": "8434a727b1f85d1c5d2ae90595351c0807cc13dc63518a0dc9bbb7e997eae31e",
+        "editedSHA256": "3ddcc8798df8e8d1f36addd32a576f6181441cca1452e6a633c0febecf829f65"
+      },
+      "foley": {
+        "channelsCompared": 13824000,
+        "firstSampleFrame": 69103,
+        "lastSampleFrame": 6716081,
+        "firstFilmFrame": 34,
+        "lastFilmFrame": 3358,
+        "changedSampleFrames": 677026,
+        "changedChannelSamples": 1325044,
+        "peakDeltaIn24bitLSB": 18247,
+        "originalSHA256": "7b3e2e82e2e4c07703524e2fd7e4ee2bde8b470b5acd20d850adf700a4e09a27",
+        "editedSHA256": "e60af87cf6f5677b0bcc3d2806a40ce90a3c9d87f649ad9a481514940f1dcac2"
+      },
+      "ambience": {
+        "channelsCompared": 13824000,
+        "firstSampleFrame": 69091,
+        "lastSampleFrame": 6716082,
+        "firstFilmFrame": 34,
+        "lastFilmFrame": 3358,
+        "changedSampleFrames": 844865,
+        "changedChannelSamples": 1682595,
+        "peakDeltaIn24bitLSB": 3912,
+        "originalSHA256": "ecffb190921121e1a3eecf0c1f471a5165252a9f05528be2c3eedc9d3bb8cc1a",
+        "editedSHA256": "c2295d121dd07e97ac61c04173ed6d34a4fb12f0dc6d363ab3a9816fb9ce4db0"
+      },
+      "score": {
+        "channelsCompared": 13824000,
+        "firstSampleFrame": 121081,
+        "lastSampleFrame": 6716076,
+        "firstFilmFrame": 60,
+        "lastFilmFrame": 3358,
+        "changedSampleFrames": 791849,
+        "changedChannelSamples": 1572513,
+        "peakDeltaIn24bitLSB": 16339,
+        "originalSHA256": "b2604ee0b897472be5517258edf016b03d09f94175ac2bfcb4c1e7d303ec568a",
+        "editedSHA256": "517e7526f123513e76c7148714c2acda27ef7dcc6ddee27409148b30227e8771"
+      },
+      "mix": {
+        "channelsCompared": 13824000,
+        "firstSampleFrame": 54722,
+        "lastSampleFrame": 6756254,
+        "firstFilmFrame": 27,
+        "lastFilmFrame": 3378,
+        "changedSampleFrames": 3465297,
+        "changedChannelSamples": 6871963,
+        "peakDeltaIn24bitLSB": 48015,
+        "originalSHA256": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+        "editedSHA256": "e85734f0e449b351ffd15f9015e920b4e9f229255bea6de889895b5dcade1f35"
+      }
+    }
+  },
+  "limits": "轮子本机另备，公开 ZIP 只含工具、取件清单、指纹、实测和通知。其他平台未实测，未重制正式成片。"
+}

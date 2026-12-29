@@ -1,0 +1,419 @@
+{
+  "status": "PASS",
+  "started": "2026-12-28T23:12:49.014+00:00",
+  "auditOnly": false,
+  "lockSHA256": "d6fe944a7dcfe088a57670616420c2f9b92d6d9d104d219eedece243c66e6b54",
+  "ranges": "2248-2269",
+  "requested": 22,
+  "framesOnly": false,
+  "clean": false,
+  "view": "both",
+  "wideProfile": "prores-sw",
+  "workers": 2,
+  "segments": {
+    "wide": {
+      "lock": "33402e4f9d8bb6eea2adc0eb07c6617441dabfeb0f6a38b2dfc5b6135eac53ea",
+      "settings": {
+        "w": 3840,
+        "h": 2160,
+        "samples": 4,
+        "ext": "png",
+        "quality": 0.985,
+        "cinema": true,
+        "portrait": false,
+        "clock": 24,
+        "seed": 240919,
+        "three": "0.180.0"
+      },
+      "entryFaults": {
+        "missing": 21
+      },
+      "firstAffected": [
+        2248,
+        2249,
+        2250,
+        2251,
+        2253,
+        2254,
+        2255,
+        2256,
+        2257,
+        2258,
+        2259,
+        2260,
+        2261,
+        2262,
+        2263,
+        2264,
+        2265,
+        2266,
+        2267,
+        2268,
+        2269
+      ],
+      "created": 21,
+      "reused": 1,
+      "retries": 0,
+      "browsers": [
+        "159.0.8154.113"
+      ],
+      "devices": [
+        "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)"
+      ],
+      "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0",
+      "mismatchedCount": 0,
+      "mismatchedExamples": [],
+      "verifiedRows": 22,
+      "sample": [
+        {
+          "f": 2248,
+          "sol": 636,
+          "shot": "28C",
+          "frameTime": "00:01:33:16",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              139.35121806026905,
+              2.0179009246320216,
+              39.92156921106832
+            ],
+            "at": [
+              139.139,
+              1.905,
+              33.26
+            ],
+            "mm": 32.8,
+            "aperture": 9,
+            "section": false,
+            "focus": 6.665904850636595
+          },
+          "exposures": 1,
+          "sha256": "8ce1192bb5dd5a3ba205673e0c088f0375f38a7fd50603a1680ba2d384178b6e"
+        },
+        {
+          "f": 2252,
+          "sol": 636,
+          "shot": "28C",
+          "frameTime": "00:01:33:20",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              139.37131401555172,
+              2.0123843878877583,
+              39.91349142512136
+            ],
+            "at": [
+              139.139,
+              1.905,
+              33.26
+            ],
+            "mm": 32.8,
+            "aperture": 9,
+            "section": false,
+            "focus": 6.658411924231426
+          },
+          "exposures": 1,
+          "sha256": "d14b5f89b5e8174a8c18674d5e972e07ade692704377f9e3164fb2118ff370ee"
+        },
+        {
+          "f": 2269,
+          "sol": 637,
+          "shot": "29A",
+          "frameTime": "00:01:34:13",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              135.15,
+              2.4499999999999997,
+              38.55
+            ],
+            "at": [
+              135.1,
+              1.99,
+              33.22
+            ],
+            "mm": 24.1,
+            "aperture": 8,
+            "section": false,
+            "focus": 5.350046728767889,
+            "shiftX": -6.55
+          },
+          "exposures": 1,
+          "sha256": "255ac390cfcd2ce295751f12e036ea8babd8f88f631d5c87ffd393e55d748803"
+        }
+      ]
+    },
+    "phone": {
+      "lock": "ff2c05a77be42797fc0b7ec50ee593774fdb4fe1e8839f6a1adb05c6238201b4",
+      "settings": {
+        "w": 1080,
+        "h": 1920,
+        "samples": 4,
+        "ext": "png",
+        "quality": 0.985,
+        "cinema": true,
+        "portrait": true,
+        "clock": 24,
+        "seed": 240919,
+        "three": "0.180.0"
+      },
+      "entryFaults": {
+        "missing": 21
+      },
+      "firstAffected": [
+        2248,
+        2249,
+        2250,
+        2251,
+        2253,
+        2254,
+        2255,
+        2256,
+        2257,
+        2258,
+        2259,
+        2260,
+        2261,
+        2262,
+        2263,
+        2264,
+        2265,
+        2266,
+        2267,
+        2268,
+        2269
+      ],
+      "created": 21,
+      "reused": 1,
+      "retries": 0,
+      "browsers": [
+        "159.0.8154.113"
+      ],
+      "devices": [
+        "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)"
+      ],
+      "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95",
+      "mismatchedCount": 0,
+      "mismatchedExamples": [],
+      "verifiedRows": 22,
+      "sample": [
+        {
+          "f": 2248,
+          "sol": 636,
+          "shot": "28C",
+          "frameTime": "00:01:33:16",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              139.35121806026905,
+              2.0179009246320216,
+              39.92156921106832
+            ],
+            "at": [
+              139.139,
+              1.905,
+              33.26
+            ],
+            "mm": 20.926399999999997,
+            "aperture": 9,
+            "section": false,
+            "focus": 6.665904850636595,
+            "shiftX": 1.148400000000001
+          },
+          "exposures": 1,
+          "sha256": "c635d4c5d6557b33fc26d3b336defc08a54dd2eafb1a4023ce04acd49c7eeaa4"
+        },
+        {
+          "f": 2252,
+          "sol": 636,
+          "shot": "28C",
+          "frameTime": "00:01:33:20",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              139.37131401555172,
+              2.0123843878877583,
+              39.91349142512136
+            ],
+            "at": [
+              139.139,
+              1.905,
+              33.26
+            ],
+            "mm": 20.926399999999997,
+            "aperture": 9,
+            "section": false,
+            "focus": 6.658411924231426,
+            "shiftX": 1.148400000000001
+          },
+          "exposures": 1,
+          "sha256": "029d7fe8ba05b1bff6a61aaa4223ec399acd9a91373caf110650268defc12a51"
+        },
+        {
+          "f": 2269,
+          "sol": 637,
+          "shot": "29A",
+          "frameTime": "00:01:34:13",
+          "target": "P07",
+          "crew": 72,
+          "modules": 41,
+          "cam": {
+            "eye": [
+              135.15,
+              2.4499999999999997,
+              38.55
+            ],
+            "at": [
+              135.1,
+              1.99,
+              33.22
+            ],
+            "mm": 13.038100000000002,
+            "aperture": 8,
+            "section": false,
+            "focus": 5.350046728767889,
+            "shiftX": -3.54355
+          },
+          "exposures": 1,
+          "sha256": "ccec5193a9d56fe4a7d132bf917b65836452b24b76a79e5be36ce36716f59431"
+        }
+      ]
+    }
+  },
+  "prints": [
+    {
+      "file": "prints/wide-02248-02269-prores-sw.mov",
+      "profile": "prores-sw",
+      "stamp": "1b08f5712e2964cdb78e9bc0e8b205e98aedb4d484737f7729e12e563a4ed251",
+      "reused": false,
+      "sha256": "7a771f94464532acdb955f4bb61e645789058de72b1f58d6fce99489bdbd3eb2",
+      "bytes": 77395309,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "audio": {
+        "sourceSample": 4496000,
+        "endSampleExclusive": 4540000,
+        "pcmSHA256": "fdc9babe623ac28e4f3a840a21327755962a0b12364d843f2fcef54296d016a1",
+        "absolutePCM": true,
+        "decodedSamples": 44000
+      },
+      "releaseVideoIdentityRequired": false,
+      "chapters": 0
+    },
+    {
+      "file": "prints/phone-02248-02269-phone.mp4",
+      "profile": "phone",
+      "stamp": "2b74bf5e414cd0d2c331fd9a63e128b7bf10da501fb48cc0ab2bd06308c512ae",
+      "reused": false,
+      "sha256": "c36c9ea72e1ce21a6307dccc04ea3fe1d788e52a2aaee321bbb50697b81bbe5b",
+      "bytes": 838940,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "audio": {
+        "sourceSample": 4496000,
+        "endSampleExclusive": 4540000,
+        "pcmSHA256": "fdc9babe623ac28e4f3a840a21327755962a0b12364d843f2fcef54296d016a1",
+        "decodedSamples": 44032,
+        "padding": 32,
+        "correlationAtZero": 0.9993695614137887
+      },
+      "releaseVideoIdentityRequired": false,
+      "chapters": 0
+    }
+  ],
+  "steps": [
+    {
+      "name": "check-mix",
+      "started": "2026-12-28T23:12:49.266+00:00",
+      "status": "PASS",
+      "seconds": 2.733,
+      "code": 0
+    },
+    {
+      "name": "render-wide",
+      "started": "2026-12-28T23:12:52.021+00:00",
+      "status": "PASS",
+      "seconds": 5.958,
+      "code": 0
+    },
+    {
+      "name": "recheck-wide",
+      "started": "2026-12-28T23:12:57.982+00:00",
+      "status": "PASS",
+      "seconds": 0.319,
+      "code": 0
+    },
+    {
+      "name": "finish-wide",
+      "started": "2026-12-28T23:12:58.303+00:00",
+      "status": "PASS",
+      "seconds": 2.855,
+      "code": 0
+    },
+    {
+      "name": "render-phone",
+      "started": "2026-12-28T23:13:01.264+00:00",
+      "status": "PASS",
+      "seconds": 3.913,
+      "code": 0
+    },
+    {
+      "name": "recheck-phone",
+      "started": "2026-12-28T23:13:05.178+00:00",
+      "status": "PASS",
+      "seconds": 0.18,
+      "code": 0
+    },
+    {
+      "name": "finish-phone",
+      "started": "2026-12-28T23:13:05.362+00:00",
+      "status": "PASS",
+      "seconds": 0.773,
+      "code": 0
+    }
+  ],
+  "tools": {
+    "node": "v26.8.1",
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "pillow": "11.3.0",
+    "fonttools": "4.60.2",
+    "ffmpeg": "ffmpeg version 7.1"
+  },
+  "sourceInputsVerified": 86,
+  "conform": {
+    "files": 30,
+    "invalidOnEntry": [],
+    "regenerated": false,
+    "verified": true,
+    "manifestSHA256": "3e7d965bdf9dd1a7d64f87ed507ba9c81d721fd8254c465853fc2d4d0e65c5df"
+  },
+  "sound": {
+    "files": 10,
+    "invalidOnEntry": [],
+    "regenerated": false,
+    "verified": true,
+    "manifestSHA256": "2b972599050ae8699e5ae323ed0b9492e1ca006a279c916bc701069b90750232",
+    "mixSHA256": "a66ecf2055376795b8886ded532b31d846b085669f93d03c5e328fc921e05616",
+    "nullPeakLSB": 0,
+    "LUFS": -15.95,
+    "samplesPerChannel": 6912000
+  },
+  "seconds": 17.259,
+  "finished": "2026-12-28T23:13:06.273+00:00"
+}

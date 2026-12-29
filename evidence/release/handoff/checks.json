@@ -1,0 +1,70 @@
+{
+  "commit": "3e97d2a9ae2476376b90f5ce31147230f0251e55",
+  "docs": {
+    "README.md": "b466a84a54c6f5e14fe72f40e1cf3c7b39d6020921bcfb7c57c50df4224a47d0",
+    "SCORE.md": "3c87bfaa71ba27ea4d574a6e40b35e7d963c4835330676fb5fa47acffa17eb38",
+    "NOTICE.md": "fab48741de9100c5d390bc85f7cbbd9da164ea6f6256e170cce1f1d2edd3867a",
+    "analysis/LAB-GUIDE.md": "b3558ff158f7d9c4a67b02bad082670e34069bebb67c56466de22b437a582eb6"
+  },
+  "records": [
+    {
+      "command": "node -v",
+      "returncode": 0,
+      "seconds": 0.015,
+      "tail": "v26.8.1\n",
+      "excerpt": ""
+    },
+    {
+      "command": "npm -v",
+      "returncode": 0,
+      "seconds": 0.084,
+      "tail": "11.19.0\n",
+      "excerpt": ""
+    },
+    {
+      "command": "python3 --version",
+      "returncode": 0,
+      "seconds": 0.021,
+      "tail": "Python 3.9.6\n",
+      "excerpt": ""
+    },
+    {
+      "command": "npm ci",
+      "returncode": 0,
+      "seconds": 33.035,
+      "tail": "npm warn deprecated mp4-muxer@5.2.2: This library is superseded by Mediabunny. Please migrate to it.\n\nadded 7 packages in 33s\nnpm warn install-scripts 1 package has install scripts not yet covered by allowScripts:\nnpm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)\nnpm warn install-scripts\nnpm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.\nnpm notice\nnpm notice New major version of npm available! 11.19.0 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n",
+      "excerpt": ""
+    },
+    {
+      "command": "npm test",
+      "returncode": 0,
+      "seconds": 2.837,
+      "tail": "ame clock (847.681792ms)\n✔ stores | exact decimal division, adjacent fractions, empty stock and nondepleting branches (1.536667ms)\n✔ stores | all observed ledger balances and integer bounds, no later shipment or dust (242.800542ms)\n✔ stores | each historical control resolves to the recorded date via film time (184.081708ms)\n✔ stores | reject invalid dates and a corrupt posting, isolate returned objects (8.862291ms)\n✔ reversible subshots leave landing pose and arrival day continuous (2.545417ms)\n✔ ride-along tracks prove membership, local optics and end-exclusive handoff (17.468292ms)\n✔ a free rig can orbit, lock or return to the current shot with true clock (0.363458ms)\n✔ principal point offsets survive camera export and reject nonfinite optics (0.197959ms)\nℹ tests 86\nℹ suites 0\nℹ pass 86\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2693.051708\n",
+      "excerpt": "\n> mars-colony-1000-days@1.0.0 test\n> node --test tests/*.test.mjs\n\n✔ cargo case | running shortage and real stock agree at every date, never mutating the original (156.508625ms)\n✔ cargo case | no future data in forward, reverse, or truncated playback and no scenario controls (20.508209ms)\n✔ cargo case | E16 omission first misses on 958 and E18 resumes supply without repaying meals (3.686417ms)\n✔ cargo case | exact equality, one adjacent binary64 value either side, "
+    },
+    {
+      "command": "python3 -B tools/audit.py --end 1000",
+      "returncode": 0,
+      "seconds": 0.324,
+      "tail": "79091,\n        \"used\": 49729.5079091,\n        \"spill\": 0.0,\n        \"loss\": 0.0,\n        \"shortfall\": 0.0\n      },\n      \"water\": {\n        \"produced\": 93824.3,\n        \"delivered\": 0.0,\n        \"recycled\": 1084603.2,\n        \"demand\": 1175277.5,\n        \"used\": 1175277.5,\n        \"spill\": 0.0,\n        \"loss\": 0.0,\n        \"shortfall\": 0.0\n      },\n      \"food\": {\n        \"produced\": 7069.0460311,\n        \"delivered\": 35800.0,\n        \"recycled\": 0.0,\n        \"demand\": 37147.3432574,\n        \"used\": 37147.3432574,\n        \"spill\": 0.0,\n        \"loss\": 0.0,\n        \"shortfall\": 0.0\n      },\n      \"energy\": {\n        \"produced\": 5119716.146408,\n        \"delivered\": 0.0,\n        \"recycled\": 0.0,\n        \"demand\": 3679933.6749092,\n        \"used\": 3679933.6749092,\n        \"spill\": 1427782.4714988,\n        \"loss\": 0.0,\n        \"shortfall\": 0.0\n      }\n    }\n  }\n}\n",
+      "excerpt": "{\n  \"auditVersion\": \"1.0\",\n  \"scope\": \"ledger, registry and CSV only\",\n  \"result\": \"PASS\",\n  \"inputSha256\": {\n    \"state.json\": \"f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330\",\n    \"ledger.csv\": \"43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642\",\n    \"modules.csv\": \"7531b7d2bca013f73777f3c69e91ae541ddef90f83a11f99f0dbcfdb0a4c6db9\",\n    \"events.csv\": \"71e1cd3b3fd74e0a2ad9fb543226352b8b03969d27cb32bbb5566740cc8769c1\",\n    \"crew.csv\":"
+    },
+    {
+      "command": "node tools/build.mjs index.html",
+      "returncode": 0,
+      "seconds": 0.139,
+      "tail": "{\n  \"entry\": \"index.html\",\n  \"bytes\": 7230344,\n  \"days\": 1000,\n  \"frames\": 3456,\n  \"audioBytes\": 3457196,\n  \"audioSha256\": \"0e19b81c6d66a8f2bc685cd95bdd8946a9b197716e6659fed736fd07a24d786f\",\n  \"sha256\": \"57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415\"\n}\n",
+      "excerpt": ""
+    },
+    {
+      "command": "python3 -B tools/ledger.py --verify evidence/release/time.json",
+      "returncode": 0,
+      "seconds": 0.166,
+      "tail": "PASS 42872.446 297.725319 258\n",
+      "excerpt": ""
+    }
+  ],
+  "built": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+  "shipped": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+  "byte_match": true
+}

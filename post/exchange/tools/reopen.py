@@ -1,7 +1,8 @@
 """Open the actual compressed deliverables with scripts disabled.
 Check IDs, parameters, evaluated topology, embedded resources and render a still."""
-import bpy,sys,hashlib,math,json
+import bpy,sys,hashlib,math,json,runpy
 from pathlib import Path
+clear_stamp=runpy.run_path(str(Path(__file__).resolve().with_name('png-privacy.py')))['clean_preview']
 root=Path.cwd();assets=root/'assets';audit=root/'audit';stills=root/'previews'
 stills.mkdir(exist_ok=True)
 names=sys.argv[sys.argv.index('--')+1:]or['T01','G12','E18','D02','Sol-0001','Sol-1000']
@@ -41,7 +42,9 @@ def verify(name):
   s.render.resolution_x=960;s.render.resolution_y=540;s.render.resolution_percentage=100;s.cycles.samples=5;s.cycles.use_denoising=True
   s.render.image_settings.file_format='PNG';s.render.image_settings.color_mode='RGB';s.cycles.device='CPU'
   s.render.threads_mode='FIXED';s.render.threads=6
+  s.render.use_stamp_filename=False
   still=stills/(name+'.png');s.render.filepath=str(still);bpy.ops.render.render(write_still=True)
+  clear_stamp(still)
   check.update(preview=still.name,previewSHA256=sha(still))
  (audit/(name+'-reopen.json')).write_text(json.dumps(check,indent=2,ensure_ascii=False)+'\n')
  print('REOPEN',name,n,reduced,restored,flush=True)

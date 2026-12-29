@@ -1,10 +1,10 @@
 # 30 秒汇报片的重剪与复核
 
-放映或重混只需打开成品目录的 `index.html` 和 `使用说明.md`。本页面向需要重新读取 4K 原始序列的剪辑师。
+请先取 [red-day-brief-project.zip](https://github.com/Kzggzk/mars-colony-1000-days/releases/download/v1.0.0/red-day-brief-project.zip)，完整解压。放映或重混只需打开 `Brief` 成品目录的 `index.html` 和 `使用说明.md`。本页面向需要重新读取 4K 原始序列的剪辑师。
 
 ## 重制
 
-需要 Python 3、NumPy、Pillow、fontTools 和带 libx264、AAC、qtrle 的 FFmpeg。本次实测版本依次为 3.9.6、2.0.2、11.3.0、4.60.2 和 7.1。脚本不下载依赖。可选的浏览器验收使用工程自带的 Node、Playwright Core 和本地 Chrome。
+需要 Python 3、NumPy、Pillow、fontTools 和带 libx264、AAC、qtrle 的 FFmpeg。本次实测版本依次为 3.9.6、2.0.2、11.3.0、4.60.2 和 7.1。脚本不下载依赖。可选的浏览器验收使用本机 Node、由 npm ci 安装的 Playwright Core 和本地 Chrome。
 
 在当前脚本目录执行，路径参数始终相对于调用终端。
 

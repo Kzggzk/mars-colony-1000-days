@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "archive": "Mars-1000-Editorial.zip",
+  "sha256": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f",
+  "size": 359701634,
+  "entries": 111,
+  "relocated": "same host, new folder with CJK + spaces, offline Blender process and fresh profile",
+  "origin": {
+    "cleanHD": "631a042135339028946f3647667aa4685ea4d63b0e48cf35540e5dc976889c9f",
+    "nativeUHD": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "producerSequence": "33402e4f9d8bb6eea2adc0eb07c6617441dabfeb0f6a38b2dfc5b6135eac53ea"
+  },
+  "proof": {
+    "startUTC": "2026-12-28T21:51:47+00:00",
+    "endUTC": "2026-12-28T22:10:08+00:00",
+    "wallSeconds": 1101.039,
+    "files": {
+      "alpha.json": "identical",
+      "labels.json": "identical",
+      "structure.json": "identical",
+      "media.json": "identical",
+      "source-shots.csv": "identical",
+      "language.json": "identical",
+      "overlay.json": "identical",
+      "live.json": "identical",
+      "live.csv": "identical",
+      "vse-hd.json": "identical",
+      "vse-hd.csv": "identical",
+      "vse-uhd.json": "identical",
+      "vse-uhd.csv": "identical",
+      "vse-audio.json": "identical",
+      "modification.json": "identical",
+      "otio.json": "identical",
+      "fcpxml.json": "identical",
+      "native-otio.json": "same timings, layers, markers, read-write-read and relink, location-dependent URI hash excluded",
+      "native-xml.json": "identical"
+    },
+    "renderedTestStills": 833,
+    "independentFullRasterRGB": {
+      "2136-a": "f5f71e8976036c27a6985b425f4adb4b49046aa2d7e31a0a92812226cf66c7fa",
+      "2136-b": "e7c3ab3e7a406a02e8715cb9ccdc002413bbe141f4fef968aaaa86c1546c6dec",
+      "3218-a": "3064322cb5a1ad9f448300f4f8effeb0105c1367bc5ef6cd0600447f8c8a4f31",
+      "3218-b": "de4815f79cdcbcb74063b86f238d4ab79ab9a39f199eaad25f4d8442bda9cfb7",
+      "0055-a": "710ce5d379ff93565a8733ae8b181c6c9e8e9d83a44b179385487d559da695a4",
+      "0055-b": "223464e996d9609505b88ee39e3771ea549c48df6427b94159551ea5080f99ad",
+      "0461-a": "65ebad1417b5aaae5f7329a9131ef8e901a1d5c47e582f56602af890df25fd2c",
+      "0461-b": "b67501eb4efe590dd1b2bd989e3a3fcf639e9cd746f3b5eede1357f34bfe0947"
+    },
+    "comparison": "Raw 3840 x 2160 pixel SHA256; PNG container metadata can differ between runs",
+    "classification": "Test renders are not additional master footage"
+  },
+  "verifiedAt": "2026-12-28T22:28:09+00:00",
+  "limits": [
+    "No proprietary editor application was opened. FCPXML validated through installed DTD and source windows.",
+    "Blender exports an additional 256 all-zero sample frames in this background test. Original timeline-range WAV tracks have no padding."
+  ]
+}

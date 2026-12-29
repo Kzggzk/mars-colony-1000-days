@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "package": "Mars-1000-Editorial.zip",
+  "sha256": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f",
+  "bytes": 359701634,
+  "unpackedBytes": 601270020,
+  "entries": 111,
+  "crc": true,
+  "relocatable": true,
+  "profile": "clean process, offline-mode, spaces and CJK in a new local project path",
+  "checkedFiles": 111,
+  "restoredFaults": [
+    "Changed file media/Colony-HD.mp4",
+    "Invalid or missing file media/score.wav",
+    "4K source is not the matching print"
+  ],
+  "opened": {
+    "edit": {
+      "layers": [
+        92,
+        92
+      ],
+      "sound": "stems",
+      "text": 0,
+      "strips": 188,
+      "markers": 11,
+      "rendered": [
+        0,
+        2136,
+        3455
+      ]
+    },
+    "mix": {
+      "layers": [
+        92,
+        92
+      ],
+      "sound": "mix",
+      "text": 0,
+      "strips": 185,
+      "markers": 11,
+      "rendered": [
+        0,
+        2136,
+        3455
+      ]
+    },
+    "text-en": {
+      "layers": [
+        92,
+        92
+      ],
+      "sound": "stems",
+      "text": 30,
+      "strips": 218,
+      "markers": 11,
+      "rendered": [
+        29,
+        30,
+        55,
+        81,
+        2137,
+        3228
+      ]
+    },
+    "text-zh-Hans": {
+      "layers": [
+        92,
+        92
+      ],
+      "sound": "stems",
+      "text": 30,
+      "strips": 218,
+      "markers": 11,
+      "rendered": [
+        29,
+        30,
+        55,
+        81,
+        2137,
+        3228
+      ]
+    }
+  },
+  "nativeMix": {
+    "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+    "frames": [
+      0,
+      43,
+      1842,
+      2136,
+      3218,
+      3455
+    ],
+    "peakVisualMAE": 0.329619,
+    "samplesPerChannel": 6912000,
+    "peakAudioLSB": 0,
+    "zeroTail": 256
+  }
+}

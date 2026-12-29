@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "method": "Seekable footer, frame length pairs and native consumed-byte counter compared against explicit frame parser. UTF-8, UTF-16LE/BE and path boundaries checked after joining, with separate skippable-stream checks.",
+  "node": "v26.8.1",
+  "frames": 195,
+  "expanded": 256772791,
+  "skippableFrames": 6,
+  "skippableBytes": 1662,
+  "files": [
+    {
+      "name": "assets/D02.blend",
+      "frames": 4,
+      "bytesRead": 666752,
+      "expanded": 3555642,
+      "expandedSHA256": "8328b67fbcae8da3a6c41973b061b8e5fa56b325873b50890740535b7d80f2b1",
+      "skippableFrames": 1,
+      "skippableBytes": 49,
+      "skippableSHA256": "61d9b53a28c250893833ee3a664d6a650915c5f51f6c5db40aba052f7595818a"
+    },
+    {
+      "name": "assets/E18.blend",
+      "frames": 7,
+      "bytesRead": 1489602,
+      "expanded": 9742157,
+      "expandedSHA256": "2cc0d38e5d1d3e2dfad0a7b59efcddfb240f5c102622462c1d35d8285cac9116",
+      "skippableFrames": 1,
+      "skippableBytes": 73,
+      "skippableSHA256": "dc4e06267dd3d5b994f0e0ad2355ced6785cca55aaea7ed2518b5fa7bb16b031"
+    },
+    {
+      "name": "assets/G12.blend",
+      "frames": 6,
+      "bytesRead": 2008550,
+      "expanded": 7743363,
+      "expandedSHA256": "67a4565cfd65e1d918de396a90ac60e510ac3f1eb028b54bd05e770d5d3f6143",
+      "skippableFrames": 1,
+      "skippableBytes": 65,
+      "skippableSHA256": "23ed253e851c7c71343162f9fa88dbedcc74e6beb9ede7b03b78c11bf8730a7a"
+    },
+    {
+      "name": "assets/Sol-0001.blend",
+      "frames": 35,
+      "bytesRead": 8747170,
+      "expanded": 25877893,
+      "expandedSHA256": "d8ced63df636fae382078cd9ded64d81f1d6e96ce3848a0d97d9624366005848",
+      "skippableFrames": 1,
+      "skippableBytes": 297,
+      "skippableSHA256": "d77ca5dae3522bffc2fe87495a46002f154123da026b2c971e4b947591246d68"
+    },
+    {
+      "name": "assets/Sol-1000.blend",
+      "frames": 138,
+      "bytesRead": 54046511,
+      "expanded": 205089635,
+      "expandedSHA256": "34da3b4722d3c981d76fcc72cee7c63e04691fc9e5458d7650980eeafa4c33ad",
+      "skippableFrames": 1,
+      "skippableBytes": 1121,
+      "skippableSHA256": "ad6b09d804c23dd56e64141922525821803ade5d0de4647b73a7a5b9e203cf1e"
+    },
+    {
+      "name": "assets/T01.blend",
+      "frames": 5,
+      "bytesRead": 1008830,
+      "expanded": 4764101,
+      "expandedSHA256": "95b148ceda5948b9a65fc290a6e5cd7de165001438ac282381c2aee80adbe67e",
+      "skippableFrames": 1,
+      "skippableBytes": 57,
+      "skippableSHA256": "63d7e02d30f4be3ca07a531e2573ddf5e23e6a82cd8133a0514648304cbe53f8"
+    }
+  ]
+}

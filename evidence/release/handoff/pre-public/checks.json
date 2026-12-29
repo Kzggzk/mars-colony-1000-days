@@ -1,0 +1,184 @@
+{
+  "head": "3e97d2a9ae2476376b90f5ce31147230f0251e55",
+  "docs": {
+    "post/rebuild/README.md": "b9bc6e21735907f43666932153f358e105ed4aeb9bc8b4067d019b292a7161b4",
+    "post/editorial/REBUILD.md": "4b0fd5e08da4cca68c7f9bb2ddf0106a91d294420f63d6e07aa6455341b5fedf",
+    "evidence/release/archive/rebuild-full.json": "19fded556d646c482f52bb26f516310c165189ba36aaf1cddc8b5d115343475d",
+    "evidence/release/archive/red-day-masters.json": "30968256c91b260221571f49ea4676b95ee2d62f627e6b20a8c17d9b80baeb6c",
+    "post/rebuild/lock.json": "d6fe944a7dcfe088a57670616420c2f9b92d6d9d104d219eedece243c66e6b54",
+    "README.md": "829f4187f57cc6e24edeca65b46d8c6fcd0cc9c4867601b166c638df2d7e7061",
+    "SCORE.md": "b3de76f76efaa901de8bfc6153ce1863b6127db362ba5e176eafe77787e879a9",
+    "SOURCES.md": "93740fedcc9756d34c72053e387ce902f345da00e75ebd30b72b4fa7be5faf0e"
+  },
+  "editorial": {
+    "packSHAMatch": true,
+    "members": 111,
+    "localAbsentLinks": [
+      [
+        32,
+        "subtitles/zh-Hans.srt"
+      ],
+      [
+        33,
+        "source/tools/titles.py"
+      ],
+      [
+        33,
+        "source/film/graphics.json"
+      ],
+      [
+        33,
+        "source/film/reading.json"
+      ],
+      [
+        48,
+        "edit/main.edl"
+      ],
+      [
+        48,
+        "edit/ink.edl"
+      ],
+      [
+        48,
+        "source/conform/frames.csv"
+      ],
+      [
+        48,
+        "source/conform/chapters.txt"
+      ],
+      [
+        67,
+        "checks-optional.txt"
+      ],
+      [
+        79,
+        "source/film/type/OFL.txt"
+      ],
+      [
+        79,
+        "source/film/type/type.json"
+      ]
+    ],
+    "packageAbsentLinks": [],
+    "toolDiff": [],
+    "proxyMedia": [
+      "Mars-1000-Editorial/media/Colony-HD.mp4",
+      "Mars-1000-Editorial/media/Labels-HD.mov",
+      "Mars-1000-Editorial/media/Labels-UHD.mov",
+      "Mars-1000-Editorial/media/Titles-HD.mov",
+      "Mars-1000-Editorial/media/Titles-UHD.mov"
+    ],
+    "rootDocs": [
+      "REBUILD.md"
+    ],
+    "proxyFilePresent": false,
+    "expectedCleanHdSha": "631a042135339028946f3647667aa4685ea4d63b0e48cf35540e5dc976889c9f",
+    "sha256": "c7c572e871d8ff53aa8018a634d9760091403b24cb458524ce144aa2c24a2c4f",
+    "zipMemberNamesOfInterest": [
+      "Mars-1000-Editorial/README.md",
+      "Mars-1000-Editorial/REBUILD.md",
+      "Mars-1000-Editorial/media/Colony-HD.mp4",
+      "Mars-1000-Editorial/proof/README.md"
+    ]
+  },
+  "lock": {
+    "sha": "d6fe944a7dcfe088a57670616420c2f9b92d6d9d104d219eedece243c66e6b54",
+    "bad": [],
+    "n": 86
+  },
+  "gitUntracked": [
+    "post/rebuild/run.py",
+    "post/editorial/REBUILD.md",
+    "evidence/release/archive/rebuild-full.json"
+  ],
+  "mediaReadback": [
+    [
+      "red-day-1080p.mp4",
+      "323b9920a5ce379396ac900a5a8734b65358141cd15e01c285ad85d84bf53220",
+      [
+        "release-hd.json"
+      ]
+    ],
+    [
+      "red-day-4k.mov",
+      "92da0cb700e4a9a8e38fc8aa991523aa276393e1d9e2442db59171ae3e96dc50",
+      [
+        "release-uhd.json"
+      ]
+    ],
+    [
+      "red-day-brief.mp4",
+      "f368a59ddd56dfd7d52f03391c6c2b8d7d96eb83e24f39f3e29ef12a44262bba",
+      [
+        "local brief"
+      ]
+    ],
+    [
+      "red-day-clean-4k.mov",
+      "d6061b0f9e893a90a25a4c1dda1dce5d6d74f0092a4ee39e5d8a1ea64f248451",
+      [
+        "release-clean.json"
+      ]
+    ],
+    [
+      "red-day-portrait.mp4",
+      "47dddae6c37412cf69ce7a51acca070412b50880f2744a44821db72a38433be0",
+      [
+        "release-phone.json"
+      ]
+    ],
+    [
+      "red-day-preview.mp4",
+      "e05728cc56a161618e88de51662f753c6b6bfbfbaf1abcae79f55a69461c7b32",
+      [
+        "release-720.json"
+      ]
+    ]
+  ],
+  "links": [],
+  "masterManifestMatch": true,
+  "joinerMatch": true,
+  "masterList": [
+    {
+      "master": "master",
+      "parts": 61,
+      "bytes": 12199141366,
+      "sha256": "b356b1cc3ec7cba49f93388850ce3e6a07d649b2fae4ef6f6d56f822b6c7953b",
+      "allMatch": true,
+      "bad": []
+    },
+    {
+      "master": "clean",
+      "parts": 61,
+      "bytes": 12192311856,
+      "sha256": "3e1d091c66856a6d0318f876c22cdac893c152dd8f72cffabee0c50b8517b9b7",
+      "allMatch": true,
+      "bad": []
+    }
+  ],
+  "observedAt": "2026-12-29 01:17 UTC",
+  "scope": "Local working copy and recipient archives. No network or rerender. SHA256 checks for delivered sources and bytewise readback of 122 native parts.",
+  "rebuild": {
+    "referenceHashMatch": true,
+    "mode": "prores",
+    "softwareDefault": "prores-sw",
+    "selection": {
+      "wide": {
+        "created": 3456,
+        "reused": 0,
+        "selectionSHA256": "33402e4f9d8bb6eea2adc0eb07c6617441dabfeb0f6a38b2dfc5b6135eac53ea",
+        "mismatchedCount": 0
+      },
+      "phone": {
+        "created": 3456,
+        "reused": 0,
+        "selectionSHA256": "ff2c05a77be42797fc0b7ec50ee593774fdb4fe1e8839f6a1adb05c6238201b4",
+        "mismatchedCount": 0
+      }
+    },
+    "matches": [
+      true,
+      true
+    ]
+  }
+}

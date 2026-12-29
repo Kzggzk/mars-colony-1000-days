@@ -155,6 +155,7 @@
     "tools/carriers.mjs": "a1c11b200f85eef650e42e42109214abeb28d302fa41b5c0e62ee78d931e5453",
     "tools/challenge-all.py": "2000c7e28e56167d30966306e2aa62064bbc443028a56885d4b9e2891ff68b21",
     "tools/challenge.py": "079cbd6798e43b2795953f2ab7c17359084d05ccc3a6ac2a771f3366411e83ed",
+    "tools/check-delivery.py": "bfb8e263010b17553995a24af6dfd6195e6f49fa4ad71dbca91ee7a182573824",
     "tools/check-sync.mjs": "604ccb071be6b0aafbbed8206163daa711a93775f0c41d9227a4f4ae425ea6f7",
     "tools/clearance.mjs": "da7ee204937a1f3bc6978de00b7dd7fba5c56300caabb0cadede0012c497390c",
     "tools/clearance0900-all.mjs": "36bfd9819497fc961a861a11c0050ba903f30650c1ac2ba74475b843d5fa757d",
@@ -201,11 +202,13 @@
     "tools/installation.mjs": "bd20c2690e3577d88edc9714690f40dc5d4a9d4afc99a120570e62e9c59b7199",
     "tools/instruments.mjs": "33987b616a9c64e347b20fef55e27a0a94de76e56a254b214d0d1cf94841f9f2",
     "tools/integrity.py": "d760a167e875f2f9545f90010958d3273fb9be366487e5524b7621843b825f52",
+    "tools/join-masters.py": "91716c43b1f78140299bcb426b21249780091bec0d1c157eba60e1e8b213716f",
     "tools/label-check.py": "f1f2188f6ac7b370050668e179f5c80b30bb72c1feabbd6750b0b6c325763fc6",
     "tools/latch-bearing.mjs": "5c5fb5ef82fb005d9cb096e73151339e3f9c5bd332914b1b95497b730714cc2e",
     "tools/latch-contact.mjs": "4a4682d1a11952f29ac10d4728f838279667c34a7c8d8655a2c87e431abc21f7",
     "tools/latch750.mjs": "a80448dda3a2b5319be5140e7a7e99d20bd0ae1ae2a4600e031af9694c289ee6",
     "tools/launch.mjs": "45668ac5bad142e6fc25b28f80c2c0495f107ce58dff0f198ebab5023c9bc865",
+    "tools/ledger.py": "eac07848351cd78799278d20fdc7141b49cc2233335ce19e7cd6e3315c284483",
     "tools/lens-clearance-shift.mjs": "8703e0d2b8a6a4efc0515282706450a4640ac4210b3326cfba444e60f05a8268",
     "tools/lens-clearance.mjs": "cb9fd2b559b2cc980b991137a689041a725208c4f5fe23442867b1165609e568",
     "tools/look.mjs": "dae30fa4adf7b7b0190ee59168cedba079b8fc525e90a2482cbd3d513695fdaf",
@@ -290,6 +293,7 @@
     "tools/truss1000.mjs": "cd81b28a2b6ef8850997bcf62acdcb0686bf6b4ecc964514f4981b600477e1f8",
     "tools/variant0900.py": "8ebc283a232297b3e9e39d2100ab800a653ad73e286b1a2478e9e86ac96ae66c",
     "tools/variant1000.py": "47bcc86cfeef87af57ae1d10703ed37f1934b31b455e2998d5a96dd99dcbf0ea",
+    "tools/volumes.py": "1fd0996fc27447f84b5de028c19dee9c6d9eb93478f7e8444ef33a6670d0de14",
     "tools/wedge.mjs": "429d2b541b4ac09d0bcfab54e297735491c1b9368cc210568030ba28b101b070",
     "tools/wheelcheck.mjs": "712d763fe214d85820f48fdd3fb766e5dca0285a99dc8b9590f3e0cb86c91a11",
     "tools/wheels.mjs": "2bc5a75264458dfb104b27edffd1ca2962bb3f03734c7136ad4e22d892222270",
@@ -323,10 +327,10 @@
     "ui/weather.js": "371c8df9cd1149bb72f54ab8d64136943c17f10b42f4f8538f99fa68501a95ac"
   },
   "git": {
-    "trackedInputs": 306,
+    "trackedInputs": 310,
     "untrackedInputs": []
   },
-  "sourceCount": 306,
+  "sourceCount": 310,
   "audioSources": {
     "film/sources/dialogue.flac": {
       "seconds": 96,

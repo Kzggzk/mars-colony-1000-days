@@ -1,0 +1,358 @@
+{
+  "status": "PASS",
+  "mode": "rebuild",
+  "source": {
+    "kind": "zip",
+    "lock": {
+      "semanticMatch": true,
+      "sourceSHA256": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af"
+    },
+    "sourceFingerprint": "f4a1044659d172d0a5e4b42922ee9e5ef5d66cf3d3b3c4bd65c4ccee126924f5",
+    "totalBytes": 6390554,
+    "fileCount": 90,
+    "files": {
+      "data/ledger.csv": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642",
+      "data/state.json": "f444f61c50e3c664854eb6d0f98726dcc5186f02476b596f363f4862e1cf7330",
+      "docs/earcut-LICENSE.txt": "324139c19d87af03fda38afea1590e00ca354c4159bdb2ae9e9cec070cfa46a8",
+      "engine/calendar.js": "0472a0b2fcd971458b45ecb88d6aec6f8319b05cb88563f850b1b5f61a7a506c",
+      "engine/export.js": "6b37e3e6c953583c8c877f363a4e85feeecc09cca58ec9c7c1965c8df913b034",
+      "engine/format.js": "483f0fae3d6409b1410a73783efd2d4fb5884a46e193b19f3393334bf2994f95",
+      "engine/index.js": "5b15e7da5ebcc43d66b474d35b4463842694b5b3bcdc86ea6a104577f17f4ad0",
+      "engine/water-boundary.js": "d5f318d60d59ec090c10a1835ad8de2442879e864c4c98cd3733fcc0d112038d",
+      "film/bus.js": "570263e1da4f986bd28979e31eba4795df256631020f7cf8c1f188e7178aa445",
+      "film/camera.js": "f3456c254997b9d9413ee0252a437c608af49400da8b08e20477e933c0ac7629",
+      "film/compressor.js": "7670882b4b7e2ec29e53cb3b26b444fcd1177af37bb1e4301f5dc68e269da979",
+      "film/contact.js": "f056de8fe24065311e273fb5de5eec91730e4700c4ab49f4f99cff2747b2b8f0",
+      "film/field.js": "78486b1ca0eb43490b52434eaac54de8986c0662798bd43f69b5d232d01db1cb",
+      "film/finale.js": "948aa45146f7e183e626bed3757903187e5057642d7fd26242d5b1a3a56012ef",
+      "film/graphics.json": "32c46fc902d1ac816c7b5dfab4dbbcf57aa827362dfcb522f1f37e6503993815",
+      "film/identity.js": "27d004f1aa9e6fb106bba9985c673c1d2a73953dcd7c0c3d52343aa088535a52",
+      "film/lock.js": "4c0bfeab99796905b9b5a38dc2cbe51af82f3d9e5c69d536b64a1b4dc37ac1f2",
+      "film/permit.js": "4acfcea3d807a88372e77a49b974a7a4bfb064b3983933a8badca8e5dc0c31ed",
+      "film/portrait.js": "9c12800fd083bbab6789afd993b47384cfd0f8ec99fbeec2809cee9e7db69a01",
+      "film/reading.json": "795a2f5149d6378b2e8abe0a4f61c31b9544ab3ae44a591ec28cbd0f86b1e3c6",
+      "film/receipt.js": "00c35b2b0be169737226b37a9b861f55b3ff12ff97d3ff31966e4c512f7c67d8",
+      "film/site.json": "39ff18a631f9a9a6b8a59abe36b4d09b181d4a3475813384aba7698c02620585",
+      "film/sources/viewer.mp3": "0e19b81c6d66a8f2bc685cd95bdd8946a9b197716e6659fed736fd07a24d786f",
+      "film/survey.js": "c0332c00038156f48fb415fc1ff05967bb1693839df31efc43d006a1441111b6",
+      "film/terminal.js": "005809860f996d1690b79269a5b517dc78d4baf8b30b6846d8741b26fd2a868c",
+      "film/timeline.js": "f41ca73fee60cbedf17bbbd3eabb2a9dfe1b963bf9cf2229687fdc505051e4be",
+      "film/track.js": "db1c8e71e1465cd721e40b4814fc5537c8d40484fc54ac9dc968b295b4805663",
+      "film/type/type.json": "bbb5eca071b6ab7cc9099633bd011f3829ff895a4da43ad35597345693ae07b0",
+      "film/voice.json": "b775a501b28e61e3d5ea599342e3ca288a3fa8740ae876eadeadf6ff180df5d9",
+      "film/water.js": "dc5ba96997488c65ac5db7ba0214b4f8402cf1195242545386be1a07012273f8",
+      "package-lock.json": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af",
+      "package.json": "cd8fb5239ce8d517aabfc03a530e539ffe4bc8fd87d00ec5b14aef95389eb66f",
+      "scene/apron.js": "47f28ebaecfe8924634a5e704e77553b7708a5466a30c3e37465e7d8474e022f",
+      "scene/atmosphere.js": "9c879dec7b3cf59d227fc528a2eb091ba20019781d17e83a020702db72842479",
+      "scene/bus.js": "00259c40a14f5d208331c150be3b3f7f4383154e088ea88383e29938170439ea",
+      "scene/cabin.js": "7558458bc813a2d888cae31ae3be81e699ce2a81050aeefe08ccbea162b9ff2e",
+      "scene/crew.js": "8d56d58e3b59347da8a478f887df88e4b3a83e0baef8c6d47fa01a5081cbcefd",
+      "scene/distribution.js": "b606609efb75a744367844bfc8d7207c749fd21a6459d77bb82b3d296e786385",
+      "scene/finale.js": "f1882b28f640b8fb35b89886cf51b77338354de31f4ce6226d3b8a8a209fc11a",
+      "scene/finish.js": "2013a90be39fe2400b150941750a8746b58086cb17f47782ea8ad21fd18da723",
+      "scene/footing.js": "2e8423306d02481a427d2a397ef278dc703f3b8e711a8f17325955e8b9670776",
+      "scene/habitat.js": "9ef592cce489e85c3e6d3da04058837b830e71d0f64962a81f1d2b6553a56d22",
+      "scene/helmet.js": "d56a8646ee31a6303428038fa5c78f9ad6c70a3465f70390656a40ca480bab49",
+      "scene/ice.js": "3ea331ee51a7ef7750e887e8174e3ecbdcd17fba9f6dd16fd621e34ad699bbfa",
+      "scene/index.js": "4e84da4b403e0409c676ec0bf1fcc11c421f2ab24869ab2824aa2b27efd36ac5",
+      "scene/industry.js": "f058c1c607d2224febbffab08b294658dd8913a7b2995725db5f4fb9f5e7dd36",
+      "scene/kit.js": "bf20361869ae3a7115ce17dbcfedc5592b15c72cad8c94b92fba5bb32017d58c",
+      "scene/lab-water.js": "6589d97e96812f014e84a7f84c432408f512d3532d6c768de9e2877b6c47caa3",
+      "scene/lab.js": "b3036916fd162891d9a4fdd237ad673e7333982d4a43505f9d0f141acfb69508",
+      "scene/latch.js": "c135067ddf58dc322ff1090aaa5b7351b6261dc53a0a2c018e7ce6f4c3c8b39e",
+      "scene/layout.js": "bdb20ac7e52f42c19629512fd86dca99194baf5686112b92f4daec7075cd3bbd",
+      "scene/motion.js": "831da1c8120552514f1434b9a61b1ced514d0f08645ca77431acaa235a44a3a9",
+      "scene/oxygen.js": "7b106f054d04aa985dc948dec1dc5551be324e0568aa0d4291e85157d38fe01e",
+      "scene/pad.js": "878906edb36223c421a5312f01020b505d0b9188a6f7be4b37345cdb2010b98b",
+      "scene/permit.js": "bef04c9ccd8e67d9071ba459f5018e4f935d6b9a3a862c4f0442150c43296d93",
+      "scene/power.js": "4fdecea7530630c2e03d817aac6a5f0932eb7f75a1ed2a21539c8ba06b17d2f0",
+      "scene/receipt.js": "69f9fbc4ae7da2a954847fe4523f74361aedb67700f7fbcaa225875f9124b81d",
+      "scene/restraints.js": "4076286b6248815f6aeab855a069443ef8eee23911ab14baa2cd0a123aa2e888",
+      "scene/service.js": "0ab78959cd00ed3a7fd81dfe7cbc95bbb3f6237d595f88247cfa5f86a8a66a33",
+      "scene/shelter.js": "37b38d56e34db6f0c82b9cddbf40c39525108a0eb8ba451bb2225033c088404e",
+      "scene/surface.js": "82f51d51d4d8b38d3ba601a408517fc5e2721f1b6b3dfe5c94d8e88abfa50ffb",
+      "scene/terminal.js": "89971bc1228c39c0357c48b5ba7b0ad41d67cc3e742a77634c3edc55e1b33d3d",
+      "scene/terrain.js": "d55a6b8efcf671a86a119ea1e16336ae16fdf0c1cb141835eec9123769293fbd",
+      "scene/welcome.js": "84dd1066a7412a9be30ac8014a38617ec7fd8319850a9e7efca20abdc744f23c",
+      "scene/wind-grid.js": "358582a325ce101931a9d680ac0ed62406ef39c88b6ee603e61b1066dd35fa81",
+      "tools/build.mjs": "4351758685b1f2851fca4aeae2da51807cfa6b227044a31483fc947fba365c55",
+      "ui/app.js": "125f0c12e77a215a60d48dfcadb3ca212714de60ee91c6a357aa77f840ef85ab",
+      "ui/cargo-case.js": "25f4f7b4adfe4c7f60bfe7df8671bf654167ac32815eabcf4770717e67a926bd",
+      "ui/crops.js": "00bde19b3c4d4006287866fd752b8d4106f82baecf9293b7529f8cf1ae8513f3",
+      "ui/delivery.js": "d42e965606b609395ef5e375532cbc87473b96cf7d3a087dc8778f244505bcc9",
+      "ui/edits.js": "e864a8ba2b76abc5e561938e105173e6bf00104979fb53b491f9a8b8218b2751",
+      "ui/electrical.js": "39afb62460008eae74dd9ecf2e46d29b85eabbf73357d31d3af7ccb11f4e13f8",
+      "ui/facility.js": "2fdbf06c5edd132c7a6725c1177d5b6beb5020e29874bebb05fe3aa7cf56873f",
+      "ui/grid-study.js": "d20a346c7e6a588680cadc2e4078df8b670bdae1aaa14fcc63f4e8a8a08c1b3a",
+      "ui/margin.js": "5a9b91c4018db7896ed36f8155166f1069415b323b7ef4df7f3166f8a5e9ab04",
+      "ui/navigate.js": "7c2d6f04f3a57265bda6235934aa970f640bde22279e10bd47acac5a4b62904c",
+      "ui/pad.js": "e139f91a94956e53da67808e5e893703c60806ad3dcfaaca09375b670fb90b38",
+      "ui/panels.js": "6ffa670995f51d862dcee0d15554907f9ddcf430fcdb650515da3a6636e1ea7a",
+      "ui/polish.js": "0d6a9513ba71681083e0343da637b46361cacf1ad50a1b4fc04383e07f2eca10",
+      "ui/portrait.js": "73ce0ebdf6b1095c531c6bf22d93ea2b80d0cf9de1408e79d1deffa6931091d9",
+      "ui/render.js": "6756aa2a03b78e76467ca7809742667dc1e4796f2e7cffc36016238076cd3362",
+      "ui/return.js": "7f5d78682fd4e690de6c707fd5355cb9a695b8f489107abd31fe23716744410b",
+      "ui/site.js": "dc6d6bba24e128071b71d953af6f08ad89c9d0382332b6c543b065f5ed725b5b",
+      "ui/stores.js": "ae8a3a1175b552285aea0a6acce1158a49c3e4744881b96d60c36b00585cf1bc",
+      "ui/studio.js": "4927c7296e8fb83137e68c636cef2d57739e1709f0673e24e541dc62ce3fb02b",
+      "ui/style.css": "174cfe1020f31d6d452b0e1216c9f682d8ece25ac6417f53944fb177c82dbe37",
+      "ui/take.js": "578d77c7b6c2ac0adcae772d80f4ba04ff05d6f4d02937ac192c449219bce271",
+      "ui/template.html": "21d2da08167ee0420d6dc0d3a5641630f23e52c9c0cd8c334934e3c8a0241d6e",
+      "ui/watch.js": "29771f5ae629740f18afbdf06dd5e6913550bd9fdb7c273c1351806522aea7c3",
+      "ui/weather.js": "371c8df9cd1149bb72f54ab8d64136943c17f10b42f4f8538f99fa68501a95ac"
+    }
+  },
+  "packages": {
+    "format": "sol-offline-install-v1",
+    "manifestSHA256": "8baf5abd583be1e6ebaaf95a4f77bffbac98b1c84df81eda6060f6801bff4a86",
+    "target": "darwin-arm64",
+    "lock": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af",
+    "packages": [
+      "three",
+      "mp4-muxer",
+      "esbuild",
+      "playwright-core",
+      "@types/dom-webcodecs",
+      "@types/wicg-file-system-access",
+      "@esbuild/darwin-arm64"
+    ]
+  },
+  "verification": {
+    "manifestSHA256": "8baf5abd583be1e6ebaaf95a4f77bffbac98b1c84df81eda6060f6801bff4a86",
+    "referenceLockSHA256": "e3bc81f21fb3ab8fe44746017c785ce2313ae82e15cfafd0292d840ea8ebd9af",
+    "archives": 10,
+    "storedFiles": 878,
+    "licenseNotices": 14,
+    "wholeTarballs": 9,
+    "threeOmitted": 390,
+    "targets": [
+      {
+        "target": "darwin-arm64",
+        "format": "Mach-O 64",
+        "bytes": 10590882,
+        "sha256": "10b6243df618d374bb2d5c9cfbe7052e1405f6aa4e53a6164f11a91b9f2e1384",
+        "method": "static"
+      },
+      {
+        "target": "darwin-x64",
+        "format": "Mach-O 64",
+        "bytes": 11656032,
+        "sha256": "7fe5c9c905fff0a05d92db98929434ab4d3b6dd92d7a7688922db74380c75df3",
+        "method": "static"
+      },
+      {
+        "target": "linux-x64",
+        "format": "ELF 64",
+        "bytes": 11427952,
+        "sha256": "e1698a3d5c6c0798fee4fd3b5cc816651f460c63d390a7a26ea4beb0b1884100",
+        "method": "static"
+      },
+      {
+        "target": "win32-x64",
+        "format": "PE32+",
+        "bytes": 11694592,
+        "sha256": "c7bee37877d0aa6a046e52783fa0a2cf1a9ce5579d68bb3083bda99d4bff18ef",
+        "method": "static"
+      }
+    ]
+  },
+  "installed": {
+    "verifiedPackageFiles": 869,
+    "markerVerified": true,
+    "action": "installed"
+  },
+  "postBuild": {
+    "verifiedPackageFiles": 869,
+    "markerVerified": true
+  },
+  "build": {
+    "entry": "赤昼-离线演示器.html",
+    "bytes": 7230344,
+    "days": 1000,
+    "frames": 3456,
+    "audioBytes": 3457196,
+    "audioSha256": "0e19b81c6d66a8f2bc685cd95bdd8946a9b197716e6659fed736fd07a24d786f",
+    "sha256": "57e85a7a0f1ab249049a375e7843755f33901422e3c8279bfaced555b6643415",
+    "matchesReference": true
+  },
+  "probe": {
+    "platform": "darwin-arm64",
+    "node": "26.8.1",
+    "nativeVersion": "0.28.2",
+    "esbuildTransform": true,
+    "threeRevision": "180",
+    "webGLTFLoader": true,
+    "boxFaces": 12,
+    "mp4ContainerHeader": "ftyp",
+    "playwright": "1.65.0",
+    "notices": {
+      "node_modules/three/LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "node_modules/mp4-muxer/LICENSE": "75c54aae7ef6ad652f684f9dd3b71e4dcef86ccebd88cf441ceed7f5eec037c5",
+      "docs/earcut-LICENSE.txt": "324139c19d87af03fda38afea1590e00ca354c4159bdb2ae9e9cec070cfa46a8"
+    },
+    "browser": "159.0.8154.113",
+    "offline": {
+      "context": true,
+      "serviceWorkers": "block",
+      "hostnames": "MAP * ~NOTFOUND",
+      "nodeGuard": true,
+      "pageHttpRequests": 0,
+      "pageSockets": 0,
+      "pageErrors": 0
+    },
+    "embeddedStateSHA256": "86c439d8483d5b99642cd2b5ab18bb2aa230a13cb88b836c9a3693b780beb239",
+    "samples": [
+      {
+        "label": "boot",
+        "sol": 1,
+        "frame": 0,
+        "mode": "inspection",
+        "views": 1,
+        "crew": 4,
+        "modules": 1,
+        "drawCalls": 69,
+        "triangles": 639652,
+        "geometries": 76,
+        "webgl2": true,
+        "image": {
+          "file": "01.png",
+          "bytes": 786777,
+          "sha256": "fc4d66347c01e5b0eb5d5bac230f0362552872feacb41874a2e45000c191116c",
+          "size": [
+            1320,
+            840
+          ],
+          "quantizedScreenColors": 479
+        }
+      },
+      {
+        "label": "E13-search",
+        "sol": 631,
+        "frame": 2136,
+        "mode": "film",
+        "views": 1,
+        "crew": 72,
+        "modules": 41,
+        "drawCalls": 111,
+        "triangles": 782908,
+        "geometries": 804,
+        "webgl2": true
+      },
+      {
+        "label": "end",
+        "sol": 1000,
+        "frame": 3388,
+        "mode": "whole",
+        "views": 1,
+        "crew": 128,
+        "modules": 62,
+        "drawCalls": 2287,
+        "triangles": 3918778,
+        "geometries": 1616,
+        "webgl2": true,
+        "image": {
+          "file": "1000.png",
+          "bytes": 1106600,
+          "sha256": "e3c31701dd5760b275e022c30d3d59c56e79db8f34425a15c4595ad4e0dce0ed",
+          "size": [
+            1320,
+            840
+          ],
+          "quantizedScreenColors": 434
+        }
+      },
+      {
+        "label": "four-cameras",
+        "sol": 1000,
+        "frame": 3264,
+        "mode": "multi",
+        "views": 4,
+        "crew": 128,
+        "modules": 62,
+        "drawCalls": 2874,
+        "triangles": 6725762,
+        "geometries": 1617,
+        "webgl2": true,
+        "image": {
+          "file": "3264.png",
+          "bytes": 960597,
+          "sha256": "e09af6d4fcc75cdd9af5c70dd3bef77ff43d5fbaeb3f3e91506d81d5be7a78c5",
+          "size": [
+            1320,
+            840
+          ],
+          "quantizedScreenColors": 555
+        }
+      },
+      {
+        "label": "rewind",
+        "sol": 1,
+        "frame": 46,
+        "mode": "whole",
+        "views": 1,
+        "crew": 4,
+        "modules": 1,
+        "drawCalls": 69,
+        "triangles": 639652,
+        "geometries": 1617,
+        "webgl2": true
+      }
+    ],
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+    "audio": {
+      "duration": 144,
+      "readyState": 4,
+      "progressed": true,
+      "paused": true,
+      "frames": 3456,
+      "expectedSeconds": 144,
+      "mp3Sha256": "0e19b81c6d66a8f2bc685cd95bdd8946a9b197716e6659fed736fd07a24d786f"
+    },
+    "download": {
+      "rows": 1000,
+      "sha256": "43f5c934d4c9d7a7df4b5574e28751ece9b6b03ccb3db739e5563abd4a9c7642"
+    },
+    "cameraExport": {
+      "frames": 48,
+      "lag": 2112,
+      "correlation": 0.9998713885013364,
+      "audio": "mp4a.40.2",
+      "video": "avc1.42001f",
+      "bytes": 2275048,
+      "sound": "mix",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "duration": 2,
+      "changedCellsAt64x36": 1702,
+      "audioChannels": 2,
+      "rate": 48000,
+      "samples": 96000,
+      "rmsLeft": 0.09750889594496441,
+      "streams": {
+        "vide": {
+          "codec": "avc1",
+          "samples": 48,
+          "clock": 24,
+          "ticks": 48,
+          "encodedSeconds": 2
+        },
+        "soun": {
+          "codec": "mp4a",
+          "samples": 97,
+          "clock": 48000,
+          "ticks": 99328,
+          "encodedSeconds": 2.0693333333333332
+        }
+      },
+      "first": 46,
+      "last": 93,
+      "sample": "camera.mp4",
+      "edits": "camera.json",
+      "sha256": "a9b97a1e941dadaabd432542f8d7835778e2dde4e2d9b9c401a9cff9be5642f1",
+      "editsSHA256": "193d87e21e8e0ebadf119f5effcfea4665c059059402dfad81d3bf137a1fb9bf"
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "status": "PASS",
+  "plan": {
+    "shot": "13B",
+    "range": [
+      984,
+      1056
+    ],
+    "exclusiveEnd": true,
+    "tcIn": "00:00:41:00",
+    "tcOut": "00:00:44:00",
+    "fps": 24,
+    "cue": 12,
+    "cueRange": [
+      997,
+      1051
+    ],
+    "before": "2 号取冰泵停了。",
+    "after": "2 号取冰泵已停机。",
+    "sourceSOL": [
+      230,
+      235
+    ],
+    "samples": [
+      1968000,
+      2112000
+    ]
+  },
+  "sourceManifest": "042c6add2ffab9d80eff49395242d71bcf133ccab79bb53ec4fb912b92665f11",
+  "sourceBlend": "01e98ea9494e6dd15490c614c60cfbac123ad332e3bee439d810a57c0753aa22",
+  "originalFilesRechecked": 111,
+  "edited": {
+    "blender": "5.2.1 LTS",
+    "unchangedLayout": "232ea4b78ea6dc2fa2352a6698f8536e667c34a85ae431119c851d6acea747ec",
+    "words": "2 号取冰泵已停机。",
+    "otherStrips": 217
+  },
+  "reopen": {
+    "unchangedLayout": "232ea4b78ea6dc2fa2352a6698f8536e667c34a85ae431119c851d6acea747ec",
+    "returnedChannel": 8,
+    "range": [
+      984,
+      1056
+    ],
+    "activeSounds": 4
+  },
+  "pictures": {
+    "changedFrames": 54,
+    "changedRange": [
+      997,
+      1051
+    ],
+    "unchangedWithinShot": 18,
+    "unchangedNeighbors": [
+      983,
+      1056
+    ],
+    "peakChangedPixels": 13630,
+    "allOutsideCaptionUnchanged": true,
+    "matchedReturnFrames": 74,
+    "rgbSHA256": "319dde43a0d980e980f937ed21f65566d35b4ee5e751c3422886e25ec6206d33",
+    "frameAudit": [
+      [
+        983,
+        0,
+        "7a461965f8f0a831ccbe3a5d2c76a907b9ec719b8cfe2b44aaf8d500e79d6148"
+      ],
+      [
+        984,
+        0,
+        "29e46669124d0d86c305d2775cb93c22ff0a3a7318d4429c88df441d33362d99"
+      ],
+      [
+        985,
+        0,
+        "690cd6c8e08feb2feb3525dd0c2e207f7b7048c1a57fcd6e173f608560b1ce48"
+      ],
+      [
+        986,
+        0,
+        "cc085cff5bddf090305022cd550e98bd845a0d2bdadfa08fe3095c1e522c2631"
+      ],
+      [
+        987,
+        0,
+        "d3f176da9c8b3663020d2b99a5cb5c029ed1c126d702e1c66d80e1a08fd93e54"
+      ],
+      [
+        988,
+        0,
+        "1324aed18c4ecf8cfa9c0a02f27fa2168cce10ab05cb7d1ab924585b245fe2fa"
+      ],
+      [
+        989,
+        0,
+        "7aca16ba3d164f0a70ed30e2d344e500349239d117683a803aeea2440b922863"
+      ],
+      [
+        990,
+        0,
+        "2d2ef65a5312de123798f11a5e5e7f357042c67bac1fa63a94e3f1a817456636"
+      ],
+      [
+        991,
+        0,
+        "d08aedcbd8cf4b186eebe4cc168d94dc15a105e8ca50bcccb298e2168688336a"
+      ],
+      [
+        992,
+        0,
+        "7b0d526729b8865ca015f71a72843a3997feded8e7f33e9f876352ebfac54e24"
+      ],
+      [
+        993,
+        0,
+        "574f307461107e9353240d2929675d32d03787a9896094c9ee862f2c9e18a7cd"
+      ],
+      [
+        994,
+        0,
+        "576ab253a786c9fe63b7f0c01323c1e67e2e68b1b6fdc6c40589b9dbec8b2a0f"
+      ],
+      [
+        995,
+        0,
+        "68f093fed2cb382aa4b820f7d4837c1718831c6f791accf2867dabda243f8643"
+      ],
+      [
+        996,
+        0,
+        "68eec0aa422189a1f1edc69023cce68f6f97e111b5d2b384fb737bc10edc004a"
+      ],
+      [
+        997,
+        13604,
+        "1bdd1fabc57dd2c37663425da6557d263c183de6805444ee1d433ca3afb8c240"
+      ],
+      [
+        998,
+        13612,
+        "a0f7a4bd6e3fbf959c7f006c224f7ff0e426bcfdabe2527013b2b76b1e1677d1"
+      ],
+      [
+        999,
+        13616,
+        "3843ca4ca41e8966f11fffe470c1ff1d823d04a027937be4f3406a2afc2f95a4"
+      ],
+      [
+        1000,
+        13603,
+        "8e88ac4c0582868258d395e4b22bb5ed0022b0e9beea4e162dd2db61995955c6"
+      ],
+      [
+        1001,
+        13609,
+        "1b8a91e35a172c66640badadd18ca22275187bf828c431aad632e26bcd05fcd5"
+      ],
+      [
+        1002,
+        13606,
+        "e041c357c7b868f7fa9400b67829bb5bfbcf2ac9f37ebd51e523e68cf38c9ab2"
+      ],
+      [
+        1003,
+        13602,
+        "a06f24855525d1eabcd0a4d87a42282cf529ed95b15808f35ea6a2b1309358d8"
+      ],
+      [
+        1004,
+        13597,
+        "098ee67995c2903558e556b22b67c99c36cc464bf9e311097f3a6ff0779f65db"
+      ],
+      [
+        1005,
+        13596,
+        "a4ac5f4b841ae49f666ba6af543a2210c96463104ca34b747341861932bdabb0"
+      ],
+      [
+        1006,
+        13598,
+        "c90440f9c72b751d1024af516e50f4c00c06037f75651d91a586305ff7c21426"
+      ],
+      [
+        1007,
+        13592,
+        "88bd29c45569784087745e98b27ef61088bac98ecece1d98e78f1ac98bb89a1a"
+      ],
+      [
+        1008,
+        13590,
+        "67a815edd382d7205551c62b9894f52646b8a95366ff2da5c958180eb10b8380"
+      ],
+      [
+        1009,
+        13598,
+        "c49cc6d910a1890afdac9376384d631566d5268d70bd86e2d1b86690671d2c67"
+      ],
+      [
+        1010,
+        13594,
+        "47b2ed1c5ccd080eca2764c7ccc4169941cabc2b4a875f1e229174dc7b338ab6"
+      ],
+      [
+        1011,
+        13587,
+        "7a9445b933894e3b183d4d943c4f5758a10594830c1297aa5c72212bd4630a9f"
+      ],
+      [
+        1012,
+        13596,
+        "ebc300993b86cc875d0510709acc7d68cbbe82f75001cb9caf70120cd14ebff5"
+      ],
+      [
+        1013,
+        13576,
+        "f5bca9a0ed42291d6f33a57f12e5c5a4798a280862f696c697ff322d6089d336"
+      ],
+      [
+        1014,
+        13582,
+        "846b3a32b540c8cb63f8aff5408f8a07b69310c1c9f230f765b31ff9b4549534"
+      ],
+      [
+        1015,
+        13587,
+        "115f9313962d87ebb113fd3eeedefccd4057394607bb0e4b3d2c00058e51b852"
+      ],
+      [
+        1016,
+        13595,
+        "1855b3966ff370734d27bc2517291004e9a7780fa33f3e3b8ca3d97373a2b7a7"
+      ],
+      [
+        1017,
+        13595,
+        "fb11d6a99195519458ab1106295c4e8a3775aa3430889e1312854fa4387ffa7a"
+      ],
+      [
+        1018,
+        13608,
+        "e6a0a278b86618d094905dbcb9e4a3ed6116fec837b02c0d84a077d1bca437c2"
+      ],
+      [
+        1019,
+        13599,
+        "82c797388872a2c624579125a3a80c110698720dabac7dd9c574d8ade9ea26b0"
+      ],
+      [
+        1020,
+        13607,
+        "dd576a2af1b6b719ede53bd07e9b676e79d311fc3af0fe32bdc4abc622febc89"
+      ],
+      [
+        1021,
+        13606,
+        "ca078795673f7d0acfc5fa32436364121ffd254a99f67783bdca487feb612343"
+      ],
+      [
+        1022,
+        13614,
+        "d6616412384cb57a5549078a4e506b55659919b9e596035ed74e51e8befc78da"
+      ],
+      [
+        1023,
+        13613,
+        "e18500cc306424f6c3ce9a05d903a42f75ac0b7f92ca14ea5e3607d342602d97"
+      ],
+      [
+        1024,
+        13614,
+        "efc2cedb62a1160c5274e5a5c720cc175633ebf5743c6c00a6483d7b73b6d014"
+      ],
+      [
+        1025,
+        13608,
+        "1c9ee77900b999662d991ce5b979d921b841070cf7608af40481d8b0241cfccc"
+      ],
+      [
+        1026,
+        13613,
+        "1dcb319d662f77f84eee97c852b2c71532df7cd973177e32e1e22dc0afb697fa"
+      ],
+      [
+        1027,
+        13621,
+        "5cc26e228e4b42ae58a9c83d687940791457fdea12bb3c2502265f935c175049"
+      ],
+      [
+        1028,
+        13620,
+        "3fc127eeea214e73e9fe0f696123a91701a9709a9391f7fc6802a48e865d6739"
+      ],
+      [
+        1029,
+        13630,
+        "7a1ceb52701df1ec679889cdaf90eaf015139fa308cda75017c48da942a40200"
+      ],
+      [
+        1030,
+        13630,
+        "7675b86ed0de9276c7db6de6db8fd9b08ef1ad00b328e81dfa9d1e07dccf8964"
+      ],
+      [
+        1031,
+        13618,
+        "db2286beba11849f635ab4a25d1c9b0f667b03b30dcd4d695ad3b9dca8a5fafb"
+      ],
+      [
+        1032,
+        13615,
+        "9d6de63452c35625f9a4e6a56c854ddb90d96eeef2a04165b45878d7776b3374"
+      ],
+      [
+        1033,
+        13613,
+        "0e3cb7a574802a25080038033378d7d491ab4690633694acc86a9fa43b3f1fd1"
+      ],
+      [
+        1034,
+        13627,
+        "9d0a47ee96122f9c4472b34d71d3f9e00db5f84cde2c6931f1a7a9253ab75ed8"
+      ],
+      [
+        1035,
+        13621,
+        "10b430988d621c6fa5ff24ae7a8678dfb4f3c0335af05ee9d2b362f826365a95"
+      ],
+      [
+        1036,
+        13610,
+        "1bd14dad6f2f6fc3a22e417e6238250a1e2af62e57fb7d0ef8bf649e0bd18bdf"
+      ],
+      [
+        1037,
+        13607,
+        "045c948912824ee978eb78c2378db0c6688af39672e84cf790fe0d7b9858eef9"
+      ],
+      [
+        1038,
+        13606,
+        "b325ca2869aa1916943a756216d973e756daeb1cbefd34cf0518d02235e30dc7"
+      ],
+      [
+        1039,
+        13608,
+        "119bdb1aac1b055a838649001ad001298ec5a1094fed532bf76b3ee65b372147"
+      ],
+      [
+        1040,
+        13607,
+        "583219182c6c9e08eff01f9fc5f693794c2032af83e9790c6d7cf16ab14416c8"
+      ],
+      [
+        1041,
+        13622,
+        "deac95834aee84ed9b5fcd94b8b9e7d414aa4885f958721099077c065fbb89d8"
+      ],
+      [
+        1042,
+        13619,
+        "f56f6a09d7ad79cbdc40f2706f8390e91766da20b6e2896142667e2e6586ffef"
+      ],
+      [
+        1043,
+        13612,
+        "0d86ce32848ef3aff1e9ad409f94114bd0505daf7ea0b0d7c379c8ec30fb4aae"
+      ],
+      [
+        1044,
+        13596,
+        "fcc776b90933e73202c1c5bfe4fcf5d118ed0e6eda704abb1f77c53c6ae911e6"
+      ],
+      [
+        1045,
+        13608,
+        "5a0562799c81e83c789927d44bb465a846507bd7f3b7f64fee7b2f43a025027f"
+      ],
+      [
+        1046,
+        13612,
+        "53ef9c974d565104842ef9f34fa3b012d91fea56a3731190b49b204e26cc7578"
+      ],
+      [
+        1047,
+        13614,
+        "acdc9c76cdfc564f9452a1f6f083314888ab46177e9e4d1949380c3d9f3fe852"
+      ],
+      [
+        1048,
+        13606,
+        "87da9976b25c038628d827c5252ed7251c30c9884c07124dec10c80a5113a3c5"
+      ],
+      [
+        1049,
+        13609,
+        "390e0fce5edf0431d03cfe44ef2787b68a5c814d2b0ea191a029a53228277cf2"
+      ],
+      [
+        1050,
+        13592,
+        "948563d42956949b1f971e72e569d41edd9f6c281fa8bcc9db825b5044d43003"
+      ],
+      [
+        1051,
+        0,
+        "0918d20a2fc2b1d64db0bcd65fe2a622377e37853c1a8e43645372fba8a76ded"
+      ],
+      [
+        1052,
+        0,
+        "90d247b9398212235ba9ea34cc182a96b09fc568af416ead27d18af69a0d7fa2"
+      ],
+      [
+        1053,
+        0,
+        "067c1fcf989dcde08568adacce6d9d907d407eb7a39d2e87fc4c89f4594c125f"
+      ],
+      [
+        1054,
+        0,
+        "f1bad8a280a65c24a795e6c73edae8469f873e400a79acd496766621526344b5"
+      ],
+      [
+        1055,
+        0,
+        "2aac56df35d1cc47f95d7952862feeadfdee648d5c841af66715994e57b53ede"
+      ],
+      [
+        1056,
+        0,
+        "87ae536ed087c705e139be055aaf2bc8571e8b7888cc938dc76de855e852e3a8"
+      ]
+    ]
+  },
+  "decoded": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "qtrle",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "3.000000",
+        "nb_read_frames": "72",
+        "tags": {
+          "timecode": "00:00:41:00"
+        }
+      },
+      {
+        "codec_name": "pcm_s24le",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "3.000000",
+        "nb_read_frames": "141",
+        "tags": {}
+      },
+      {
+        "codec_type": "data",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "3.000000",
+        "tags": {
+          "timecode": "00:00:41:00"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "samplesPerChannel": 144000,
+    "peakErrorLSB": 0,
+    "pcm24SHA256": "d1a1a7e4cfd1500445d45ebb42f97c57e7bc54713c5dfd0fab99bb35cd93921d",
+    "discardedOutsideRange": [
+      {
+        "samplesPerChannel": 128,
+        "nonzero": true,
+        "discardedSHA256": "48a3a9e8d895a0854b89c297dce6c772417a594bff4a22a8abae0cbcb46272b2"
+      },
+      {
+        "samplesPerChannel": 128,
+        "nonzero": true,
+        "discardedSHA256": "48a3a9e8d895a0854b89c297dce6c772417a594bff4a22a8abae0cbcb46272b2"
+      }
+    ]
+  },
+  "outputs": {
+    "insert.mov": {
+      "bytes": 217665976,
+      "sha256": "99210f568783b75d35ce4a17214119bc3ebb43c071bc0362355b5e9fad0a7584"
+    },
+    "preview.mp4": {
+      "bytes": 988751,
+      "sha256": "73d6df7753a36beeda2d0059d804995b2584832181973454ea7fc96e41b9e5a7"
+    },
+    "edit.blend": {
+      "bytes": 857916,
+      "sha256": "624e12c363278154d1596c8b49c38a7df50479c2a0d469c3216d020f6b3878ec"
+    },
+    "return.blend": {
+      "bytes": 859725,
+      "sha256": "aaff29c5264b8a035c76367e9d4a2816c3c969edbdf9a6ab013bda64487eaf84"
+    }
+  }
+}

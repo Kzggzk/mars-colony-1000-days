@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "finished": "2026-12-28T23:23:03.205+00:00",
+  "clip": [
+    2248,
+    2269
+  ],
+  "inclusive": true,
+  "lockSHA256": "d6fe944a7dcfe088a57670616420c2f9b92d6d9d104d219eedece243c66e6b54",
+  "baselineFrames": 44,
+  "untouched": 40,
+  "rebuilt": [
+    "phone2253",
+    "phone2266",
+    "wide2252",
+    "wide2269"
+  ],
+  "failures": [
+    "missing last PNG and record",
+    "altered PNG byte",
+    "altered phone PNG with locally matching checksum",
+    "10 mm eye offset in an otherwise valid receipt",
+    "altered projection CSV",
+    "foley payload damage",
+    "24-bit PCM corruption",
+    "corrupted AAC/AVC print"
+  ],
+  "allRecoveredFramesByteIdentical": true,
+  "originalJobUnchanged": true,
+  "confirmedCleanReuse": true,
+  "cases": [
+    {
+      "case": "baseline",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": true,
+      "seconds": 3.923,
+      "segments": {
+        "wide": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        true
+      ],
+      "soundRebuilt": false,
+      "conformRebuilt": false
+    },
+    {
+      "case": "incomplete-and-bit-damage",
+      "expected": "REJECT",
+      "observed": "REJECT",
+      "verifyOnly": true,
+      "seconds": 3.167,
+      "detector": "Damaged wide plates"
+    },
+    {
+      "case": "recover-only-damaged-frames",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": false,
+      "seconds": 11.721,
+      "segments": {
+        "wide": {
+          "created": 2,
+          "reused": 20,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 2,
+          "reused": 20,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        true
+      ],
+      "soundRebuilt": false,
+      "conformRebuilt": false
+    },
+    {
+      "case": "damaged-mobile-projection-table",
+      "expected": "REJECT",
+      "observed": "REJECT",
+      "verifyOnly": true,
+      "seconds": 0.147,
+      "detector": "conform changed"
+    },
+    {
+      "case": "restore-projection-and-foley",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": false,
+      "seconds": 9.316,
+      "segments": {
+        "wide": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        true
+      ],
+      "soundRebuilt": true,
+      "conformRebuilt": true
+    },
+    {
+      "case": "corrupted-master-pcm",
+      "expected": "REJECT",
+      "observed": "REJECT",
+      "verifyOnly": true,
+      "seconds": 0.223,
+      "detector": "sound changed"
+    },
+    {
+      "case": "restore-master-pcm",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": false,
+      "seconds": 8.629,
+      "segments": {
+        "wide": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        true
+      ],
+      "soundRebuilt": true,
+      "conformRebuilt": false
+    },
+    {
+      "case": "damaged-phone-print",
+      "expected": "REJECT",
+      "observed": "REJECT",
+      "verifyOnly": true,
+      "seconds": 3.706,
+      "detector": "Missing or damaged print"
+    },
+    {
+      "case": "encode-only-phone",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": false,
+      "seconds": 5.192,
+      "segments": {
+        "wide": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        false
+      ],
+      "soundRebuilt": false,
+      "conformRebuilt": false
+    },
+    {
+      "case": "final-reopen",
+      "expected": "PASS",
+      "observed": "PASS",
+      "verifyOnly": true,
+      "seconds": 3.774,
+      "segments": {
+        "wide": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "ac3919908f00ae03509e72fbf0cf700e740ce64f0b9f43d7ba8e01ace6ba3df0"
+        },
+        "phone": {
+          "created": 0,
+          "reused": 22,
+          "mismatchedCount": 0,
+          "selectionSHA256": "333e8691567f977ad0eeb18396e4c34067314d196aafbcf31d61f144bcc70b95"
+        }
+      },
+      "reusedPrints": [
+        true,
+        true
+      ],
+      "soundRebuilt": false,
+      "conformRebuilt": false
+    }
+  ]
+}

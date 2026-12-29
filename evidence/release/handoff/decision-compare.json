@@ -1,0 +1,24 @@
+{
+  "stamp": [
+    "archive",
+    "rebuilt"
+  ],
+  "counts": [
+    2718489,
+    2718427
+  ],
+  "sha": [
+    "7c5cee8723e2d7acb28ce7f20f3a15be705ca3d6b71f2e9922138c4b7246f685",
+    "4c994ca5924ca7ef07f45dc342703139aa2e55459073e2ad0b158842ae6d79c1"
+  ],
+  "different_lines": [
+    9,
+    491
+  ],
+  "payload_changes": [
+    "guideHash"
+  ],
+  "guide_command": "python3 -IB analysis/decision/build-decision.py --project . --out ../decision-guide --guide analysis/scenario-lab.py",
+  "guide_sha": "7c5cee8723e2d7acb28ce7f20f3a15be705ca3d6b71f2e9922138c4b7246f685",
+  "guide_match": true
+}
